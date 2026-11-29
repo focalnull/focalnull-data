@@ -36,6 +36,7 @@ Every game is keyed by its **Wikidata ID**. Wikidata already links most games to
 | [PCGamingWiki](https://www.pcgamingwiki.com) | A link to each game's PCGamingWiki page (the page name comes from Wikidata). Their data API is not open to anonymous use, so no PCGamingWiki content is copied here | — (links only) | Live |
 | [Wikipedia page views](https://www.mediawiki.org/wiki/Extension:PageViewInfo) | How often each game's English Wikipedia article was read in the last 60 days, so well-known games are added first (`sources/wikipedia-pageviews/pageviews.json`) | CC0 | Live |
 | [English Wikipedia](https://en.wikipedia.org) release dates | For well-known games whose Wikidata date is only a month or a year: the day dates in the article's infobox, as hints for `reports/dates-to-update.csv` (`sources/wikipedia-release-dates/`; dates and platform labels only, no text) | CC BY-SA 4.0 | Live |
+| [English Wikipedia](https://en.wikipedia.org) plot paragraphs | The first paragraph of each game's Plot / Synopsis / Story section, as plain text, for DropSlate's spoiler-hidden Plot section; games without one are recorded with no text (`sources/wikipedia-plots/`) | CC BY-SA 4.0 | Live from the first run |
 | [Wikimedia Commons](https://commons.wikimedia.org) | For each image and logo a game points to on Wikidata: its licence, author, credit line and links (`sources/commons/files.json`; metadata only, no image files here) | Images: per file, as stated on each file. Our metadata file: CC BY-SA 4.0 | Live |
 
 Nothing here is copied from store pages, press kits or sites that don't offer an open licence. Other sites' IDs are just facts that point to their pages. Logos, box art and trademarks belong to their owners and are not stored in this repository.
@@ -47,7 +48,7 @@ Nothing here is copied from store pages, press kits or sites that don't offer an
 3. **Compare.** Every Sunday the *Differences report* lists where our sources disagree with Wikidata, or Wikidata disagrees with itself (`reports/differences.csv`), and *Dates to update* lists release dates Wikidata knows only as a month or a year while English Wikipedia already gives the day (`reports/dates-to-update.csv`). The fix is then made at the source, usually on Wikidata, with a proper reference, so every project that uses it benefits.
 4. **Feed DropSlate.** Once a day, [DropSlate](https://dropslate.focalnull.com) reads these files and adds new or changed games to its calendar and catalogue, well-known games first. The app itself (calendar, game pages, design) lives elsewhere; this repository only holds open data and the small scripts that collect it.
 
-Every Sunday the jobs run in order: game IDs, then game details, then Wikipedia page views, then Commons metadata, then the differences report and *Dates to update*. ProtonDB is refreshed by hand about once a month, when a new export appears.
+Every Sunday the jobs run in order: game IDs, then game details, then Wikipedia page views, then Commons metadata, then the differences report and *Dates to update*. ProtonDB is refreshed by hand about once a month, when a new export appears. *Plot paragraphs* runs every day at 03:47 UTC, best-known games first, and after its first pass rereads only articles that have been edited.
 
 ## Using the images
 
