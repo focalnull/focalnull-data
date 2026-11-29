@@ -1,0 +1,51 @@
+name: Plot paragraphs
+
+# Daily 03:47 UTC: the first paragraph of each game's English Wikipedia plot section, best-known games
+# first (DropSlate C101). Articles whose revision hasn't changed since we read them are skipped, so after
+# the first ~19 days (about 28,000 articles at 1,500 a run) a run reads only edited articles. Public
+# repository, so these minutes are free.
+on:
+  schedule:
+    - cron: "47 3 * * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Read at most N changed articles (0 = all)"
+        required: false
+        default: "1500"
+
+permissions:
+  contents: write
+
+jobs:
+  plots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    # Shares the "refresh" group with the other data jobs, so two never push at once. 03:47 sits between
+    # the Sunday details run (02:47) and page views (06:17).
+    concurrency:
+      group: refresh
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Read plot paragraphs
+        env:
+          LIMIT: ${{ inputs.limit || '1500' }}
+        run: python scripts/fetch_wikipedia_plots.py --limit "$LIMIT" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Save changed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources/wikipedia-plots
+          if git diff --cached --quiet; then
+            echo "No changes." >> "$GITHUB_STEP_SUMMARY"
+          else
+            git commit -m "Refresh plot paragraphs"
+            git pull --rebase
+            git push
+          fi
