@@ -1152,11 +1152,36 @@
  },
  {
   "ids": {
+   "epic": "capri-care-14e803",
+   "igdb": "capri-care",
+   "steam": "3426000"
+  },
+  "label_en": "Capri Care",
+  "wikidata": "Q135072856"
+ },
+ {
+  "ids": {
    "igdb": "manastone",
    "steam": "3496660"
   },
   "label_en": "Manastone",
   "wikidata": "Q135074856"
+ },
+ {
+  "ids": {
+   "igdb": "su42-hired-gun",
+   "steam": "3576540"
+  },
+  "label_en": "SU42: Hired Gun",
+  "wikidata": "Q135076856"
+ },
+ {
+  "ids": {
+   "igdb": "pit-of-fears",
+   "steam": "3659880"
+  },
+  "label_en": "Pit of Fears",
+  "wikidata": "Q135078856"
  },
  {
   "ids": {
@@ -1257,5 +1282,27 @@
   },
   "label_en": "Escape from Socialism",
   "wikidata": "Q141750856"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "119224",
+   "igdb": "the-biggest-loser-ultimate-workout",
+   "metacritic": "the-biggest-loser-ultimate-workout",
+   "mobygames": "139988"
+  },
+  "label_en": "The Biggest Loser: Ultimate Workout",
+  "wikidata": "Q141775856"
+ },
+ {
+  "ids": {
+   "igdb": "bugarden",
+   "steam": "4289410"
+  },
+  "label_en": "BuGarden",
+  "wikidata": "Q142316856"
+ },
+ {
+  "label_en": "Hue Rings",
+  "wikidata": "Q142320856"
  }
 ]

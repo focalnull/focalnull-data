@@ -1003,6 +1003,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "144496",
+   "igdb": "starminer",
+   "steam": "1116050"
+  },
+  "label_en": "Starminer",
+  "wikidata": "Q134967673"
+ },
+ {
+  "ids": {
    "igdb": "retailer-tycoon",
    "steam": "1489340"
   },
@@ -1044,6 +1053,14 @@
  },
  {
   "ids": {
+   "igdb": "lyara",
+   "steam": "1871260"
+  },
+  "label_en": "Lyara",
+  "wikidata": "Q135020673"
+ },
+ {
+  "ids": {
    "howlongtobeat": "147021",
    "igdb": "finity",
    "steam": "1927690"
@@ -1079,6 +1096,15 @@
   },
   "label_en": "Ringlorn Saga Gaiden",
   "wikidata": "Q135025673"
+ },
+ {
+  "ids": {
+   "epic": "bladesong-441f44",
+   "igdb": "bladesong",
+   "steam": "2305640"
+  },
+  "label_en": "Bladesong",
+  "wikidata": "Q135026673"
  },
  {
   "ids": {
@@ -1224,6 +1250,14 @@
  },
  {
   "ids": {
+   "igdb": "assenizator",
+   "steam": "3528910"
+  },
+  "label_en": "Assenizator",
+  "wikidata": "Q135075673"
+ },
+ {
+  "ids": {
    "igdb": "the-legend-returns",
    "steam": "3569440"
   },
@@ -1297,5 +1331,21 @@
  {
   "label_en": "Groundmend: Last Bot on Earth",
   "wikidata": "Q142212673"
+ },
+ {
+  "ids": {
+   "igdb": "onigiri-shop-simulator",
+   "steam": "3915140"
+  },
+  "label_en": "Onigiri Shop Simulator",
+  "wikidata": "Q142313673"
+ },
+ {
+  "ids": {
+   "igdb": "zombutcher",
+   "steam": "4039900"
+  },
+  "label_en": "Zombutcher",
+  "wikidata": "Q142316673"
  }
 ]

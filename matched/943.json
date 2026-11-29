@@ -1118,11 +1118,27 @@
  },
  {
   "ids": {
+   "igdb": "fire-hop",
+   "steam": "3500580"
+  },
+  "label_en": "Fire Hop",
+  "wikidata": "Q135074943"
+ },
+ {
+  "ids": {
    "igdb": "strangers-lurk",
    "steam": "3580210"
   },
   "label_en": "Strangers Lurk",
   "wikidata": "Q135076943"
+ },
+ {
+  "ids": {
+   "igdb": "hope-town",
+   "steam": "3665740"
+  },
+  "label_en": "The Hope Town",
+  "wikidata": "Q135078943"
  },
  {
   "ids": {
@@ -1191,5 +1207,21 @@
   },
   "label_en": "Booox",
   "wikidata": "Q141481943"
+ },
+ {
+  "ids": {
+   "igdb": "rocky-idle",
+   "steam": "3852250"
+  },
+  "label_en": "Rocky Idle",
+  "wikidata": "Q142313943"
+ },
+ {
+  "ids": {
+   "igdb": "reearth",
+   "steam": "3034560"
+  },
+  "label_en": "ReEarth",
+  "wikidata": "Q142316943"
  }
 ]

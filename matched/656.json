@@ -1015,6 +1015,15 @@
  },
  {
   "ids": {
+   "epic": "ourlands-249335",
+   "igdb": "ourlands",
+   "steam": "2074470"
+  },
+  "label_en": "Ourlands",
+  "wikidata": "Q135018656"
+ },
+ {
+  "ids": {
    "igdb": "fantasy-climber-fun-adventure",
    "steam": "2111920"
   },
@@ -1234,6 +1243,22 @@
  },
  {
   "ids": {
+   "igdb": "in-their-shoes",
+   "steam": "3608120"
+  },
+  "label_en": "In Their Shoes",
+  "wikidata": "Q135077656"
+ },
+ {
+  "ids": {
+   "igdb": "nigredo",
+   "steam": "3651320"
+  },
+  "label_en": "Nigredo",
+  "wikidata": "Q135078656"
+ },
+ {
+  "ids": {
    "howlongtobeat": "171011",
    "igdb": "scratchers",
    "steam": "3697950"
@@ -1359,5 +1384,13 @@
   },
   "label_en": "Amazons vs Zombies",
   "wikidata": "Q141481656"
+ },
+ {
+  "ids": {
+   "igdb": "increknight",
+   "steam": "4305480"
+  },
+  "label_en": "IncreKnight",
+  "wikidata": "Q142313656"
  }
 ]

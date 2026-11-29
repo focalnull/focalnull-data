@@ -1122,6 +1122,14 @@
  },
  {
   "ids": {
+   "igdb": "cuprum2929",
+   "steam": "2660240"
+  },
+  "label_en": "CUPRUM2929",
+  "wikidata": "Q135044859"
+ },
+ {
+  "ids": {
    "igdb": "kill-ai",
    "steam": "2691070"
   },
@@ -1221,6 +1229,22 @@
  },
  {
   "ids": {
+   "igdb": "watch-where-youre-going",
+   "steam": "3291470"
+  },
+  "label_en": "Watch Where You're Going",
+  "wikidata": "Q135064859"
+ },
+ {
+  "ids": {
+   "igdb": "backfire--2",
+   "steam": "3392590"
+  },
+  "label_en": "BACKFIRE",
+  "wikidata": "Q135071859"
+ },
+ {
+  "ids": {
    "mobygames": "238014",
    "steam": "3426210"
   },
@@ -1270,6 +1294,14 @@
  },
  {
   "ids": {
+   "igdb": "redmoon--1",
+   "steam": "3709830"
+  },
+  "label_en": "RedMoon : IDLE RPG",
+  "wikidata": "Q135079859"
+ },
+ {
+  "ids": {
    "igdb": "2econds-to-starlivht-my-hearts-reflection",
    "mobygames": "187307",
    "steam": "1479030"
@@ -1308,5 +1340,33 @@
   },
   "label_en": "Blind Box",
   "wikidata": "Q141480859"
+ },
+ {
+  "ids": {
+   "igdb": "minibus-simulator",
+   "steam": "4274990"
+  },
+  "label_en": "Minibus Simulator",
+  "wikidata": "Q141481859"
+ },
+ {
+  "ids": {
+   "igdb": "no-mana-just-dice",
+   "steam": "4270800"
+  },
+  "label_en": "No Mana, Just Dice",
+  "wikidata": "Q142315859"
+ },
+ {
+  "ids": {
+   "igdb": "electronics-store-simulator",
+   "steam": "3988670"
+  },
+  "label_en": "Electronics Store Simulator",
+  "wikidata": "Q142317859"
+ },
+ {
+  "label_en": "Phantom Words",
+  "wikidata": "Q142320859"
  }
 ]

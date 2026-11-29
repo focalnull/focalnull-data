@@ -1084,6 +1084,22 @@
  },
  {
   "ids": {
+   "igdb": "the-living-shadows",
+   "steam": "3138480"
+  },
+  "label_en": "The Living Shadows",
+  "wikidata": "Q135059628"
+ },
+ {
+  "ids": {
+   "igdb": "forest-time",
+   "steam": "3166730"
+  },
+  "label_en": "Forest Time",
+  "wikidata": "Q135060628"
+ },
+ {
+  "ids": {
    "igdb": "new-year-simulator-2025",
    "steam": "3197190"
   },
@@ -1097,6 +1113,14 @@
   },
   "label_en": "Agent Forest",
   "wikidata": "Q135062628"
+ },
+ {
+  "ids": {
+   "igdb": "draconis-8",
+   "steam": "3284790"
+  },
+  "label_en": "Draconis 8",
+  "wikidata": "Q135064628"
  },
  {
   "ids": {
@@ -1117,11 +1141,28 @@
  },
  {
   "ids": {
+   "igdb": "shattered-divinities",
+   "steam": "3418990"
+  },
+  "label_en": "Shattered Divinities",
+  "wikidata": "Q135072628"
+ },
+ {
+  "ids": {
    "igdb": "tarot--3",
    "steam": "3448850"
   },
   "label_en": "Tarot",
   "wikidata": "Q135073628"
+ },
+ {
+  "ids": {
+   "igdb": "horripilant",
+   "pcgamingwiki": "Horripilant",
+   "steam": "3525970"
+  },
+  "label_en": "Horripilant",
+  "wikidata": "Q135075628"
  },
  {
   "ids": {
@@ -1226,5 +1267,21 @@
   },
   "label_en": "King of Gladiators",
   "wikidata": "Q141481628"
+ },
+ {
+  "ids": {
+   "igdb": "spellbound-and-shelved--1",
+   "steam": "5097840"
+  },
+  "label_en": "Spellbound & Shelved",
+  "wikidata": "Q142313628"
+ },
+ {
+  "ids": {
+   "igdb": "virtual-fighter-maneuvers",
+   "steam": "3952640"
+  },
+  "label_en": "Virtual Fighter Maneuvers",
+  "wikidata": "Q142316628"
  }
 ]

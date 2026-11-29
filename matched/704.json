@@ -1056,6 +1056,14 @@
  },
  {
   "ids": {
+   "igdb": "forgotten-fragments",
+   "steam": "1492090"
+  },
+  "label_en": "Forgotten Fragments",
+  "wikidata": "Q134990704"
+ },
+ {
+  "ids": {
    "igdb": "trojan--1",
    "steam": "2207560"
   },
@@ -1091,11 +1099,27 @@
  },
  {
   "ids": {
+   "igdb": "moonwakers",
+   "steam": "1800470"
+  },
+  "label_en": "Moonwakers : Episode 01",
+  "wikidata": "Q135024704"
+ },
+ {
+  "ids": {
    "igdb": "west-country-mayhem",
    "steam": "2263950"
   },
   "label_en": "Animal Vs Human : Farm at war",
   "wikidata": "Q135025704"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-king",
+   "steam": "2307400"
+  },
+  "label_en": "The Last King",
+  "wikidata": "Q135026704"
  },
  {
   "ids": {
@@ -1154,6 +1178,14 @@
  },
  {
   "ids": {
+   "igdb": "card-td",
+   "steam": "2721900"
+  },
+  "label_en": "Card TD",
+  "wikidata": "Q135046704"
+ },
+ {
+  "ids": {
    "igdb": "county-courier",
    "steam": "2798340"
   },
@@ -1205,6 +1237,14 @@
  },
  {
   "ids": {
+   "igdb": "sushininjarobot-td",
+   "steam": "3019000"
+  },
+  "label_en": "sushininjarobot TD",
+  "wikidata": "Q135055704"
+ },
+ {
+  "ids": {
    "igdb": "zombie-go-remastered",
    "steam": "3082290"
   },
@@ -1225,6 +1265,14 @@
   },
   "label_en": "Doge Head Attack",
   "wikidata": "Q135061704"
+ },
+ {
+  "ids": {
+   "igdb": "my-daughter-in-family-ai",
+   "steam": "3227670"
+  },
+  "label_en": "My Daughter In Family Ai",
+  "wikidata": "Q135062704"
  },
  {
   "ids": {
@@ -1332,5 +1380,30 @@
   },
   "label_en": "Sill Cats",
   "wikidata": "Q141481704"
+ },
+ {
+  "ids": {
+   "epic": "the-jackbox-party-pack-11-837a05",
+   "igdb": "the-jackbox-party-pack-11",
+   "steam": "3364070"
+  },
+  "label_en": "The Jackbox Party Pack 11",
+  "wikidata": "Q142313704"
+ },
+ {
+  "ids": {
+   "igdb": "ice-maze--1",
+   "steam": "1221290"
+  },
+  "label_en": "Ice Maze",
+  "wikidata": "Q142316704"
+ },
+ {
+  "ids": {
+   "igdb": "darkway-murder-of-king-mere",
+   "steam": "3875890"
+  },
+  "label_en": "Darkway: Murder of King Mere",
+  "wikidata": "Q142317704"
  }
 ]

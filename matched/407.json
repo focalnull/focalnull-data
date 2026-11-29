@@ -1120,6 +1120,22 @@
  },
  {
   "ids": {
+   "igdb": "axis-football-2026",
+   "steam": "3219190"
+  },
+  "label_en": "Axis Football 2026",
+  "wikidata": "Q135062407"
+ },
+ {
+  "ids": {
+   "igdb": "my-joyful-aquarium",
+   "steam": "3338820"
+  },
+  "label_en": "My Joyful Aquarium",
+  "wikidata": "Q135066407"
+ },
+ {
+  "ids": {
    "igdb": "lily-and-sury-adventures-on-cristya",
    "steam": "3379580"
   },
@@ -1141,6 +1157,22 @@
   },
   "label_en": "Tomochi",
   "wikidata": "Q135077407"
+ },
+ {
+  "ids": {
+   "igdb": "deathtouch",
+   "steam": "3641270"
+  },
+  "label_en": "Deathtouch",
+  "wikidata": "Q135078407"
+ },
+ {
+  "ids": {
+   "igdb": "john-parkour",
+   "steam": "3686450"
+  },
+  "label_en": "John Parkour",
+  "wikidata": "Q135079407"
  },
  {
   "ids": {
@@ -1210,5 +1242,21 @@
   },
   "label_en": "Ballatory",
   "wikidata": "Q141481407"
+ },
+ {
+  "ids": {
+   "igdb": "legionbound",
+   "steam": "4283360"
+  },
+  "label_en": "Legionbound",
+  "wikidata": "Q142313407"
+ },
+ {
+  "ids": {
+   "igdb": "turnfall",
+   "steam": "3764420"
+  },
+  "label_en": "Turnfall",
+  "wikidata": "Q142317407"
  }
 ]

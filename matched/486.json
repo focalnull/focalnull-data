@@ -901,6 +901,14 @@
  },
  {
   "ids": {
+   "igdb": "bit-esc--1",
+   "steam": "1724490"
+  },
+  "label_en": "Bit ESC",
+  "wikidata": "Q135023486"
+ },
+ {
+  "ids": {
    "igdb": "roman-wars-deck-building-game",
    "steam": "1789100"
   },
@@ -925,6 +933,14 @@
   },
   "label_en": "The Rusty Longsword",
   "wikidata": "Q135030486"
+ },
+ {
+  "ids": {
+   "igdb": "broke-signal-badlands-a-world-of-desert-adventure",
+   "steam": "2432490"
+  },
+  "label_en": "Broke Signal Badlands: A World of Desert Adventure",
+  "wikidata": "Q135031486"
  },
  {
   "ids": {
@@ -1013,6 +1029,15 @@
  },
  {
   "ids": {
+   "igdb": "nebelmer",
+   "mobygames": "251515",
+   "steam": "3134810"
+  },
+  "label_en": "Nebelmer",
+  "wikidata": "Q135059486"
+ },
+ {
+  "ids": {
    "steam": "3193270"
   },
   "label_en": "CAMP Z: THE AWAKENING",
@@ -1036,11 +1061,53 @@
  },
  {
   "ids": {
+   "igdb": "sky-dreamer--2",
+   "steam": "3445000"
+  },
+  "label_en": "Sky Dreamer",
+  "wikidata": "Q135073486"
+ },
+ {
+  "ids": {
+   "igdb": "that-time-i-found-a-box",
+   "steam": "3481360"
+  },
+  "label_en": "That Time I Found A Box",
+  "wikidata": "Q135074486"
+ },
+ {
+  "ids": {
+   "igdb": "minerva-labyrinth",
+   "mobygames": "252144",
+   "steam": "3520970"
+  },
+  "label_en": "Minerva Labyrinth",
+  "wikidata": "Q135075486"
+ },
+ {
+  "ids": {
    "igdb": "the-catastrophe",
    "steam": "3562270"
   },
   "label_en": "The Catastrophe",
   "wikidata": "Q135076486"
+ },
+ {
+  "ids": {
+   "igdb": "fading-serenades",
+   "steam": "3644970"
+  },
+  "label_en": "Fading Serenades",
+  "wikidata": "Q135078486"
+ },
+ {
+  "ids": {
+   "igdb": "saratoga--1",
+   "mobygames": "162307",
+   "steam": "3689690"
+  },
+  "label_en": "Saratoga",
+  "wikidata": "Q135079486"
  },
  {
   "ids": {
@@ -1074,5 +1141,13 @@
   },
   "label_en": "Cozy Cleaner",
   "wikidata": "Q141481486"
+ },
+ {
+  "ids": {
+   "igdb": "woolly",
+   "steam": "3688970"
+  },
+  "label_en": "Woolly",
+  "wikidata": "Q142317486"
  }
 ]

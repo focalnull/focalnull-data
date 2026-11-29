@@ -1017,6 +1017,14 @@
  },
  {
   "ids": {
+   "igdb": "bio-fault",
+   "steam": "3138910"
+  },
+  "label_en": "BIO Fault",
+  "wikidata": "Q135059641"
+ },
+ {
+  "ids": {
    "igdb": "super-orbital-mega-drift-ii",
    "steam": "3167130"
   },
@@ -1088,6 +1096,14 @@
  },
  {
   "ids": {
+   "igdb": "malware-city",
+   "steam": "3650510"
+  },
+  "label_en": "Malware City",
+  "wikidata": "Q135078641"
+ },
+ {
+  "ids": {
    "igdb": "defense-legend-5-survivor-td",
    "steam": "3697150"
   },
@@ -1138,5 +1154,13 @@
  {
   "label_en": "Princess Maker: Pocket Daisakusen",
   "wikidata": "Q142107641"
+ },
+ {
+  "ids": {
+   "igdb": "touqi-guaitan",
+   "steam": "3686930"
+  },
+  "label_en": "Touqi Guaitan",
+  "wikidata": "Q142313641"
  }
 ]

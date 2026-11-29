@@ -1006,6 +1006,14 @@
  },
  {
   "ids": {
+   "igdb": "the-good-dog-chasing-shadows",
+   "steam": "3208910"
+  },
+  "label_en": "The Good Dog: Chasing Shadows",
+  "wikidata": "Q135062076"
+ },
+ {
+  "ids": {
    "igdb": "another-nightmare--1",
    "steam": "3240970"
   },
@@ -1088,6 +1096,14 @@
   },
   "label_en": "Flail Your Arm, Hit the Ball: Return of KUSOGAKI",
   "wikidata": "Q135077076"
+ },
+ {
+  "ids": {
+   "igdb": "polariball",
+   "steam": "3627490"
+  },
+  "label_en": "Polariball",
+  "wikidata": "Q135078076"
  },
  {
   "ids": {
@@ -1204,5 +1220,37 @@
   },
   "label_en": "Playing Prague",
   "wikidata": "Q141482076"
+ },
+ {
+  "ids": {
+   "mobygames": "20303"
+  },
+  "label_en": "UEFA Manager 2000",
+  "wikidata": "Q142294076"
+ },
+ {
+  "ids": {
+   "igdb": "control-im-not-coming-back",
+   "steam": "4515660"
+  },
+  "label_en": "Control, I'm Not Coming Back",
+  "wikidata": "Q142312076"
+ },
+ {
+  "ids": {
+   "gog": "game/hentai_mosaique_neko_waifus",
+   "igdb": "hentai-mosaique-neko-waifus",
+   "steam": "1192640"
+  },
+  "label_en": "Hentai Mosaique Neko Waifus",
+  "wikidata": "Q142313076"
+ },
+ {
+  "ids": {
+   "igdb": "the-black-whale",
+   "steam": "4376660"
+  },
+  "label_en": "The Black Whale",
+  "wikidata": "Q142317076"
  }
 ]

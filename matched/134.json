@@ -1077,6 +1077,22 @@
  },
  {
   "ids": {
+   "igdb": "a-college-of-thirst-and-claws-season-1",
+   "steam": "2944560"
+  },
+  "label_en": "A College of Thirst & Claws - Season 1",
+  "wikidata": "Q135053134"
+ },
+ {
+  "ids": {
+   "igdb": "spoofs-playland",
+   "steam": "2976330"
+  },
+  "label_en": "Spoofs Playland",
+  "wikidata": "Q135054134"
+ },
+ {
+  "ids": {
    "igdb": "r-space",
    "mobygames": "227178",
    "steam": "3031780"
@@ -1091,6 +1107,14 @@
   },
   "label_en": "Missilesaber",
   "wikidata": "Q135057134"
+ },
+ {
+  "ids": {
+   "igdb": "wish-creatures",
+   "steam": "3094990"
+  },
+  "label_en": "Wish Creatures",
+  "wikidata": "Q135058134"
  },
  {
   "ids": {
@@ -1127,6 +1151,14 @@
  },
  {
   "ids": {
+   "igdb": "face-of-another",
+   "steam": "3272170"
+  },
+  "label_en": "Face of Another",
+  "wikidata": "Q135064134"
+ },
+ {
+  "ids": {
    "igdb": "lsd-dream-emulator-retro",
    "steam": "3299190"
   },
@@ -1151,6 +1183,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "169717",
+   "igdb": "giggleland",
+   "mobygames": "236797",
+   "steam": "3370490"
+  },
+  "label_en": "Giggleland",
+  "wikidata": "Q135071134"
+ },
+ {
+  "ids": {
    "steam": "3400610"
   },
   "label_en": "Warrior of democracy",
@@ -1163,6 +1205,22 @@
   },
   "label_en": "1000 Missiles: Defense of Tornwa",
   "wikidata": "Q135073134"
+ },
+ {
+  "ids": {
+   "igdb": "the-longest-tale",
+   "steam": "3507360"
+  },
+  "label_en": "The Longest Tale",
+  "wikidata": "Q135075134"
+ },
+ {
+  "ids": {
+   "igdb": "alchemixum",
+   "steam": "3548800"
+  },
+  "label_en": "ALCHEMIXUM",
+  "wikidata": "Q135076134"
  },
  {
   "ids": {
@@ -1251,5 +1309,30 @@
   },
   "label_en": "911 Dispatcher: Unknown Caller",
   "wikidata": "Q141482134"
+ },
+ {
+  "ids": {
+   "igdb": "mesmalie",
+   "steam": "3534790"
+  },
+  "label_en": "Mesmalie",
+  "wikidata": "Q142313134"
+ },
+ {
+  "ids": {
+   "igdb": "drillbound",
+   "steam": "4149040"
+  },
+  "label_en": "Drillbound",
+  "wikidata": "Q142314134"
+ },
+ {
+  "ids": {
+   "gog": "game/log_away",
+   "igdb": "log-away",
+   "steam": "3468400"
+  },
+  "label_en": "Log Away",
+  "wikidata": "Q142317134"
  }
 ]

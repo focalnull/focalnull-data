@@ -1037,6 +1037,14 @@
  },
  {
   "ids": {
+   "igdb": "gravitaws",
+   "steam": "2263290"
+  },
+  "label_en": "Gravitaws",
+  "wikidata": "Q135025691"
+ },
+ {
+  "ids": {
    "igdb": "multiplayer-knights",
    "steam": "2306160"
   },
@@ -1134,6 +1142,14 @@
  },
  {
   "ids": {
+   "igdb": "thaw",
+   "steam": "2897250"
+  },
+  "label_en": "Thaw",
+  "wikidata": "Q135051691"
+ },
+ {
+  "ids": {
    "igdb": "crimebloc",
    "steam": "2930110"
   },
@@ -1161,6 +1177,14 @@
   },
   "label_en": "Travel Along 2",
   "wikidata": "Q135056691"
+ },
+ {
+  "ids": {
+   "igdb": "path-of-gear-blacksmiths-legend",
+   "steam": "3082000"
+  },
+  "label_en": "Path of Gear: Blacksmith's Legend",
+  "wikidata": "Q135057691"
  },
  {
   "ids": {
@@ -1198,6 +1222,22 @@
  },
  {
   "ids": {
+   "igdb": "flexible-frosty",
+   "steam": "3256890"
+  },
+  "label_en": "Flexible Frosty",
+  "wikidata": "Q135063691"
+ },
+ {
+  "ids": {
+   "igdb": "pokettohiro",
+   "steam": "3387420"
+  },
+  "label_en": "Pokettohiro",
+  "wikidata": "Q135071691"
+ },
+ {
+  "ids": {
    "steam": "3451030"
   },
   "label_en": "Conveyor",
@@ -1210,6 +1250,14 @@
   },
   "label_en": "The Void Chronicles Chronis",
   "wikidata": "Q135074691"
+ },
+ {
+  "ids": {
+   "igdb": "yes-my-queen",
+   "steam": "3609980"
+  },
+  "label_en": "Yes, My Queen",
+  "wikidata": "Q135077691"
  },
  {
   "enwiki": "QQQbeats!!!",
@@ -1247,5 +1295,13 @@
   },
   "label_en": "Bedlam 2: Absolute Bedlam",
   "wikidata": "Q140067691"
+ },
+ {
+  "ids": {
+   "igdb": "curyeux",
+   "steam": "3814650"
+  },
+  "label_en": "Curyeux",
+  "wikidata": "Q142316691"
  }
 ]

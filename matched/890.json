@@ -1062,6 +1062,14 @@
  },
  {
   "ids": {
+   "igdb": "gin-the-silver-wind",
+   "steam": "2582780"
+  },
+  "label_en": "Gin - The Silver Wind",
+  "wikidata": "Q135042890"
+ },
+ {
+  "ids": {
    "igdb": "law-transporter",
    "steam": "2661220"
   },
@@ -1102,6 +1110,14 @@
  },
  {
   "ids": {
+   "igdb": "tidal-nexus-online",
+   "steam": "2937310"
+  },
+  "label_en": "Tidal Nexus Online",
+  "wikidata": "Q135052890"
+ },
+ {
+  "ids": {
    "howlongtobeat": "165163",
    "igdb": "just-skill-shooter-4",
    "steam": "2999790"
@@ -1111,11 +1127,27 @@
  },
  {
   "ids": {
+   "igdb": "kitesurf-runner",
+   "steam": "3025260"
+  },
+  "label_en": "Kitesurf Runner",
+  "wikidata": "Q135055890"
+ },
+ {
+  "ids": {
    "igdb": "permuter",
    "steam": "3055780"
   },
   "label_en": "PERMUTER",
   "wikidata": "Q135056890"
+ },
+ {
+  "ids": {
+   "igdb": "pebble-knights",
+   "steam": "3087930"
+  },
+  "label_en": "Pebble Knights",
+  "wikidata": "Q135057890"
  },
  {
   "ids": {
@@ -1162,6 +1194,14 @@
   },
   "label_en": "EggsNeverHurt",
   "wikidata": "Q135066890"
+ },
+ {
+  "ids": {
+   "igdb": "ramen-shop-simulator",
+   "steam": "3393720"
+  },
+  "label_en": "Ramen Shop Simulator",
+  "wikidata": "Q135071890"
  },
  {
   "ids": {
@@ -1271,5 +1311,29 @@
   },
   "label_en": "Safe Zone",
   "wikidata": "Q141747890"
+ },
+ {
+  "ids": {
+   "igdb": "planet-lust",
+   "steam": "3324580"
+  },
+  "label_en": "Planet Lust",
+  "wikidata": "Q142313890"
+ },
+ {
+  "ids": {
+   "igdb": "foghorns-drown",
+   "steam": "4244640"
+  },
+  "label_en": "Foghorns Drown",
+  "wikidata": "Q142315890"
+ },
+ {
+  "ids": {
+   "igdb": "mushi",
+   "steam": "4192770"
+  },
+  "label_en": "Mushi",
+  "wikidata": "Q142316890"
  }
 ]

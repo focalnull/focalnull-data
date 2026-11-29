@@ -1177,6 +1177,15 @@
  },
  {
   "ids": {
+   "igdb": "faith-in-despair",
+   "mobygames": "255233",
+   "steam": "2686020"
+  },
+  "label_en": "Faith in Despair",
+  "wikidata": "Q135045744"
+ },
+ {
+  "ids": {
    "igdb": "orcinus-orca-pod-rescue",
    "steam": "2723270"
   },
@@ -1251,6 +1260,15 @@
  },
  {
   "ids": {
+   "igdb": "beneath-her-gaze",
+   "pcgamingwiki": "Beneath_Her_Gaze",
+   "steam": "3229160"
+  },
+  "label_en": "Beneath Her Gaze",
+  "wikidata": "Q135062744"
+ },
+ {
+  "ids": {
    "mobygames": "236464",
    "steam": "3422420"
   },
@@ -1322,5 +1340,13 @@
   },
   "label_en": "Trick or Beat",
   "wikidata": "Q141481744"
+ },
+ {
+  "ids": {
+   "igdb": "pocket-boss",
+   "steam": "3509180"
+  },
+  "label_en": "Pocket Boss",
+  "wikidata": "Q142316744"
  }
 ]

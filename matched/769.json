@@ -1036,6 +1036,14 @@
  },
  {
   "ids": {
+   "igdb": "the-spirit-lift",
+   "steam": "1727590"
+  },
+  "label_en": "THE SPIRIT LIFT",
+  "wikidata": "Q134964769"
+ },
+ {
+  "ids": {
    "igdb": "above-earth",
    "mobygames": "221086",
    "pcgamingwiki": "Above_Earth",
@@ -1086,6 +1094,14 @@
   },
   "label_en": "Monsters Idle RPG",
   "wikidata": "Q135026769"
+ },
+ {
+  "ids": {
+   "igdb": "rise-again",
+   "steam": "2345170"
+  },
+  "label_en": "Rise Again",
+  "wikidata": "Q135027769"
  },
  {
   "ids": {
@@ -1167,6 +1183,14 @@
  },
  {
   "ids": {
+   "igdb": "vr-realms",
+   "steam": "2964550"
+  },
+  "label_en": "VR Realms",
+  "wikidata": "Q135053769"
+ },
+ {
+  "ids": {
    "igdb": "dark-throne--1",
    "steam": "2995790"
   },
@@ -1191,6 +1215,14 @@
  },
  {
   "ids": {
+   "igdb": "spectral-prison",
+   "steam": "3260000"
+  },
+  "label_en": "Spectral Prison",
+  "wikidata": "Q135063769"
+ },
+ {
+  "ids": {
    "steam": "3319510"
   },
   "label_en": "Jet Fighters with Friends 4",
@@ -1205,11 +1237,35 @@
  },
  {
   "ids": {
+   "igdb": "engine-eternal--1",
+   "steam": "3492760"
+  },
+  "label_en": "Engine Eternal",
+  "wikidata": "Q135074769"
+ },
+ {
+  "ids": {
+   "igdb": "checkmage",
+   "steam": "3613550"
+  },
+  "label_en": "Checkmage!",
+  "wikidata": "Q135077769"
+ },
+ {
+  "ids": {
    "igdb": "beaver-rampage",
    "steam": "3655380"
   },
   "label_en": "BEAVER RAMPAGE",
   "wikidata": "Q135078769"
+ },
+ {
+  "ids": {
+   "igdb": "skyfire-legends",
+   "steam": "3703790"
+  },
+  "label_en": "Skyfire Legends",
+  "wikidata": "Q135079769"
  },
  {
   "ids": {
@@ -1259,5 +1315,21 @@
   },
   "label_en": "Nintendo Switch Sports Resort",
   "wikidata": "Q140139769"
+ },
+ {
+  "ids": {
+   "igdb": "wonderking",
+   "steam": "3825780"
+  },
+  "label_en": "WonderKing",
+  "wikidata": "Q142313769"
+ },
+ {
+  "ids": {
+   "igdb": "tsukumohime",
+   "steam": "765650"
+  },
+  "label_en": "Tsukumohime",
+  "wikidata": "Q142316769"
  }
 ]

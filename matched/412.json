@@ -1060,10 +1060,34 @@
  },
  {
   "ids": {
+   "igdb": "kill-the-man-in-the-house",
+   "steam": "2467950"
+  },
+  "label_en": "Kill the Man in the House",
+  "wikidata": "Q135032412"
+ },
+ {
+  "ids": {
+   "igdb": "13-playing-cards-of-demon",
+   "steam": "2503990"
+  },
+  "label_en": "13 Playing Cards Of Demon",
+  "wikidata": "Q135033412"
+ },
+ {
+  "ids": {
    "steam": "2529510"
   },
   "label_en": "Fish on the desktop",
   "wikidata": "Q135034412"
+ },
+ {
+  "ids": {
+   "igdb": "worldshaper-idle",
+   "steam": "2562020"
+  },
+  "label_en": "WorldShaper Idle",
+  "wikidata": "Q135042412"
  },
  {
   "ids": {
@@ -1174,6 +1198,16 @@
  },
  {
   "ids": {
+   "gog": "game/the_trolley_solution",
+   "howlongtobeat": "169332",
+   "igdb": "the-trolley-solution",
+   "steam": "3219410"
+  },
+  "label_en": "The Trolley Solution",
+  "wikidata": "Q135062412"
+ },
+ {
+  "ids": {
    "igdb": "ruins-of-araethia",
    "steam": "3282100"
   },
@@ -1280,5 +1314,29 @@
  {
   "label_en": "Lunatic Dawn: 3rd Book",
   "wikidata": "Q141008412"
+ },
+ {
+  "ids": {
+   "igdb": "vicarius",
+   "steam": "3894540"
+  },
+  "label_en": "Vicarius",
+  "wikidata": "Q141481412"
+ },
+ {
+  "ids": {
+   "igdb": "incremental-traffic",
+   "steam": "5475960"
+  },
+  "label_en": "Incremental Traffic",
+  "wikidata": "Q142313412"
+ },
+ {
+  "ids": {
+   "igdb": "the-ramen-shop",
+   "steam": "4093970"
+  },
+  "label_en": "The Ramen Shop",
+  "wikidata": "Q142317412"
  }
 ]

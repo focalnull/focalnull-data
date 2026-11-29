@@ -1116,6 +1116,22 @@
  },
  {
   "ids": {
+   "igdb": "luminastadt",
+   "steam": "2919450"
+  },
+  "label_en": "Luminastadt",
+  "wikidata": "Q135052309"
+ },
+ {
+  "ids": {
+   "igdb": "gear-up-einstein",
+   "steam": "2950410"
+  },
+  "label_en": "Gear Up Einstein!",
+  "wikidata": "Q135053309"
+ },
+ {
+  "ids": {
    "igdb": "morningtide-motel",
    "steam": "3036220"
   },
@@ -1149,6 +1165,14 @@
  },
  {
   "ids": {
+   "igdb": "feed-the-pit",
+   "steam": "3278290"
+  },
+  "label_en": "Feed The Pit",
+  "wikidata": "Q135064309"
+ },
+ {
+  "ids": {
    "steam": "3304350"
   },
   "label_en": "Ambush All Sides",
@@ -1164,6 +1188,14 @@
  },
  {
   "ids": {
+   "igdb": "conchiglia",
+   "steam": "3376340"
+  },
+  "label_en": "Conchiglia",
+  "wikidata": "Q135071309"
+ },
+ {
+  "ids": {
    "igdb": "tennis-pro-tour",
    "steam": "3407770"
   },
@@ -1176,6 +1208,14 @@
   },
   "label_en": "Merge Guard",
   "wikidata": "Q135073309"
+ },
+ {
+  "ids": {
+   "igdb": "bad-janitor",
+   "steam": "3474420"
+  },
+  "label_en": "Bad Janitor",
+  "wikidata": "Q135074309"
  },
  {
   "ids": {
@@ -1228,5 +1268,21 @@
   },
   "label_en": "New York Mysteries 3: The Lantern of Souls",
   "wikidata": "Q141479309"
+ },
+ {
+  "ids": {
+   "igdb": "john-gleep",
+   "steam": "4739500"
+  },
+  "label_en": "John Gleep",
+  "wikidata": "Q142313309"
+ },
+ {
+  "ids": {
+   "igdb": "split-fpv-drone-racing",
+   "steam": "4348580"
+  },
+  "label_en": "Split FPV: Drone Racing",
+  "wikidata": "Q142316309"
  }
 ]

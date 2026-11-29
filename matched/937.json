@@ -891,6 +891,22 @@
  },
  {
   "ids": {
+   "igdb": "forehead-chip",
+   "steam": "2171910"
+  },
+  "label_en": "Forehead Chip",
+  "wikidata": "Q135014937"
+ },
+ {
+  "ids": {
+   "igdb": "wildaria",
+   "steam": "1965550"
+  },
+  "label_en": "Wildaria",
+  "wikidata": "Q135016937"
+ },
+ {
+  "ids": {
    "howlongtobeat": "110163",
    "igdb": "pixel-samurai",
    "steam": "2017270"
@@ -1094,6 +1110,14 @@
  },
  {
   "ids": {
+   "igdb": "arcane-whispers-the-last-stand",
+   "steam": "3264600"
+  },
+  "label_en": "Arcane Whispers: The Last Stand",
+  "wikidata": "Q135063937"
+ },
+ {
+  "ids": {
    "igdb": "bussy-master-cyberbussy-2069",
    "mobygames": "233730",
    "steam": "3293520"
@@ -1132,6 +1156,15 @@
   },
   "label_en": "Bibbidiba fan game",
   "wikidata": "Q135072937"
+ },
+ {
+  "ids": {
+   "igdb": "breaker-of-fatalism",
+   "mobygames": "244904",
+   "steam": "3460110"
+  },
+  "label_en": "Breaker of fatalism",
+  "wikidata": "Q135073937"
  },
  {
   "ids": {
@@ -1219,5 +1252,29 @@
  {
   "label_en": "El Hermano de pou 2",
   "wikidata": "Q141805937"
+ },
+ {
+  "ids": {
+   "igdb": "stars-reach",
+   "steam": "1925650"
+  },
+  "label_en": "Stars Reach",
+  "wikidata": "Q142313937"
+ },
+ {
+  "ids": {
+   "igdb": "celestay-craft-and-slowlife",
+   "steam": "4183770"
+  },
+  "label_en": "Celestay Craft&Slowlife",
+  "wikidata": "Q142315937"
+ },
+ {
+  "ids": {
+   "igdb": "coin-pusher-reloaded",
+   "steam": "3807570"
+  },
+  "label_en": "Coin Pusher Reloaded",
+  "wikidata": "Q142316937"
  }
 ]

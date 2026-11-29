@@ -267,6 +267,18 @@
   "wikidata": "Q60313453"
  },
  {
+  "enwiki": "Dead Static Drive",
+  "ids": {
+   "howlongtobeat": "68358",
+   "igdb": "dead-static-drive",
+   "metacritic": "dead-static-drive",
+   "pcgamingwiki": "Dead_Static_Drive",
+   "steam": "1166940"
+  },
+  "label_en": "Dead Static Drive",
+  "wikidata": "Q86105453"
+ },
+ {
   "enwiki": "Ice Station Z",
   "ids": {
    "igdb": "ice-station-z--1",
@@ -858,6 +870,23 @@
  },
  {
   "ids": {
+   "howlongtobeat": "108240",
+   "igdb": "hypercore-rhythm-bullet-hell",
+   "steam": "1112390"
+  },
+  "label_en": "HyperCore : Rhythm Bullet Hell",
+  "wikidata": "Q134964453"
+ },
+ {
+  "ids": {
+   "igdb": "hallway-shot",
+   "steam": "3326600"
+  },
+  "label_en": "Hallway Shot",
+  "wikidata": "Q134965453"
+ },
+ {
+  "ids": {
    "igdb": "physics-optics-table",
    "steam": "1058410"
   },
@@ -926,6 +955,14 @@
  },
  {
   "ids": {
+   "igdb": "bony-odyssey",
+   "steam": "1858790"
+  },
+  "label_en": "Bony Odyssey",
+  "wikidata": "Q135020453"
+ },
+ {
+  "ids": {
    "igdb": "constructed",
    "steam": "1915250"
   },
@@ -983,6 +1020,14 @@
  },
  {
   "ids": {
+   "igdb": "corgi-race",
+   "steam": "2823250"
+  },
+  "label_en": "Corgi Race",
+  "wikidata": "Q135049453"
+ },
+ {
+  "ids": {
    "mobygames": "230842",
    "steam": "2855940"
   },
@@ -1023,6 +1068,14 @@
  },
  {
   "ids": {
+   "igdb": "slackjaw",
+   "steam": "3073900"
+  },
+  "label_en": "SLACKJAW",
+  "wikidata": "Q135057453"
+ },
+ {
+  "ids": {
    "howlongtobeat": "159681",
    "igdb": "toridori-2",
    "mobygames": "233010",
@@ -1038,6 +1091,14 @@
   },
   "label_en": "HalfMoon Adventures",
   "wikidata": "Q135061453"
+ },
+ {
+  "ids": {
+   "igdb": "lenrual",
+   "steam": "3340160"
+  },
+  "label_en": "Lenrual",
+  "wikidata": "Q135066453"
  },
  {
   "ids": {
@@ -1070,6 +1131,22 @@
   },
   "label_en": "Animal Games",
   "wikidata": "Q135077453"
+ },
+ {
+  "ids": {
+   "igdb": "heavy-in-the-hand",
+   "steam": "3643740"
+  },
+  "label_en": "Heavy in the Hand",
+  "wikidata": "Q135078453"
+ },
+ {
+  "ids": {
+   "igdb": "fishing-time",
+   "steam": "3688330"
+  },
+  "label_en": "Fishing Time",
+  "wikidata": "Q135079453"
  },
  {
   "ids": {
@@ -1133,5 +1210,30 @@
   },
   "label_en": "Floor Plan: Slap Out Of It!",
   "wikidata": "Q142093453"
+ },
+ {
+  "ids": {
+   "gog": "game/hentai_mosaique_puzzle",
+   "igdb": "hentai-mosaique-puzzle",
+   "steam": "993740"
+  },
+  "label_en": "Hentai Mosaique Puzzle",
+  "wikidata": "Q142313453"
+ },
+ {
+  "ids": {
+   "igdb": "revolvr-3",
+   "steam": "1437770"
+  },
+  "label_en": "RevolVR 3",
+  "wikidata": "Q142316453"
+ },
+ {
+  "ids": {
+   "igdb": "twirl--1",
+   "steam": "4458840"
+  },
+  "label_en": "T.W.I.R.L.",
+  "wikidata": "Q142317453"
  }
 ]

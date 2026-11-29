@@ -1025,6 +1025,14 @@
  },
  {
   "ids": {
+   "igdb": "autogame-deluxe",
+   "steam": "1952450"
+  },
+  "label_en": "Autogame Deluxe",
+  "wikidata": "Q134964888"
+ },
+ {
+  "ids": {
    "howlongtobeat": "91791",
    "igdb": "covid-tale-ignorance",
    "steam": "1304390"
@@ -1080,6 +1088,16 @@
   },
   "label_en": "Herbheim's Mine",
   "wikidata": "Q135020888"
+ },
+ {
+  "ids": {
+   "epic": "mythrealm-da32e4",
+   "gog": "game/mythrealm",
+   "igdb": "mythrealm",
+   "steam": "1689390"
+  },
+  "label_en": "Mythrealm",
+  "wikidata": "Q135022888"
  },
  {
   "ids": {
@@ -1220,6 +1238,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "170826",
+   "igdb": "dread-flats",
+   "pcgamingwiki": "Dread_Flats",
+   "steam": "3114900"
+  },
+  "label_en": "Dread Flats",
+  "wikidata": "Q135058888"
+ },
+ {
+  "ids": {
    "igdb": "inkling-cats-beneath-the-dreams",
    "steam": "3146270"
   },
@@ -1342,5 +1370,21 @@
   },
   "label_en": "Trainz Simulator World Tour",
   "wikidata": "Q141481888"
+ },
+ {
+  "ids": {
+   "igdb": "smashcore",
+   "steam": "4945040"
+  },
+  "label_en": "SmashCore",
+  "wikidata": "Q142315888"
+ },
+ {
+  "ids": {
+   "igdb": "i-scream-ice-cream",
+   "steam": "3700280"
+  },
+  "label_en": "I Scream Ice Cream",
+  "wikidata": "Q142316888"
  }
 ]

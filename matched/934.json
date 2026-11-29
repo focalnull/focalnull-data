@@ -911,6 +911,15 @@
   "wikidata": "Q126695934"
  },
  {
+  "ids": {
+   "igdb": "all-in-one-summer-sports-vr",
+   "mobygames": "233186",
+   "steam": "2074750"
+  },
+  "label_en": "All-In-One Summer Sports VR",
+  "wikidata": "Q130360934"
+ },
+ {
   "enwiki": "The King Is Watching",
   "ids": {
    "igdb": "the-king-is-watching",
@@ -969,6 +978,14 @@
   },
   "label_en": "Top Fun 10 VR",
   "wikidata": "Q135013934"
+ },
+ {
+  "ids": {
+   "igdb": "imperial-ambitions",
+   "steam": "2219390"
+  },
+  "label_en": "Imperial Ambitions",
+  "wikidata": "Q135015934"
  },
  {
   "ids": {
@@ -1043,6 +1060,14 @@
   },
   "label_en": "Zombie jokers 2",
   "wikidata": "Q135028934"
+ },
+ {
+  "ids": {
+   "igdb": "shuruka-boxing",
+   "steam": "2448900"
+  },
+  "label_en": "Shuruka Boxing",
+  "wikidata": "Q135031934"
  },
  {
   "ids": {
@@ -1207,6 +1232,14 @@
  },
  {
   "ids": {
+   "igdb": "timenot",
+   "steam": "3580440"
+  },
+  "label_en": "TimeNot",
+  "wikidata": "Q135076934"
+ },
+ {
+  "ids": {
    "steam": "3620680"
   },
   "label_en": "Catastrophic Inversion",
@@ -1269,5 +1302,21 @@
  {
   "label_en": "Kotetsu no Daibōken",
   "wikidata": "Q141687934"
+ },
+ {
+  "ids": {
+   "igdb": "we-steal-from-old-people-the-game",
+   "steam": "5051080"
+  },
+  "label_en": "We Steal From Old People: The Game",
+  "wikidata": "Q142313934"
+ },
+ {
+  "ids": {
+   "igdb": "milktea-time",
+   "steam": "3334520"
+  },
+  "label_en": "MilkTea Time",
+  "wikidata": "Q142316934"
  }
 ]

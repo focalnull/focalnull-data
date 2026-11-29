@@ -397,6 +397,7 @@
   "wikidata": "Q105729501"
  },
  {
+  "enwiki": "Kim Possible: Revenge of Monkey Fist",
   "ids": {
    "igdb": "disneys-kim-possible-revenge-of-monkey-fist",
    "mobygames": "23860"
@@ -942,6 +943,22 @@
  },
  {
   "ids": {
+   "igdb": "seafarer",
+   "steam": "1449190"
+  },
+  "label_en": "Seafarer",
+  "wikidata": "Q134990501"
+ },
+ {
+  "ids": {
+   "igdb": "atak",
+   "steam": "1560140"
+  },
+  "label_en": "ATAK - Angry Tusslin' Awesome Knights",
+  "wikidata": "Q134991501"
+ },
+ {
+  "ids": {
    "igdb": "out-of-sight--1",
    "steam": "1622570"
   },
@@ -955,6 +972,14 @@
   },
   "label_en": "Kaz's Adventure 2: Lost Souls",
   "wikidata": "Q135014501"
+ },
+ {
+  "ids": {
+   "igdb": "little-eternal-chronicle",
+   "steam": "2244040"
+  },
+  "label_en": "Little Eternal Chronicle",
+  "wikidata": "Q135016501"
  },
  {
   "ids": {
@@ -1097,6 +1122,15 @@
  },
  {
   "ids": {
+   "igdb": "the-cuniculus-of-paradise",
+   "metacritic": "the-cuniculus-of-paradise",
+   "steam": "3075150"
+  },
+  "label_en": "The Cuniculus of Paradise",
+  "wikidata": "Q135057501"
+ },
+ {
+  "ids": {
    "igdb": "home-snatch",
    "steam": "3104550"
   },
@@ -1161,6 +1195,22 @@
  },
  {
   "ids": {
+   "igdb": "pictective",
+   "steam": "3690390"
+  },
+  "label_en": "Pictective",
+  "wikidata": "Q135079501"
+ },
+ {
+  "ids": {
+   "igdb": "jet-gunner-refueled",
+   "steam": "533610"
+  },
+  "label_en": "Jet Gunner: Refueled",
+  "wikidata": "Q135080501"
+ },
+ {
+  "ids": {
    "igdb": "wild-mage-phantom-twilight",
    "steam": "771770"
   },
@@ -1211,5 +1261,13 @@
   },
   "label_en": "Player Manager Ninety Nine",
   "wikidata": "Q142083501"
+ },
+ {
+  "ids": {
+   "igdb": "drawquarium",
+   "steam": "4045480"
+  },
+  "label_en": "Drawquarium",
+  "wikidata": "Q142313501"
  }
 ]

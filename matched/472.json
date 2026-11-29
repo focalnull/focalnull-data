@@ -927,6 +927,14 @@
  },
  {
   "ids": {
+   "igdb": "multiverse-designer",
+   "steam": "1068500"
+  },
+  "label_en": "Multiverse Designer",
+  "wikidata": "Q134967472"
+ },
+ {
+  "ids": {
    "igdb": "ballclimbing",
    "mobygames": "155164",
    "steam": "1264990"
@@ -992,6 +1000,14 @@
   },
   "label_en": "Infinite Random Defense",
   "wikidata": "Q135031472"
+ },
+ {
+  "ids": {
+   "igdb": "territorial-hissing",
+   "steam": "2532010"
+  },
+  "label_en": "Territorial Hissing",
+  "wikidata": "Q135034472"
  },
  {
   "ids": {
@@ -1134,6 +1150,14 @@
  },
  {
   "ids": {
+   "igdb": "planet-chyton",
+   "steam": "3644140"
+  },
+  "label_en": "Planet Chyton",
+  "wikidata": "Q135078472"
+ },
+ {
+  "ids": {
    "epic": "idle-dangers-eac4b2",
    "howlongtobeat": "168509",
    "igdb": "idle-dangers",
@@ -1197,5 +1221,21 @@
  {
   "label_en": "Putty World",
   "wikidata": "Q141492472"
+ },
+ {
+  "ids": {
+   "igdb": "everything-will-be-fine",
+   "steam": "3682360"
+  },
+  "label_en": "Everything Will Be Fine!",
+  "wikidata": "Q142316472"
+ },
+ {
+  "ids": {
+   "igdb": "war-room-football",
+   "steam": "4555100"
+  },
+  "label_en": "War Room Football",
+  "wikidata": "Q142317472"
  }
 ]

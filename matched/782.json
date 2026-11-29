@@ -1050,6 +1050,14 @@
  },
  {
   "ids": {
+   "igdb": "line-defense",
+   "steam": "2311210"
+  },
+  "label_en": "Line Defense",
+  "wikidata": "Q135026782"
+ },
+ {
+  "ids": {
    "igdb": "sweet-forest-guardian",
    "mobygames": "226031",
    "steam": "2405690"
@@ -1065,6 +1073,14 @@
   },
   "label_en": "Gigachad Survivals",
   "wikidata": "Q135031782"
+ },
+ {
+  "ids": {
+   "igdb": "mage-and-monsters-ii",
+   "steam": "2481640"
+  },
+  "label_en": "Mage and Monsters II",
+  "wikidata": "Q135032782"
  },
  {
   "ids": {
@@ -1101,6 +1117,14 @@
  },
  {
   "ids": {
+   "igdb": "slowburn",
+   "steam": "2835080"
+  },
+  "label_en": "SLOWBURN",
+  "wikidata": "Q135049782"
+ },
+ {
+  "ids": {
    "igdb": "trash-pandamonium",
    "steam": "2900780"
   },
@@ -1121,6 +1145,14 @@
   },
   "label_en": "Miner Tower Defense",
   "wikidata": "Q135053782"
+ },
+ {
+  "ids": {
+   "igdb": "jroguepg",
+   "steam": "2996020"
+  },
+  "label_en": "JRoguePG",
+  "wikidata": "Q135054782"
  },
  {
   "ids": {
@@ -1221,6 +1253,14 @@
  },
  {
   "ids": {
+   "igdb": "calm-horizon--1",
+   "steam": "3655990"
+  },
+  "label_en": "Calm Horizon",
+  "wikidata": "Q135078782"
+ },
+ {
+  "ids": {
    "igdb": "balloon-to-the-moon-2",
    "steam": "3704600"
   },
@@ -1306,5 +1346,21 @@
   },
   "label_en": "101 Dogs Hidden in India",
   "wikidata": "Q141480782"
+ },
+ {
+  "ids": {
+   "igdb": "murder-castle",
+   "steam": "4624140"
+  },
+  "label_en": "Murder Castle",
+  "wikidata": "Q141481782"
+ },
+ {
+  "ids": {
+   "igdb": "deteriorate-dot-1",
+   "steam": "2720430"
+  },
+  "label_en": "Deteriorate.1",
+  "wikidata": "Q142316782"
  }
 ]

@@ -950,11 +950,27 @@
  },
  {
   "ids": {
+   "igdb": "western-rye",
+   "steam": "2358630"
+  },
+  "label_en": "Western Rye",
+  "wikidata": "Q135028545"
+ },
+ {
+  "ids": {
    "igdb": "eliminator-the-encapsuled-nemesis",
    "steam": "2374560"
   },
   "label_en": "Eliminator: The Encapsuled Nemesis",
   "wikidata": "Q135029545"
+ },
+ {
+  "ids": {
+   "igdb": "sirius-4",
+   "steam": "2435030"
+  },
+  "label_en": "SIRIUS-4",
+  "wikidata": "Q135031545"
  },
  {
   "ids": {
@@ -972,6 +988,14 @@
   },
   "label_en": "Estelaroid: Escape Room",
   "wikidata": "Q135033545"
+ },
+ {
+  "ids": {
+   "igdb": "futa-runner-big-dick-edition",
+   "steam": "2608630"
+  },
+  "label_en": "FUTA RUNNER: Big Dick Edition",
+  "wikidata": "Q135043545"
  },
  {
   "ids": {
@@ -1032,11 +1056,35 @@
  },
  {
   "ids": {
+   "igdb": "its-time-your-majesty",
+   "steam": "3164160"
+  },
+  "label_en": "It's time, Your Majesty",
+  "wikidata": "Q135060545"
+ },
+ {
+  "ids": {
+   "igdb": "spring-tales",
+   "steam": "3194840"
+  },
+  "label_en": "Spring Tales",
+  "wikidata": "Q135061545"
+ },
+ {
+  "ids": {
    "igdb": "heartwood--2",
    "steam": "3251680"
   },
   "label_en": "HeartWood",
   "wikidata": "Q135063545"
+ },
+ {
+  "ids": {
+   "igdb": "fear-of-faith",
+   "steam": "3312250"
+  },
+  "label_en": "FEAR OF FAITH",
+  "wikidata": "Q135065545"
  },
  {
   "ids": {
@@ -1055,6 +1103,22 @@
  },
  {
   "ids": {
+   "igdb": "wildroot",
+   "steam": "3446730"
+  },
+  "label_en": "WildRoot",
+  "wikidata": "Q135073545"
+ },
+ {
+  "ids": {
+   "igdb": "rod-of-asclepius",
+   "steam": "3484030"
+  },
+  "label_en": "Rod of Asclepius",
+  "wikidata": "Q135074545"
+ },
+ {
+  "ids": {
    "steam": "3522710"
   },
   "label_en": "Endless Car",
@@ -1067,6 +1131,14 @@
   },
   "label_en": "Super Fox",
   "wikidata": "Q135078545"
+ },
+ {
+  "ids": {
+   "igdb": "love-craft",
+   "steam": "3691640"
+  },
+  "label_en": "LoveCraft",
+  "wikidata": "Q135079545"
  },
  {
   "ids": {
@@ -1145,5 +1217,29 @@
   },
   "label_en": "Alex and Der Murder",
   "wikidata": "Q141481545"
+ },
+ {
+  "ids": {
+   "igdb": "his-heroes-in-the-sky",
+   "steam": "342570"
+  },
+  "label_en": "HIS: Heroes in the Sky",
+  "wikidata": "Q142313545"
+ },
+ {
+  "ids": {
+   "igdb": "wet-passion",
+   "steam": "3495810"
+  },
+  "label_en": "Wet Passion",
+  "wikidata": "Q142314545"
+ },
+ {
+  "ids": {
+   "igdb": "16-personalities-simulator",
+   "steam": "4505700"
+  },
+  "label_en": "16 Personalities Simulator",
+  "wikidata": "Q142317545"
  }
 ]

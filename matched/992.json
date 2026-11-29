@@ -64,7 +64,9 @@
  {
   "enwiki": "The Italian Job (2003 video game)",
   "ids": {
+   "howlongtobeat": "38455",
    "igdb": "the-italian-job",
+   "metacritic": "the-italian-job",
    "mobygames": "10163"
   },
   "label_en": "The Italian Job",
@@ -1031,6 +1033,15 @@
  },
  {
   "ids": {
+   "gog": "game/modern_naval_warfare",
+   "igdb": "modern-naval-warfare",
+   "steam": "1816640"
+  },
+  "label_en": "Modern Naval Warfare",
+  "wikidata": "Q135024992"
+ },
+ {
+  "ids": {
    "igdb": "wizard-hentai-survivors",
    "steam": "2275680"
   },
@@ -1081,6 +1092,15 @@
  },
  {
   "ids": {
+   "igdb": "god-for-a-day",
+   "pcgamingwiki": "God_for_a_Day",
+   "steam": "2695710"
+  },
+  "label_en": "God For A Day",
+  "wikidata": "Q135045992"
+ },
+ {
+  "ids": {
    "epic": "ragdoll-wreckage-zombie-farts-a6c878",
    "igdb": "ragdoll-wreckage-zombie-farts",
    "mobygames": "222307",
@@ -1091,10 +1111,27 @@
  },
  {
   "ids": {
+   "howlongtobeat": "159566",
+   "igdb": "maid-survivors-little-angels--1",
+   "steam": "2771600"
+  },
+  "label_en": "Maid Survivors : Little Angels",
+  "wikidata": "Q135047992"
+ },
+ {
+  "ids": {
    "steam": "2841370"
   },
   "label_en": "Lament",
   "wikidata": "Q135049992"
+ },
+ {
+  "ids": {
+   "igdb": "room-404--1",
+   "steam": "2873810"
+  },
+  "label_en": "Room 404",
+  "wikidata": "Q135050992"
  },
  {
   "ids": {
@@ -1173,6 +1210,14 @@
  },
  {
   "ids": {
+   "igdb": "type-ride",
+   "steam": "3295430"
+  },
+  "label_en": "Type Ride",
+  "wikidata": "Q135064992"
+ },
+ {
+  "ids": {
    "epic": "dodo-duckie-01f071",
    "igdb": "dodo-duckie",
    "pcgamingwiki": "Dodo_Duckie",
@@ -1191,6 +1236,16 @@
  },
  {
   "ids": {
+   "igdb": "dice-a-million",
+   "mobygames": "256012",
+   "pcgamingwiki": "Dice_A_Million",
+   "steam": "3430340"
+  },
+  "label_en": "Dice A Million",
+  "wikidata": "Q135072992"
+ },
+ {
+  "ids": {
    "steam": "3461760"
   },
   "label_en": "Tractor Driving Simulator",
@@ -1203,6 +1258,14 @@
   },
   "label_en": "Liminal Lane",
   "wikidata": "Q135075992"
+ },
+ {
+  "ids": {
+   "igdb": "rage-room-catharsis",
+   "steam": "3582470"
+  },
+  "label_en": "Rage Room: Catharsis",
+  "wikidata": "Q135076992"
  },
  {
   "ids": {
@@ -1287,5 +1350,29 @@
  {
   "label_en": "Invasão Chinha",
   "wikidata": "Q141981992"
+ },
+ {
+  "ids": {
+   "igdb": "spiritvale",
+   "steam": "3767850"
+  },
+  "label_en": "SpiritVale",
+  "wikidata": "Q142312992"
+ },
+ {
+  "ids": {
+   "igdb": "arcane-merchant",
+   "steam": "4086760"
+  },
+  "label_en": "Arcane Merchant",
+  "wikidata": "Q142313992"
+ },
+ {
+  "ids": {
+   "igdb": "besos-shawarma",
+   "steam": "4186870"
+  },
+  "label_en": "Beso's Shawarma",
+  "wikidata": "Q142316992"
  }
 ]

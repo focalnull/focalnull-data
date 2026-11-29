@@ -824,6 +824,15 @@
  },
  {
   "ids": {
+   "epic": "let-them-come-onslaught-b91c5a",
+   "igdb": "let-them-come-onslaught",
+   "steam": "2050800"
+  },
+  "label_en": "Let Them Come: Onslaught",
+  "wikidata": "Q135018135"
+ },
+ {
+  "ids": {
    "igdb": "bark--1",
    "steam": "1839070"
   },
@@ -914,6 +923,14 @@
  },
  {
   "ids": {
+   "igdb": "fistagon",
+   "steam": "2593150"
+  },
+  "label_en": "FISTAGON",
+  "wikidata": "Q135043135"
+ },
+ {
+  "ids": {
    "igdb": "cufflinks-and-cages",
    "mobygames": "212394",
    "steam": "2670260"
@@ -936,6 +953,16 @@
   },
   "label_en": "The Night Heist",
   "wikidata": "Q135047135"
+ },
+ {
+  "ids": {
+   "igdb": "lay-of-the-land",
+   "mobygames": "258862",
+   "pcgamingwiki": "Lay_of_the_Land",
+   "steam": "2776090"
+  },
+  "label_en": "Lay of the Land",
+  "wikidata": "Q135048135"
  },
  {
   "ids": {
@@ -970,6 +997,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "155147",
+   "igdb": "whimside",
+   "steam": "3064030"
+  },
+  "label_en": "Whimside",
+  "wikidata": "Q135057135"
+ },
+ {
+  "ids": {
    "igdb": "geometry-dabs-save-the-world",
    "steam": "3095010"
   },
@@ -982,6 +1018,14 @@
   },
   "label_en": "Ferrous: Digital Edition",
   "wikidata": "Q135059135"
+ },
+ {
+  "ids": {
+   "igdb": "blades-bows-and-magic",
+   "steam": "3182730"
+  },
+  "label_en": "Blades, Bows and Magic",
+  "wikidata": "Q135061135"
  },
  {
   "ids": {
@@ -1021,6 +1065,14 @@
   },
   "label_en": "Survivalist Hustle",
   "wikidata": "Q135072135"
+ },
+ {
+  "ids": {
+   "igdb": "forgive-for-ever",
+   "steam": "3434400"
+  },
+  "label_en": "FORGIVE FOR EVER",
+  "wikidata": "Q135073135"
  },
  {
   "ids": {
@@ -1104,5 +1156,21 @@
   },
   "label_en": "Halftime Manager",
   "wikidata": "Q141482135"
+ },
+ {
+  "ids": {
+   "igdb": "my-fire-is-bigger-than-yours",
+   "steam": "4428630"
+  },
+  "label_en": "My Fire Is Bigger Than Yours",
+  "wikidata": "Q142314135"
+ },
+ {
+  "ids": {
+   "igdb": "memories-with-you",
+   "steam": "3576110"
+  },
+  "label_en": "Memories With You",
+  "wikidata": "Q142317135"
  }
 ]

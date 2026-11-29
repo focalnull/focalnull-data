@@ -949,6 +949,15 @@
  },
  {
   "ids": {
+   "igdb": "house-of-necrosis",
+   "pcgamingwiki": "House_of_Necrosis",
+   "steam": "2005870"
+  },
+  "label_en": "House of Necrosis",
+  "wikidata": "Q135017739"
+ },
+ {
+  "ids": {
    "igdb": "missile-command-recharged",
    "mobygames": "145901",
    "steam": "2114990"
@@ -1029,6 +1038,14 @@
   },
   "label_en": "Halloween Stories: Horror Movie",
   "wikidata": "Q135044739"
+ },
+ {
+  "ids": {
+   "igdb": "plus-ultra-legado",
+   "steam": "2685570"
+  },
+  "label_en": "Plus Ultra: Legado",
+  "wikidata": "Q135045739"
  },
  {
   "ids": {
@@ -1123,6 +1140,22 @@
  },
  {
   "ids": {
+   "igdb": "catmorphosis",
+   "steam": "3141960"
+  },
+  "label_en": "CATMORPHOSIS",
+  "wikidata": "Q135059739"
+ },
+ {
+  "ids": {
+   "igdb": "neon-highways",
+   "steam": "3228800"
+  },
+  "label_en": "Neon Highways",
+  "wikidata": "Q135062739"
+ },
+ {
+  "ids": {
    "igdb": "turtle-riders-adventure-begins",
    "steam": "3257980"
   },
@@ -1195,6 +1228,14 @@
  },
  {
   "ids": {
+   "igdb": "stackmancy",
+   "steam": "3612610"
+  },
+  "label_en": "Stackmancy",
+  "wikidata": "Q135077739"
+ },
+ {
+  "ids": {
    "igdb": "desktop-waifu",
    "steam": "3702960"
   },
@@ -1239,9 +1280,34 @@
  },
  {
   "ids": {
+   "igdb": "road-to-empress-ii",
+   "pcgamingwiki": "Road_to_Empress_II",
+   "steam": "4148240"
+  },
+  "label_en": "Road to Empress Ⅱ",
+  "wikidata": "Q140132739"
+ },
+ {
+  "ids": {
+   "igdb": "okurek",
+   "steam": "4735450"
+  },
+  "label_en": "Okurek",
+  "wikidata": "Q141481739"
+ },
+ {
+  "ids": {
    "mobygames": "56086"
   },
   "label_en": "Makai Prince Dorabocchan",
   "wikidata": "Q141752739"
+ },
+ {
+  "ids": {
+   "igdb": "desk-space-idle-spacefleet-clicker",
+   "steam": "4616840"
+  },
+  "label_en": "Desk Space: Idle Spacefleet Clicker",
+  "wikidata": "Q142316739"
  }
 ]

@@ -1023,6 +1023,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "139090",
+   "igdb": "salvus-aries",
+   "mobygames": "258419",
+   "steam": "2104400"
+  },
+  "label_en": "Salvus: Aries",
+  "wikidata": "Q135019484"
+ },
+ {
+  "ids": {
    "igdb": "polygon-of-reality",
    "steam": "1860320"
   },
@@ -1069,6 +1079,14 @@
   },
   "label_en": "Knockout Master",
   "wikidata": "Q135032484"
+ },
+ {
+  "ids": {
+   "igdb": "vipunk-shield-of-valhalla",
+   "steam": "2506420"
+  },
+  "label_en": "Vipunk: Shield of Valhalla",
+  "wikidata": "Q135033484"
  },
  {
   "ids": {
@@ -1238,6 +1256,22 @@
  },
  {
   "ids": {
+   "igdb": "candy-shop-simulator-sweet-start",
+   "steam": "3645040"
+  },
+  "label_en": "Candy Shop Simulator: Sweet Start",
+  "wikidata": "Q135078484"
+ },
+ {
+  "ids": {
+   "igdb": "the-triminals",
+   "steam": "3689670"
+  },
+  "label_en": "The Triminals",
+  "wikidata": "Q135079484"
+ },
+ {
+  "ids": {
    "igdb": "silent-survivor-under-the-crisis",
    "steam": "3758590"
   },
@@ -1300,5 +1334,13 @@
   },
   "label_en": "Furry Master: Slutbunnies",
   "wikidata": "Q141481484"
+ },
+ {
+  "ids": {
+   "igdb": "hypnostasis",
+   "steam": "3611760"
+  },
+  "label_en": "Hypnostasis",
+  "wikidata": "Q142317484"
  }
 ]

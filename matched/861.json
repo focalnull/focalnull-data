@@ -1113,6 +1113,14 @@
  },
  {
   "ids": {
+   "igdb": "a-completely-fictional-story-about-a-city-inside-a-whale",
+   "steam": "2445590"
+  },
+  "label_en": "Completely Fictional Story About a City Inside a Whale",
+  "wikidata": "Q135031861"
+ },
+ {
+  "ids": {
    "igdb": "cthulhu-tower",
    "steam": "2484120"
   },
@@ -1147,6 +1155,14 @@
  },
  {
   "ids": {
+   "igdb": "millennium-strategy",
+   "steam": "2903630"
+  },
+  "label_en": "Millennium Strategy",
+  "wikidata": "Q135051861"
+ },
+ {
+  "ids": {
    "howlongtobeat": "154396",
    "igdb": "the-life-and-suffering-of-prince-jerian",
    "pcgamingwiki": "The_Life_and_Suffering_of_Prince_Jerian",
@@ -1172,6 +1188,15 @@
   },
   "label_en": "Port of Jumanah",
   "wikidata": "Q135054861"
+ },
+ {
+  "ids": {
+   "epic": "paw-paw-40e617",
+   "igdb": "pao-pao",
+   "steam": "3024130"
+  },
+  "label_en": "Pao Pao",
+  "wikidata": "Q135055861"
  },
  {
   "ids": {
@@ -1230,6 +1255,31 @@
   },
   "label_en": "Four Mini Kingdoms War",
   "wikidata": "Q135073861"
+ },
+ {
+  "ids": {
+   "gog": "game/blossom_the_seed_of_life",
+   "igdb": "blossom-the-seed-of-life",
+   "steam": "3576870"
+  },
+  "label_en": "Blossom: The Seed Of Life",
+  "wikidata": "Q135076861"
+ },
+ {
+  "ids": {
+   "igdb": "my-shelter",
+   "steam": "3617390"
+  },
+  "label_en": "My Shelter",
+  "wikidata": "Q135077861"
+ },
+ {
+  "ids": {
+   "igdb": "zerowake-gates",
+   "steam": "3709790"
+  },
+  "label_en": "Zerowake GATES",
+  "wikidata": "Q135079861"
  },
  {
   "ids": {
@@ -1316,5 +1366,30 @@
   },
   "label_en": "NOSTRA",
   "wikidata": "Q141554861"
+ },
+ {
+  "ids": {
+   "igdb": "snow-plow",
+   "steam": "1536910"
+  },
+  "label_en": "Snow Plow",
+  "wikidata": "Q142249861"
+ },
+ {
+  "ids": {
+   "igdb": "super-cabbage-kabumi",
+   "steam": "3734140"
+  },
+  "label_en": "Super Cabbage Kabumi",
+  "wikidata": "Q142316861"
+ },
+ {
+  "ids": {
+   "gog": "game/card_corner",
+   "igdb": "card-corner",
+   "steam": "4081590"
+  },
+  "label_en": "Card Corner",
+  "wikidata": "Q142317861"
  }
 ]

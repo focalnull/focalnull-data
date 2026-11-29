@@ -197,7 +197,8 @@
  },
  {
   "ids": {
-   "igdb": "sengoku-hime-2-senran-no-yo-gunyuu-arashi-no-gotoku"
+   "igdb": "sengoku-hime-2-senran-no-yo-gunyuu-arashi-no-gotoku",
+   "mobygames": "254379"
   },
   "label_en": "Sengoku Hime 2: Senran no Yo, Gun'yū Arashi no Gotoku",
   "wikidata": "Q11496112"
@@ -938,6 +939,14 @@
  },
  {
   "ids": {
+   "igdb": "psi-pressure-climbing--1",
+   "steam": "2386200"
+  },
+  "label_en": "PSI",
+  "wikidata": "Q135030112"
+ },
+ {
+  "ids": {
    "igdb": "cute-hentai-waifu-numbers",
    "steam": "2455660"
   },
@@ -1069,6 +1078,22 @@
  },
  {
   "ids": {
+   "igdb": "cosmos-industry",
+   "steam": "3330510"
+  },
+  "label_en": "Cosmo's Industry",
+  "wikidata": "Q135066112"
+ },
+ {
+  "ids": {
+   "igdb": "bouncing-buds",
+   "steam": "3361730"
+  },
+  "label_en": "Bouncing Buds",
+  "wikidata": "Q135067112"
+ },
+ {
+  "ids": {
    "igdb": "mamizous-mimic-check",
    "pcgamingwiki": "Mamizou's_Mimic_Check",
    "steam": "3369570"
@@ -1088,10 +1113,27 @@
  },
  {
   "ids": {
+   "igdb": "100-miami-cats",
+   "mobygames": "248307",
+   "steam": "3466420"
+  },
+  "label_en": "100 Miami Cats",
+  "wikidata": "Q135074112"
+ },
+ {
+  "ids": {
    "steam": "3506500"
   },
   "label_en": "The Hyperreal Rock in a Surreal World",
   "wikidata": "Q135075112"
+ },
+ {
+  "ids": {
+   "igdb": "chronominion-idler",
+   "steam": "3547960"
+  },
+  "label_en": "Chronominion Idler",
+  "wikidata": "Q135076112"
  },
  {
   "ids": {
@@ -1172,5 +1214,13 @@
   },
   "label_en": "I-Kiribati Dominatrixes Are the Best",
   "wikidata": "Q141481112"
+ },
+ {
+  "ids": {
+   "igdb": "sound-of-horses",
+   "steam": "2705860"
+  },
+  "label_en": "Sound of Horses",
+  "wikidata": "Q142314112"
  }
 ]

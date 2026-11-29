@@ -1049,6 +1049,14 @@
  },
  {
   "ids": {
+   "igdb": "astrobotanica--1",
+   "steam": "2720920"
+  },
+  "label_en": "ASTROBOTANICA",
+  "wikidata": "Q135046683"
+ },
+ {
+  "ids": {
    "igdb": "agent-brain-tricky-puzzles",
    "steam": "2863350"
   },
@@ -1108,6 +1116,14 @@
  },
  {
   "ids": {
+   "igdb": "saloonery",
+   "steam": "3227060"
+  },
+  "label_en": "Saloonery",
+  "wikidata": "Q135062683"
+ },
+ {
+  "ids": {
    "igdb": "flaak-td",
    "steam": "3285780"
   },
@@ -1146,6 +1162,15 @@
   },
   "label_en": "KunKun miner",
   "wikidata": "Q135074683"
+ },
+ {
+  "ids": {
+   "igdb": "chained-beasts",
+   "pcgamingwiki": "Chained_Beasts",
+   "steam": "3569420"
+  },
+  "label_en": "Chained Beasts",
+  "wikidata": "Q135076683"
  },
  {
   "ids": {
@@ -1223,5 +1248,21 @@
   },
   "label_en": "Endless Snake",
   "wikidata": "Q141481683"
+ },
+ {
+  "ids": {
+   "igdb": "theres-nothing-down-there",
+   "steam": "4429870"
+  },
+  "label_en": "There's Nothing Down There",
+  "wikidata": "Q142313683"
+ },
+ {
+  "ids": {
+   "igdb": "ghostwriter-workshop",
+   "steam": "3342800"
+  },
+  "label_en": "Ghostwriter Workshop",
+  "wikidata": "Q142316683"
  }
 ]

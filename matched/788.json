@@ -1051,6 +1051,14 @@
  },
  {
   "ids": {
+   "igdb": "speed-creators",
+   "steam": "1745860"
+  },
+  "label_en": "Speed Creators",
+  "wikidata": "Q135023788"
+ },
+ {
+  "ids": {
    "igdb": "banzai-bat",
    "steam": "1804600"
   },
@@ -1323,5 +1331,29 @@
   },
   "label_en": "100 Moon Base Cats",
   "wikidata": "Q141480788"
+ },
+ {
+  "ids": {
+   "igdb": "yandere-virus",
+   "steam": "4513060"
+  },
+  "label_en": "Yandere Virus",
+  "wikidata": "Q141481788"
+ },
+ {
+  "ids": {
+   "igdb": "speedway-challenge-2024",
+   "steam": "2750960"
+  },
+  "label_en": "Speedway Challenge 2024",
+  "wikidata": "Q142313788"
+ },
+ {
+  "ids": {
+   "igdb": "boyfriend-or-cake",
+   "steam": "3894390"
+  },
+  "label_en": "Boyfriend or Cake??",
+  "wikidata": "Q142316788"
  }
 ]

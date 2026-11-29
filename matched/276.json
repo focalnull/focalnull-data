@@ -835,6 +835,14 @@
  },
  {
   "ids": {
+   "igdb": "the-quiet-things",
+   "steam": "2288520"
+  },
+  "label_en": "The Quiet Things",
+  "wikidata": "Q135026276"
+ },
+ {
+  "ids": {
    "igdb": "lost-in-the-shadows",
    "steam": "2425090"
   },
@@ -848,6 +856,14 @@
   },
   "label_en": "They Dug Too Deep",
   "wikidata": "Q135032276"
+ },
+ {
+  "ids": {
+   "igdb": "day-off-simulator",
+   "steam": "2524740"
+  },
+  "label_en": "Day Off Simulator",
+  "wikidata": "Q135034276"
  },
  {
   "ids": {
@@ -945,6 +961,14 @@
  },
  {
   "ids": {
+   "igdb": "fantasy-waifu-collector",
+   "steam": "3157010"
+  },
+  "label_en": "Fantasy Waifu Collector",
+  "wikidata": "Q135060276"
+ },
+ {
+  "ids": {
    "steam": "3187530"
   },
   "label_en": "Scissors Paper Stone: Alert",
@@ -957,6 +981,14 @@
   },
   "label_en": "Rabbit Runner",
   "wikidata": "Q135062276"
+ },
+ {
+  "ids": {
+   "igdb": "tumbles",
+   "steam": "3277320"
+  },
+  "label_en": "Silk Soar",
+  "wikidata": "Q135064276"
  },
  {
   "ids": {
@@ -974,6 +1006,14 @@
   },
   "label_en": "Chaos Machina",
   "wikidata": "Q135072276"
+ },
+ {
+  "ids": {
+   "igdb": "astra-quest",
+   "steam": "3438820"
+  },
+  "label_en": "Astra Quest",
+  "wikidata": "Q135073276"
  },
  {
   "ids": {
@@ -1047,5 +1087,17 @@
   },
   "label_en": "Desktop Nard",
   "wikidata": "Q141481276"
+ },
+ {
+  "label_en": "UpWords",
+  "wikidata": "Q142312276"
+ },
+ {
+  "ids": {
+   "igdb": "midnight-moments",
+   "steam": "4666090"
+  },
+  "label_en": "Midnight Moments",
+  "wikidata": "Q142316276"
  }
 ]

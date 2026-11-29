@@ -958,6 +958,22 @@
  },
  {
   "ids": {
+   "igdb": "saddle-up-and-drive",
+   "steam": "2451620"
+  },
+  "label_en": "Saddle Up and Drive",
+  "wikidata": "Q135031998"
+ },
+ {
+  "ids": {
+   "igdb": "thanks-light",
+   "steam": "2544740"
+  },
+  "label_en": "THANKS, LIGHT.",
+  "wikidata": "Q135041998"
+ },
+ {
+  "ids": {
    "igdb": "monkey-game",
    "steam": "2628870"
   },
@@ -1110,6 +1126,14 @@
  },
  {
   "ids": {
+   "igdb": "reioku-ghost-house",
+   "steam": "3461950"
+  },
+  "label_en": "Reioku - Ghost house -",
+  "wikidata": "Q135073998"
+ },
+ {
+  "ids": {
    "epic": "one-map-3fec3d",
    "igdb": "one-map-never-ending-battle-royale",
    "steam": "3542780"
@@ -1179,5 +1203,21 @@
   },
   "label_en": "Alarm112: Fire Unit",
   "wikidata": "Q141481998"
+ },
+ {
+  "ids": {
+   "igdb": "queens-gamble",
+   "steam": "4707200"
+  },
+  "label_en": "Queen's Gamble",
+  "wikidata": "Q142313998"
+ },
+ {
+  "ids": {
+   "igdb": "angels-love--2",
+   "steam": "3636300"
+  },
+  "label_en": "Angel's Love",
+  "wikidata": "Q142316998"
  }
 ]

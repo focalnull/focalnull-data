@@ -1030,6 +1030,14 @@
  },
  {
   "ids": {
+   "igdb": "wreckage",
+   "steam": "2444530"
+  },
+  "label_en": "Wreckage",
+  "wikidata": "Q135031828"
+ },
+ {
+  "ids": {
    "howlongtobeat": "154191",
    "igdb": "dojo-masters",
    "mobygames": "227841",
@@ -1123,6 +1131,14 @@
  },
  {
   "ids": {
+   "igdb": "word-rave",
+   "steam": "3262080"
+  },
+  "label_en": "Word Rave",
+  "wikidata": "Q135063828"
+ },
+ {
+  "ids": {
    "igdb": "eclipse-2nd-dawn-for-the-galaxy",
    "steam": "3290350"
   },
@@ -1135,6 +1151,14 @@
   },
   "label_en": "Wizault",
   "wikidata": "Q135066828"
+ },
+ {
+  "ids": {
+   "igdb": "submansion",
+   "steam": "3391660"
+  },
+  "label_en": "Submansion",
+  "wikidata": "Q135071828"
  },
  {
   "ids": {
@@ -1163,6 +1187,14 @@
  },
  {
   "ids": {
+   "igdb": "berserker-2-the-saga-of-hilde",
+   "steam": "3535600"
+  },
+  "label_en": "Berserker 2: The Saga of Hilde",
+  "wikidata": "Q135075828"
+ },
+ {
+  "ids": {
    "steam": "3575520"
   },
   "label_en": "Hogen",
@@ -1178,6 +1210,14 @@
  },
  {
   "ids": {
+   "igdb": "the-gurgling",
+   "steam": "3658680"
+  },
+  "label_en": "The Gurgling",
+  "wikidata": "Q135078828"
+ },
+ {
+  "ids": {
    "steam": "3708130"
   },
   "label_en": "Road Food Simulator: Prologue",
@@ -1190,6 +1230,14 @@
   },
   "label_en": "The Endless Summer - Search For Surf",
   "wikidata": "Q135080828"
+ },
+ {
+  "ids": {
+   "igdb": "stanley-says",
+   "steam": "3744230"
+  },
+  "label_en": "Stanley Says",
+  "wikidata": "Q135081828"
  },
  {
   "ids": {
@@ -1259,5 +1307,21 @@
   },
   "label_en": "Schedule Store Simulator",
   "wikidata": "Q141481828"
+ },
+ {
+  "ids": {
+   "igdb": "sakura-gozen",
+   "steam": "3800850"
+  },
+  "label_en": "Sakura Gozen",
+  "wikidata": "Q142313828"
+ },
+ {
+  "ids": {
+   "igdb": "z-rush",
+   "steam": "2991740"
+  },
+  "label_en": "Z Rush",
+  "wikidata": "Q142316828"
  }
 ]

@@ -977,6 +977,14 @@
  },
  {
   "ids": {
+   "igdb": "quiz-quest",
+   "steam": "2276840"
+  },
+  "label_en": "Quiz Quest",
+  "wikidata": "Q135026019"
+ },
+ {
+  "ids": {
    "igdb": "the-very-brief-and-meaningless-adventure-of-hero-man",
    "steam": "2319540"
   },
@@ -1154,6 +1162,22 @@
  },
  {
   "ids": {
+   "igdb": "dyskairos",
+   "steam": "3463170"
+  },
+  "label_en": "Dyskairos",
+  "wikidata": "Q135074019"
+ },
+ {
+  "ids": {
+   "igdb": "anomaly-report--2",
+   "steam": "3503220"
+  },
+  "label_en": "CLAMO - Critical Logging and Anomaly Monitoring Operation",
+  "wikidata": "Q135075019"
+ },
+ {
+  "ids": {
    "igdb": "our-last-conversation",
    "steam": "3543450"
   },
@@ -1184,6 +1208,14 @@
   },
   "label_en": "Archery Simulator",
   "wikidata": "Q135081019"
+ },
+ {
+  "ids": {
+   "igdb": "reflection-witch",
+   "steam": "2626560"
+  },
+  "label_en": "Reflection Witch",
+  "wikidata": "Q135082019"
  },
  {
   "ids": {
@@ -1226,5 +1258,29 @@
   },
   "label_en": "Hentai Furry Cow",
   "wikidata": "Q141481019"
+ },
+ {
+  "ids": {
+   "igdb": "retirement-simulator",
+   "steam": "1220840"
+  },
+  "label_en": "Retirement Simulator",
+  "wikidata": "Q142313019"
+ },
+ {
+  "ids": {
+   "igdb": "land-of-glarefall",
+   "steam": "3836120"
+  },
+  "label_en": "Land of Glarefall",
+  "wikidata": "Q142314019"
+ },
+ {
+  "ids": {
+   "igdb": "drill-and-delve",
+   "steam": "3886210"
+  },
+  "label_en": "Drill and Delve",
+  "wikidata": "Q142317019"
  }
 ]

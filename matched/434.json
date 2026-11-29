@@ -1013,6 +1013,14 @@
  },
  {
   "ids": {
+   "igdb": "deanima",
+   "steam": "2143790"
+  },
+  "label_en": "DeAnima",
+  "wikidata": "Q135014434"
+ },
+ {
+  "ids": {
    "howlongtobeat": "22931",
    "igdb": "class-of-heroes-2g-remastered-edition",
    "mobygames": "222774",
@@ -1199,6 +1207,14 @@
  },
  {
   "ids": {
+   "igdb": "powerplay",
+   "steam": "3010280"
+  },
+  "label_en": "Powerplay",
+  "wikidata": "Q135055434"
+ },
+ {
+  "ids": {
    "igdb": "x-roulette",
    "mobygames": "230428",
    "steam": "3102820"
@@ -1341,5 +1357,12 @@
  {
   "label_en": "Dawngazer",
   "wikidata": "Q141581434"
+ },
+ {
+  "ids": {
+   "steam": "4894750"
+  },
+  "label_en": "Paper Shredder",
+  "wikidata": "Q142308434"
  }
 ]

@@ -1078,6 +1078,14 @@
  },
  {
   "ids": {
+   "igdb": "cult-of-abaruth",
+   "steam": "2732890"
+  },
+  "label_en": "Cult of Abaruth",
+  "wikidata": "Q135046976"
+ },
+ {
+  "ids": {
    "igdb": "spiritscape",
    "steam": "2770410"
   },
@@ -1126,6 +1134,14 @@
   },
   "label_en": "Next of Kin",
   "wikidata": "Q135055976"
+ },
+ {
+  "ids": {
+   "igdb": "hark-the-ghoul",
+   "steam": "3058660"
+  },
+  "label_en": "HARK THE GHOUL",
+  "wikidata": "Q135056976"
  },
  {
   "ids": {
@@ -1232,6 +1248,14 @@
  },
  {
   "ids": {
+   "igdb": "coincremental",
+   "steam": "3622180"
+  },
+  "label_en": "Coincremental",
+  "wikidata": "Q135077976"
+ },
+ {
+  "ids": {
    "igdb": "lootcraft",
    "pcgamingwiki": "Lootcraft",
    "steam": "1179410"
@@ -1306,5 +1330,21 @@
  {
   "label_en": "Plusky",
   "wikidata": "Q142116976"
+ },
+ {
+  "ids": {
+   "igdb": "steamy-livestreams-with-my-girlfriend",
+   "steam": "3192340"
+  },
+  "label_en": "Steamy Livestreams with My Girlfriend",
+  "wikidata": "Q142315976"
+ },
+ {
+  "ids": {
+   "igdb": "maple-ridge",
+   "steam": "4716540"
+  },
+  "label_en": "Maple Ridge",
+  "wikidata": "Q142316976"
  }
 ]

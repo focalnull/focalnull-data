@@ -995,6 +995,14 @@
  },
  {
   "ids": {
+   "igdb": "abandoned-archive",
+   "steam": "1817500"
+  },
+  "label_en": "Abandoned Archive",
+  "wikidata": "Q135025003"
+ },
+ {
+  "ids": {
    "igdb": "digital-diamond-baseball-v11",
    "mobygames": "208434",
    "steam": "2318830"
@@ -1269,5 +1277,29 @@
  {
   "label_en": "King's Quest I",
   "wikidata": "Q142097003"
+ },
+ {
+  "ids": {
+   "igdb": "seek-girl-fog-i",
+   "steam": "1263370"
+  },
+  "label_en": "Seek Girl:Fog I",
+  "wikidata": "Q142313003"
+ },
+ {
+  "ids": {
+   "igdb": "cataclysm-the-last-generation",
+   "steam": "3560030"
+  },
+  "label_en": "Cataclysm: The Last Generation",
+  "wikidata": "Q142314003"
+ },
+ {
+  "ids": {
+   "igdb": "void-pachinko",
+   "steam": "4077060"
+  },
+  "label_en": "Void Pachinko",
+  "wikidata": "Q142317003"
  }
 ]

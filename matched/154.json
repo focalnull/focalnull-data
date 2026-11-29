@@ -938,6 +938,14 @@
  },
  {
   "ids": {
+   "igdb": "gradient-flow",
+   "steam": "2457200"
+  },
+  "label_en": "Gradient Flow",
+  "wikidata": "Q135032154"
+ },
+ {
+  "ids": {
    "igdb": "sushi-for-empress-setsuko",
    "mobygames": "209762",
    "steam": "2593940"
@@ -960,6 +968,14 @@
   },
   "label_en": "Silent Cause",
   "wikidata": "Q135048154"
+ },
+ {
+  "ids": {
+   "igdb": "spoop-troop",
+   "steam": "2878670"
+  },
+  "label_en": "Spoop Troop",
+  "wikidata": "Q135051154"
  },
  {
   "ids": {
@@ -1036,6 +1052,14 @@
  },
  {
   "ids": {
+   "igdb": "god-in-a-closet",
+   "steam": "3549350"
+  },
+  "label_en": "God in a Closet",
+  "wikidata": "Q135076154"
+ },
+ {
+  "ids": {
    "igdb": "bogos-binted",
    "steam": "3588490"
   },
@@ -1048,6 +1072,14 @@
   },
   "label_en": "Mo The Moai Playtest",
   "wikidata": "Q135078154"
+ },
+ {
+  "ids": {
+   "igdb": "quartermaster--1",
+   "steam": "3673980"
+  },
+  "label_en": "Quartermaster",
+  "wikidata": "Q135079154"
  },
  {
   "ids": {
@@ -1121,5 +1153,29 @@
   },
   "label_en": "101 Cats in Naples",
   "wikidata": "Q141481154"
+ },
+ {
+  "ids": {
+   "igdb": "hua-manlou",
+   "steam": "3749320"
+  },
+  "label_en": "Hua Manlou",
+  "wikidata": "Q142313154"
+ },
+ {
+  "ids": {
+   "igdb": "seekers-of-skyveil",
+   "steam": "2402420"
+  },
+  "label_en": "Seekers of Skyveil",
+  "wikidata": "Q142314154"
+ },
+ {
+  "ids": {
+   "igdb": "armory-keeper",
+   "steam": "5094930"
+  },
+  "label_en": "Armory Keeper",
+  "wikidata": "Q142316154"
  }
 ]

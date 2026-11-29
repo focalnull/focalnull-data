@@ -966,6 +966,24 @@
  },
  {
   "ids": {
+   "howlongtobeat": "177499",
+   "igdb": "sektori",
+   "steam": "2105620"
+  },
+  "label_en": "Sektori",
+  "wikidata": "Q135019515"
+ },
+ {
+  "ids": {
+   "gog": "game/sleepytime_village",
+   "igdb": "sleepytime-village",
+   "steam": "1918850"
+  },
+  "label_en": "Sleepytime Village",
+  "wikidata": "Q135021515"
+ },
+ {
+  "ids": {
    "steam": "2471760"
   },
   "label_en": "Dekamara",
@@ -1046,12 +1064,36 @@
  },
  {
   "ids": {
+   "igdb": "cavevox",
+   "steam": "3013050"
+  },
+  "label_en": "Exohub",
+  "wikidata": "Q135055515"
+ },
+ {
+  "ids": {
    "howlongtobeat": "160221",
    "igdb": "hellbreak",
    "steam": "3043760"
   },
   "label_en": "HELLBREAK",
   "wikidata": "Q135056515"
+ },
+ {
+  "ids": {
+   "igdb": "splat-splat",
+   "steam": "3104920"
+  },
+  "label_en": "Splat Splat",
+  "wikidata": "Q135058515"
+ },
+ {
+  "ids": {
+   "igdb": "qubicks",
+   "steam": "3135350"
+  },
+  "label_en": "Qubicks",
+  "wikidata": "Q135059515"
  },
  {
   "ids": {
@@ -1180,5 +1222,13 @@
   },
   "label_en": "Cursed Cargo",
   "wikidata": "Q141481515"
+ },
+ {
+  "ids": {
+   "igdb": "mesozoic-dawn",
+   "steam": "4334840"
+  },
+  "label_en": "Mesozoic Dawn",
+  "wikidata": "Q142314515"
  }
 ]

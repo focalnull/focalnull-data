@@ -940,6 +940,14 @@
  },
  {
   "ids": {
+   "igdb": "pizzaboy",
+   "steam": "2238400"
+  },
+  "label_en": "PizzaBoy",
+  "wikidata": "Q135016376"
+ },
+ {
+  "ids": {
    "howlongtobeat": "102028",
    "steam": "1717810"
   },
@@ -1025,6 +1033,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "151805",
+   "igdb": "this-is-no-cave",
+   "steam": "2852760"
+  },
+  "label_en": "This Is No Cave",
+  "wikidata": "Q135050376"
+ },
+ {
+  "ids": {
    "igdb": "shop-simulator",
    "pcgamingwiki": "Shop_Simulator:_Supermarket",
    "steam": "2886550"
@@ -1104,6 +1121,14 @@
  },
  {
   "ids": {
+   "igdb": "rustic-defense",
+   "steam": "3409890"
+  },
+  "label_en": "Rustic Defense",
+  "wikidata": "Q135072376"
+ },
+ {
+  "ids": {
    "igdb": "polycar-blitz",
    "steam": "3441430"
   },
@@ -1125,6 +1150,22 @@
   },
   "label_en": "Davis Haunted House",
   "wikidata": "Q135078376"
+ },
+ {
+  "ids": {
+   "igdb": "goat-stand-and-turtle-guy",
+   "steam": "3684410"
+  },
+  "label_en": "Goat Stand and Turtle Guy",
+  "wikidata": "Q135079376"
+ },
+ {
+  "ids": {
+   "igdb": "bloomon",
+   "steam": "3742930"
+  },
+  "label_en": "Fantamon: Definitive Edition",
+  "wikidata": "Q135080376"
  },
  {
   "ids": {
@@ -1190,5 +1231,21 @@
   },
   "label_en": "Fragmentary",
   "wikidata": "Q141481376"
+ },
+ {
+  "ids": {
+   "igdb": "funeral-for-the-sun",
+   "steam": "4088360"
+  },
+  "label_en": "Funeral for the Sun",
+  "wikidata": "Q142313376"
+ },
+ {
+  "ids": {
+   "igdb": "kraken-cleaning",
+   "steam": "4403480"
+  },
+  "label_en": "Kraken Cleaning",
+  "wikidata": "Q142317376"
  }
 ]

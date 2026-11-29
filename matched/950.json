@@ -1109,6 +1109,14 @@
  },
  {
   "ids": {
+   "igdb": "mind-control-bloody-renaissance",
+   "steam": "2411100"
+  },
+  "label_en": "Mind Control: Bloody Renaissance",
+  "wikidata": "Q135030950"
+ },
+ {
+  "ids": {
    "igdb": "upload-simulator-silicon",
    "steam": "2542800"
   },
@@ -1215,11 +1223,35 @@
  },
  {
   "ids": {
+   "igdb": "ai-kill-alice",
+   "steam": "3236050"
+  },
+  "label_en": "AI Kill Alice",
+  "wikidata": "Q135062950"
+ },
+ {
+  "ids": {
    "mobygames": "237182",
    "steam": "3429040"
   },
   "label_en": "Celeste & Luna: Hentai Puzzle 18+",
   "wikidata": "Q135072950"
+ },
+ {
+  "ids": {
+   "igdb": "cropdeck",
+   "steam": "3500680"
+  },
+  "label_en": "Cropdeck",
+  "wikidata": "Q135074950"
+ },
+ {
+  "ids": {
+   "igdb": "the-son-of-art",
+   "steam": "3540760"
+  },
+  "label_en": "The Son of Art",
+  "wikidata": "Q135075950"
  },
  {
   "ids": {
@@ -1247,6 +1279,14 @@
   },
   "label_en": "MineSweeper Rush",
   "wikidata": "Q135078950"
+ },
+ {
+  "ids": {
+   "igdb": "noslack-pets-lo-fi-paws",
+   "steam": "3714370"
+  },
+  "label_en": "NoSlack Pets",
+  "wikidata": "Q135079950"
  },
  {
   "ids": {
@@ -1313,5 +1353,29 @@
  {
   "label_en": "Football Manager 27 Touch",
   "wikidata": "Q142110950"
+ },
+ {
+  "ids": {
+   "igdb": "duncrush",
+   "steam": "2374670"
+  },
+  "label_en": "Duncrush",
+  "wikidata": "Q142313950"
+ },
+ {
+  "ids": {
+   "igdb": "i-drink-sorrel-coffee-to-reboot-reality-but-im-being-hunted-by-monster-girls-and-armed-agents",
+   "steam": "3511020"
+  },
+  "label_en": "I Drink Sorrel Coffee to Reboot Reality, but I’m Being Hunted by Monster Girls and Armed Agents",
+  "wikidata": "Q142315950"
+ },
+ {
+  "ids": {
+   "igdb": "cartonfall",
+   "steam": "839280"
+  },
+  "label_en": "Cartonfall",
+  "wikidata": "Q142316950"
  }
 ]

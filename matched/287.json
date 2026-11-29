@@ -1205,6 +1205,14 @@
  },
  {
   "ids": {
+   "igdb": "kill-ralph",
+   "steam": "3438840"
+  },
+  "label_en": "Kill Ralph",
+  "wikidata": "Q135073287"
+ },
+ {
+  "ids": {
    "igdb": "detective-the-test",
    "mobygames": "241193",
    "steam": "3473570"
@@ -1313,6 +1321,14 @@
  },
  {
   "ids": {
+   "igdb": "wartide",
+   "steam": "4303660"
+  },
+  "label_en": "Wartide",
+  "wikidata": "Q141481287"
+ },
+ {
+  "ids": {
    "pcgamingwiki": "Dust_Till_Dawn",
    "steam": "4694470"
   },
@@ -1322,5 +1338,14 @@
  {
   "label_en": "Jikkyō Powerful Pro Yakyū 12 Ketteiban",
   "wikidata": "Q142153287"
+ },
+ {
+  "ids": {
+   "gog": "game/anomalous_coffee_machine_2",
+   "igdb": "anomalous-coffee-machine-2--2",
+   "steam": "3797340"
+  },
+  "label_en": "Anomalous Coffee Machine 2",
+  "wikidata": "Q142313287"
  }
 ]

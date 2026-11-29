@@ -1223,6 +1223,14 @@
  },
  {
   "ids": {
+   "igdb": "7-nights-keeper",
+   "steam": "3183430"
+  },
+  "label_en": "7 Nights Keeper",
+  "wikidata": "Q135061158"
+ },
+ {
+  "ids": {
    "igdb": "save-scream-and-run",
    "steam": "3244690"
   },
@@ -1231,11 +1239,35 @@
  },
  {
   "ids": {
+   "igdb": "sirens-well",
+   "steam": "3272980"
+  },
+  "label_en": "Siren's Well",
+  "wikidata": "Q135064158"
+ },
+ {
+  "ids": {
+   "igdb": "liege-of-the-labyrinth",
+   "steam": "3299980"
+  },
+  "label_en": "Liege of the Labyrinth",
+  "wikidata": "Q135065158"
+ },
+ {
+  "ids": {
    "igdb": "anomaly-corridor--1",
    "steam": "3363250"
   },
   "label_en": "Anomaly Corridor",
   "wikidata": "Q135067158"
+ },
+ {
+  "ids": {
+   "igdb": "moondusk-masquerade",
+   "steam": "3549690"
+  },
+  "label_en": "Moondusk Masquerade",
+  "wikidata": "Q135076158"
  },
  {
   "ids": {
@@ -1327,5 +1359,39 @@
  {
   "label_en": "38-0-0",
   "wikidata": "Q141975158"
+ },
+ {
+  "ids": {
+   "gog": "game/ski_jumping_world_cup",
+   "igdb": "ski-jumping-world-cup",
+   "mobygames": "251530",
+   "steam": "3985400"
+  },
+  "label_en": "Ski Jumping World Cup",
+  "wikidata": "Q142139158"
+ },
+ {
+  "ids": {
+   "igdb": "mycelarium",
+   "steam": "5181520"
+  },
+  "label_en": "Mycelarium",
+  "wikidata": "Q142313158"
+ },
+ {
+  "ids": {
+   "igdb": "witch-halloween",
+   "steam": "1133770"
+  },
+  "label_en": "Witch Halloween",
+  "wikidata": "Q142314158"
+ },
+ {
+  "ids": {
+   "igdb": "fantasy-miner-idle-depths",
+   "steam": "4428430"
+  },
+  "label_en": "Fantasy Miner: Idle Depths",
+  "wikidata": "Q142317158"
  }
 ]

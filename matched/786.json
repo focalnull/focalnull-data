@@ -1033,6 +1033,14 @@
  },
  {
   "ids": {
+   "igdb": "worlds-goodest-pup",
+   "steam": "2867220"
+  },
+  "label_en": "World's Goodest Pup",
+  "wikidata": "Q135050786"
+ },
+ {
+  "ids": {
    "igdb": "fluffys-adventure--1",
    "steam": "2900650"
   },
@@ -1045,6 +1053,14 @@
   },
   "label_en": "Poly-Dash",
   "wikidata": "Q135052786"
+ },
+ {
+  "ids": {
+   "igdb": "toon-siege",
+   "steam": "3021860"
+  },
+  "label_en": "Toon Siege",
+  "wikidata": "Q135055786"
  },
  {
   "ids": {
@@ -1104,11 +1120,27 @@
  },
  {
   "ids": {
+   "igdb": "pay-2-win-the-world-is-mine",
+   "steam": "3390280"
+  },
+  "label_en": "Pay 2 Win: The World is Mine",
+  "wikidata": "Q135071786"
+ },
+ {
+  "ids": {
    "igdb": "roguebots-arena",
    "steam": "3423650"
   },
   "label_en": "Roguebots Arena",
   "wikidata": "Q135072786"
+ },
+ {
+  "ids": {
+   "igdb": "no-rest-for-lex",
+   "steam": "3454180"
+  },
+  "label_en": "No Rest for Lex",
+  "wikidata": "Q135073786"
  },
  {
   "ids": {
@@ -1228,5 +1260,13 @@
   },
   "label_en": "Matchmaker! / Logix! / Buzzword!",
   "wikidata": "Q141909786"
+ },
+ {
+  "ids": {
+   "igdb": "rock-the-rim",
+   "steam": "3522430"
+  },
+  "label_en": "Rock the Rim",
+  "wikidata": "Q142316786"
  }
 ]

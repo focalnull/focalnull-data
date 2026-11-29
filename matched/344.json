@@ -1001,6 +1001,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "169492",
+   "igdb": "desktop-explorer",
+   "pcgamingwiki": "Desktop_Explorer",
+   "steam": "2527160"
+  },
+  "label_en": "Desktop Explorer",
+  "wikidata": "Q135034344"
+ },
+ {
+  "ids": {
    "igdb": "mortgage-nightmares",
    "steam": "2600640"
   },
@@ -1111,6 +1121,14 @@
  },
  {
   "ids": {
+   "igdb": "one-more-plate",
+   "steam": "3305190"
+  },
+  "label_en": "One More Plate!",
+  "wikidata": "Q135065344"
+ },
+ {
+  "ids": {
    "igdb": "lovely-anime-puzzle-lunar",
    "mobygames": "235425",
    "steam": "3408700"
@@ -1141,6 +1159,22 @@
   },
   "label_en": "HillRacing43",
   "wikidata": "Q135075344"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-shores",
+   "steam": "3556780"
+  },
+  "label_en": "The Last Shores",
+  "wikidata": "Q135076344"
+ },
+ {
+  "ids": {
+   "igdb": "a-game-about-cards",
+   "steam": "3682910"
+  },
+  "label_en": "A game about cards",
+  "wikidata": "Q135079344"
  },
  {
   "ids": {
@@ -1209,5 +1243,13 @@
   },
   "label_en": "Fantahouse",
   "wikidata": "Q141480344"
+ },
+ {
+  "ids": {
+   "igdb": "hentai-bae-sunny",
+   "steam": "3911560"
+  },
+  "label_en": "Hentai Bae Sunny",
+  "wikidata": "Q142317344"
  }
 ]

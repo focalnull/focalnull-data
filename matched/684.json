@@ -970,6 +970,14 @@
  },
  {
   "ids": {
+   "igdb": "periculum",
+   "steam": "2317010"
+  },
+  "label_en": "Periculum",
+  "wikidata": "Q132801684"
+ },
+ {
+  "ids": {
    "igdb": "amanda-the-adventurer-3",
    "pcgamingwiki": "Amanda_the_Adventurer_3",
    "steam": "3657210"
@@ -1085,6 +1093,14 @@
  },
  {
   "ids": {
+   "igdb": "skyland--1",
+   "steam": "2263050"
+  },
+  "label_en": "Skyland",
+  "wikidata": "Q135025684"
+ },
+ {
+  "ids": {
    "igdb": "misaligned",
    "steam": "2306090"
   },
@@ -1158,6 +1174,14 @@
  },
  {
   "ids": {
+   "igdb": "bug-alliance",
+   "steam": "3018360"
+  },
+  "label_en": "Bug Alliance",
+  "wikidata": "Q135055684"
+ },
+ {
+  "ids": {
    "igdb": "rat-raze-slash-road-to-riches-tilt-five",
    "steam": "3048980"
   },
@@ -1199,11 +1223,35 @@
  },
  {
   "ids": {
+   "igdb": "bloodkill-goreblast-overkill",
+   "steam": "3420690"
+  },
+  "label_en": "BLOODKILL: Goreblast Overkill",
+  "wikidata": "Q135072684"
+ },
+ {
+  "ids": {
    "igdb": "coin-hunter",
    "steam": "3489710"
   },
   "label_en": "Coin Hunter",
   "wikidata": "Q135074684"
+ },
+ {
+  "ids": {
+   "igdb": "carrotour",
+   "steam": "3529380"
+  },
+  "label_en": "Carrotour",
+  "wikidata": "Q135075684"
+ },
+ {
+  "ids": {
+   "igdb": "little-knight-2-old-dreams",
+   "steam": "3609700"
+  },
+  "label_en": "Little Knight 2: Old Dreams",
+  "wikidata": "Q135077684"
  },
  {
   "ids": {
@@ -1298,5 +1346,21 @@
   },
   "label_en": "Myths from the Maw",
   "wikidata": "Q141762684"
+ },
+ {
+  "ids": {
+   "igdb": "last-pirates-die-together--1",
+   "steam": "4317790"
+  },
+  "label_en": "Last Pirates: Die Together",
+  "wikidata": "Q142313684"
+ },
+ {
+  "ids": {
+   "igdb": "pohmielisko",
+   "steam": "4016720"
+  },
+  "label_en": "Pohmielisko",
+  "wikidata": "Q142316684"
  }
 ]

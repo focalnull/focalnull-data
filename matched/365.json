@@ -907,6 +907,14 @@
  },
  {
   "ids": {
+   "igdb": "mistwinter-bay",
+   "steam": "2191680"
+  },
+  "label_en": "Mistwinter Bay",
+  "wikidata": "Q131619365"
+ },
+ {
+  "ids": {
    "igdb": "jump-the-track",
    "steam": "2946390"
   },
@@ -988,6 +996,14 @@
  },
  {
   "ids": {
+   "igdb": "it-lives-in-the-woods",
+   "steam": "1852980"
+  },
+  "label_en": "ItLivesInTheWoods",
+  "wikidata": "Q135020365"
+ },
+ {
+  "ids": {
    "igdb": "cruise-ship-horse-racing",
    "mobygames": "221651",
    "steam": "1910830"
@@ -1065,6 +1081,23 @@
  },
  {
   "ids": {
+   "igdb": "a-gentlemens-dispute",
+   "mobygames": "248176",
+   "steam": "2820700"
+  },
+  "label_en": "A Gentlemen's Dispute",
+  "wikidata": "Q135049365"
+ },
+ {
+  "ids": {
+   "igdb": "infinicrypt",
+   "steam": "2886320"
+  },
+  "label_en": "Infinicrypt",
+  "wikidata": "Q135051365"
+ },
+ {
+  "ids": {
    "howlongtobeat": "159046",
    "igdb": "escape-tales-the-awakening",
    "mobygames": "232919",
@@ -1072,6 +1105,15 @@
   },
   "label_en": "Escape Tales: The Awakening",
   "wikidata": "Q135052365"
+ },
+ {
+  "ids": {
+   "epic": "dragon-front-adventures-7900c6",
+   "igdb": "dragon-front-adventures",
+   "steam": "2952180"
+  },
+  "label_en": "Dragon Front: Adventures",
+  "wikidata": "Q135053365"
  },
  {
   "ids": {
@@ -1166,6 +1208,15 @@
  },
  {
   "ids": {
+   "igdb": "ashen-reverie",
+   "mobygames": "251663",
+   "steam": "3515710"
+  },
+  "label_en": "Ashen Reverie",
+  "wikidata": "Q135075365"
+ },
+ {
+  "ids": {
    "igdb": "dataclysm--1",
    "steam": "3557600"
   },
@@ -1179,6 +1230,22 @@
   },
   "label_en": "I Am Busy Digging A Hole",
   "wikidata": "Q135078365"
+ },
+ {
+  "ids": {
+   "igdb": "3-hell",
+   "steam": "3684010"
+  },
+  "label_en": "3 Hell",
+  "wikidata": "Q135079365"
+ },
+ {
+  "ids": {
+   "igdb": "mathletics",
+   "steam": "3741560"
+  },
+  "label_en": "Mathletics",
+  "wikidata": "Q135080365"
  },
  {
   "ids": {

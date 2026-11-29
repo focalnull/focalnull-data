@@ -1022,6 +1022,14 @@
  },
  {
   "ids": {
+   "igdb": "shadow-among-nove",
+   "steam": "2651510"
+  },
+  "label_en": "Shadow Among Nove",
+  "wikidata": "Q135044622"
+ },
+ {
+  "ids": {
    "igdb": "platformer--1",
    "steam": "2681580"
   },
@@ -1068,6 +1076,14 @@
   },
   "label_en": "DeathJack",
   "wikidata": "Q135055622"
+ },
+ {
+  "ids": {
+   "igdb": "drive-out",
+   "steam": "3047090"
+  },
+  "label_en": "Drive Out",
+  "wikidata": "Q135056622"
  },
  {
   "ids": {
@@ -1125,10 +1141,26 @@
  },
  {
   "ids": {
+   "igdb": "idiots-in-the-das--1",
+   "steam": "3345590"
+  },
+  "label_en": "Idiots in the DAS",
+  "wikidata": "Q135066622"
+ },
+ {
+  "ids": {
    "steam": "3418820"
   },
   "label_en": "Platformer Slider",
   "wikidata": "Q135072622"
+ },
+ {
+  "ids": {
+   "igdb": "necrologium",
+   "steam": "3448870"
+  },
+  "label_en": "Necrologium",
+  "wikidata": "Q135073622"
  },
  {
   "ids": {
@@ -1145,6 +1177,14 @@
   },
   "label_en": "How Much Items - Vehicles",
   "wikidata": "Q135075622"
+ },
+ {
+  "ids": {
+   "igdb": "the-good-the-bad-and-the-monkey",
+   "steam": "3567800"
+  },
+  "label_en": "The Good, The Bad & The Monkey",
+  "wikidata": "Q135076622"
  },
  {
   "ids": {

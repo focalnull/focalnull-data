@@ -988,6 +988,14 @@
  },
  {
   "ids": {
+   "igdb": "skirmish-mayhem",
+   "steam": "2124150"
+  },
+  "label_en": "Skirmish Mayhem",
+  "wikidata": "Q135014031"
+ },
+ {
+  "ids": {
    "igdb": "backrooms-the-game",
    "steam": "2223900"
   },
@@ -1161,6 +1169,30 @@
  },
  {
   "ids": {
+   "igdb": "lockyourdoor",
+   "steam": "3004140"
+  },
+  "label_en": "LockYourDoor",
+  "wikidata": "Q135055031"
+ },
+ {
+  "ids": {
+   "igdb": "bomberball",
+   "steam": "3092240"
+  },
+  "label_en": "Bomberball",
+  "wikidata": "Q135058031"
+ },
+ {
+  "ids": {
+   "igdb": "ritualist",
+   "steam": "3179460"
+  },
+  "label_en": "Ritualist",
+  "wikidata": "Q135061031"
+ },
+ {
+  "ids": {
    "igdb": "hooked-on-speed",
    "steam": "3208060"
   },
@@ -1220,10 +1252,34 @@
  },
  {
   "ids": {
+   "igdb": "pokitaire--1",
+   "steam": "3503870"
+  },
+  "label_en": "Pokitaire",
+  "wikidata": "Q135075031"
+ },
+ {
+  "ids": {
    "steam": "3543970"
   },
   "label_en": "Platzle",
   "wikidata": "Q135076031"
+ },
+ {
+  "ids": {
+   "igdb": "lone-voyage",
+   "steam": "3624880"
+  },
+  "label_en": "Lone Voyage",
+  "wikidata": "Q135078031"
+ },
+ {
+  "ids": {
+   "igdb": "umami",
+   "steam": "3669360"
+  },
+  "label_en": "UMAMI",
+  "wikidata": "Q135079031"
  },
  {
   "ids": {
@@ -1232,6 +1288,14 @@
   },
   "label_en": "World Of Mana",
   "wikidata": "Q135081031"
+ },
+ {
+  "ids": {
+   "igdb": "stop-the-slimes",
+   "steam": "2659530"
+  },
+  "label_en": "Stop The Slimes",
+  "wikidata": "Q135082031"
  },
  {
   "ids": {
@@ -1255,6 +1319,15 @@
   },
   "label_en": "COCORO",
   "wikidata": "Q138798031"
+ },
+ {
+  "ids": {
+   "igdb": "scritchy-scratchy",
+   "pcgamingwiki": "Scritchy_Scratchy",
+   "steam": "3948120"
+  },
+  "label_en": "Scritchy Scratchy",
+  "wikidata": "Q138841031"
  },
  {
   "label_en": "Asuncia: Matsue no Jubaku",
@@ -1289,5 +1362,20 @@
   },
   "label_en": "Omega Pilot Evolution",
   "wikidata": "Q141495031"
+ },
+ {
+  "ids": {
+   "steam": "5441740"
+  },
+  "label_en": "Wonder Garden: Desktop Plants",
+  "wikidata": "Q142271031"
+ },
+ {
+  "ids": {
+   "igdb": "pass-the-fear",
+   "steam": "3561220"
+  },
+  "label_en": "Pass the Fear",
+  "wikidata": "Q142313031"
  }
 ]

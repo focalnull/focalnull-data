@@ -1027,6 +1027,14 @@
  },
  {
   "ids": {
+   "igdb": "bounty-hunters--1",
+   "steam": "2507500"
+  },
+  "label_en": "Bounty Hunters",
+  "wikidata": "Q135033513"
+ },
+ {
+  "ids": {
    "igdb": "bizarre-mushroom-cycle-simulator",
    "steam": "2533470"
   },
@@ -1161,11 +1169,28 @@
  },
  {
   "ids": {
+   "igdb": "one-hard-game-please",
+   "steam": "3481920"
+  },
+  "label_en": "One Hard Game Please!",
+  "wikidata": "Q135074513"
+ },
+ {
+  "ids": {
    "igdb": "renegade-rush--1",
    "steam": "3563450"
   },
   "label_en": "Renegade Rush",
   "wikidata": "Q135076513"
+ },
+ {
+  "ids": {
+   "epic": "breakfall-a410e4",
+   "igdb": "breakfall-nuclear-winter",
+   "steam": "3645720"
+  },
+  "label_en": "Breakfall: Nuclear Winter",
+  "wikidata": "Q135078513"
  },
  {
   "ids": {
@@ -1241,5 +1266,13 @@
   },
   "label_en": "Cat Cursor by Travellin Cats",
   "wikidata": "Q141481513"
+ },
+ {
+  "ids": {
+   "igdb": "carpet-cleaning-simulator",
+   "steam": "4634560"
+  },
+  "label_en": "Carpet Cleaning Simulator",
+  "wikidata": "Q142313513"
  }
 ]

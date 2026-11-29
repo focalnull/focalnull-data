@@ -966,6 +966,14 @@
  },
  {
   "ids": {
+   "igdb": "meat-ii-absolute-zero",
+   "steam": "2176710"
+  },
+  "label_en": "M.E.A.T. II: Absolute Zero",
+  "wikidata": "Q135015073"
+ },
+ {
+  "ids": {
    "igdb": "maid-hunter",
    "steam": "2225560"
   },
@@ -1041,6 +1049,14 @@
  },
  {
   "ids": {
+   "igdb": "doodle-dice-monsters",
+   "steam": "2454170"
+  },
+  "label_en": "Doodle Dice Monsters",
+  "wikidata": "Q135032073"
+ },
+ {
+  "ids": {
    "howlongtobeat": "153254",
    "igdb": "uncover-the-smoking-gun",
    "metacritic": "uncover-the-smoking-gun",
@@ -1074,6 +1090,22 @@
   },
   "label_en": "KOIBUMI",
   "wikidata": "Q135045073"
+ },
+ {
+  "ids": {
+   "igdb": "helix-descent-n-ascent",
+   "steam": "2736370"
+  },
+  "label_en": "Helix: Descent N Ascent",
+  "wikidata": "Q135047073"
+ },
+ {
+  "ids": {
+   "igdb": "my-rusty-submarine-new-waters",
+   "steam": "2810270"
+  },
+  "label_en": "My Rusty Submarine - New Waters",
+  "wikidata": "Q135049073"
  },
  {
   "ids": {
@@ -1194,6 +1226,15 @@
  },
  {
   "ids": {
+   "igdb": "from-the-top",
+   "mobygames": "259220",
+   "steam": "3585160"
+  },
+  "label_en": "From The Top",
+  "wikidata": "Q135077073"
+ },
+ {
+  "ids": {
    "igdb": "neon-cipher",
    "steam": "3627240"
   },
@@ -1274,5 +1315,13 @@
   },
   "label_en": "Bloodwych Data Disk: Volume 1",
   "wikidata": "Q141964073"
+ },
+ {
+  "ids": {
+   "igdb": "speedway-club-manager-25",
+   "steam": "3823490"
+  },
+  "label_en": "Speedway Club Manager 25",
+  "wikidata": "Q142317073"
  }
 ]

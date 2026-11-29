@@ -982,6 +982,14 @@
  },
  {
   "ids": {
+   "igdb": "transmutowers",
+   "steam": "2814360"
+  },
+  "label_en": "TransmuTowers",
+  "wikidata": "Q135049185"
+ },
+ {
+  "ids": {
    "igdb": "king-towers",
    "steam": "2847420"
   },
@@ -1010,6 +1018,14 @@
   },
   "label_en": "Virtual Heritage Tour: VR Museum Adventure",
   "wikidata": "Q135057185"
+ },
+ {
+  "ids": {
+   "igdb": "dogenstein",
+   "steam": "3096230"
+  },
+  "label_en": "DOGENSTEIN",
+  "wikidata": "Q135058185"
  },
  {
   "ids": {
@@ -1077,6 +1093,14 @@
   },
   "label_en": "Lift/Shift",
   "wikidata": "Q135067185"
+ },
+ {
+  "ids": {
+   "igdb": "twins-and-dreams",
+   "steam": "3403150"
+  },
+  "label_en": "Twins & Dreams",
+  "wikidata": "Q135072185"
  },
  {
   "ids": {
@@ -1179,10 +1203,26 @@
  },
  {
   "ids": {
+   "igdb": "in-full-bloom",
+   "steam": "3810240"
+  },
+  "label_en": "In Full Bloom",
+  "wikidata": "Q141480185"
+ },
+ {
+  "ids": {
    "igdb": "100-goblin-cats",
    "steam": "4310720"
   },
   "label_en": "100 Goblin Cats",
   "wikidata": "Q141481185"
+ },
+ {
+  "ids": {
+   "igdb": "perfume-atelier",
+   "steam": "3962270"
+  },
+  "label_en": "Perfume Atelier",
+  "wikidata": "Q142314185"
  }
 ]

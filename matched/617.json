@@ -939,6 +939,14 @@
  },
  {
   "ids": {
+   "igdb": "yume-kakigori",
+   "steam": "2795660"
+  },
+  "label_en": "Yume Kakigori",
+  "wikidata": "Q135048617"
+ },
+ {
+  "ids": {
    "igdb": "glass-heart-retold",
    "mobygames": "227089",
    "steam": "2828940"
@@ -954,6 +962,14 @@
   },
   "label_en": "Moaisland",
   "wikidata": "Q135050617"
+ },
+ {
+  "ids": {
+   "igdb": "super-polished",
+   "steam": "2894600"
+  },
+  "label_en": "Super Polished",
+  "wikidata": "Q135051617"
  },
  {
   "ids": {
@@ -1014,6 +1030,23 @@
  },
  {
   "ids": {
+   "igdb": "recharge",
+   "steam": "3225420"
+  },
+  "label_en": "Recharge",
+  "wikidata": "Q135062617"
+ },
+ {
+  "ids": {
+   "igdb": "the-black-ice",
+   "pcgamingwiki": "The_Black_Ice",
+   "steam": "3254050"
+  },
+  "label_en": "The Black Ice",
+  "wikidata": "Q135063617"
+ },
+ {
+  "ids": {
    "steam": "3315400"
   },
   "label_en": "Forest Heroes: Prologue",
@@ -1025,6 +1058,14 @@
   },
   "label_en": "Your mini wife",
   "wikidata": "Q135073617"
+ },
+ {
+  "ids": {
+   "igdb": "kimimuzi-the-merciless-queen-of-the-pigs",
+   "steam": "3486810"
+  },
+  "label_en": "KimiMuji",
+  "wikidata": "Q135074617"
  },
  {
   "ids": {
@@ -1132,5 +1173,13 @@
   },
   "label_en": "Beatlow",
   "wikidata": "Q141481617"
+ },
+ {
+  "ids": {
+   "igdb": "she-was-98",
+   "steam": "3916300"
+  },
+  "label_en": "She Was 98",
+  "wikidata": "Q142313617"
  }
 ]

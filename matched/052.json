@@ -834,6 +834,14 @@
  },
  {
   "ids": {
+   "igdb": "voxelgram-2",
+   "steam": "1820620"
+  },
+  "label_en": "Voxelgram 2",
+  "wikidata": "Q135025052"
+ },
+ {
+  "ids": {
    "igdb": "haunting-of-the-evil-spirit",
    "steam": "2278380"
   },
@@ -899,6 +907,15 @@
  },
  {
   "ids": {
+   "epic": "battle-for-ercaton-robot-uprising-172cae",
+   "igdb": "battle-for-ercaton-robot-uprising",
+   "steam": "2875670"
+  },
+  "label_en": "Battle for Ercaton: Robot Uprising",
+  "wikidata": "Q135051052"
+ },
+ {
+  "ids": {
    "igdb": "hentai-class",
    "mobygames": "237834",
    "steam": "2942190"
@@ -913,6 +930,14 @@
   },
   "label_en": "Runeflame",
   "wikidata": "Q135055052"
+ },
+ {
+  "ids": {
+   "igdb": "brotank",
+   "steam": "3029570"
+  },
+  "label_en": "BROTANK",
+  "wikidata": "Q135056052"
  },
  {
   "ids": {
@@ -966,11 +991,27 @@
  },
  {
   "ids": {
+   "igdb": "match-3-juice-bar",
+   "steam": "3504870"
+  },
+  "label_en": "Match-3 Juice Bar",
+  "wikidata": "Q135075052"
+ },
+ {
+  "ids": {
    "igdb": "amazd",
    "steam": "3626480"
   },
   "label_en": "Amaz'd",
   "wikidata": "Q135078052"
+ },
+ {
+  "ids": {
+   "igdb": "the-showdown-gorilla-vs-100",
+   "steam": "3720170"
+  },
+  "label_en": "The Showdown: Gorilla vs 100",
+  "wikidata": "Q135080052"
  },
  {
   "ids": {
@@ -1063,5 +1104,13 @@
   },
   "label_en": "Cyraid",
   "wikidata": "Q141761052"
+ },
+ {
+  "ids": {
+   "igdb": "the-death-game-report",
+   "steam": "5044770"
+  },
+  "label_en": "The Death Game Report",
+  "wikidata": "Q142313052"
  }
 ]

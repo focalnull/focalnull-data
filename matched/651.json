@@ -1179,6 +1179,14 @@
  },
  {
   "ids": {
+   "igdb": "the-trials-chapter-one",
+   "steam": "3568470"
+  },
+  "label_en": "The Trials - Chapter One",
+  "wikidata": "Q135076651"
+ },
+ {
+  "ids": {
    "igdb": "trade-tycoon-life-simulator",
    "steam": "3608020"
   },
@@ -1255,10 +1263,27 @@
  },
  {
   "ids": {
+   "epic": "white-whisper-cd1c54",
+   "igdb": "white-whisper",
+   "steam": "3994800"
+  },
+  "label_en": "White Whisper",
+  "wikidata": "Q141480651"
+ },
+ {
+  "ids": {
    "igdb": "ice-age--2",
    "steam": "4394890"
   },
   "label_en": "Ice Age",
   "wikidata": "Q141481651"
+ },
+ {
+  "ids": {
+   "igdb": "idol-party-ii",
+   "steam": "3798230"
+  },
+  "label_en": "Idol Party II",
+  "wikidata": "Q142313651"
  }
 ]

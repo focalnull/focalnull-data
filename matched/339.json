@@ -1114,6 +1114,23 @@
  },
  {
   "ids": {
+   "igdb": "magical-princess-lily",
+   "steam": "3070610"
+  },
+  "label_en": "Magical Princess Lily",
+  "wikidata": "Q135057339"
+ },
+ {
+  "ids": {
+   "gog": "game/arms_of_god",
+   "igdb": "arms-of-god",
+   "steam": "3100310"
+  },
+  "label_en": "Arms of God",
+  "wikidata": "Q135058339"
+ },
+ {
+  "ids": {
    "igdb": "cats-and-dice",
    "steam": "3128280"
   },
@@ -1183,6 +1200,14 @@
   },
   "label_en": "Isles of Isvenness",
   "wikidata": "Q135073339"
+ },
+ {
+  "ids": {
+   "igdb": "social-caterpillar",
+   "steam": "3514940"
+  },
+  "label_en": "Social Caterpillar",
+  "wikidata": "Q135075339"
  },
  {
   "ids": {
@@ -1267,5 +1292,21 @@
   },
   "label_en": "Cute Away: Paws Caretaker Simulator",
   "wikidata": "Q141481339"
+ },
+ {
+  "ids": {
+   "igdb": "creator-chronicles",
+   "steam": "3947460"
+  },
+  "label_en": "Creator Chronicles",
+  "wikidata": "Q142313339"
+ },
+ {
+  "ids": {
+   "igdb": "thekku-island",
+   "steam": "3889480"
+  },
+  "label_en": "Thekku Island",
+  "wikidata": "Q142316339"
  }
 ]

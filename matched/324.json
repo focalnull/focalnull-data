@@ -997,6 +997,23 @@
  },
  {
   "ids": {
+   "igdb": "breakout-season",
+   "mobygames": "254805",
+   "steam": "3682370"
+  },
+  "label_en": "Breakout Season",
+  "wikidata": "Q135079324"
+ },
+ {
+  "ids": {
+   "igdb": "isekat-crushed-by-a-computer-my-beloved-kitten-is-transported-to-a-fantasy-world-where-its-typing-skills-save-the-kingdom",
+   "steam": "3737990"
+  },
+  "label_en": "Isekat: Crushed by a Computer, My Beloved Kitten is Transported to a Fantasy World where its Typing Skills Save the Kingdom!",
+  "wikidata": "Q135080324"
+ },
+ {
+  "ids": {
    "igdb": "scar-in-the-void",
    "steam": "2095220"
   },
@@ -1042,5 +1059,21 @@
   },
   "label_en": "Banana Ninja vs. 100 Mann",
   "wikidata": "Q141480324"
+ },
+ {
+  "ids": {
+   "igdb": "enjoy-amoy-and-sisters",
+   "steam": "4258390"
+  },
+  "label_en": "Enjoy Amoy & Sisters",
+  "wikidata": "Q142313324"
+ },
+ {
+  "ids": {
+   "igdb": "alchemists-garden--1",
+   "steam": "4503640"
+  },
+  "label_en": "Alchemist's Garden",
+  "wikidata": "Q142314324"
  }
 ]

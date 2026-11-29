@@ -1187,11 +1187,27 @@
  },
  {
   "ids": {
+   "igdb": "tdz-4-chapter-1-arrival",
+   "steam": "3106650"
+  },
+  "label_en": "T.D.Z. 4 Heart of Pripyat",
+  "wikidata": "Q135058577"
+ },
+ {
+  "ids": {
    "igdb": "tempaux",
    "steam": "3137040"
   },
   "label_en": "Tempaux",
   "wikidata": "Q135059577"
+ },
+ {
+  "ids": {
+   "igdb": "grime-and-gold",
+   "steam": "3165090"
+  },
+  "label_en": "Grime&Gold",
+  "wikidata": "Q135060577"
  },
  {
   "ids": {
@@ -1219,12 +1235,28 @@
  },
  {
   "ids": {
+   "igdb": "ashbound-expanse",
+   "steam": "3384360"
+  },
+  "label_en": "Ashbound Expanse",
+  "wikidata": "Q135071577"
+ },
+ {
+  "ids": {
    "igdb": "a-few-days-with-valentina",
    "mobygames": "237562",
    "steam": "3417260"
   },
   "label_en": "A Few Days With : Valentina",
   "wikidata": "Q135072577"
+ },
+ {
+  "ids": {
+   "igdb": "cardrunners",
+   "steam": "3447300"
+  },
+  "label_en": "Cardrunners",
+  "wikidata": "Q135073577"
  },
  {
   "ids": {
@@ -1244,6 +1276,14 @@
  },
  {
   "ids": {
+   "igdb": "white-room-protocol",
+   "steam": "3648450"
+  },
+  "label_en": "White Room Protocol",
+  "wikidata": "Q135078577"
+ },
+ {
+  "ids": {
    "igdb": "room-for-one",
    "steam": "3693260"
   },
@@ -1257,6 +1297,14 @@
   },
   "label_en": "Fox Spirit Contract",
   "wikidata": "Q135080577"
+ },
+ {
+  "ids": {
+   "igdb": "undergirl-submission-path",
+   "steam": "2920030"
+  },
+  "label_en": "UnderGirl: Submission Path",
+  "wikidata": "Q135081577"
  },
  {
   "ids": {
@@ -1300,6 +1348,14 @@
  },
  {
   "ids": {
+   "igdb": "broken-spirit",
+   "steam": "4067220"
+  },
+  "label_en": "Broken Spirit",
+  "wikidata": "Q141480577"
+ },
+ {
+  "ids": {
    "igdb": "101-cats-in-saint-petersburg",
    "mobygames": "258772"
   },
@@ -1309,5 +1365,21 @@
  {
   "label_en": "Remnant: Planar Wars 3D",
   "wikidata": "Q141665577"
+ },
+ {
+  "ids": {
+   "igdb": "watertight",
+   "steam": "3858990"
+  },
+  "label_en": "Watertight",
+  "wikidata": "Q142314577"
+ },
+ {
+  "ids": {
+   "igdb": "ampanic",
+   "steam": "4644170"
+  },
+  "label_en": "Ampanic",
+  "wikidata": "Q142317577"
  }
 ]

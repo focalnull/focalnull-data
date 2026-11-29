@@ -984,6 +984,15 @@
  },
  {
   "ids": {
+   "igdb": "decks-of-the-damned",
+   "pcgamingwiki": "Decks_of_the_Damned",
+   "steam": "2159900"
+  },
+  "label_en": "Decks of the Damned",
+  "wikidata": "Q135014745"
+ },
+ {
+  "ids": {
    "steam": "2208990"
   },
   "label_en": "Simulators2023",
@@ -1124,6 +1133,15 @@
  },
  {
   "ids": {
+   "igdb": "cultivation-of-the-strong",
+   "mobygames": "245450",
+   "steam": "2931970"
+  },
+  "label_en": "cultivation of the strong",
+  "wikidata": "Q135052745"
+ },
+ {
+  "ids": {
    "igdb": "anna-the-magic-of-words",
    "steam": "2963990"
   },
@@ -1163,6 +1181,14 @@
   },
   "label_en": "Ascendaria",
   "wikidata": "Q135057745"
+ },
+ {
+  "ids": {
+   "igdb": "space-war-economy-idle",
+   "steam": "3110700"
+  },
+  "label_en": "Space War Economy Idle",
+  "wikidata": "Q135058745"
  },
  {
   "ids": {
@@ -1239,6 +1265,16 @@
  },
  {
   "ids": {
+   "gog": "game/tentacaliens_making_ends_meet_in_a_new_world",
+   "igdb": "tentacaliens-making-ends-meet-in-a-new-world",
+   "mobygames": "248478",
+   "steam": "3531990"
+  },
+  "label_en": "Tentacaliens: Making Ends Meet in a New World",
+  "wikidata": "Q135075745"
+ },
+ {
+  "ids": {
    "igdb": "save-the-babies",
    "steam": "3572640"
   },
@@ -1310,5 +1346,23 @@
   },
   "label_en": "Vasteel",
   "wikidata": "Q141752745"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "186574",
+   "igdb": "demons-timeline",
+   "metacritic": "demons-timeline",
+   "steam": "4198660"
+  },
+  "label_en": "Demons' Timeline",
+  "wikidata": "Q142242745"
+ },
+ {
+  "ids": {
+   "igdb": "no-good-streamer-mirai-chan-now-accepting-lewd-comments",
+   "steam": "3591500"
+  },
+  "label_en": "No-good Streamer Mirai-chan! (Now accepting lewd comments)",
+  "wikidata": "Q142316745"
  }
 ]

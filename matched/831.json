@@ -1177,6 +1177,14 @@
  },
  {
   "ids": {
+   "igdb": "eridani-survivors",
+   "steam": "3391720"
+  },
+  "label_en": "Eridani Survivors",
+  "wikidata": "Q135071831"
+ },
+ {
+  "ids": {
    "igdb": "congruence",
    "steam": "3455870"
   },
@@ -1211,12 +1219,28 @@
  },
  {
   "ids": {
+   "igdb": "banana-loco",
+   "steam": "3658850"
+  },
+  "label_en": "Banana Loco",
+  "wikidata": "Q135078831"
+ },
+ {
+  "ids": {
    "igdb": "battleships-and-carriers-ww2-battleship-game",
    "pcgamingwiki": "Battleships_and_Carriers_-_WW2_Battleship_Game",
    "steam": "959200"
   },
   "label_en": "Battleships and Carriers - WW2 Battleship Game",
   "wikidata": "Q135080831"
+ },
+ {
+  "ids": {
+   "igdb": "dungeon-raid-zero-floor",
+   "steam": "3760160"
+  },
+  "label_en": "Dungeon Raid: Zero Floor",
+  "wikidata": "Q135081831"
  },
  {
   "ids": {
@@ -1268,5 +1292,13 @@
   },
   "label_en": "Kingdoms vs. Zombies",
   "wikidata": "Q141481831"
+ },
+ {
+  "ids": {
+   "igdb": "paranormal-torment",
+   "steam": "3512250"
+  },
+  "label_en": "Paranormal Torment",
+  "wikidata": "Q142316831"
  }
 ]

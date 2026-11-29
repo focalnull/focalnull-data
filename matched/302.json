@@ -936,6 +936,14 @@
  },
  {
   "ids": {
+   "igdb": "regions-of-ruin-runegate--1",
+   "steam": "1375750"
+  },
+  "label_en": "Regions of Ruin 2",
+  "wikidata": "Q134981302"
+ },
+ {
+  "ids": {
    "igdb": "steel-rain-dawn-of-the-machines",
    "steam": "1606510"
   },
@@ -1090,6 +1098,15 @@
  },
  {
   "ids": {
+   "igdb": "desert-of-ash-a-post-apocalyptic-gay-sex-simulator",
+   "mobygames": "255483",
+   "steam": "3098970"
+  },
+  "label_en": "DESERT OF ASH: a Post-Apocalyptic Gay Sex Simulator",
+  "wikidata": "Q135058302"
+ },
+ {
+  "ids": {
    "steam": "3158080"
   },
   "label_en": "Canyon Arena",
@@ -1110,6 +1127,22 @@
   },
   "label_en": "Pineapple",
   "wikidata": "Q135072302"
+ },
+ {
+  "ids": {
+   "igdb": "storytime-cats-a-twilight-tale",
+   "steam": "3439310"
+  },
+  "label_en": "Storytime Cats - A Twilight Tale",
+  "wikidata": "Q135073302"
+ },
+ {
+  "ids": {
+   "igdb": "blaze-of-storm",
+   "steam": "3513070"
+  },
+  "label_en": "Blaze of Storm",
+  "wikidata": "Q135075302"
  },
  {
   "ids": {
@@ -1175,5 +1208,28 @@
   },
   "label_en": "Smart Girl: Christmas",
   "wikidata": "Q141481302"
+ },
+ {
+  "ids": {
+   "mobygames": "41989"
+  },
+  "label_en": "Vyruz: Destruction of the Untel Empire",
+  "wikidata": "Q142293302"
+ },
+ {
+  "ids": {
+   "igdb": "our-brief-eternity",
+   "steam": "4169820"
+  },
+  "label_en": "Our Brief Eternity",
+  "wikidata": "Q142313302"
+ },
+ {
+  "ids": {
+   "igdb": "trading-card-inspector",
+   "steam": "3723750"
+  },
+  "label_en": "Trading Card Inspector",
+  "wikidata": "Q142317302"
  }
 ]

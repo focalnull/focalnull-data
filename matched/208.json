@@ -793,6 +793,15 @@
  },
  {
   "ids": {
+   "igdb": "fumes",
+   "pcgamingwiki": "Fumes",
+   "steam": "1920430"
+  },
+  "label_en": "FUMES",
+  "wikidata": "Q130732208"
+ },
+ {
+  "ids": {
    "igdb": "puzzle-party",
    "mobygames": "205625",
    "steam": "434470"
@@ -850,6 +859,14 @@
   },
   "label_en": "Scorpion Overdrive",
   "wikidata": "Q135021208"
+ },
+ {
+  "ids": {
+   "igdb": "the-7th-sign-project",
+   "steam": "1958570"
+  },
+  "label_en": "The 7th Sign Project",
+  "wikidata": "Q135022208"
  },
  {
   "ids": {
@@ -936,6 +953,14 @@
  },
  {
   "ids": {
+   "igdb": "sire",
+   "steam": "2779020"
+  },
+  "label_en": "SIRE",
+  "wikidata": "Q135048208"
+ },
+ {
+  "ids": {
    "steam": "2815120"
   },
   "label_en": "E-Startup 2 : Business Tycoon Prologue",
@@ -1002,6 +1027,15 @@
  },
  {
   "ids": {
+   "igdb": "comatose--1",
+   "pcgamingwiki": "Comatose",
+   "steam": "3301370"
+  },
+  "label_en": "Comatose",
+  "wikidata": "Q135065208"
+ },
+ {
+  "ids": {
    "mobygames": "237524",
    "steam": "3364590"
   },
@@ -1015,6 +1049,14 @@
   },
   "label_en": "Samurai Brothers",
   "wikidata": "Q135072208"
+ },
+ {
+  "ids": {
+   "igdb": "millennium-dream",
+   "steam": "3470560"
+  },
+  "label_en": "Millennium Dream",
+  "wikidata": "Q135074208"
  },
  {
   "ids": {
@@ -1088,5 +1130,21 @@
   },
   "label_en": "Hold Your King",
   "wikidata": "Q141481208"
+ },
+ {
+  "ids": {
+   "igdb": "mirages",
+   "steam": "1772060"
+  },
+  "label_en": "Mirages",
+  "wikidata": "Q142314208"
+ },
+ {
+  "ids": {
+   "igdb": "gharp",
+   "steam": "1913980"
+  },
+  "label_en": "Gharp",
+  "wikidata": "Q142317208"
  }
 ]

@@ -957,6 +957,14 @@
  },
  {
   "ids": {
+   "igdb": "goofy-dungeon",
+   "steam": "1833080"
+  },
+  "label_en": "Goofy Dungeon",
+  "wikidata": "Q134964834"
+ },
+ {
+  "ids": {
    "howlongtobeat": "81889",
    "steam": "1286480"
   },
@@ -1113,6 +1121,14 @@
  },
  {
   "ids": {
+   "igdb": "dreadweave",
+   "steam": "2765790"
+  },
+  "label_en": "Dreadweave",
+  "wikidata": "Q135047834"
+ },
+ {
+  "ids": {
    "igdb": "rogue-stargun",
    "steam": "2803540"
   },
@@ -1127,6 +1143,14 @@
   },
   "label_en": "Soul Wizards & Roguelite",
   "wikidata": "Q135050834"
+ },
+ {
+  "ids": {
+   "igdb": "falling-stars-dot-dot-dot-and-other-celestial-objects",
+   "steam": "2902430"
+  },
+  "label_en": "Falling Stars... and other celestial objects",
+  "wikidata": "Q135051834"
  },
  {
   "ids": {
@@ -1190,6 +1214,14 @@
   },
   "label_en": "Lower? higher!: buy or bye",
   "wikidata": "Q135062834"
+ },
+ {
+  "ids": {
+   "igdb": "mighty-meow",
+   "steam": "3262100"
+  },
+  "label_en": "Mighty Meow",
+  "wikidata": "Q135063834"
  },
  {
   "ids": {
@@ -1292,5 +1324,13 @@
   },
   "label_en": "Universal Harvest: Incremental",
   "wikidata": "Q141481834"
+ },
+ {
+  "ids": {
+   "igdb": "skateboard-drifting-simulator-with-maxwell-cat-the-game",
+   "steam": "2266410"
+  },
+  "label_en": "Skateboard Drifting Simulator with Maxwell Cat: The Game",
+  "wikidata": "Q142316834"
  }
 ]

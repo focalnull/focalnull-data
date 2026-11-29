@@ -906,6 +906,14 @@
  },
  {
   "ids": {
+   "igdb": "the-simple-balance",
+   "steam": "1719480"
+  },
+  "label_en": "The Simple Balance",
+  "wikidata": "Q135023396"
+ },
+ {
+  "ids": {
    "igdb": "tales-of-morrow",
    "steam": "1783620"
   },
@@ -918,6 +926,14 @@
   },
   "label_en": "Crimson Veil",
   "wikidata": "Q135026396"
+ },
+ {
+  "ids": {
+   "igdb": "painted-peril",
+   "steam": "2428920"
+  },
+  "label_en": "Painted Peril",
+  "wikidata": "Q135031396"
  },
  {
   "ids": {
@@ -980,6 +996,22 @@
   },
   "label_en": "LOLI RACING",
   "wikidata": "Q135048396"
+ },
+ {
+  "ids": {
+   "igdb": "sands-of-hope",
+   "steam": "2821450"
+  },
+  "label_en": "Sands of Hope",
+  "wikidata": "Q135049396"
+ },
+ {
+  "ids": {
+   "igdb": "slime-wars--1",
+   "steam": "2887080"
+  },
+  "label_en": "Slime Wars",
+  "wikidata": "Q135051396"
  },
  {
   "ids": {
@@ -1137,5 +1169,13 @@
   },
   "label_en": "PBA Pro Bowling 2026",
   "wikidata": "Q142203396"
+ },
+ {
+  "ids": {
+   "igdb": "punch-the-walls",
+   "steam": "5455340"
+  },
+  "label_en": "Punch the Walls",
+  "wikidata": "Q142313396"
  }
 ]

@@ -881,6 +881,14 @@
  },
  {
   "ids": {
+   "igdb": "mineral-madness",
+   "steam": "2204560"
+  },
+  "label_en": "Mineral Madness",
+  "wikidata": "Q135015632"
+ },
+ {
+  "ids": {
    "igdb": "edge-islands",
    "steam": "2111020"
   },
@@ -998,6 +1006,14 @@
  },
  {
   "ids": {
+   "igdb": "wonderful-handhelds",
+   "steam": "3079720"
+  },
+  "label_en": "Wonderful Handhelds",
+  "wikidata": "Q135057632"
+ },
+ {
+  "ids": {
    "igdb": "only-trump-up-to-presidents",
    "steam": "3108000"
   },
@@ -1054,6 +1070,14 @@
  },
  {
   "ids": {
+   "igdb": "jurassic-gym",
+   "steam": "3695640"
+  },
+  "label_en": "Jurassic Gym",
+  "wikidata": "Q135079632"
+ },
+ {
+  "ids": {
    "mobygames": "229713",
    "steam": "3119140"
   },
@@ -1104,5 +1128,13 @@
   },
   "label_en": "Seasons of Books and Keys",
   "wikidata": "Q140779632"
+ },
+ {
+  "ids": {
+   "igdb": "lakehopper",
+   "steam": "4209010"
+  },
+  "label_en": "Lakehopper",
+  "wikidata": "Q142313632"
  }
 ]

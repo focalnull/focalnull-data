@@ -873,6 +873,14 @@
  },
  {
   "ids": {
+   "igdb": "facettes",
+   "steam": "1623770"
+  },
+  "label_en": "Facettes",
+  "wikidata": "Q134994521"
+ },
+ {
+  "ids": {
    "howlongtobeat": "128147",
    "igdb": "evil-nightmares",
    "steam": "2147900"
@@ -951,6 +959,14 @@
   },
   "label_en": "Snow Fortress 2",
   "wikidata": "Q135031521"
+ },
+ {
+  "ids": {
+   "igdb": "slightly-overweight-superhero-and-the-seven-levels-of-death",
+   "steam": "2472170"
+  },
+  "label_en": "Slightly Overweight Superhero and the seven levels of death",
+  "wikidata": "Q135032521"
  },
  {
   "ids": {
@@ -1101,6 +1117,22 @@
  },
  {
   "ids": {
+   "igdb": "unreal-zombies",
+   "steam": "3563810"
+  },
+  "label_en": "Unreal Zombies",
+  "wikidata": "Q135076521"
+ },
+ {
+  "ids": {
+   "igdb": "pungo",
+   "steam": "3603010"
+  },
+  "label_en": "Pungo",
+  "wikidata": "Q135077521"
+ },
+ {
+  "ids": {
    "igdb": "growmancer",
    "steam": "3690720"
   },
@@ -1161,5 +1193,21 @@
   },
   "label_en": "Galdromeda",
   "wikidata": "Q141481521"
+ },
+ {
+  "ids": {
+   "igdb": "52-slash-0-equals-infinity",
+   "steam": "2443820"
+  },
+  "label_en": "52 / 0 = Infinity",
+  "wikidata": "Q142313521"
+ },
+ {
+  "ids": {
+   "igdb": "cradles",
+   "steam": "2445310"
+  },
+  "label_en": "Cradles",
+  "wikidata": "Q142317521"
  }
 ]

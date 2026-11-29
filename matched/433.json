@@ -1162,6 +1162,14 @@
  },
  {
   "ids": {
+   "igdb": "zoominoes",
+   "steam": "3282420"
+  },
+  "label_en": "Zoominoes",
+  "wikidata": "Q135064433"
+ },
+ {
+  "ids": {
    "igdb": "iron-skies",
    "steam": "3308180"
   },
@@ -1214,6 +1222,14 @@
  },
  {
   "ids": {
+   "igdb": "consonance",
+   "steam": "3750640"
+  },
+  "label_en": "Consonance",
+  "wikidata": "Q135080433"
+ },
+ {
+  "ids": {
    "steam": "2190810"
   },
   "label_en": "Alive Desktop",
@@ -1233,6 +1249,15 @@
   },
   "label_en": "Negima! Magister Negi Magi - Mahora Panic",
   "wikidata": "Q136005433"
+ },
+ {
+  "ids": {
+   "igdb": "super-chipflake-u-quest-for-the-uncooked-schnitzel",
+   "pcgamingwiki": "Super_Chipflake_Ü:_Quest_for_the_Uncooked_Schnitzel",
+   "steam": "3064060"
+  },
+  "label_en": "Super Chipflake Ü: Quest for the Uncooked Schnitzel",
+  "wikidata": "Q138410433"
  },
  {
   "ids": {

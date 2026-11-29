@@ -1048,6 +1048,14 @@
  },
  {
   "ids": {
+   "igdb": "surfers-code",
+   "steam": "2733280"
+  },
+  "label_en": "Surfers Code",
+  "wikidata": "Q135046989"
+ },
+ {
+  "ids": {
    "igdb": "dungeon-of-stone",
    "steam": "2771500"
   },
@@ -1110,6 +1118,14 @@
   },
   "label_en": "Bonnie Blob in Shapeville",
   "wikidata": "Q135064989"
+ },
+ {
+  "ids": {
+   "igdb": "dot--4",
+   "steam": "3357970"
+  },
+  "label_en": "D.O.T",
+  "wikidata": "Q135066989"
  },
  {
   "ids": {
@@ -1244,5 +1260,21 @@
   },
   "label_en": "Lagrange: The Flower of Rin-ne: Kamogawa Dream Match",
   "wikidata": "Q141526989"
+ },
+ {
+  "ids": {
+   "igdb": "kingdom-rush-6-genesis-td",
+   "steam": "4259190"
+  },
+  "label_en": "Kingdom Rush 6: Genesis TD",
+  "wikidata": "Q142312989"
+ },
+ {
+  "ids": {
+   "igdb": "galaxy-defense-war",
+   "steam": "3953060"
+  },
+  "label_en": "Galaxy Defense War",
+  "wikidata": "Q142316989"
  }
 ]

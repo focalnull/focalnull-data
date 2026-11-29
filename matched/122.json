@@ -1175,6 +1175,14 @@
  },
  {
   "ids": {
+   "igdb": "no-such-place",
+   "steam": "3299050"
+  },
+  "label_en": "No Such Place",
+  "wikidata": "Q135065122"
+ },
+ {
+  "ids": {
    "igdb": "the-underworld-of-brain-damage",
    "steam": "3370170"
   },
@@ -1196,6 +1204,22 @@
   },
   "label_en": "CursorLublub",
   "wikidata": "Q135076122"
+ },
+ {
+  "ids": {
+   "igdb": "dice-battle-3d-board-game",
+   "steam": "3587010"
+  },
+  "label_en": "Dice Battle: 3D Board Game",
+  "wikidata": "Q135077122"
+ },
+ {
+  "ids": {
+   "igdb": "synthesis-of-corruption",
+   "steam": "3629200"
+  },
+  "label_en": "Synthesis of Corruption",
+  "wikidata": "Q135078122"
  },
  {
   "ids": {
@@ -1263,5 +1287,29 @@
  {
   "label_en": "Touchgrind BMX 2+",
   "wikidata": "Q141914122"
+ },
+ {
+  "ids": {
+   "igdb": "wannabe-galgame-god",
+   "steam": "4262610"
+  },
+  "label_en": "Wannabe Galgame God!!!",
+  "wikidata": "Q142313122"
+ },
+ {
+  "ids": {
+   "igdb": "over-the-tower",
+   "steam": "4254140"
+  },
+  "label_en": "Over the Tower",
+  "wikidata": "Q142316122"
+ },
+ {
+  "ids": {
+   "igdb": "abyss-runner",
+   "steam": "3779380"
+  },
+  "label_en": "Abyss Runner",
+  "wikidata": "Q142317122"
  }
 ]

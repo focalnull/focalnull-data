@@ -1084,6 +1084,15 @@
  },
  {
   "ids": {
+   "igdb": "wicked-seed",
+   "pcgamingwiki": "Wicked_Seed",
+   "steam": "2767530"
+  },
+  "label_en": "Wicked Seed",
+  "wikidata": "Q135047892"
+ },
+ {
+  "ids": {
    "igdb": "infinity-boob-clicker",
    "steam": "2805680"
   },
@@ -1147,6 +1156,14 @@
  },
  {
   "ids": {
+   "igdb": "dynastopia",
+   "steam": "3146400"
+  },
+  "label_en": "Dynastopia",
+  "wikidata": "Q135059892"
+ },
+ {
+  "ids": {
    "steam": "3204920"
   },
   "label_en": "Northern Ireland '74",
@@ -1202,6 +1219,14 @@
   },
   "label_en": "Escape Together: Secrets of the Professor",
   "wikidata": "Q135071892"
+ },
+ {
+  "ids": {
+   "igdb": "dating-app-simulator",
+   "steam": "3427550"
+  },
+  "label_en": "Dating App Simulator",
+  "wikidata": "Q135072892"
  },
  {
   "ids": {
@@ -1298,5 +1323,21 @@
   },
   "label_en": "Elemental Run",
   "wikidata": "Q141481892"
+ },
+ {
+  "ids": {
+   "igdb": "hentai-halloween",
+   "steam": "1171440"
+  },
+  "label_en": "Hentai Halloween",
+  "wikidata": "Q142315892"
+ },
+ {
+  "ids": {
+   "igdb": "tidy-up-the-town",
+   "steam": "5190030"
+  },
+  "label_en": "Tidy Up the Town",
+  "wikidata": "Q142316892"
  }
 ]

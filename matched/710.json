@@ -995,6 +995,14 @@
  },
  {
   "ids": {
+   "igdb": "soul-riders",
+   "steam": "1873220"
+  },
+  "label_en": "Soul Riders",
+  "wikidata": "Q135020710"
+ },
+ {
+  "ids": {
    "igdb": "royal-wars-farm-td",
    "steam": "1679470"
   },
@@ -1198,6 +1206,14 @@
  },
  {
   "ids": {
+   "igdb": "storytime-cats-meows-and-mistletoes",
+   "steam": "3653420"
+  },
+  "label_en": "Storytime Cats - Meows and Mistletoes",
+  "wikidata": "Q135078710"
+ },
+ {
+  "ids": {
    "igdb": "douchebag-ultimate-bro-pack",
    "steam": "3701300"
   },
@@ -1247,5 +1263,21 @@
   },
   "label_en": "Battlesmiths: Blade and Forge",
   "wikidata": "Q141479710"
+ },
+ {
+  "ids": {
+   "igdb": "in-trusted-hands",
+   "steam": "4183230"
+  },
+  "label_en": "In Trusted Hands",
+  "wikidata": "Q142316710"
+ },
+ {
+  "ids": {
+   "igdb": "holodungeon-koyori-vs-hollowlive-in-honsha-tower",
+   "steam": "4215730"
+  },
+  "label_en": "HoloDungeon: Koyori vs HollowLive in Honsha Tower",
+  "wikidata": "Q142317710"
  }
 ]

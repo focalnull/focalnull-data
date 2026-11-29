@@ -272,6 +272,7 @@
  {
   "enwiki": "Zathura (video game)",
   "ids": {
+   "howlongtobeat": "11889",
    "igdb": "zathura",
    "metacritic": "zathura",
    "mobygames": "56942"
@@ -1050,6 +1051,14 @@
  },
  {
   "ids": {
+   "igdb": "halloween-night",
+   "steam": "1747860"
+  },
+  "label_en": "Halloween Night",
+  "wikidata": "Q135023809"
+ },
+ {
+  "ids": {
    "steam": "2268220"
   },
   "label_en": "Have a Bloody Goal",
@@ -1114,6 +1123,14 @@
   },
   "label_en": "M City",
   "wikidata": "Q135044809"
+ },
+ {
+  "ids": {
+   "igdb": "game-of-fitna-vol-1",
+   "steam": "2725340"
+  },
+  "label_en": "Game of Fitna Vol. 1",
+  "wikidata": "Q135046809"
  },
  {
   "ids": {
@@ -1223,6 +1240,14 @@
  },
  {
   "ids": {
+   "igdb": "gunx",
+   "steam": "3424760"
+  },
+  "label_en": "Gun X",
+  "wikidata": "Q135072809"
+ },
+ {
+  "ids": {
    "igdb": "bitcraft-online--1",
    "steam": "3454650"
   },
@@ -1246,11 +1271,27 @@
  },
  {
   "ids": {
+   "igdb": "couch-racers",
+   "steam": "3575020"
+  },
+  "label_en": "Couch Racers",
+  "wikidata": "Q135076809"
+ },
+ {
+  "ids": {
    "igdb": "fields-of-malice",
    "steam": "3657000"
   },
   "label_en": "Fields of Malice",
   "wikidata": "Q135078809"
+ },
+ {
+  "ids": {
+   "igdb": "excellent",
+   "steam": "3706120"
+  },
+  "label_en": "excellent",
+  "wikidata": "Q135079809"
  },
  {
   "ids": {
@@ -1311,5 +1352,29 @@
  {
   "label_en": "Hoi sAGA 2 - MindWarp",
   "wikidata": "Q138331809"
+ },
+ {
+  "ids": {
+   "igdb": "silent-still-ii",
+   "steam": "3869680"
+  },
+  "label_en": "Silent Still II",
+  "wikidata": "Q142313809"
+ },
+ {
+  "ids": {
+   "igdb": "mirais-midnight-training",
+   "steam": "4257850"
+  },
+  "label_en": "Mirai's Midnight Training",
+  "wikidata": "Q142316809"
+ },
+ {
+  "ids": {
+   "igdb": "beat-shapes",
+   "steam": "4015080"
+  },
+  "label_en": "Beat Shapes",
+  "wikidata": "Q142317809"
  }
 ]

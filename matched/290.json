@@ -859,6 +859,15 @@
  },
  {
   "ids": {
+   "igdb": "reclaim-the-sea",
+   "mobygames": "245104",
+   "steam": "2096860"
+  },
+  "label_en": "Reclaim The Sea",
+  "wikidata": "Q135019290"
+ },
+ {
+  "ids": {
    "igdb": "swing-the-universe",
    "steam": "1847830"
   },
@@ -914,6 +923,14 @@
   },
   "label_en": "SkyDribble",
   "wikidata": "Q135032290"
+ },
+ {
+  "ids": {
+   "igdb": "inventorix",
+   "steam": "2500460"
+  },
+  "label_en": "Inventorix",
+  "wikidata": "Q135033290"
  },
  {
   "ids": {
@@ -983,6 +1000,15 @@
   },
   "label_en": "Sex Maids",
   "wikidata": "Q135051290"
+ },
+ {
+  "ids": {
+   "igdb": "no-vacation-for-an-executioner",
+   "pcgamingwiki": "No_Vacation_for_an_Executioner",
+   "steam": "2949120"
+  },
+  "label_en": "No Vacation for an Executioner",
+  "wikidata": "Q135053290"
  },
  {
   "ids": {
@@ -1058,6 +1084,14 @@
   },
   "label_en": "Math Quest VR : The Search for the Crown of Calculation",
   "wikidata": "Q135071290"
+ },
+ {
+  "ids": {
+   "igdb": "touhou-divine-land-majesty-in-game",
+   "steam": "3406890"
+  },
+  "label_en": "Touhou: Divine Land -Majesty in Game-",
+  "wikidata": "Q135072290"
  },
  {
   "ids": {
@@ -1153,5 +1187,29 @@
   },
   "label_en": "Glory Warrior: Lord of Darkness",
   "wikidata": "Q141479290"
+ },
+ {
+  "ids": {
+   "igdb": "strawberry-chocolate",
+   "steam": "3579050"
+  },
+  "label_en": "Strawberry Chocolate",
+  "wikidata": "Q142313290"
+ },
+ {
+  "ids": {
+   "igdb": "road-trip-to-the-end-of-the-world",
+   "steam": "3769330"
+  },
+  "label_en": "Road Trip to the End of the World",
+  "wikidata": "Q142314290"
+ },
+ {
+  "ids": {
+   "igdb": "beer-manufacture-simulator",
+   "steam": "3809410"
+  },
+  "label_en": "Beer Manufacture Simulator",
+  "wikidata": "Q142316290"
  }
 ]

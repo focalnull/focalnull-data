@@ -1037,6 +1037,16 @@
  },
  {
   "ids": {
+   "gog": "game/ctrl_alt_deal",
+   "igdb": "ctrl-dot-alt-dot-deal",
+   "mobygames": "248720",
+   "steam": "2146390"
+  },
+  "label_en": "Ctrl Alt Deal",
+  "wikidata": "Q135014489"
+ },
+ {
+  "ids": {
    "igdb": "tristia-legacy",
    "mobygames": "198296",
    "steam": "2244160"
@@ -1154,6 +1164,16 @@
   },
   "label_en": "Forest - The Call For Help",
   "wikidata": "Q135048489"
+ },
+ {
+  "ids": {
+   "gog": "game/u4ia_season_1",
+   "igdb": "u4ia-season-1",
+   "mobygames": "248488",
+   "steam": "2890150"
+  },
+  "label_en": "U4iA - Season 1",
+  "wikidata": "Q135051489"
  },
  {
   "ids": {
@@ -1349,5 +1369,21 @@
   },
   "label_en": "Flict",
   "wikidata": "Q141481489"
+ },
+ {
+  "ids": {
+   "igdb": "hollowcross",
+   "steam": "4926270"
+  },
+  "label_en": "Hollowcross",
+  "wikidata": "Q142153489"
+ },
+ {
+  "ids": {
+   "igdb": "encounter-bar",
+   "steam": "3836960"
+  },
+  "label_en": "Encounter Bar",
+  "wikidata": "Q142313489"
  }
 ]

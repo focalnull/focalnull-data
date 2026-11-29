@@ -1040,6 +1040,14 @@
  },
  {
   "ids": {
+   "igdb": "fractured-worlds--1",
+   "steam": "1879860"
+  },
+  "label_en": "Fractured Worlds",
+  "wikidata": "Q135020830"
+ },
+ {
+  "ids": {
    "igdb": "deborg-desolation",
    "steam": "1806830"
   },
@@ -1128,11 +1136,27 @@
  },
  {
   "ids": {
+   "igdb": "tales-of-ancients-hollow-apartments",
+   "steam": "2836090"
+  },
+  "label_en": "Tales of Ancients",
+  "wikidata": "Q135049830"
+ },
+ {
+  "ids": {
    "igdb": "void-foundation-into-the-void",
    "steam": "2868800"
   },
   "label_en": "Void Foundation: Into The Void",
   "wikidata": "Q135050830"
+ },
+ {
+  "ids": {
+   "igdb": "steves-warehouse-physics-roguelike-chaos",
+   "steam": "2902440"
+  },
+  "label_en": "Steve's Warehouse",
+  "wikidata": "Q135051830"
  },
  {
   "ids": {
@@ -1191,6 +1215,15 @@
  },
  {
   "ids": {
+   "igdb": "backrooms-stories",
+   "mobygames": "248330",
+   "steam": "3203020"
+  },
+  "label_en": "BACKROOMS STORIES",
+  "wikidata": "Q135061830"
+ },
+ {
+  "ids": {
    "steam": "3391690"
   },
   "label_en": "LRUD",
@@ -1202,6 +1235,14 @@
   },
   "label_en": "Who Infected?",
   "wikidata": "Q135072830"
+ },
+ {
+  "ids": {
+   "igdb": "league-of-foes",
+   "steam": "3575670"
+  },
+  "label_en": "League of Foes",
+  "wikidata": "Q135076830"
  },
  {
   "ids": {
@@ -1275,5 +1316,14 @@
   },
   "label_en": "There Is No Fangame",
   "wikidata": "Q141481830"
+ },
+ {
+  "ids": {
+   "epic": "packing-life-95b3a4",
+   "igdb": "packing-life",
+   "steam": "3482510"
+  },
+  "label_en": "Packing Life",
+  "wikidata": "Q142316830"
  }
 ]

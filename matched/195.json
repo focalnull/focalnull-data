@@ -688,6 +688,15 @@
  },
  {
   "ids": {
+   "igdb": "philna-fantasy",
+   "metacritic": "philna-fantasy",
+   "steam": "2591150"
+  },
+  "label_en": "Philna Fantasy",
+  "wikidata": "Q123808195"
+ },
+ {
+  "ids": {
    "igdb": "asteroid-fight",
    "pcgamingwiki": "Asteroid_Fight",
    "steam": "495600"
@@ -829,6 +838,14 @@
   },
   "label_en": "The Running Man 2",
   "wikidata": "Q126697195"
+ },
+ {
+  "ids": {
+   "igdb": "the-restless-sheep-and-the-lone-wolf-a-tale-of-cutthroat-lovers",
+   "steam": "2947970"
+  },
+  "label_en": "The Restless Sheep & The Lone Wolf -A Tale of Cutthroat Lovers-",
+  "wikidata": "Q126900195"
  },
  {
   "ids": {
@@ -1081,6 +1098,14 @@
  },
  {
   "ids": {
+   "igdb": "front-frontiers",
+   "steam": "3213210"
+  },
+  "label_en": "Front Frontiers",
+  "wikidata": "Q135062195"
+ },
+ {
+  "ids": {
    "igdb": "arcane-chaos--1",
    "steam": "3246080"
   },
@@ -1145,6 +1170,30 @@
  },
  {
   "ids": {
+   "igdb": "the-dance-of-maple-leaves",
+   "steam": "3632280"
+  },
+  "label_en": "The Dance of Maple Leaves",
+  "wikidata": "Q135078195"
+ },
+ {
+  "ids": {
+   "igdb": "purrplate",
+   "steam": "3676490"
+  },
+  "label_en": "PurrPlate",
+  "wikidata": "Q135079195"
+ },
+ {
+  "ids": {
+   "igdb": "kissed-by-a-star",
+   "steam": "3727750"
+  },
+  "label_en": "Kissed By A Star",
+  "wikidata": "Q135080195"
+ },
+ {
+  "ids": {
    "igdb": "death-duel-vr",
    "steam": "1932360"
   },
@@ -1172,5 +1221,37 @@
   },
   "label_en": "Sturmjager",
   "wikidata": "Q141624195"
+ },
+ {
+  "ids": {
+   "igdb": "beyondium",
+   "mobygames": "231525"
+  },
+  "label_en": "Beyondium",
+  "wikidata": "Q142273195"
+ },
+ {
+  "ids": {
+   "igdb": "bagel-love-story",
+   "steam": "2798600"
+  },
+  "label_en": "Bagel Love Story",
+  "wikidata": "Q142313195"
+ },
+ {
+  "ids": {
+   "igdb": "the-next-journey-of-life",
+   "steam": "3830780"
+  },
+  "label_en": "The Next Journey of Life",
+  "wikidata": "Q142314195"
+ },
+ {
+  "ids": {
+   "igdb": "frog-is-crime",
+   "steam": "5224030"
+  },
+  "label_en": "Frog is Crime",
+  "wikidata": "Q142317195"
  }
 ]

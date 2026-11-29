@@ -913,6 +913,14 @@
  },
  {
   "ids": {
+   "igdb": "reditus-ashes-of-heremus",
+   "steam": "2241440"
+  },
+  "label_en": "Reditus",
+  "wikidata": "Q135016425"
+ },
+ {
+  "ids": {
    "igdb": "good-game",
    "steam": "2101680"
   },
@@ -1015,6 +1023,14 @@
  },
  {
   "ids": {
+   "igdb": "quantum-void",
+   "steam": "2710650"
+  },
+  "label_en": "Quantum Void",
+  "wikidata": "Q135046425"
+ },
+ {
+  "ids": {
    "igdb": "dumb-castle",
    "steam": "2750760"
   },
@@ -1072,11 +1088,38 @@
  },
  {
   "ids": {
+   "igdb": "campus-fantasy",
+   "steam": "3380110"
+  },
+  "label_en": "Campus Fantasy",
+  "wikidata": "Q135071425"
+ },
+ {
+  "ids": {
+   "gog": "game/the_abbess_garden",
+   "igdb": "the-abbess-garden",
+   "mobygames": "256233",
+   "steam": "3411970"
+  },
+  "label_en": "The Abbess Garden",
+  "wikidata": "Q135072425"
+ },
+ {
+  "ids": {
    "mobygames": "238633",
    "steam": "3443190"
   },
   "label_en": "S.X.E. Slider: Swole Mates",
   "wikidata": "Q135073425"
+ },
+ {
+  "ids": {
+   "epic": "myth-of-lumi-5877f0",
+   "igdb": "myth-of-lumi",
+   "steam": "3518380"
+  },
+  "label_en": "Myth of Lumi",
+  "wikidata": "Q135075425"
  },
  {
   "ids": {
@@ -1153,5 +1196,21 @@
  {
   "label_en": "Neo ATLAS",
   "wikidata": "Q142070425"
+ },
+ {
+  "ids": {
+   "igdb": "its-fine",
+   "steam": "3936270"
+  },
+  "label_en": "It's Fine",
+  "wikidata": "Q142313425"
+ },
+ {
+  "ids": {
+   "igdb": "citadel-siege",
+   "steam": "3854200"
+  },
+  "label_en": "Citadel Siege",
+  "wikidata": "Q142317425"
  }
 ]

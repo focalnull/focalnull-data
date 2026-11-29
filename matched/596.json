@@ -919,6 +919,14 @@
  },
  {
   "ids": {
+   "igdb": "duil",
+   "steam": "1462030"
+  },
+  "label_en": "Duil",
+  "wikidata": "Q134990596"
+ },
+ {
+  "ids": {
    "igdb": "revenants-spirit-and-mind",
    "steam": "1565060"
   },
@@ -976,6 +984,17 @@
  },
  {
   "ids": {
+   "epic": "arcadia-fallen-ii-fddd27",
+   "gog": "game/arcadia_fallen_ii",
+   "igdb": "arcadia-fallen-ii",
+   "mobygames": "259257",
+   "steam": "1924070"
+  },
+  "label_en": "Arcadia Fallen II",
+  "wikidata": "Q135021596"
+ },
+ {
+  "ids": {
    "howlongtobeat": "129845",
    "igdb": "paladins-oath",
    "mobygames": "188405",
@@ -1001,6 +1020,16 @@
   },
   "label_en": "Enraged",
   "wikidata": "Q135024596"
+ },
+ {
+  "ids": {
+   "igdb": "poke-all-toads",
+   "mobygames": "251367",
+   "pcgamingwiki": "Poke_ALL_Toads",
+   "steam": "2302320"
+  },
+  "label_en": "Poke ALL Toads",
+  "wikidata": "Q135026596"
  },
  {
   "ids": {
@@ -1056,6 +1085,14 @@
  },
  {
   "ids": {
+   "igdb": "super-stream-bara",
+   "steam": "2651090"
+  },
+  "label_en": "Super Stream-Bara",
+  "wikidata": "Q135044596"
+ },
+ {
+  "ids": {
    "igdb": "polydestroyer",
    "steam": "2680040"
   },
@@ -1107,6 +1144,14 @@
  },
  {
   "ids": {
+   "igdb": "last-mage",
+   "steam": "2990040"
+  },
+  "label_en": "Last Mage",
+  "wikidata": "Q135054596"
+ },
+ {
+  "ids": {
    "igdb": "decision-legacy-collection",
    "steam": "3015510"
   },
@@ -1120,6 +1165,14 @@
   },
   "label_en": "Autogiro",
   "wikidata": "Q135057596"
+ },
+ {
+  "ids": {
+   "igdb": "stoplights",
+   "steam": "3107050"
+  },
+  "label_en": "Stoplights",
+  "wikidata": "Q135058596"
  },
  {
   "ids": {
@@ -1185,11 +1238,35 @@
  },
  {
   "ids": {
+   "igdb": "the-squirrel-and-sea",
+   "steam": "3485910"
+  },
+  "label_en": "The Squirrel & Sea",
+  "wikidata": "Q135074596"
+ },
+ {
+  "ids": {
    "igdb": "stans-magic-museum-olympian-trouble",
    "steam": "3566710"
   },
   "label_en": "Stan's Magic Museum: Olympian Trouble",
   "wikidata": "Q135076596"
+ },
+ {
+  "ids": {
+   "igdb": "the-eternal-hunt",
+   "steam": "3605340"
+  },
+  "label_en": "The Eternal Hunt",
+  "wikidata": "Q135077596"
+ },
+ {
+  "ids": {
+   "igdb": "coupling--1",
+   "steam": "3694470"
+  },
+  "label_en": "Coupling",
+  "wikidata": "Q135079596"
  },
  {
   "ids": {
@@ -1257,5 +1334,21 @@
   },
   "label_en": "Mutants vs. the Chosen Part 2",
   "wikidata": "Q141480596"
+ },
+ {
+  "ids": {
+   "igdb": "rhythmstrike",
+   "steam": "3803270"
+  },
+  "label_en": "RhythmStrike",
+  "wikidata": "Q142314596"
+ },
+ {
+  "ids": {
+   "igdb": "glow-box",
+   "steam": "4696490"
+  },
+  "label_en": "Glow Box",
+  "wikidata": "Q142317596"
  }
 ]

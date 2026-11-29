@@ -874,6 +874,14 @@
  },
  {
   "ids": {
+   "igdb": "crystal-maidens-unleashed",
+   "steam": "2223850"
+  },
+  "label_en": "Crystal Maidens: Unleashed",
+  "wikidata": "Q135016029"
+ },
+ {
+  "ids": {
    "howlongtobeat": "109236",
    "igdb": "the-last-case-of-benedict-fox",
    "mobygames": "202315",
@@ -889,6 +897,15 @@
   },
   "label_en": "4 Rush Together",
   "wikidata": "Q135023029"
+ },
+ {
+  "ids": {
+   "igdb": "athanasia",
+   "mobygames": "244543",
+   "steam": "1761910"
+  },
+  "label_en": "Athanasia",
+  "wikidata": "Q135024029"
  },
  {
   "ids": {
@@ -966,11 +983,28 @@
  },
  {
   "ids": {
+   "igdb": "dyebreaker",
+   "mobygames": "231446",
+   "steam": "3004260"
+  },
+  "label_en": "Dyebreaker",
+  "wikidata": "Q135055029"
+ },
+ {
+  "ids": {
    "igdb": "extra-extra-poison",
    "steam": "3060470"
   },
   "label_en": "Extra Extra Poison",
   "wikidata": "Q135057029"
+ },
+ {
+  "ids": {
+   "igdb": "sit-back-attack",
+   "steam": "3092260"
+  },
+  "label_en": "Sit-Back Attack",
+  "wikidata": "Q135058029"
  },
  {
   "ids": {
@@ -1031,6 +1065,14 @@
  },
  {
   "ids": {
+   "igdb": "boat-together",
+   "steam": "3543890"
+  },
+  "label_en": "Boat Together",
+  "wikidata": "Q135076029"
+ },
+ {
+  "ids": {
    "igdb": "legacy-reawakening",
    "steam": "3668990"
   },
@@ -1044,6 +1086,14 @@
   },
   "label_en": "Retro Ride",
   "wikidata": "Q135081029"
+ },
+ {
+  "ids": {
+   "igdb": "gombo",
+   "steam": "2649860"
+  },
+  "label_en": "Gombo",
+  "wikidata": "Q135082029"
  },
  {
   "ids": {
@@ -1101,5 +1151,36 @@
   },
   "label_en": "Warpfire.io",
   "wikidata": "Q141482029"
+ },
+ {
+  "ids": {
+   "steam": "4466570"
+  },
+  "label_en": "Fluffy Hot Spring",
+  "wikidata": "Q142307029"
+ },
+ {
+  "ids": {
+   "igdb": "midnight-shifts-with-femboy",
+   "steam": "3809910"
+  },
+  "label_en": "Midnight Shifts with Femboy",
+  "wikidata": "Q142314029"
+ },
+ {
+  "ids": {
+   "igdb": "serendipity-morning-mist-dawn-tobacco-your-scent",
+   "steam": "4240580"
+  },
+  "label_en": "Serendipity Morning Mist: Dawn, Tobacco, Your Scent",
+  "wikidata": "Q142316029"
+ },
+ {
+  "ids": {
+   "igdb": "haneholo",
+   "steam": "2971290"
+  },
+  "label_en": "HaneHolo!",
+  "wikidata": "Q142317029"
  }
 ]

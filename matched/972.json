@@ -150,6 +150,10 @@
   "wikidata": "Q11255972"
  },
  {
+  "label_en": "Diamic Days",
+  "wikidata": "Q11316972"
+ },
+ {
   "enwiki": "Home Run King",
   "ids": {
    "igdb": "home-run-king",
@@ -777,6 +781,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "99823",
+   "igdb": "carnival-hunt",
+   "pcgamingwiki": "Carnival_Hunt",
+   "steam": "1181550"
+  },
+  "label_en": "Carnival Hunt",
+  "wikidata": "Q134967972"
+ },
+ {
+  "ids": {
    "igdb": "einsteins-riddle",
    "steam": "1313400"
   },
@@ -1048,6 +1062,14 @@
  },
  {
   "ids": {
+   "igdb": "rebels-under-the-spell-of-magic-chapter-5",
+   "steam": "3666940"
+  },
+  "label_en": "Rebels - Under the Spell of Magic (Chapter 5)",
+  "wikidata": "Q135078972"
+ },
+ {
+  "ids": {
    "mobygames": "141413",
    "pcgamingwiki": "Shine's_Adventures_6_(Go!_Girls)",
    "steam": "1175470"
@@ -1098,5 +1120,21 @@
  {
   "label_en": "Glutão",
   "wikidata": "Q141981972"
+ },
+ {
+  "ids": {
+   "igdb": "failrooms",
+   "steam": "5217440"
+  },
+  "label_en": "FailRooms",
+  "wikidata": "Q142313972"
+ },
+ {
+  "ids": {
+   "igdb": "ghostcry-hill",
+   "steam": "1100910"
+  },
+  "label_en": "GhostCry Hill",
+  "wikidata": "Q142315972"
  }
 ]

@@ -1192,6 +1192,14 @@
  },
  {
   "ids": {
+   "igdb": "uknon-jones-and-guynelk-2",
+   "steam": "2899300"
+  },
+  "label_en": "UKNON Jones & Guynelk 2",
+  "wikidata": "Q135051752"
+ },
+ {
+  "ids": {
    "howlongtobeat": "164625",
    "igdb": "five-years-old-memories",
    "mobygames": "232067",
@@ -1257,6 +1265,39 @@
   },
   "label_en": "Stray of Lost Cat",
   "wikidata": "Q135072752"
+ },
+ {
+  "ids": {
+   "igdb": "catacomb--1",
+   "steam": "3452770"
+  },
+  "label_en": "CATACOMB",
+  "wikidata": "Q135073752"
+ },
+ {
+  "ids": {
+   "igdb": "pirates-gambit",
+   "steam": "3532360"
+  },
+  "label_en": "Pirate's Gambit",
+  "wikidata": "Q135075752"
+ },
+ {
+  "ids": {
+   "igdb": "duo-quest",
+   "steam": "3572800"
+  },
+  "label_en": "Duo Quest",
+  "wikidata": "Q135076752"
+ },
+ {
+  "ids": {
+   "epic": "ascent-of-eternity-93f838",
+   "igdb": "ascent-of-eternity",
+   "steam": "3613130"
+  },
+  "label_en": "Ascent Of Eternity",
+  "wikidata": "Q135077752"
  },
  {
   "ids": {
@@ -1331,5 +1372,13 @@
   },
   "label_en": "Hexara",
   "wikidata": "Q141481752"
+ },
+ {
+  "ids": {
+   "igdb": "the-test-reimagined",
+   "steam": "3754180"
+  },
+  "label_en": "The Test: Reimagined",
+  "wikidata": "Q142316752"
  }
 ]

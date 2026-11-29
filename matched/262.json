@@ -30,7 +30,11 @@
   "wikidata": "Q2905262"
  },
  {
-  "label_en": "Chibi Maruko-Chan: Waku Waku Shopping",
+  "ids": {
+   "igdb": "chibi-maruko-chan-waku-waku-shopping",
+   "mobygames": "44875"
+  },
+  "label_en": "Chibi Maruko-chan: Wakuwaku Shopping",
   "wikidata": "Q2963262"
  },
  {
@@ -632,6 +636,15 @@
  },
  {
   "ids": {
+   "igdb": "death-relives",
+   "pcgamingwiki": "Death_Relives",
+   "steam": "1987400"
+  },
+  "label_en": "Death Relives",
+  "wikidata": "Q124060262"
+ },
+ {
+  "ids": {
    "howlongtobeat": "42399",
    "igdb": "avalon-legends-solitaire-2",
    "mobygames": "72754",
@@ -899,6 +912,14 @@
  },
  {
   "ids": {
+   "igdb": "17-dot-waves",
+   "steam": "2369760"
+  },
+  "label_en": "17.waves TD",
+  "wikidata": "Q135029262"
+ },
+ {
+  "ids": {
    "igdb": "convolution-of-fear",
    "steam": "2424170"
   },
@@ -1000,6 +1021,14 @@
  },
  {
   "ids": {
+   "igdb": "mordfield-command",
+   "steam": "2948470"
+  },
+  "label_en": "Mordfield Command",
+  "wikidata": "Q135053262"
+ },
+ {
+  "ids": {
    "igdb": "relaxing-drift",
    "steam": "2980490"
   },
@@ -1034,11 +1063,27 @@
  },
  {
   "ids": {
+   "igdb": "go-slimey-go",
+   "steam": "3215230"
+  },
+  "label_en": "Go Slimey Go!",
+  "wikidata": "Q135062262"
+ },
+ {
+  "ids": {
    "igdb": "invisiblehand",
    "steam": "3248450"
   },
   "label_en": "InvisibleHand",
   "wikidata": "Q135063262"
+ },
+ {
+  "ids": {
+   "igdb": "the-queen-of-phalli",
+   "steam": "3277040"
+  },
+  "label_en": "The Queen of Phalli",
+  "wikidata": "Q135064262"
  },
  {
   "ids": {
@@ -1078,6 +1123,14 @@
   },
   "label_en": "Space Eve-tan!",
   "wikidata": "Q135074262"
+ },
+ {
+  "ids": {
+   "igdb": "the-hilltop-funeral",
+   "steam": "3553350"
+  },
+  "label_en": "The Hilltop Funeral",
+  "wikidata": "Q135076262"
  },
  {
   "ids": {
@@ -1152,5 +1205,17 @@
   },
   "label_en": "Backmooms",
   "wikidata": "Q141480262"
+ },
+ {
+  "label_en": "Dodje",
+  "wikidata": "Q142282262"
+ },
+ {
+  "ids": {
+   "igdb": "elfie-a-sand-plan",
+   "steam": "3784760"
+  },
+  "label_en": "Elfie: A Sand Plan",
+  "wikidata": "Q142314262"
  }
 ]

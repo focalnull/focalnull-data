@@ -1191,6 +1191,22 @@
  },
  {
   "ids": {
+   "igdb": "barabizna",
+   "steam": "3457800"
+  },
+  "label_en": "BARABIZNA",
+  "wikidata": "Q135073878"
+ },
+ {
+  "ids": {
+   "igdb": "fire-in-the-hole--2",
+   "steam": "3618010"
+  },
+  "label_en": "Fire in the Hole",
+  "wikidata": "Q135077878"
+ },
+ {
+  "ids": {
    "igdb": "sad-virus-foodland",
    "steam": "3660790"
   },
@@ -1264,5 +1280,21 @@
   },
   "label_en": "Furry Aim Trainer 2: Multiplayer Gooning",
   "wikidata": "Q141481878"
+ },
+ {
+  "ids": {
+   "igdb": "beauty-store-simulator",
+   "steam": "3969150"
+  },
+  "label_en": "Beauty Store Simulator",
+  "wikidata": "Q142315878"
+ },
+ {
+  "ids": {
+   "igdb": "antrabhara",
+   "steam": "2162900"
+  },
+  "label_en": "Antrabhara",
+  "wikidata": "Q142316878"
  }
 ]

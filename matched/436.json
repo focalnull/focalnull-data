@@ -1028,6 +1028,22 @@
  },
  {
   "ids": {
+   "igdb": "a-simple-square",
+   "steam": "2251740"
+  },
+  "label_en": "A Simple Square",
+  "wikidata": "Q135025436"
+ },
+ {
+  "ids": {
+   "igdb": "creature-creation-station--1",
+   "steam": "2295120"
+  },
+  "label_en": "Creature Creation Station",
+  "wikidata": "Q135026436"
+ },
+ {
+  "ids": {
    "mobygames": "205495",
    "steam": "2430260"
   },
@@ -1084,12 +1100,28 @@
  },
  {
   "ids": {
+   "igdb": "greenwood-defense",
+   "steam": "2923470"
+  },
+  "label_en": "GreenWood Defense",
+  "wikidata": "Q135052436"
+ },
+ {
+  "ids": {
    "igdb": "search-all-veggies",
    "mobygames": "232081",
    "steam": "2954300"
   },
   "label_en": "SEARCH ALL - VEGGIES",
   "wikidata": "Q135053436"
+ },
+ {
+  "ids": {
+   "igdb": "rita",
+   "steam": "2984850"
+  },
+  "label_en": "Rita",
+  "wikidata": "Q135054436"
  },
  {
   "ids": {
@@ -1143,12 +1175,28 @@
  },
  {
   "ids": {
+   "igdb": "rolly--1",
+   "steam": "3380500"
+  },
+  "label_en": "Rolly",
+  "wikidata": "Q135071436"
+ },
+ {
+  "ids": {
    "epic": "kaiju-evolution-survivor-6fadb6",
    "igdb": "kaiju-evolution-survivor",
    "steam": "3412230"
   },
   "label_en": "Kaiju Evolution Survivor",
   "wikidata": "Q135072436"
+ },
+ {
+  "ids": {
+   "igdb": "the-pogo-witch",
+   "steam": "3479310"
+  },
+  "label_en": "The Pogo Witch",
+  "wikidata": "Q135074436"
  },
  {
   "ids": {
@@ -1166,6 +1214,25 @@
   },
   "label_en": "Critter Isle",
   "wikidata": "Q135076436"
+ },
+ {
+  "enwiki": "Funi Raccoon Game",
+  "ids": {
+   "howlongtobeat": "170253",
+   "igdb": "funi-raccoon-game--1",
+   "pcgamingwiki": "Funi_Raccoon_Game",
+   "steam": "3599690"
+  },
+  "label_en": "Funi Raccoon Game",
+  "wikidata": "Q135077436"
+ },
+ {
+  "ids": {
+   "igdb": "bianka-lovesick",
+   "steam": "3687760"
+  },
+  "label_en": "Bianka Lovesick",
+  "wikidata": "Q135079436"
  },
  {
   "ids": {
@@ -1191,7 +1258,7 @@
   "wikidata": "Q135453436"
  },
  {
-  "label_en": "Girls' Frontline: Blue Butterfly Contract",
+  "label_en": "Girls' Frontline: The Lunasia Covenant",
   "wikidata": "Q139620436"
  },
  {
@@ -1231,5 +1298,13 @@
   },
   "label_en": "Fracture Field",
   "wikidata": "Q141480436"
+ },
+ {
+  "ids": {
+   "igdb": "uwagaki-ai",
+   "steam": "2309800"
+  },
+  "label_en": "Uwagaki Ai",
+  "wikidata": "Q142317436"
  }
 ]

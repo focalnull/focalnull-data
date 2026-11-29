@@ -1019,6 +1019,14 @@
  },
  {
   "ids": {
+   "igdb": "roving-rovers",
+   "steam": "2447240"
+  },
+  "label_en": "Roving Rovers",
+  "wikidata": "Q135031902"
+ },
+ {
+  "ids": {
    "igdb": "cubeos",
    "steam": "2583460"
   },
@@ -1125,6 +1133,14 @@
  },
  {
   "ids": {
+   "igdb": "bonk-it",
+   "steam": "3204780"
+  },
+  "label_en": "Bonk It!",
+  "wikidata": "Q135061902"
+ },
+ {
+  "ids": {
    "igdb": "break-siege",
    "steam": "3234700"
   },
@@ -1139,6 +1155,14 @@
   },
   "label_en": "Sex Summer Camp",
   "wikidata": "Q135063902"
+ },
+ {
+  "ids": {
+   "igdb": "the-lone-sword",
+   "steam": "3292760"
+  },
+  "label_en": "The Lone Sword",
+  "wikidata": "Q135064902"
  },
  {
   "ids": {
@@ -1251,5 +1275,21 @@
   },
   "label_en": "Final Boss: The Video Game",
   "wikidata": "Q140561902"
+ },
+ {
+  "ids": {
+   "igdb": "autochess-of-gensokyo",
+   "steam": "1575710"
+  },
+  "label_en": "AutoChess of Gensokyo",
+  "wikidata": "Q142313902"
+ },
+ {
+  "ids": {
+   "igdb": "umbranomicon",
+   "steam": "3597000"
+  },
+  "label_en": "Umbranomicon",
+  "wikidata": "Q142315902"
  }
 ]

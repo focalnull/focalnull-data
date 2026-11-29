@@ -1025,6 +1025,15 @@
  },
  {
   "ids": {
+   "igdb": "paracreat",
+   "mobygames": "258518",
+   "steam": "1968720"
+  },
+  "label_en": "Paracreat",
+  "wikidata": "Q135017001"
+ },
+ {
+  "ids": {
    "igdb": "godland-the-fire-quest-2",
    "steam": "2021080"
   },
@@ -1161,6 +1170,14 @@
   },
   "label_en": "Office After Hours",
   "wikidata": "Q135062001"
+ },
+ {
+  "ids": {
+   "igdb": "torment-hexus",
+   "steam": "3238420"
+  },
+  "label_en": "Torment Hexus",
+  "wikidata": "Q135063001"
  },
  {
   "ids": {
@@ -1326,5 +1343,37 @@
   },
   "label_en": "Dependium",
   "wikidata": "Q141482001"
+ },
+ {
+  "ids": {
+   "igdb": "minemogul",
+   "steam": "3846120"
+  },
+  "label_en": "MineMogul",
+  "wikidata": "Q142313001"
+ },
+ {
+  "ids": {
+   "igdb": "raise-the-colours",
+   "steam": "4008340"
+  },
+  "label_en": "Raise the Colours",
+  "wikidata": "Q142314001"
+ },
+ {
+  "ids": {
+   "igdb": "incremental-infinity",
+   "steam": "4210010"
+  },
+  "label_en": "Incremental Infinity",
+  "wikidata": "Q142316001"
+ },
+ {
+  "ids": {
+   "igdb": "the-cheated-mans-revenge-triple-the-payback",
+   "steam": "3772330"
+  },
+  "label_en": "The Cheated Man's Revenge: Triple the Payback",
+  "wikidata": "Q142317001"
  }
 ]

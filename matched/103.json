@@ -964,6 +964,14 @@
  },
  {
   "ids": {
+   "igdb": "inferos-numine-descent-into-darkness",
+   "steam": "1952670"
+  },
+  "label_en": "INFEROS NUMINE : descent into darkness",
+  "wikidata": "Q135022103"
+ },
+ {
+  "ids": {
    "igdb": "truck-preparation-for-driving-vr-training",
    "steam": "2352190"
   },
@@ -1194,6 +1202,14 @@
  },
  {
   "ids": {
+   "igdb": "life-with-a-homunculus",
+   "steam": "3586200"
+  },
+  "label_en": "Life with a Homunculus",
+  "wikidata": "Q135077103"
+ },
+ {
+  "ids": {
    "epic": "12-12-2025-5a260d",
    "igdb": "12-dot-12-dot-25",
    "steam": "3628530"
@@ -1272,5 +1288,29 @@
  {
   "label_en": "Joker no Kuni no Alice: Wonderful Wonder World",
   "wikidata": "Q141896103"
+ },
+ {
+  "ids": {
+   "igdb": "loot-loop",
+   "steam": "3972320"
+  },
+  "label_en": "Loot Loop",
+  "wikidata": "Q142313103"
+ },
+ {
+  "ids": {
+   "igdb": "deep-blue-sushi",
+   "steam": "4005220"
+  },
+  "label_en": "Deep Blue Sushi",
+  "wikidata": "Q142314103"
+ },
+ {
+  "ids": {
+   "igdb": "echoes-of-vision",
+   "steam": "4324040"
+  },
+  "label_en": "Echoes of Vision",
+  "wikidata": "Q142317103"
  }
 ]

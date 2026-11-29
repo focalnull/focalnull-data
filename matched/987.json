@@ -1160,6 +1160,18 @@
  },
  {
   "ids": {
+   "epic": "whiskerwood-461627",
+   "gog": "game/whiskerwood",
+   "howlongtobeat": "155262",
+   "igdb": "whiskerwood",
+   "pcgamingwiki": "Whiskerwood",
+   "steam": "2489330"
+  },
+  "label_en": "Whiskerwood",
+  "wikidata": "Q135032987"
+ },
+ {
+  "ids": {
    "howlongtobeat": "153355",
    "igdb": "start-running",
    "steam": "2544330"
@@ -1199,6 +1211,14 @@
   },
   "label_en": "Lucky Farm",
   "wikidata": "Q135047987"
+ },
+ {
+  "ids": {
+   "igdb": "foobar-0",
+   "steam": "2841320"
+  },
+  "label_en": "Foobar Zero",
+  "wikidata": "Q135049987"
  },
  {
   "ids": {
@@ -1266,11 +1286,27 @@
  },
  {
   "ids": {
+   "igdb": "cardstronaut",
+   "steam": "3177510"
+  },
+  "label_en": "Cardstronaut",
+  "wikidata": "Q135060987"
+ },
+ {
+  "ids": {
    "igdb": "richest-thief",
    "steam": "3207070"
   },
   "label_en": "Richest Thief",
   "wikidata": "Q135061987"
+ },
+ {
+  "ids": {
+   "igdb": "lone-soul",
+   "steam": "3237360"
+  },
+  "label_en": "Lone Soul",
+  "wikidata": "Q135062987"
  },
  {
   "ids": {
@@ -1384,5 +1420,28 @@
   },
   "label_en": "Kita e: White Illumination",
   "wikidata": "Q142210987"
+ },
+ {
+  "ids": {
+   "igdb": "sweet-dream-succubus-nightmare-edition",
+   "steam": "1103490"
+  },
+  "label_en": "Sweet Dream Succubus: Nightmare Edition",
+  "wikidata": "Q142313987"
+ },
+ {
+  "ids": {
+   "igdb": "hold-the-noise",
+   "steam": "2860220"
+  },
+  "label_en": "Hold The Noise",
+  "wikidata": "Q142316987"
+ },
+ {
+  "ids": {
+   "steam": "5571450"
+  },
+  "label_en": "The Botanist and the Translator",
+  "wikidata": "Q142329987"
  }
 ]

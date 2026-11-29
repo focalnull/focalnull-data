@@ -879,6 +879,14 @@
  },
  {
   "ids": {
+   "igdb": "tk-punk-gold",
+   "steam": "2505590"
+  },
+  "label_en": "T.K. Punk - G.O.L.D",
+  "wikidata": "Q135033464"
+ },
+ {
+  "ids": {
    "igdb": "otokonoko-fishing--1",
    "steam": "2563920"
   },
@@ -912,6 +920,14 @@
  },
  {
   "ids": {
+   "igdb": "deep-crafter",
+   "steam": "2752350"
+  },
+  "label_en": "Deep Crafter",
+  "wikidata": "Q135047464"
+ },
+ {
+  "ids": {
    "igdb": "be-silent",
    "steam": "2823400"
   },
@@ -925,6 +941,15 @@
   },
   "label_en": "Recycling Factory",
   "wikidata": "Q135051464"
+ },
+ {
+  "ids": {
+   "igdb": "inkborn",
+   "mobygames": "251862",
+   "steam": "2924580"
+  },
+  "label_en": "Inkborn",
+  "wikidata": "Q135052464"
  },
  {
   "ids": {
@@ -974,6 +999,14 @@
   },
   "label_en": "Poison Lizard Paradise",
   "wikidata": "Q135060464"
+ },
+ {
+  "ids": {
+   "igdb": "deeplanders",
+   "steam": "3192550"
+  },
+  "label_en": "DEEPLANDERS",
+  "wikidata": "Q135061464"
  },
  {
   "ids": {
@@ -1032,11 +1065,28 @@
  },
  {
   "ids": {
+   "igdb": "math-climber",
+   "steam": "3561510"
+  },
+  "label_en": "Math Climber",
+  "wikidata": "Q135076464"
+ },
+ {
+  "ids": {
    "igdb": "retro-rugby",
    "steam": "3600800"
   },
   "label_en": "Retro Rugby",
   "wikidata": "Q135077464"
+ },
+ {
+  "ids": {
+   "igdb": "spooky-monster",
+   "mobygames": "259425",
+   "steam": "3644100"
+  },
+  "label_en": "Spooky Monster",
+  "wikidata": "Q135078464"
  },
  {
   "ids": {
@@ -1089,5 +1139,28 @@
   },
   "label_en": "Bao Bao's Cozy Cleaning Services",
   "wikidata": "Q142093464"
+ },
+ {
+  "ids": {
+   "steam": "5540530"
+  },
+  "label_en": "Mello & Omega",
+  "wikidata": "Q142308464"
+ },
+ {
+  "ids": {
+   "igdb": "penguin-lifter",
+   "steam": "4836650"
+  },
+  "label_en": "Penguin Lifter",
+  "wikidata": "Q142316464"
+ },
+ {
+  "ids": {
+   "igdb": "a-christmas-journey-with-noelle",
+   "steam": "4186760"
+  },
+  "label_en": "A Christmas Journey With: Noelle",
+  "wikidata": "Q142317464"
  }
 ]

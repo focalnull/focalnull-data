@@ -1009,6 +1009,14 @@
  },
  {
   "ids": {
+   "igdb": "parcel-dash",
+   "steam": "2563790"
+  },
+  "label_en": "Parcel Dash",
+  "wikidata": "Q135042463"
+ },
+ {
+  "ids": {
    "igdb": "space-drop--1",
    "steam": "2605140"
   },
@@ -1048,6 +1056,14 @@
   },
   "label_en": "Hitting Balls",
   "wikidata": "Q135049463"
+ },
+ {
+  "ids": {
+   "igdb": "the-mnemograph",
+   "steam": "2924080"
+  },
+  "label_en": "The Mnemograph",
+  "wikidata": "Q135052463"
  },
  {
   "ids": {
@@ -1093,6 +1109,14 @@
  },
  {
   "ids": {
+   "igdb": "what-happens-after-midnight",
+   "steam": "3192490"
+  },
+  "label_en": "What Happens After Midnight?",
+  "wikidata": "Q135061463"
+ },
+ {
+  "ids": {
    "igdb": "ai-asylum",
    "steam": "3282930"
   },
@@ -1125,10 +1149,26 @@
  },
  {
   "ids": {
+   "igdb": "abulia",
+   "steam": "3444230"
+  },
+  "label_en": "Abulia",
+  "wikidata": "Q135073463"
+ },
+ {
+  "ids": {
    "steam": "3480720"
   },
   "label_en": "Attack of Bunnies",
   "wikidata": "Q135074463"
+ },
+ {
+  "ids": {
+   "igdb": "love-hospital",
+   "steam": "3561620"
+  },
+  "label_en": "Love Hospital",
+  "wikidata": "Q135076463"
  },
  {
   "ids": {
@@ -1204,5 +1244,28 @@
   },
   "label_en": "Five Hearts Under One Roof 3",
   "wikidata": "Q141660463"
+ },
+ {
+  "ids": {
+   "mobygames": "231507"
+  },
+  "label_en": "The Secret of Casanova (Bonus Game: Elven Mists 2)",
+  "wikidata": "Q142272463"
+ },
+ {
+  "ids": {
+   "igdb": "memology-italian-brainrot",
+   "steam": "3724870"
+  },
+  "label_en": "Memology: Italian Brainrot",
+  "wikidata": "Q142316463"
+ },
+ {
+  "ids": {
+   "igdb": "villainy",
+   "steam": "4017450"
+  },
+  "label_en": "Villainy",
+  "wikidata": "Q142317463"
  }
 ]

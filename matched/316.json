@@ -824,6 +824,15 @@
  },
  {
   "ids": {
+   "igdb": "terra-foliata",
+   "mobygames": "255216",
+   "steam": "2927540"
+  },
+  "label_en": "Terra Foliata",
+  "wikidata": "Q134965316"
+ },
+ {
+  "ids": {
    "igdb": "verz",
    "steam": "1252230"
   },
@@ -1014,6 +1023,14 @@
   },
   "label_en": "Monkeys & Typewriters!",
   "wikidata": "Q135057316"
+ },
+ {
+  "ids": {
+   "igdb": "academy-love-saga-tennis-angels",
+   "steam": "3099630"
+  },
+  "label_en": "Academy Love Saga: Tennis Angels",
+  "wikidata": "Q135058316"
  },
  {
   "ids": {
@@ -1222,5 +1239,13 @@
   },
   "label_en": "Memory Maze",
   "wikidata": "Q141481316"
+ },
+ {
+  "ids": {
+   "igdb": "wand-and-order-tidy-up-the-magic-shop",
+   "steam": "4981570"
+  },
+  "label_en": "Wand & Order: Tidy Up the Magic Shop!",
+  "wikidata": "Q142313316"
  }
 ]

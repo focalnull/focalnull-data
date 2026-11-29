@@ -746,6 +746,14 @@
  },
  {
   "ids": {
+   "igdb": "ravenous-horde",
+   "steam": "2179490"
+  },
+  "label_en": "Ravenous Horde",
+  "wikidata": "Q135015144"
+ },
+ {
+  "ids": {
    "igdb": "invertia",
    "steam": "1898370"
   },
@@ -768,6 +776,14 @@
   },
   "label_en": "Cat Jigsaw Puzzle Games",
   "wikidata": "Q135027144"
+ },
+ {
+  "ids": {
+   "igdb": "rogue-jungle",
+   "steam": "2352850"
+  },
+  "label_en": "Rogue Jungle",
+  "wikidata": "Q135028144"
  },
  {
   "ids": {
@@ -897,6 +913,15 @@
  },
  {
   "ids": {
+   "gog": "game/the_supper_new_blood",
+   "igdb": "the-supper-new-blood",
+   "steam": "3032010"
+  },
+  "label_en": "The Supper: New Blood",
+  "wikidata": "Q135056144"
+ },
+ {
+  "ids": {
    "mobygames": "240627",
    "steam": "3064230"
   },
@@ -927,6 +952,15 @@
   },
   "label_en": "Bloody Rune",
   "wikidata": "Q135060144"
+ },
+ {
+  "ids": {
+   "igdb": "matchstick-cosmic-flame",
+   "pcgamingwiki": "Matchstick:_Cosmic_Flame",
+   "steam": "3182950"
+  },
+  "label_en": "Matchstick: Cosmic Flame",
+  "wikidata": "Q135061144"
  },
  {
   "ids": {
@@ -1058,5 +1092,29 @@
   },
   "label_en": "The Dream Of Winning The Lottery",
   "wikidata": "Q141482144"
+ },
+ {
+  "ids": {
+   "igdb": "on-together",
+   "steam": "3707400"
+  },
+  "label_en": "On-Together",
+  "wikidata": "Q142313144"
+ },
+ {
+  "ids": {
+   "igdb": "chop-chains",
+   "steam": "4139720"
+  },
+  "label_en": "Chop Chains",
+  "wikidata": "Q142314144"
+ },
+ {
+  "ids": {
+   "igdb": "fantasya-final-definitiva-remake",
+   "steam": "656120"
+  },
+  "label_en": "Fantasya Final Definitiva Remake",
+  "wikidata": "Q142317144"
  }
 ]

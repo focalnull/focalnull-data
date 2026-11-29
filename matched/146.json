@@ -1003,6 +1003,14 @@
  },
  {
   "ids": {
+   "igdb": "titan-isles",
+   "steam": "1839680"
+  },
+  "label_en": "Titan Isles",
+  "wikidata": "Q135020146"
+ },
+ {
+  "ids": {
    "igdb": "horde--2",
    "steam": "1898430"
   },
@@ -1016,6 +1024,14 @@
   },
   "label_en": "The Aquatic Messenger",
   "wikidata": "Q135022146"
+ },
+ {
+  "ids": {
+   "igdb": "the-beast-awoke-to-eat-your-darlings",
+   "steam": "1704950"
+  },
+  "label_en": "The Beast Awoke To Eat Your Darlings",
+  "wikidata": "Q135023146"
  },
  {
   "ids": {
@@ -1066,6 +1082,14 @@
   },
   "label_en": "Jaden & Jasmine: Lost Memories",
   "wikidata": "Q135034146"
+ },
+ {
+  "ids": {
+   "igdb": "live-hard-die-hard",
+   "steam": "2550790"
+  },
+  "label_en": "Live Hard, Die Hard",
+  "wikidata": "Q135042146"
  },
  {
   "ids": {
@@ -1143,6 +1167,23 @@
  },
  {
   "ids": {
+   "gog": "game/feline_forensics_and_the_meowseum_mystery",
+   "igdb": "feline-forensics-and-the-meowseum-mystery",
+   "steam": "2945150"
+  },
+  "label_en": "Feline Forensics and the Meowseum Mystery",
+  "wikidata": "Q135053146"
+ },
+ {
+  "ids": {
+   "igdb": "batterynote",
+   "steam": "3005930"
+  },
+  "label_en": "BatteryNote",
+  "wikidata": "Q135055146"
+ },
+ {
+  "ids": {
    "igdb": "sound-horizons",
    "steam": "3032080"
   },
@@ -1173,6 +1214,22 @@
   },
   "label_en": "The Legend Of Piss Boy 2",
   "wikidata": "Q135059146"
+ },
+ {
+  "ids": {
+   "igdb": "taival",
+   "steam": "3152750"
+  },
+  "label_en": "Taival",
+  "wikidata": "Q135060146"
+ },
+ {
+  "ids": {
+   "igdb": "aurora-defense",
+   "steam": "3183220"
+  },
+  "label_en": "Aurora Defense",
+  "wikidata": "Q135061146"
  },
  {
   "ids": {
@@ -1217,6 +1274,14 @@
   },
   "label_en": "Polterquest",
   "wikidata": "Q135078146"
+ },
+ {
+  "ids": {
+   "igdb": "legitimate-space-corp-simulator-llc",
+   "steam": "3725150"
+  },
+  "label_en": "Legitimate Space Corp Simulator LLC",
+  "wikidata": "Q135080146"
  },
  {
   "ids": {

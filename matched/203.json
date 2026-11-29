@@ -922,6 +922,23 @@
  },
  {
   "ids": {
+   "igdb": "room-601",
+   "steam": "2742060"
+  },
+  "label_en": "Room 601",
+  "wikidata": "Q135047203"
+ },
+ {
+  "ids": {
+   "igdb": "eclipse-breaker",
+   "pcgamingwiki": "Eclipse_Breaker",
+   "steam": "2815060"
+  },
+  "label_en": "Eclipse Breaker",
+  "wikidata": "Q135049203"
+ },
+ {
+  "ids": {
    "epic": "heroes-of-latera-e89ef8",
    "igdb": "heroes-of-latera",
    "steam": "2848100"
@@ -973,6 +990,14 @@
  },
  {
   "ids": {
+   "igdb": "find-us-cats",
+   "steam": "3184730"
+  },
+  "label_en": "Find Us Cats",
+  "wikidata": "Q135061203"
+ },
+ {
+  "ids": {
    "igdb": "from-the-dust",
    "steam": "3213700"
   },
@@ -1005,6 +1030,14 @@
  },
  {
   "ids": {
+   "igdb": "forklift-certified",
+   "steam": "3364470"
+  },
+  "label_en": "Forklift Certified",
+  "wikidata": "Q135067203"
+ },
+ {
+  "ids": {
    "igdb": "evil-timefall",
    "steam": "3372740"
   },
@@ -1020,10 +1053,34 @@
  },
  {
   "ids": {
+   "igdb": "lazy-train-game",
+   "steam": "3470220"
+  },
+  "label_en": "Lazy Train Game",
+  "wikidata": "Q135074203"
+ },
+ {
+  "ids": {
+   "igdb": "payout-shop-simulator",
+   "steam": "3551680"
+  },
+  "label_en": "Payout - Shop Simulator",
+  "wikidata": "Q135076203"
+ },
+ {
+  "ids": {
    "steam": "3590610"
   },
   "label_en": "Vacation Adventures: Park Ranger 17 Collectors Edition",
   "wikidata": "Q135077203"
+ },
+ {
+  "ids": {
+   "igdb": "typingvania",
+   "steam": "3632460"
+  },
+  "label_en": "Typingvania",
+  "wikidata": "Q135078203"
  },
  {
   "ids": {
@@ -1074,5 +1131,21 @@
   },
   "label_en": "Baccarat Online: Baccarist",
   "wikidata": "Q141480203"
+ },
+ {
+  "ids": {
+   "igdb": "black-gold-shining-town",
+   "steam": "4228690"
+  },
+  "label_en": "Black Gold: Shining Town",
+  "wikidata": "Q142314203"
+ },
+ {
+  "ids": {
+   "igdb": "cats-in-pixels-by-louisselle",
+   "steam": "3916110"
+  },
+  "label_en": "Cats in Pixels by Louisselle",
+  "wikidata": "Q142317203"
  }
 ]

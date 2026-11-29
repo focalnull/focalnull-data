@@ -587,6 +587,15 @@
  },
  {
   "ids": {
+   "igdb": "vein",
+   "mobygames": "251392",
+   "steam": "1857950"
+  },
+  "label_en": "VEIN",
+  "wikidata": "Q122920971"
+ },
+ {
+  "ids": {
    "howlongtobeat": "128795",
    "igdb": "the-travelers-path",
    "mobygames": "214084",
@@ -699,6 +708,17 @@
   },
   "label_en": "Kuma Sushi Bar",
   "wikidata": "Q124247971"
+ },
+ {
+  "ids": {
+   "epic": "supraworld-608201",
+   "igdb": "supraworld",
+   "metacritic": "supraworld",
+   "pcgamingwiki": "Supraworld",
+   "steam": "1869290"
+  },
+  "label_en": "Supraworld",
+  "wikidata": "Q124540971"
  },
  {
   "enwiki": "Enotria: The Last Song",
@@ -855,6 +875,14 @@
  },
  {
   "ids": {
+   "igdb": "casa-de-diamantes",
+   "steam": "1814890"
+  },
+  "label_en": "Casa De Diamantes",
+  "wikidata": "Q135024971"
+ },
+ {
+  "ids": {
    "igdb": "worldwide-warfare-league-of-cities",
    "steam": "2317870"
   },
@@ -877,6 +905,14 @@
   },
   "label_en": "MEGATON MUSASHI W: WIRED",
   "wikidata": "Q135031971"
+ },
+ {
+  "ids": {
+   "igdb": "crimson-capes",
+   "steam": "2488540"
+  },
+  "label_en": "Crimson Capes",
+  "wikidata": "Q135032971"
  },
  {
   "ids": {
@@ -921,6 +957,14 @@
  },
  {
   "ids": {
+   "igdb": "district-vr",
+   "steam": "2732650"
+  },
+  "label_en": "District VR",
+  "wikidata": "Q135046971"
+ },
+ {
+  "ids": {
    "igdb": "100-rooms",
    "steam": "2770250"
   },
@@ -950,6 +994,14 @@
   },
   "label_en": "Meadow Assault",
   "wikidata": "Q135052971"
+ },
+ {
+  "ids": {
+   "igdb": "one-last-raid",
+   "steam": "3027910"
+  },
+  "label_en": "One Last Raid",
+  "wikidata": "Q135055971"
  },
  {
   "ids": {
@@ -1152,5 +1204,29 @@
  {
   "label_en": "Galaxy Patrol",
   "wikidata": "Q141981971"
+ },
+ {
+  "ids": {
+   "igdb": "knights-end",
+   "steam": "4204530"
+  },
+  "label_en": "Knights End",
+  "wikidata": "Q142313971"
+ },
+ {
+  "ids": {
+   "igdb": "graveyard-orbit",
+   "steam": "4654120"
+  },
+  "label_en": "Graveyard Orbit",
+  "wikidata": "Q142315971"
+ },
+ {
+  "ids": {
+   "igdb": "the-severed-gods",
+   "steam": "3755930"
+  },
+  "label_en": "The Severed Gods",
+  "wikidata": "Q142316971"
  }
 ]

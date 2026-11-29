@@ -1189,6 +1189,15 @@
  },
  {
   "ids": {
+   "igdb": "buggos-2",
+   "mobygames": "248450",
+   "steam": "2908500"
+  },
+  "label_en": "Buggos 2",
+  "wikidata": "Q135052012"
+ },
+ {
+  "ids": {
    "igdb": "maze-keeper",
    "steam": "2940990"
   },
@@ -1202,6 +1211,14 @@
   },
   "label_en": "Dice with the Devil: Rerolled",
   "wikidata": "Q135054012"
+ },
+ {
+  "ids": {
+   "igdb": "lofi-haven",
+   "steam": "3003690"
+  },
+  "label_en": "Lofi Haven",
+  "wikidata": "Q135055012"
  },
  {
   "ids": {
@@ -1271,6 +1288,14 @@
  },
  {
   "ids": {
+   "igdb": "nippon-marathon-2-daijoubu",
+   "steam": "3358880"
+  },
+  "label_en": "Nippon Marathon 2: Daijoubu",
+  "wikidata": "Q135067012"
+ },
+ {
+  "ids": {
    "igdb": "from-zero-to-slime-hero",
    "steam": "3397380"
   },
@@ -1287,10 +1312,28 @@
  },
  {
   "ids": {
+   "igdb": "medic-mayhem",
+   "steam": "3543300"
+  },
+  "label_en": "Medic Mayhem",
+  "wikidata": "Q135076012"
+ },
+ {
+  "ids": {
    "steam": "3582830"
   },
   "label_en": "THE GOLD IS MINE",
   "wikidata": "Q135077012"
+ },
+ {
+  "ids": {
+   "igdb": "night-swarm",
+   "mobygames": "251351",
+   "pcgamingwiki": "Night_Swarm",
+   "steam": "3668370"
+  },
+  "label_en": "Night Swarm",
+  "wikidata": "Q135079012"
  },
  {
   "ids": {
@@ -1369,5 +1412,37 @@
   },
   "label_en": "Five Hearts Under One Roof 2",
   "wikidata": "Q141649012"
+ },
+ {
+  "ids": {
+   "igdb": "supermarket-chaos",
+   "steam": "4800590"
+  },
+  "label_en": "Supermarket Chaos",
+  "wikidata": "Q142313012"
+ },
+ {
+  "ids": {
+   "igdb": "one-iced-latte-with-your-breast-milk-please",
+   "steam": "2778850"
+  },
+  "label_en": "One Iced Latte With Your Breast Milk, Please!",
+  "wikidata": "Q142314012"
+ },
+ {
+  "ids": {
+   "igdb": "milfy-way-space-orgasm--2",
+   "steam": "3172290"
+  },
+  "label_en": "Milfy Way: Space Orgasm",
+  "wikidata": "Q142316012"
+ },
+ {
+  "ids": {
+   "igdb": "meow-craft",
+   "steam": "2481810"
+  },
+  "label_en": "Meow Craft",
+  "wikidata": "Q142317012"
  }
 ]

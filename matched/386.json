@@ -1202,6 +1202,14 @@
  },
  {
   "ids": {
+   "igdb": "mechdrachen",
+   "steam": "2602010"
+  },
+  "label_en": "MechDrachen",
+  "wikidata": "Q135043386"
+ },
+ {
+  "ids": {
    "howlongtobeat": "166652",
    "igdb": "the-unlife-of-gorlak",
    "steam": "2643830"
@@ -1296,6 +1304,15 @@
  },
  {
   "ids": {
+   "igdb": "super-woden-rally-edge",
+   "pcgamingwiki": "Super_Woden:_Rally_Edge",
+   "steam": "3218630"
+  },
+  "label_en": "Super Woden: Rally Edge",
+  "wikidata": "Q135062386"
+ },
+ {
+  "ids": {
    "steam": "3338100"
   },
   "label_en": "Mystic Pub",
@@ -1325,6 +1342,14 @@
   },
   "label_en": "Typing Ritual",
   "wikidata": "Q135075386"
+ },
+ {
+  "ids": {
+   "igdb": "isekai-mystic-world",
+   "steam": "3684830"
+  },
+  "label_en": "Tales of Mystic World",
+  "wikidata": "Q135079386"
  },
  {
   "ids": {
@@ -1394,5 +1419,22 @@
   },
   "label_en": "Panic Sell",
   "wikidata": "Q141480386"
+ },
+ {
+  "ids": {
+   "igdb": "my-breast-friend-sally",
+   "steam": "1173410"
+  },
+  "label_en": "My Breast Friend Sally",
+  "wikidata": "Q142313386"
+ },
+ {
+  "ids": {
+   "gog": "game/60_minutes_to_extinction_escape_room",
+   "igdb": "60-minutes-to-extinction-escape-room",
+   "steam": "3783210"
+  },
+  "label_en": "60 Minutes to Extinction: Escape Room",
+  "wikidata": "Q142316386"
  }
 ]

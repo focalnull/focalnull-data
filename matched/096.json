@@ -587,6 +587,17 @@
  },
  {
   "ids": {
+   "epic": "shrines-legacy-909af2",
+   "gog": "game/shrines_legacy",
+   "howlongtobeat": "128326",
+   "igdb": "shrines-legacy",
+   "steam": "1435410"
+  },
+  "label_en": "Shrine's Legacy",
+  "wikidata": "Q122891096"
+ },
+ {
+  "ids": {
    "igdb": "3d-sonic-the-hedgehog"
   },
   "label_en": "3D Sonic the Hedgehog",
@@ -800,6 +811,17 @@
  },
  {
   "ids": {
+   "epic": "runequest-warlords-f63541",
+   "gog": "game/runequest_warlords",
+   "igdb": "runequest-warlords",
+   "mobygames": "251948",
+   "steam": "2366500"
+  },
+  "label_en": "RuneQuest: Warlords",
+  "wikidata": "Q135029096"
+ },
+ {
+  "ids": {
    "igdb": "shadow-saboteur",
    "steam": "2385980"
   },
@@ -829,6 +851,14 @@
   },
   "label_en": "Lawnmower Game: Mission X",
   "wikidata": "Q135033096"
+ },
+ {
+  "ids": {
+   "igdb": "peacemaker-bloody-emperor",
+   "steam": "2548910"
+  },
+  "label_en": "Peacemaker: Bloody Emperor",
+  "wikidata": "Q135042096"
  },
  {
   "ids": {
@@ -879,6 +909,14 @@
   },
   "label_en": "Fluxed",
   "wikidata": "Q135051096"
+ },
+ {
+  "ids": {
+   "igdb": "amelie-falls-over-and-over-again",
+   "steam": "2943420"
+  },
+  "label_en": "Amelie falls over and over again ~ An endless week in Magic Academy",
+  "wikidata": "Q135053096"
  },
  {
   "ids": {
@@ -997,6 +1035,14 @@
  },
  {
   "ids": {
+   "igdb": "mannequin-syndrome",
+   "steam": "3722510"
+  },
+  "label_en": "Mannequin Syndrome",
+  "wikidata": "Q135080096"
+ },
+ {
+  "ids": {
    "igdb": "potatos-dream",
    "steam": "1452600"
   },
@@ -1036,9 +1082,26 @@
  },
  {
   "ids": {
+   "igdb": "feed-the-reactor",
+   "pcgamingwiki": "Feed_the_Reactor",
+   "steam": "4009730"
+  },
+  "label_en": "Feed the Reactor",
+  "wikidata": "Q140180096"
+ },
+ {
+  "ids": {
    "steam": "3718190"
   },
   "label_en": "Stripjong - Super Real Mahjong Venus Returns",
   "wikidata": "Q142200096"
+ },
+ {
+  "ids": {
+   "igdb": "my-holiday-2",
+   "steam": "1313940"
+  },
+  "label_en": "My Holiday 2",
+  "wikidata": "Q142317096"
  }
 ]

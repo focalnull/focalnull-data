@@ -736,6 +736,14 @@
  },
  {
   "ids": {
+   "igdb": "warnament",
+   "steam": "1201700"
+  },
+  "label_en": "Warnament Supporter's Pack",
+  "wikidata": "Q130723223"
+ },
+ {
+  "ids": {
    "igdb": "stable-orbit",
    "mobygames": "123265",
    "steam": "481190"
@@ -810,6 +818,14 @@
  },
  {
   "ids": {
+   "igdb": "citadel-anew",
+   "steam": "2327950"
+  },
+  "label_en": "Citadel Anew",
+  "wikidata": "Q135027223"
+ },
+ {
+  "ids": {
    "igdb": "3-hit-blunders-bundle",
    "steam": "2421880"
   },
@@ -832,6 +848,14 @@
   },
   "label_en": "Tactical Rampart",
   "wikidata": "Q135034223"
+ },
+ {
+  "ids": {
+   "igdb": "coreless",
+   "steam": "2597020"
+  },
+  "label_en": "Coreless",
+  "wikidata": "Q135043223"
  },
  {
   "ids": {
@@ -928,6 +952,14 @@
  },
  {
   "ids": {
+   "igdb": "landons-puzzle-partay",
+   "steam": "3125230"
+  },
+  "label_en": "Landon's Puzzle ParTAY",
+  "wikidata": "Q135059223"
+ },
+ {
+  "ids": {
    "howlongtobeat": "159154",
    "igdb": "find-all-5-vikings",
    "steam": "3155430"
@@ -962,6 +994,30 @@
  },
  {
   "ids": {
+   "igdb": "firehawk-swarmbreakers",
+   "steam": "3365170"
+  },
+  "label_en": "Nexus FPV: Drone Warfare Simulator",
+  "wikidata": "Q135067223"
+ },
+ {
+  "ids": {
+   "igdb": "our-war-firepower-suppression",
+   "steam": "3373540"
+  },
+  "label_en": "Our War: Firepower Suppression",
+  "wikidata": "Q135071223"
+ },
+ {
+  "ids": {
+   "igdb": "musical-meteors",
+   "steam": "3404440"
+  },
+  "label_en": "Musical Meteors",
+  "wikidata": "Q135072223"
+ },
+ {
+  "ids": {
    "igdb": "casual-sport-series-tennis",
    "steam": "3471130"
   },
@@ -975,6 +1031,14 @@
   },
   "label_en": "Tomb Offering",
   "wikidata": "Q135077223"
+ },
+ {
+  "ids": {
+   "igdb": "gutfarm",
+   "steam": "3678130"
+  },
+  "label_en": "Gutfarm",
+  "wikidata": "Q135079223"
  },
  {
   "ids": {
@@ -1034,5 +1098,13 @@
   },
   "label_en": "Beholder IV",
   "wikidata": "Q142153223"
+ },
+ {
+  "ids": {
+   "igdb": "touhou-witchs-night-market",
+   "steam": "3950050"
+  },
+  "label_en": "Touhou Witch's Night Market",
+  "wikidata": "Q142314223"
  }
 ]

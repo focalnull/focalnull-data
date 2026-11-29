@@ -899,6 +899,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "166408",
+   "igdb": "nomad-idle",
+   "steam": "3042190"
+  },
+  "label_en": "Nomad Idle",
+  "wikidata": "Q130723495"
+ },
+ {
+  "ids": {
    "igdb": "death-rally--1",
    "pcgamingwiki": "Death_Rally_(2012)",
    "steam": "108700"
@@ -1026,6 +1035,16 @@
  },
  {
   "ids": {
+   "epic": "permafrost-be1edd",
+   "gog": "game/permafrost",
+   "igdb": "permafrost--1",
+   "steam": "2254990"
+  },
+  "label_en": "Permafrost",
+  "wikidata": "Q135025495"
+ },
+ {
+  "ids": {
    "igdb": "hot-ice",
    "steam": "2298560"
   },
@@ -1039,6 +1058,14 @@
   },
   "label_en": "Cubey vs. the Universe",
   "wikidata": "Q135027495"
+ },
+ {
+  "ids": {
+   "igdb": "sex-coach-hot-yoga",
+   "steam": "2432670"
+  },
+  "label_en": "Sex Coach: Hot Yoga",
+  "wikidata": "Q135031495"
  },
  {
   "ids": {
@@ -1172,6 +1199,14 @@
  },
  {
   "ids": {
+   "igdb": "sigillvm-resonance",
+   "steam": "3221720"
+  },
+  "label_en": "SIGILLVM: RESONANCE",
+  "wikidata": "Q135062495"
+ },
+ {
+  "ids": {
    "igdb": "kioku-last-summer",
    "steam": "3283310"
   },
@@ -1217,6 +1252,14 @@
   },
   "label_en": "PARALLEL RIFT",
   "wikidata": "Q135075495"
+ },
+ {
+  "ids": {
+   "igdb": "biida-bash",
+   "steam": "3562520"
+  },
+  "label_en": "Stone Breaker",
+  "wikidata": "Q135076495"
  },
  {
   "ids": {
@@ -1302,5 +1345,21 @@
  {
   "label_en": "Lumi Master",
   "wikidata": "Q141736495"
+ },
+ {
+  "ids": {
+   "igdb": "heaven-does-not-respond",
+   "steam": "3817240"
+  },
+  "label_en": "Heaven Does Not Respond",
+  "wikidata": "Q142313495"
+ },
+ {
+  "ids": {
+   "igdb": "dictator-simulator-gradnar",
+   "steam": "4092050"
+  },
+  "label_en": "Dictator Simulator: Gradnar",
+  "wikidata": "Q142317495"
  }
 ]

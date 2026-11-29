@@ -985,6 +985,14 @@
  },
  {
   "ids": {
+   "igdb": "crystal-conquest",
+   "steam": "2786380"
+  },
+  "label_en": "Crystal Conquest",
+  "wikidata": "Q135048398"
+ },
+ {
+  "ids": {
    "igdb": "pixel-hunt",
    "pcgamingwiki": "Pixel_Hunt",
    "steam": "2922030"
@@ -1017,6 +1025,14 @@
   },
   "label_en": "Tic Tac Toe World",
   "wikidata": "Q135060398"
+ },
+ {
+  "ids": {
+   "igdb": "byte-the-dust",
+   "steam": "3190620"
+  },
+  "label_en": "Byte The Dust",
+  "wikidata": "Q135061398"
  },
  {
   "ids": {
@@ -1061,6 +1077,14 @@
   },
   "label_en": "Taskbar Titans",
   "wikidata": "Q135074398"
+ },
+ {
+  "ids": {
+   "igdb": "vastophobia",
+   "steam": "3558470"
+  },
+  "label_en": "Vastophobia",
+  "wikidata": "Q135076398"
  },
  {
   "ids": {
@@ -1133,5 +1157,13 @@
   },
   "label_en": "Hamstory",
   "wikidata": "Q141481398"
+ },
+ {
+  "ids": {
+   "igdb": "hell-deck",
+   "steam": "4843210"
+  },
+  "label_en": "Hell Deck",
+  "wikidata": "Q142313398"
  }
 ]

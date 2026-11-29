@@ -1053,6 +1053,14 @@
  },
  {
   "ids": {
+   "igdb": "pitchforks-and-daggers",
+   "steam": "2762740"
+  },
+  "label_en": "Pitchforks and Daggers",
+  "wikidata": "Q135047751"
+ },
+ {
+  "ids": {
    "igdb": "erwartung",
    "steam": "2800480"
   },
@@ -1125,6 +1133,15 @@
  },
  {
   "ids": {
+   "igdb": "dont-play-this",
+   "mobygames": "259323",
+   "steam": "3319120"
+  },
+  "label_en": "Don't Play This",
+  "wikidata": "Q135065751"
+ },
+ {
+  "ids": {
    "igdb": "peekaboo--1",
    "steam": "3389300"
   },
@@ -1150,6 +1167,14 @@
  },
  {
   "ids": {
+   "igdb": "bobo-in-hell",
+   "steam": "3532340"
+  },
+  "label_en": "Bobo in Hell",
+  "wikidata": "Q135075751"
+ },
+ {
+  "ids": {
    "igdb": "port-shipping-tycoon",
    "steam": "3572770"
   },
@@ -1166,11 +1191,27 @@
  },
  {
   "ids": {
+   "igdb": "cube-mind",
+   "steam": "3654570"
+  },
+  "label_en": "Cube Mind",
+  "wikidata": "Q135078751"
+ },
+ {
+  "ids": {
    "igdb": "pee-war",
    "steam": "1315270"
   },
   "label_en": "PEE WAR！",
   "wikidata": "Q135451751"
+ },
+ {
+  "ids": {
+   "igdb": "tumblebee",
+   "steam": "4548120"
+  },
+  "label_en": "Tumblebee",
+  "wikidata": "Q141481751"
  },
  {
   "ids": {
@@ -1183,5 +1224,13 @@
   "enwiki": "CyberVirus",
   "label_en": "CyberVirus",
   "wikidata": "Q141654751"
+ },
+ {
+  "ids": {
+   "igdb": "cyan-heart",
+   "steam": "3744190"
+  },
+  "label_en": "Cyan Heart",
+  "wikidata": "Q142316751"
  }
 ]

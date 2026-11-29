@@ -1065,6 +1065,14 @@
  },
  {
   "ids": {
+   "igdb": "never-ending-beyond",
+   "steam": "1973990"
+  },
+  "label_en": "Never Ending Beyond",
+  "wikidata": "Q135017120"
+ },
+ {
+  "ids": {
    "igdb": "mission-driver",
    "steam": "2050120"
   },
@@ -1078,6 +1086,14 @@
   },
   "label_en": "Hellscape",
   "wikidata": "Q135020120"
+ },
+ {
+  "ids": {
+   "igdb": "velaster",
+   "steam": "1897060"
+  },
+  "label_en": "VELASTER",
+  "wikidata": "Q135021120"
  },
  {
   "ids": {
@@ -1187,6 +1203,14 @@
  },
  {
   "ids": {
+   "igdb": "silver-daze",
+   "steam": "2912770"
+  },
+  "label_en": "Silver Daze",
+  "wikidata": "Q135052120"
+ },
+ {
+  "ids": {
    "igdb": "find-colibries",
    "steam": "3063710"
   },
@@ -1236,12 +1260,28 @@
  },
  {
   "ids": {
+   "igdb": "locked-in-my-darkness-2-the-room",
+   "steam": "3330930"
+  },
+  "label_en": "Locked in my Darkness 2: The Room",
+  "wikidata": "Q135066120"
+ },
+ {
+  "ids": {
    "howlongtobeat": "160920",
    "igdb": "escape-from-castle-claymount",
    "steam": "3361770"
   },
   "label_en": "Escape from Castle Claymount",
   "wikidata": "Q135067120"
+ },
+ {
+  "ids": {
+   "igdb": "the-tall-man-tapes",
+   "steam": "3369940"
+  },
+  "label_en": "The Tall Man Tapes",
+  "wikidata": "Q135071120"
  },
  {
   "ids": {
@@ -1260,6 +1300,14 @@
   },
   "label_en": "Epic Transport",
   "wikidata": "Q135073120"
+ },
+ {
+  "ids": {
+   "igdb": "blade-of-one",
+   "steam": "3466580"
+  },
+  "label_en": "Blade of One",
+  "wikidata": "Q135074120"
  },
  {
   "ids": {
@@ -1282,6 +1330,14 @@
   },
   "label_en": "Unknown TD",
   "wikidata": "Q135079120"
+ },
+ {
+  "ids": {
+   "igdb": "escape-the-baby-alarm",
+   "steam": "3723710"
+  },
+  "label_en": "Escape the Baby Alarm",
+  "wikidata": "Q135080120"
  },
  {
   "ids": {
@@ -1350,5 +1406,21 @@
   },
   "label_en": "Slut Squad",
   "wikidata": "Q141481120"
+ },
+ {
+  "ids": {
+   "igdb": "the-mailroom",
+   "steam": "3965430"
+  },
+  "label_en": "The Mailroom",
+  "wikidata": "Q142314120"
+ },
+ {
+  "ids": {
+   "igdb": "idle-reincarnator",
+   "steam": "3779340"
+  },
+  "label_en": "Idle Reincarnator",
+  "wikidata": "Q142317120"
  }
 ]

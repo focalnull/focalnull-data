@@ -933,6 +933,14 @@
  },
  {
   "ids": {
+   "igdb": "voron-ravens-story",
+   "steam": "2245180"
+  },
+  "label_en": "VORON",
+  "wikidata": "Q135016541"
+ },
+ {
+  "ids": {
    "igdb": "survive-10-minutes-please",
    "steam": "1994960"
   },
@@ -1013,6 +1021,14 @@
   },
   "label_en": "Maces and Dices",
   "wikidata": "Q135031541"
+ },
+ {
+  "ids": {
+   "igdb": "hunt-grounds",
+   "steam": "2472820"
+  },
+  "label_en": "Hunt Grounds",
+  "wikidata": "Q135032541"
  },
  {
   "ids": {
@@ -1189,6 +1205,14 @@
  },
  {
   "ids": {
+   "igdb": "ritus-exorcismus",
+   "steam": "3691430"
+  },
+  "label_en": "Blood Of The Lamb",
+  "wikidata": "Q135079541"
+ },
+ {
+  "ids": {
    "igdb": "rhem-i-se-the-mysterious-land",
    "mobygames": "97301",
    "steam": "656900"
@@ -1226,5 +1250,23 @@
   },
   "label_en": "Word Warp: Animal Edition",
   "wikidata": "Q141481541"
+ },
+ {
+  "ids": {
+   "igdb": "operation-outbreak",
+   "steam": "4169300"
+  },
+  "label_en": "Operation: Outbreak",
+  "wikidata": "Q142313541"
+ },
+ {
+  "ids": {
+   "epic": "heart-of-the-forest-650281",
+   "gog": "game/heart_of_the_forest",
+   "igdb": "heart-of-the-forest",
+   "steam": "3274320"
+  },
+  "label_en": "Heart of the Forest",
+  "wikidata": "Q142314541"
  }
 ]

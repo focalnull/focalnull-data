@@ -962,6 +962,14 @@
   "wikidata": "Q126695969"
  },
  {
+  "ids": {
+   "igdb": "pyrene",
+   "steam": "2468100"
+  },
+  "label_en": "Forward",
+  "wikidata": "Q130731969"
+ },
+ {
   "label_en": "City of Wars : 龍が如く",
   "wikidata": "Q131620969"
  },
@@ -1053,6 +1061,15 @@
   },
   "label_en": "Solar Lewd Hollow starring Doug Fooker",
   "wikidata": "Q135019969"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "69596",
+   "igdb": "ascend--5",
+   "steam": "1944260"
+  },
+  "label_en": "Ascend",
+  "wikidata": "Q135021969"
  },
  {
   "ids": {
@@ -1261,6 +1278,14 @@
  },
  {
   "ids": {
+   "igdb": "exit-loops-street-001",
+   "steam": "3666880"
+  },
+  "label_en": "Exit Loops - Street 001",
+  "wikidata": "Q135078969"
+ },
+ {
+  "ids": {
    "igdb": "adohiinage",
    "steam": "3715630"
   },
@@ -1333,5 +1358,29 @@
  {
   "label_en": "Corridas",
   "wikidata": "Q141981969"
+ },
+ {
+  "ids": {
+   "igdb": "gildoria-organize-a-dragons-hoard",
+   "steam": "5017810"
+  },
+  "label_en": "Gildoria: Organize a Dragon's Hoard",
+  "wikidata": "Q142313969"
+ },
+ {
+  "ids": {
+   "igdb": "fucks-quest-ii",
+   "steam": "3545150"
+  },
+  "label_en": "Fuck's Quest II",
+  "wikidata": "Q142315969"
+ },
+ {
+  "ids": {
+   "igdb": "cards-and-castles-ultimate",
+   "steam": "3684810"
+  },
+  "label_en": "Cards and Castles Ultimate",
+  "wikidata": "Q142316969"
  }
 ]

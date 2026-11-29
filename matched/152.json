@@ -930,6 +930,33 @@
   "wikidata": "Q135029152"
  },
  {
+  "enwiki": "Eclipsium",
+  "ids": {
+   "howlongtobeat": "154159",
+   "igdb": "eclipsium",
+   "pcgamingwiki": "Eclipsium",
+   "steam": "2419670"
+  },
+  "label_en": "Eclipsium",
+  "wikidata": "Q135031152"
+ },
+ {
+  "ids": {
+   "igdb": "buhei",
+   "steam": "2457310"
+  },
+  "label_en": "Buhei",
+  "wikidata": "Q135032152"
+ },
+ {
+  "ids": {
+   "igdb": "provoron",
+   "steam": "2495730"
+  },
+  "label_en": "Provoron",
+  "wikidata": "Q135033152"
+ },
+ {
   "ids": {
    "gog": "game/blocky_farm",
    "igdb": "blocky-farm",
@@ -972,6 +999,14 @@
   },
   "label_en": "In The Shadows",
   "wikidata": "Q135048152"
+ },
+ {
+  "ids": {
+   "igdb": "conjurers",
+   "steam": "2878390"
+  },
+  "label_en": "Conjurers",
+  "wikidata": "Q135051152"
  },
  {
   "ids": {
@@ -1054,6 +1089,30 @@
   },
   "label_en": "DuckLaserDuck",
   "wikidata": "Q135064152"
+ },
+ {
+  "ids": {
+   "igdb": "a-hole-in-my-room",
+   "steam": "3331450"
+  },
+  "label_en": "A Hole In My Room",
+  "wikidata": "Q135066152"
+ },
+ {
+  "ids": {
+   "igdb": "indoor-baseball",
+   "steam": "3434700"
+  },
+  "label_en": "Indoor Baseball",
+  "wikidata": "Q135073152"
+ },
+ {
+  "ids": {
+   "igdb": "wishbind",
+   "steam": "3468390"
+  },
+  "label_en": "Wishbind",
+  "wikidata": "Q135074152"
  },
  {
   "ids": {
@@ -1177,5 +1236,21 @@
   },
   "label_en": "101 Dogs Hidden in Madrid",
   "wikidata": "Q141481152"
+ },
+ {
+  "ids": {
+   "igdb": "selkies-salvage-and-co",
+   "steam": "4984870"
+  },
+  "label_en": "Selkie's Salvage&Co.",
+  "wikidata": "Q142313152"
+ },
+ {
+  "ids": {
+   "igdb": "horns-of-deliverance",
+   "steam": "4080520"
+  },
+  "label_en": "Horns of Deliverance",
+  "wikidata": "Q142314152"
  }
 ]

@@ -913,6 +913,14 @@
  },
  {
   "ids": {
+   "igdb": "daemonclaw-origins-of-nnar",
+   "steam": "1117920"
+  },
+  "label_en": "DaemonClaw: Origins of Nnar",
+  "wikidata": "Q134967689"
+ },
+ {
+  "ids": {
    "igdb": "phaseworm",
    "steam": "1287790"
   },
@@ -981,11 +989,29 @@
  },
  {
   "ids": {
+   "howlongtobeat": "146162",
+   "igdb": "little-problems",
+   "mobygames": "247674",
+   "steam": "2653470"
+  },
+  "label_en": "Little Problems: A Cozy Detective Game",
+  "wikidata": "Q135044689"
+ },
+ {
+  "ids": {
    "igdb": "pigeon",
    "steam": "2721260"
   },
   "label_en": "PIGEONS",
   "wikidata": "Q135046689"
+ },
+ {
+  "ids": {
+   "igdb": "tales-of-old-dominus",
+   "steam": "2761000"
+  },
+  "label_en": "Tales of Old: Dominus",
+  "wikidata": "Q135047689"
  },
  {
   "ids": {
@@ -1030,11 +1056,28 @@
  },
  {
   "ids": {
+   "igdb": "evoids",
+   "steam": "3140290"
+  },
+  "label_en": "Evoids",
+  "wikidata": "Q135059689"
+ },
+ {
+  "ids": {
    "igdb": "neet-nectars-abysmally-small-assortment",
    "steam": "3227280"
   },
   "label_en": "NEETNectar's Abysmally Small Assortment",
   "wikidata": "Q135062689"
+ },
+ {
+  "ids": {
+   "igdb": "tic-tactic",
+   "mobygames": "248095",
+   "steam": "3256850"
+  },
+  "label_en": "Tic Tactic",
+  "wikidata": "Q135063689"
  },
  {
   "ids": {
@@ -1101,6 +1144,14 @@
  },
  {
   "ids": {
+   "igdb": "hiss-and-hunt",
+   "steam": "3652210"
+  },
+  "label_en": "Hiss & Hunt",
+  "wikidata": "Q135078689"
+ },
+ {
+  "ids": {
    "howlongtobeat": "168296",
    "igdb": "go-go-beetle-roller",
    "steam": "3699950"
@@ -1148,5 +1199,30 @@
   },
   "label_en": "Trials Survivors",
   "wikidata": "Q141480689"
+ },
+ {
+  "ids": {
+   "igdb": "out-of-the-park-baseball-27",
+   "mobygames": "266145",
+   "steam": "4045750"
+  },
+  "label_en": "Out of the Park Baseball 27",
+  "wikidata": "Q142089689"
+ },
+ {
+  "ids": {
+   "igdb": "far-mining",
+   "steam": "4685070"
+  },
+  "label_en": "Far Mining",
+  "wikidata": "Q142313689"
+ },
+ {
+  "ids": {
+   "igdb": "rebirth-fantasy-online",
+   "steam": "1025260"
+  },
+  "label_en": "Rebirth Fantasy Online",
+  "wikidata": "Q142316689"
  }
 ]

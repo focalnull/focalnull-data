@@ -1080,6 +1080,14 @@
  },
  {
   "ids": {
+   "igdb": "pokertown-cheaters-paradise",
+   "steam": "3417310"
+  },
+  "label_en": "Pokertown: Cheater's Paradise",
+  "wikidata": "Q135072576"
+ },
+ {
+  "ids": {
    "igdb": "alacrity",
    "steam": "3447340"
   },
@@ -1088,11 +1096,36 @@
  },
  {
   "ids": {
+   "gog": "game/murder_is_game_over_murder_otaku",
+   "igdb": "murder-is-game-over-murder-otaku",
+   "steam": "3485220"
+  },
+  "label_en": "Murder Is Game Over: Murder Otaku",
+  "wikidata": "Q135074576"
+ },
+ {
+  "ids": {
+   "igdb": "teaparty-in-candyworld",
+   "steam": "3524070"
+  },
+  "label_en": "Teaparty in Candyworld",
+  "wikidata": "Q135075576"
+ },
+ {
+  "ids": {
    "igdb": "chuck-nolemland-the-starving-kid",
    "steam": "3565820"
   },
   "label_en": "Chuck Nolemland: The Starving Kid",
   "wikidata": "Q135076576"
+ },
+ {
+  "ids": {
+   "igdb": "node-math",
+   "steam": "3648370"
+  },
+  "label_en": "Node Math",
+  "wikidata": "Q135078576"
  },
  {
   "ids": {
@@ -1181,5 +1214,21 @@
  {
   "label_en": "Gundam Blitz Order",
   "wikidata": "Q141779576"
+ },
+ {
+  "ids": {
+   "igdb": "starforged-legacy",
+   "steam": "3353390"
+  },
+  "label_en": "Starforged Legacy",
+  "wikidata": "Q142314576"
+ },
+ {
+  "ids": {
+   "igdb": "unseasonable-flowering",
+   "steam": "4487460"
+  },
+  "label_en": "Unseasonable Flowering",
+  "wikidata": "Q142317576"
  }
 ]

@@ -254,6 +254,14 @@
   "wikidata": "Q55080149"
  },
  {
+  "ids": {
+   "igdb": "fate-seeker--1",
+   "steam": "882790"
+  },
+  "label_en": "Fate Seeker",
+  "wikidata": "Q56273149"
+ },
+ {
   "enwiki": "NASCAR Racing (video game)",
   "ids": {
    "igdb": "nascar-racing",
@@ -928,6 +936,14 @@
  },
  {
   "ids": {
+   "igdb": "legacys-allure--1",
+   "steam": "2180040"
+  },
+  "label_en": "Legacy's Allure",
+  "wikidata": "Q135015149"
+ },
+ {
+  "ids": {
    "igdb": "dance-fight",
    "steam": "2229380"
   },
@@ -976,6 +992,14 @@
   },
   "label_en": "SCP Foundation: ITTLG - Chapter 1",
   "wikidata": "Q135024149"
+ },
+ {
+  "ids": {
+   "igdb": "riftstorm",
+   "steam": "2282790"
+  },
+  "label_en": "RIFTSTORM",
+  "wikidata": "Q135026149"
  },
  {
   "ids": {
@@ -1124,6 +1148,14 @@
  },
  {
   "ids": {
+   "igdb": "eyes-of-rain",
+   "steam": "3272510"
+  },
+  "label_en": "Eyes of Rain",
+  "wikidata": "Q135064149"
+ },
+ {
+  "ids": {
    "igdb": "population-quiz",
    "steam": "3331420"
   },
@@ -1173,6 +1205,14 @@
  },
  {
   "ids": {
+   "igdb": "luna-obscura",
+   "steam": "3674110"
+  },
+  "label_en": "LUNA: Obscura",
+  "wikidata": "Q135079149"
+ },
+ {
+  "ids": {
    "steam": "3725220"
   },
   "label_en": "Weed Wacker Warrior",
@@ -1214,5 +1254,29 @@
   },
   "label_en": "AfterZero: The Last Drive",
   "wikidata": "Q141955149"
+ },
+ {
+  "ids": {
+   "igdb": "dating-4-girls",
+   "steam": "4005300"
+  },
+  "label_en": "Dating 4 Girls",
+  "wikidata": "Q142313149"
+ },
+ {
+  "ids": {
+   "igdb": "tankenstein",
+   "steam": "3814340"
+  },
+  "label_en": "Tankenstein",
+  "wikidata": "Q142314149"
+ },
+ {
+  "ids": {
+   "igdb": "tower-lords",
+   "steam": "3905630"
+  },
+  "label_en": "Tower Lords",
+  "wikidata": "Q142317149"
  }
 ]

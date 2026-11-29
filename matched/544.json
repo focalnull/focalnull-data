@@ -819,6 +819,17 @@
   "wikidata": "Q126697544"
  },
  {
+  "enwiki": "Near-Mage",
+  "ids": {
+   "gog": "game/nearmage",
+   "igdb": "near-mage",
+   "pcgamingwiki": "Near-Mage",
+   "steam": "1685870"
+  },
+  "label_en": "Near-Mage",
+  "wikidata": "Q130366544"
+ },
+ {
   "ids": {
    "gog": "game/cats_hidden_in_maple_hollow",
    "igdb": "cats-hidden-in-maple-hollow",
@@ -857,6 +868,14 @@
  },
  {
   "ids": {
+   "igdb": "reptilian-rising",
+   "steam": "1625460"
+  },
+  "label_en": "Reptilian Rising",
+  "wikidata": "Q134994544"
+ },
+ {
+  "ids": {
    "steam": "2200530"
   },
   "label_en": "ChessBase 17 Steam Edition",
@@ -878,6 +897,16 @@
   },
   "label_en": "Sakura Hime 4",
   "wikidata": "Q135018544"
+ },
+ {
+  "ids": {
+   "gog": "game/heavy_hearts",
+   "igdb": "heavy-hearts",
+   "mobygames": "256033",
+   "steam": "1920840"
+  },
+  "label_en": "Heavy Hearts",
+  "wikidata": "Q135021544"
  },
  {
   "ids": {
@@ -978,6 +1007,14 @@
  },
  {
   "ids": {
+   "igdb": "cyberpunk-inquisitor",
+   "steam": "2957350"
+  },
+  "label_en": "Cyberpunk Inquisitor",
+  "wikidata": "Q135053544"
+ },
+ {
+  "ids": {
    "igdb": "simarket-supermarket-simulator",
    "mobygames": "244044",
    "steam": "2988080"
@@ -1018,6 +1055,14 @@
   },
   "label_en": "Sportvida CyberDash",
   "wikidata": "Q135059544"
+ },
+ {
+  "ids": {
+   "igdb": "verde",
+   "steam": "3164310"
+  },
+  "label_en": "Verde and the Echoing Water",
+  "wikidata": "Q135060544"
  },
  {
   "ids": {
@@ -1066,6 +1111,22 @@
  },
  {
   "ids": {
+   "igdb": "dig-and-decode",
+   "steam": "3603570"
+  },
+  "label_en": "Dig & Decode",
+  "wikidata": "Q135077544"
+ },
+ {
+  "ids": {
+   "igdb": "anomalous-railroad-crossing",
+   "steam": "3691680"
+  },
+  "label_en": "Anomalous Railroad Crossing",
+  "wikidata": "Q135079544"
+ },
+ {
+  "ids": {
    "igdb": "knights-saga-evil-goblins",
    "steam": "2810110"
   },
@@ -1101,5 +1162,29 @@
   },
   "label_en": "101 Dogs Hidden in Amsterdam",
   "wikidata": "Q141480544"
+ },
+ {
+  "ids": {
+   "igdb": "love-in-summer",
+   "steam": "4767430"
+  },
+  "label_en": "Love in Summer",
+  "wikidata": "Q142313544"
+ },
+ {
+  "ids": {
+   "igdb": "the-hust-banhmi",
+   "steam": "4530780"
+  },
+  "label_en": "The Hust Banhmi",
+  "wikidata": "Q142314544"
+ },
+ {
+  "ids": {
+   "igdb": "dread-admiral",
+   "steam": "4492990"
+  },
+  "label_en": "Dread Admiral",
+  "wikidata": "Q142317544"
  }
 ]

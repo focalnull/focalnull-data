@@ -1093,6 +1093,14 @@
  },
  {
   "ids": {
+   "igdb": "orcs-will-never-be-slaves",
+   "steam": "3188460"
+  },
+  "label_en": "Orcs Will Never Be Slaves",
+  "wikidata": "Q135061304"
+ },
+ {
+  "ids": {
    "igdb": "league-of-tacticians-path-of-tarkan",
    "steam": "3216610"
   },
@@ -1113,6 +1121,23 @@
   },
   "label_en": "Prophecrawl",
   "wikidata": "Q135064304"
+ },
+ {
+  "ids": {
+   "gog": "game/868back",
+   "igdb": "868-back",
+   "steam": "3304110"
+  },
+  "label_en": "868-BACK",
+  "wikidata": "Q135065304"
+ },
+ {
+  "ids": {
+   "igdb": "walk-the-frog",
+   "steam": "3336240"
+  },
+  "label_en": "Walk The Frog",
+  "wikidata": "Q135066304"
  },
  {
   "ids": {
@@ -1140,6 +1165,14 @@
  },
  {
   "ids": {
+   "igdb": "work-life-balance",
+   "steam": "3736550"
+  },
+  "label_en": "Work Life Balance",
+  "wikidata": "Q135080304"
+ },
+ {
+  "ids": {
    "igdb": "lost-souls--2",
    "steam": "2932590"
   },
@@ -1149,5 +1182,21 @@
  {
   "label_en": "Snowboard Heaven",
   "wikidata": "Q137596304"
+ },
+ {
+  "ids": {
+   "igdb": "barking-from-the-dark",
+   "steam": "4398770"
+  },
+  "label_en": "Barking from the Dark",
+  "wikidata": "Q142314304"
+ },
+ {
+  "ids": {
+   "igdb": "hockey-legacy-manager-26",
+   "steam": "3914710"
+  },
+  "label_en": "Hockey Legacy Manager 26",
+  "wikidata": "Q142317304"
  }
 ]

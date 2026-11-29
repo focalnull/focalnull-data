@@ -1044,6 +1044,14 @@
  },
  {
   "ids": {
+   "igdb": "item-collector-ball",
+   "steam": "2732590"
+  },
+  "label_en": "Item Collector Ball",
+  "wikidata": "Q135046966"
+ },
+ {
+  "ids": {
    "igdb": "unknown-signal",
    "steam": "2808760"
   },
@@ -1177,6 +1185,14 @@
  },
  {
   "ids": {
+   "igdb": "my-goth-girl",
+   "steam": "3621840"
+  },
+  "label_en": "My Goth Girl",
+  "wikidata": "Q135077966"
+ },
+ {
+  "ids": {
    "igdb": "shards-of-dread",
    "steam": "3666830"
   },
@@ -1224,5 +1240,13 @@
   },
   "label_en": "Expendabots",
   "wikidata": "Q140129966"
+ },
+ {
+  "ids": {
+   "igdb": "fantasykingdom",
+   "steam": "2995500"
+  },
+  "label_en": "FantasyKingdom",
+  "wikidata": "Q142316966"
  }
 ]

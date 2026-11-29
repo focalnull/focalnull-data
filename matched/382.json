@@ -996,6 +996,14 @@
  },
  {
   "ids": {
+   "igdb": "endless-vine",
+   "steam": "3378340"
+  },
+  "label_en": "Endless Vine",
+  "wikidata": "Q135071382"
+ },
+ {
+  "ids": {
    "igdb": "battle-mayhem",
    "steam": "3441600"
   },
@@ -1004,11 +1012,27 @@
  },
  {
   "ids": {
+   "igdb": "take-you-home",
+   "steam": "3516450"
+  },
+  "label_en": "Take You Home",
+  "wikidata": "Q135075382"
+ },
+ {
+  "ids": {
    "igdb": "gnollhack--1",
    "steam": "3558190"
   },
   "label_en": "GnollHack",
   "wikidata": "Q135076382"
+ },
+ {
+  "ids": {
+   "igdb": "nekogumi",
+   "steam": "3597890"
+  },
+  "label_en": "Nekogumi",
+  "wikidata": "Q135077382"
  },
  {
   "ids": {
@@ -1083,5 +1107,13 @@
   },
   "label_en": "Lazare's Sacrifice",
   "wikidata": "Q141695382"
+ },
+ {
+  "ids": {
+   "igdb": "psalm-2",
+   "steam": "3916260"
+  },
+  "label_en": "Psalm 2",
+  "wikidata": "Q142313382"
  }
 ]

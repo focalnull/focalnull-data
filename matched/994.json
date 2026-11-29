@@ -902,6 +902,14 @@
  },
  {
   "ids": {
+   "igdb": "outside-the-blocks",
+   "steam": "2350220"
+  },
+  "label_en": "Outside the Blocks",
+  "wikidata": "Q135027994"
+ },
+ {
+  "ids": {
    "igdb": "grim-world-survival",
    "steam": "2365120"
   },
@@ -960,6 +968,14 @@
  },
  {
   "ids": {
+   "igdb": "zombiehood",
+   "steam": "3003120"
+  },
+  "label_en": "Zombiehood",
+  "wikidata": "Q135054994"
+ },
+ {
+  "ids": {
    "igdb": "forgotten-fears",
    "steam": "3028210"
   },
@@ -981,6 +997,14 @@
   },
   "label_en": "Akhena: Age of Evil",
   "wikidata": "Q135057994"
+ },
+ {
+  "ids": {
+   "igdb": "victim-10-pm",
+   "steam": "3177660"
+  },
+  "label_en": "Victim 10 PM",
+  "wikidata": "Q135060994"
  },
  {
   "ids": {
@@ -1027,6 +1051,30 @@
   },
   "label_en": "Magic Typo",
   "wikidata": "Q135075994"
+ },
+ {
+  "ids": {
+   "igdb": "dss-2-war-industry",
+   "steam": "3582440"
+  },
+  "label_en": "DSS 2: War Industry",
+  "wikidata": "Q135076994"
+ },
+ {
+  "ids": {
+   "igdb": "black-hole-fishing",
+   "steam": "3667390"
+  },
+  "label_en": "Black Hole Fishing",
+  "wikidata": "Q135078994"
+ },
+ {
+  "ids": {
+   "igdb": "antivirus-protocol",
+   "steam": "3716650"
+  },
+  "label_en": "Antivirus PROTOCOL",
+  "wikidata": "Q135079994"
  },
  {
   "ids": {
@@ -1098,5 +1146,29 @@
   },
   "label_en": "Spooky Tales",
   "wikidata": "Q142144994"
+ },
+ {
+  "ids": {
+   "igdb": "breeding-city-welcomes-you",
+   "steam": "3609640"
+  },
+  "label_en": "Breeding City Welcomes you",
+  "wikidata": "Q142313994"
+ },
+ {
+  "ids": {
+   "igdb": "acceptable-losses",
+   "steam": "3884200"
+  },
+  "label_en": "Acceptable Losses",
+  "wikidata": "Q142315994"
+ },
+ {
+  "ids": {
+   "igdb": "libertine-king-of-hearts",
+   "steam": "4383570"
+  },
+  "label_en": "Libertine: King of Hearts",
+  "wikidata": "Q142316994"
  }
 ]

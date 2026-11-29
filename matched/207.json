@@ -938,6 +938,14 @@
  },
  {
   "ids": {
+   "igdb": "byte",
+   "steam": "2946750"
+  },
+  "label_en": "BYTE",
+  "wikidata": "Q135053207"
+ },
+ {
+  "ids": {
    "mobygames": "225740",
    "steam": "2978870"
   },
@@ -984,6 +992,14 @@
   },
   "label_en": "Streaming ON! VTuber Training",
   "wikidata": "Q135074207"
+ },
+ {
+  "ids": {
+   "igdb": "gun-in-a-well",
+   "steam": "3509950"
+  },
+  "label_en": "Gun in a Well",
+  "wikidata": "Q135075207"
  },
  {
   "ids": {
@@ -1075,5 +1091,21 @@
   },
   "label_en": "Cat and Paste!",
   "wikidata": "Q141696207"
+ },
+ {
+  "ids": {
+   "igdb": "the-gate-must-stand",
+   "steam": "3975750"
+  },
+  "label_en": "The Gate Must Stand",
+  "wikidata": "Q142314207"
+ },
+ {
+  "ids": {
+   "igdb": "my-military-life",
+   "steam": "1590700"
+  },
+  "label_en": "My Military Life",
+  "wikidata": "Q142317207"
  }
 ]

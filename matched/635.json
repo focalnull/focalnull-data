@@ -1063,6 +1063,14 @@
  },
  {
   "ids": {
+   "igdb": "heart-cage",
+   "steam": "2570850"
+  },
+  "label_en": "Heart Cage",
+  "wikidata": "Q135042635"
+ },
+ {
+  "ids": {
    "igdb": "easter-bunny--1",
    "steam": "2652050"
   },
@@ -1077,6 +1085,14 @@
   },
   "label_en": "Last Caveman",
   "wikidata": "Q135046635"
+ },
+ {
+  "ids": {
+   "igdb": "thorgard",
+   "steam": "2829500"
+  },
+  "label_en": "Thorgard",
+  "wikidata": "Q135049635"
  },
  {
   "ids": {
@@ -1156,6 +1172,14 @@
  },
  {
   "ids": {
+   "igdb": "anglingtimes",
+   "steam": "3166990"
+  },
+  "label_en": "AnglingTimes",
+  "wikidata": "Q135060635"
+ },
+ {
+  "ids": {
    "pcgamingwiki": "I_Got_Lost_in_an_All-Female_Elf_Village_and_Can't_Leave_Until_I've_Impregnated_Everyone",
    "steam": "3225750"
   },
@@ -1169,6 +1193,22 @@
   },
   "label_en": "Underworld Adventure",
   "wikidata": "Q135071635"
+ },
+ {
+  "ids": {
+   "igdb": "stickility",
+   "steam": "3419140"
+  },
+  "label_en": "Stickility",
+  "wikidata": "Q135072635"
+ },
+ {
+  "ids": {
+   "igdb": "cat-syndicate-istanbul",
+   "steam": "3449130"
+  },
+  "label_en": "Now I'm Home",
+  "wikidata": "Q135073635"
  },
  {
   "ids": {
@@ -1187,6 +1227,14 @@
   },
   "label_en": "Everything is Crab",
   "wikidata": "Q135075635"
+ },
+ {
+  "ids": {
+   "igdb": "survival-in-space-is-not-guaranteed",
+   "steam": "3607150"
+  },
+  "label_en": "Survival In Space Is Not Guaranteed",
+  "wikidata": "Q135077635"
  },
  {
   "ids": {
@@ -1261,5 +1309,13 @@
   },
   "label_en": "Arcadia Cafe",
   "wikidata": "Q141481635"
+ },
+ {
+  "ids": {
+   "igdb": "7-sexy-sins",
+   "steam": "1023740"
+  },
+  "label_en": "7 Sexy Sins",
+  "wikidata": "Q142313635"
  }
 ]

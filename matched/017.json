@@ -996,6 +996,18 @@
   "wikidata": "Q126697017"
  },
  {
+  "ids": {
+   "epic": "welcome-to-empyreum-f29a56",
+   "gog": "game/welcome_to_empyreum",
+   "igdb": "welcome-to-empyreum",
+   "mobygames": "230894",
+   "pcgamingwiki": "Welcome_to_Empyreum",
+   "steam": "1807220"
+  },
+  "label_en": "Welcome to Empyreum",
+  "wikidata": "Q130377017"
+ },
+ {
   "label_en": "Black Beacon",
   "wikidata": "Q131620017"
  },
@@ -1092,6 +1104,14 @@
   },
   "label_en": "Jackpot Bennaction - B05 : Discover The Mystery Combination",
   "wikidata": "Q135024017"
+ },
+ {
+  "ids": {
+   "igdb": "midwest-90-rapid-city",
+   "steam": "1818480"
+  },
+  "label_en": "Midwest 90: Rapid City",
+  "wikidata": "Q135025017"
  },
  {
   "ids": {
@@ -1225,6 +1245,14 @@
  },
  {
   "ids": {
+   "igdb": "hand-cooking-simulator-multi-chef",
+   "steam": "3179160"
+  },
+  "label_en": "Chef Hands : Kitchen Mayhem",
+  "wikidata": "Q135061017"
+ },
+ {
+  "ids": {
    "steam": "3207730"
   },
   "label_en": "BeyondThere",
@@ -1298,6 +1326,14 @@
  },
  {
   "ids": {
+   "igdb": "jolly-land-adventure",
+   "steam": "3624050"
+  },
+  "label_en": "Jolly Land Adventure",
+  "wikidata": "Q135078017"
+ },
+ {
+  "ids": {
    "igdb": "100-men-vs-gorilla",
    "steam": "3717980"
   },
@@ -1342,5 +1378,21 @@
   },
   "label_en": "Silicon Girl",
   "wikidata": "Q141481017"
+ },
+ {
+  "ids": {
+   "igdb": "space-savory",
+   "steam": "3760770"
+  },
+  "label_en": "Space Savory",
+  "wikidata": "Q141482017"
+ },
+ {
+  "ids": {
+   "igdb": "electoral-carnage",
+   "steam": "3706810"
+  },
+  "label_en": "Electoral Carnage",
+  "wikidata": "Q142313017"
  }
 ]

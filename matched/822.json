@@ -1097,6 +1097,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "76610",
+   "igdb": "divinum",
+   "pcgamingwiki": "Divinum",
+   "steam": "1148130"
+  },
+  "label_en": "Divinum",
+  "wikidata": "Q134967822"
+ },
+ {
+  "ids": {
    "igdb": "the-zone-stalker-stories",
    "steam": "1299540"
   },
@@ -1243,6 +1253,14 @@
  },
  {
   "ids": {
+   "igdb": "heroes-for-hire",
+   "steam": "2836070"
+  },
+  "label_en": "Heroes For Hire",
+  "wikidata": "Q135049822"
+ },
+ {
+  "ids": {
    "igdb": "strongest-imp",
    "steam": "2868760"
   },
@@ -1330,6 +1348,14 @@
  },
  {
   "ids": {
+   "igdb": "snake-party-extreme",
+   "steam": "3658310"
+  },
+  "label_en": "Snake Party Extreme",
+  "wikidata": "Q135078822"
+ },
+ {
+  "ids": {
    "igdb": "idle-transport-tycoon",
    "steam": "2501160"
   },
@@ -1387,5 +1413,13 @@
   },
   "label_en": "The Doodle Palette",
   "wikidata": "Q141480822"
+ },
+ {
+  "ids": {
+   "igdb": "liminal-waters",
+   "steam": "4015300"
+  },
+  "label_en": "Liminal Waters",
+  "wikidata": "Q142316822"
  }
 ]

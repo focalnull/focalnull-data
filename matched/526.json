@@ -1217,6 +1217,14 @@
  },
  {
   "ids": {
+   "igdb": "a-days-work--1",
+   "steam": "3482550"
+  },
+  "label_en": "A Day's Work",
+  "wikidata": "Q135074526"
+ },
+ {
+  "ids": {
    "igdb": "daily-driven-racer",
    "steam": "3522180"
   },
@@ -1236,6 +1244,14 @@
   },
   "label_en": "Rainy Day",
   "wikidata": "Q135078526"
+ },
+ {
+  "ids": {
+   "igdb": "tow-game",
+   "steam": "3690870"
+  },
+  "label_en": "Tow Game",
+  "wikidata": "Q135079526"
  },
  {
   "ids": {
@@ -1273,5 +1289,21 @@
   },
   "label_en": "SCP-3008: Infinite Store",
   "wikidata": "Q141481526"
+ },
+ {
+  "ids": {
+   "igdb": "shreddead",
+   "steam": "4704520"
+  },
+  "label_en": "ShredDead",
+  "wikidata": "Q142313526"
+ },
+ {
+  "ids": {
+   "igdb": "henapoland",
+   "steam": "2627540"
+  },
+  "label_en": "HenapoLand",
+  "wikidata": "Q142317526"
  }
 ]

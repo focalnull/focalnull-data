@@ -923,6 +923,14 @@
  },
  {
   "ids": {
+   "igdb": "myrmidon",
+   "steam": "3247270"
+  },
+  "label_en": "Myrmidon",
+  "wikidata": "Q133162613"
+ },
+ {
+  "ids": {
    "epic": "forgotlings-2cb892",
    "gog": "game/forgotlings",
    "howlongtobeat": "129735",
@@ -1052,6 +1060,14 @@
  },
  {
   "ids": {
+   "igdb": "wild-city",
+   "steam": "2436970"
+  },
+  "label_en": "Wild City",
+  "wikidata": "Q135031613"
+ },
+ {
+  "ids": {
    "igdb": "waking-tides",
    "mobygames": "224074",
    "steam": "2475480"
@@ -1067,6 +1083,26 @@
   },
   "label_en": "Slay the Minotaur",
   "wikidata": "Q135033613"
+ },
+ {
+  "ids": {
+   "epic": "farmers-dynasty-2-aea265",
+   "gog": "game/farmers_dynasty_2",
+   "igdb": "farmers-dynasty-2",
+   "mobygames": "258501",
+   "pcgamingwiki": "Farmer's_Dynasty_2",
+   "steam": "2569670"
+  },
+  "label_en": "Farmer's Dynasty 2",
+  "wikidata": "Q135042613"
+ },
+ {
+  "ids": {
+   "igdb": "the-daily-life-of-serving-doll",
+   "steam": "2651420"
+  },
+  "label_en": "The Daily Life of Serving Doll",
+  "wikidata": "Q135044613"
  },
  {
   "ids": {
@@ -1099,6 +1135,14 @@
   },
   "label_en": "Busty Milf and Summer Country Sex Life",
   "wikidata": "Q135048613"
+ },
+ {
+  "ids": {
+   "igdb": "cuties-monster-girl",
+   "steam": "2861070"
+  },
+  "label_en": "Cuties Monster Girl",
+  "wikidata": "Q135050613"
  },
  {
   "ids": {
@@ -1184,6 +1228,14 @@
  },
  {
   "ids": {
+   "igdb": "exit-zone",
+   "steam": "3254020"
+  },
+  "label_en": "HalloweenTerror",
+  "wikidata": "Q135063613"
+ },
+ {
+  "ids": {
    "steam": "3284760"
   },
   "label_en": "Pigeon's Mission",
@@ -1236,6 +1288,14 @@
   },
   "label_en": "Deadly Joy",
   "wikidata": "Q135076613"
+ },
+ {
+  "ids": {
+   "igdb": "box-stocks",
+   "steam": "3606390"
+  },
+  "label_en": "Box Stocks",
+  "wikidata": "Q135077613"
  },
  {
   "ids": {
@@ -1319,5 +1379,21 @@
   },
   "label_en": "67 Minutes in Heaven",
   "wikidata": "Q141481613"
+ },
+ {
+  "ids": {
+   "igdb": "trust-me-i-nailed-it",
+   "steam": "4311000"
+  },
+  "label_en": "Trust Me, I Nailed It",
+  "wikidata": "Q142313613"
+ },
+ {
+  "ids": {
+   "igdb": "yetiparty",
+   "steam": "3823130"
+  },
+  "label_en": "YetiParty",
+  "wikidata": "Q142314613"
  }
 ]

@@ -861,6 +861,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "128236",
+   "igdb": "emberbane",
+   "mobygames": "255898",
+   "steam": "2085310"
+  },
+  "label_en": "Emberbane",
+  "wikidata": "Q135019053"
+ },
+ {
+  "ids": {
    "igdb": "desire-ninja",
    "mobygames": "223066",
    "steam": "1834390"
@@ -893,6 +903,14 @@
   },
   "label_en": "yni^",
   "wikidata": "Q135026053"
+ },
+ {
+  "ids": {
+   "igdb": "no-stone-unturned",
+   "steam": "2453640"
+  },
+  "label_en": "No Stone Unturned",
+  "wikidata": "Q135032053"
  },
  {
   "ids": {
@@ -977,11 +995,29 @@
  },
  {
   "ids": {
+   "igdb": "a-byte-war",
+   "steam": "2973340"
+  },
+  "label_en": "A Byte War",
+  "wikidata": "Q135054053"
+ },
+ {
+  "ids": {
    "igdb": "groovy-labs",
    "steam": "3029800"
   },
   "label_en": "Groovy Labs",
   "wikidata": "Q135056053"
+ },
+ {
+  "ids": {
+   "igdb": "kill-the-music",
+   "mobygames": "252396",
+   "pcgamingwiki": "Kill_The_Music",
+   "steam": "3093050"
+  },
+  "label_en": "Kill the Music",
+  "wikidata": "Q135058053"
  },
  {
   "ids": {
@@ -1028,6 +1064,14 @@
   },
   "label_en": "ZipSokoban",
   "wikidata": "Q135072053"
+ },
+ {
+  "ids": {
+   "igdb": "moon-break",
+   "steam": "3626340"
+  },
+  "label_en": "Moon Break",
+  "wikidata": "Q135078053"
  },
  {
   "ids": {
@@ -1115,5 +1159,28 @@
   },
   "label_en": "Shin Kaitei Gunkan: Kōtetsu no Kodoku",
   "wikidata": "Q141509053"
+ },
+ {
+  "ids": {
+   "mobygames": "25789"
+  },
+  "label_en": "Ultimate Football '95",
+  "wikidata": "Q142294053"
+ },
+ {
+  "ids": {
+   "igdb": "upload-labs",
+   "steam": "3606890"
+  },
+  "label_en": "Upload Labs",
+  "wikidata": "Q142312053"
+ },
+ {
+  "ids": {
+   "igdb": "fear-of-hot-water-ghost",
+   "steam": "3558300"
+  },
+  "label_en": "Fear of Hot Water Ghost",
+  "wikidata": "Q142316053"
  }
 ]

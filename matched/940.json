@@ -1253,6 +1253,14 @@
  },
  {
   "ids": {
+   "igdb": "low-signal",
+   "steam": "3356250"
+  },
+  "label_en": "Low_Signal",
+  "wikidata": "Q135066940"
+ },
+ {
+  "ids": {
    "steam": "3428840"
   },
   "label_en": "Countryballs: Rise of Europe",
@@ -1274,6 +1282,14 @@
   },
   "label_en": "Empower Your Intent",
   "wikidata": "Q135074940"
+ },
+ {
+  "ids": {
+   "igdb": "lost-child--1",
+   "steam": "3540530"
+  },
+  "label_en": "Lost Child",
+  "wikidata": "Q135075940"
  },
  {
   "ids": {
@@ -1390,5 +1406,29 @@
   },
   "label_en": "Stellar Cafe",
   "wikidata": "Q141494940"
+ },
+ {
+  "ids": {
+   "igdb": "tidy-up-together",
+   "steam": "4950470"
+  },
+  "label_en": "Tidy Up Together",
+  "wikidata": "Q142313940"
+ },
+ {
+  "ids": {
+   "igdb": "pixel-survivors-defense",
+   "steam": "3878090"
+  },
+  "label_en": "Pixel Survivors: Defense",
+  "wikidata": "Q142315940"
+ },
+ {
+  "ids": {
+   "igdb": "platyguard-swarm-slayer--1",
+   "steam": "4265120"
+  },
+  "label_en": "Platyguard: Swarm Slayer",
+  "wikidata": "Q142316940"
  }
 ]

@@ -997,6 +997,14 @@
  },
  {
   "ids": {
+   "igdb": "cerebral",
+   "steam": "2204820"
+  },
+  "label_en": "Cerebral",
+  "wikidata": "Q135015640"
+ },
+ {
+  "ids": {
    "igdb": "shori-conquest",
    "steam": "2000560"
   },
@@ -1055,6 +1063,15 @@
  },
  {
   "ids": {
+   "igdb": "dead-in-antares",
+   "mobygames": "255681",
+   "steam": "2511800"
+  },
+  "label_en": "Dead in Antares",
+  "wikidata": "Q135033640"
+ },
+ {
+  "ids": {
    "igdb": "dj-clicker-world-tour",
    "steam": "2571200"
   },
@@ -1073,6 +1090,14 @@
  },
  {
   "ids": {
+   "igdb": "pight",
+   "steam": "2682270"
+  },
+  "label_en": "Pight",
+  "wikidata": "Q135045640"
+ },
+ {
+  "ids": {
    "igdb": "lorhaven-cursed-war",
    "steam": "2719600"
   },
@@ -1086,6 +1111,22 @@
   },
   "label_en": "Count 427",
   "wikidata": "Q135049640"
+ },
+ {
+  "ids": {
+   "igdb": "a-twisted-place--1",
+   "steam": "2929020"
+  },
+  "label_en": "A Twisted Place",
+  "wikidata": "Q135052640"
+ },
+ {
+  "ids": {
+   "igdb": "lost-resolve",
+   "steam": "2990840"
+  },
+  "label_en": "Lost Resolve",
+  "wikidata": "Q135054640"
  },
  {
   "ids": {
@@ -1114,6 +1155,15 @@
  },
  {
   "ids": {
+   "epic": "bigfoot-life-7ee7e4",
+   "igdb": "bigfoot-life",
+   "steam": "3108130"
+  },
+  "label_en": "Bigfoot Life",
+  "wikidata": "Q135058640"
+ },
+ {
+  "ids": {
    "howlongtobeat": "164735",
    "igdb": "do-no-harm--1",
    "mobygames": "238452",
@@ -1134,6 +1184,14 @@
   },
   "label_en": "Escape from Duckov",
   "wikidata": "Q135060640"
+ },
+ {
+  "ids": {
+   "igdb": "alder-forge-2",
+   "steam": "3197590"
+  },
+  "label_en": "Alder Forge 2",
+  "wikidata": "Q135061640"
  },
  {
   "ids": {
@@ -1200,6 +1258,14 @@
  },
  {
   "ids": {
+   "igdb": "price-of-a-life",
+   "steam": "3650390"
+  },
+  "label_en": "Price of a life",
+  "wikidata": "Q135078640"
+ },
+ {
+  "ids": {
    "igdb": "just-another-platformer",
    "steam": "3138890"
   },
@@ -1249,5 +1315,13 @@
   },
   "label_en": "Zumba World: The Marble Monster Adventure",
   "wikidata": "Q141481640"
+ },
+ {
+  "ids": {
+   "igdb": "csc-space-mmo",
+   "steam": "895040"
+  },
+  "label_en": "CSC | Space MMO",
+  "wikidata": "Q142313640"
  }
 ]

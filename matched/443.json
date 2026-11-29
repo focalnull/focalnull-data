@@ -172,7 +172,8 @@
  },
  {
   "ids": {
-   "igdb": "vampirdzhija-vjedogonia"
+   "igdb": "vampirdzhija-vjedogonia",
+   "mobygames": "174665"
   },
   "label_en": "Vampirdzhija Vjedogonia",
   "wikidata": "Q11416443"
@@ -916,6 +917,14 @@
  },
  {
   "ids": {
+   "igdb": "rail-fights",
+   "steam": "1914600"
+  },
+  "label_en": "Rail Fights",
+  "wikidata": "Q135021443"
+ },
+ {
+  "ids": {
    "steam": "1661210"
   },
   "label_en": "wav ocs game",
@@ -948,6 +957,22 @@
  },
  {
   "ids": {
+   "igdb": "new-heaven",
+   "steam": "2855600"
+  },
+  "label_en": "New Heaven",
+  "wikidata": "Q135050443"
+ },
+ {
+  "ids": {
+   "igdb": "heroes-of-artadis",
+   "steam": "2888380"
+  },
+  "label_en": "Heroes of Artadis",
+  "wikidata": "Q135051443"
+ },
+ {
+  "ids": {
    "igdb": "mochi-sprint",
    "steam": "2923690"
   },
@@ -972,11 +997,27 @@
  },
  {
   "ids": {
+   "igdb": "tape-101-liminal-descent",
+   "steam": "3010380"
+  },
+  "label_en": "Tape - 101 The Backrooms",
+  "wikidata": "Q135055443"
+ },
+ {
+  "ids": {
    "igdb": "shogi--3",
    "steam": "3041100"
   },
   "label_en": "Shogi",
   "wikidata": "Q135056443"
+ },
+ {
+  "ids": {
+   "igdb": "missi",
+   "steam": "3161960"
+  },
+  "label_en": "Missi",
+  "wikidata": "Q135060443"
  },
  {
   "ids": {
@@ -1029,6 +1070,17 @@
  },
  {
   "ids": {
+   "howlongtobeat": "172248",
+   "igdb": "loan-shark",
+   "metacritic": "loan-shark",
+   "mobygames": "246777",
+   "steam": "3751730"
+  },
+  "label_en": "Loan Shark",
+  "wikidata": "Q135080443"
+ },
+ {
+  "ids": {
    "igdb": "onlyfap-fitness-baby",
    "steam": "2194800"
   },
@@ -1065,5 +1117,13 @@
   },
   "label_en": "Mesoké",
   "wikidata": "Q141481443"
+ },
+ {
+  "ids": {
+   "igdb": "scapewatch",
+   "steam": "4671380"
+  },
+  "label_en": "Scapewatch",
+  "wikidata": "Q142313443"
  }
 ]

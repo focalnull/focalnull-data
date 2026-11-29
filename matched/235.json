@@ -784,6 +784,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "170325",
+   "igdb": "injection--1",
+   "steam": "2134690"
+  },
+  "label_en": "INJECTION",
+  "wikidata": "Q135014235"
+ },
+ {
+  "ids": {
    "igdb": "superjumpworld-rage--1",
    "steam": "2233040"
   },
@@ -925,6 +934,14 @@
  },
  {
   "ids": {
+   "igdb": "ascendant-dawn",
+   "steam": "2849000"
+  },
+  "label_en": "Ascendant Dawn",
+  "wikidata": "Q135050235"
+ },
+ {
+  "ids": {
    "igdb": "24h-stories-the-cabin-in-the-forest",
    "steam": "2917220"
   },
@@ -1005,6 +1022,14 @@
  },
  {
   "ids": {
+   "igdb": "shippin",
+   "steam": "3334100"
+  },
+  "label_en": "Shippin",
+  "wikidata": "Q135066235"
+ },
+ {
+  "ids": {
    "igdb": "we-love-fish-tanks",
    "steam": "3404250"
   },
@@ -1036,6 +1061,14 @@
   },
   "label_en": "StrikeNet",
   "wikidata": "Q135075235"
+ },
+ {
+  "ids": {
+   "igdb": "enfora-star",
+   "steam": "3552750"
+  },
+  "label_en": "Enfora Star",
+  "wikidata": "Q135076235"
  },
  {
   "ids": {
@@ -1085,5 +1118,29 @@
   },
   "label_en": "Hentai Cleopatra 2",
   "wikidata": "Q141481235"
+ },
+ {
+  "ids": {
+   "igdb": "ruins-of-dawn",
+   "steam": "4364910"
+  },
+  "label_en": "Ruins of Dawn",
+  "wikidata": "Q142313235"
+ },
+ {
+  "ids": {
+   "igdb": "gon-god-of-nothing",
+   "steam": "4901260"
+  },
+  "label_en": "GON: God Of Nothing",
+  "wikidata": "Q142314235"
+ },
+ {
+  "ids": {
+   "igdb": "fururu-project-ruby",
+   "steam": "968420"
+  },
+  "label_en": "Fururu Project : Ruby",
+  "wikidata": "Q142317235"
  }
 ]

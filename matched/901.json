@@ -1030,6 +1030,14 @@
  },
  {
   "ids": {
+   "igdb": "ahhnalog-112",
+   "steam": "1826650"
+  },
+  "label_en": "Ahhnalog 112",
+  "wikidata": "Q135019901"
+ },
+ {
+  "ids": {
    "igdb": "tulips-and-windmills",
    "steam": "1883980"
   },
@@ -1043,6 +1051,14 @@
   },
   "label_en": "Hide & Chick",
   "wikidata": "Q135021901"
+ },
+ {
+  "ids": {
+   "igdb": "rogueviz-collection",
+   "steam": "2271110"
+  },
+  "label_en": "RogueViz Collection",
+  "wikidata": "Q135025901"
  },
  {
   "ids": {
@@ -1177,6 +1193,14 @@
  },
  {
   "ids": {
+   "igdb": "winter-survivor-protocol",
+   "steam": "3174500"
+  },
+  "label_en": "Winter Survivor Protocol",
+  "wikidata": "Q135060901"
+ },
+ {
+  "ids": {
    "igdb": "atomic-city",
    "steam": "3234500"
   },
@@ -1226,6 +1250,14 @@
  },
  {
   "ids": {
+   "igdb": "bonehold",
+   "steam": "3497800"
+  },
+  "label_en": "Bonehold",
+  "wikidata": "Q135074901"
+ },
+ {
+  "ids": {
    "igdb": "galactic-simulator2-stargate",
    "steam": "3538820"
   },
@@ -1239,6 +1271,14 @@
   },
   "label_en": "Mushi Mansion",
   "wikidata": "Q135078901"
+ },
+ {
+  "ids": {
+   "igdb": "taxi-average-city",
+   "steam": "3711920"
+  },
+  "label_en": "TAXI: Average City",
+  "wikidata": "Q135079901"
  },
  {
   "ids": {
@@ -1301,5 +1341,21 @@
   },
   "label_en": "Color Splash: Reptiles",
   "wikidata": "Q141481901"
+ },
+ {
+  "ids": {
+   "igdb": "taste-of-the-wind",
+   "steam": "3222890"
+  },
+  "label_en": "Taste of the Wind",
+  "wikidata": "Q142315901"
+ },
+ {
+  "ids": {
+   "igdb": "how-to-grow-your-sausage",
+   "steam": "4628250"
+  },
+  "label_en": "How to Grow Your Sausage",
+  "wikidata": "Q142316901"
  }
 ]

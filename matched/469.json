@@ -1029,6 +1029,14 @@
  },
  {
   "ids": {
+   "igdb": "category-6",
+   "steam": "2823820"
+  },
+  "label_en": "Category 6",
+  "wikidata": "Q135049469"
+ },
+ {
+  "ids": {
    "igdb": "guerra-civil",
    "mobygames": "222909",
    "steam": "2856640"
@@ -1116,11 +1124,28 @@
  },
  {
   "ids": {
+   "igdb": "hero-in-an-all-forgiving-fantasy-world-rpg",
+   "mobygames": "245600",
+   "steam": "3561800"
+  },
+  "label_en": "Hero in an All-Forgiving Fantasy World RPG",
+  "wikidata": "Q135076469"
+ },
+ {
+  "ids": {
    "igdb": "unto-the-aurora",
    "steam": "3601030"
   },
   "label_en": "Unto the Aurora",
   "wikidata": "Q135077469"
+ },
+ {
+  "ids": {
+   "igdb": "hyperfist",
+   "steam": "3689210"
+  },
+  "label_en": "HYPERFIST",
+  "wikidata": "Q135079469"
  },
  {
   "ids": {
@@ -1176,5 +1201,13 @@
   },
   "label_en": "Differences Master",
   "wikidata": "Q141481469"
+ },
+ {
+  "ids": {
+   "igdb": "dungeon-done",
+   "steam": "2939830"
+  },
+  "label_en": "Dungeon Done",
+  "wikidata": "Q142316469"
  }
 ]

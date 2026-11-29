@@ -990,6 +990,14 @@
  },
  {
   "ids": {
+   "igdb": "beyond-the-map",
+   "steam": "2896380"
+  },
+  "label_en": "Beyond the Map",
+  "wikidata": "Q135051666"
+ },
+ {
+  "ids": {
    "igdb": "boats-n-hoes",
    "steam": "2929680"
   },
@@ -1074,6 +1082,14 @@
  },
  {
   "ids": {
+   "igdb": "pragma-twice",
+   "steam": "3528840"
+  },
+  "label_en": "Pragma Twice",
+  "wikidata": "Q135075666"
+ },
+ {
+  "ids": {
    "igdb": "3d-puzzle-leafless",
    "steam": "3651720"
   },
@@ -1154,5 +1170,21 @@
   },
   "label_en": "Valentine's Day Bikini Femdom",
   "wikidata": "Q141481666"
+ },
+ {
+  "ids": {
+   "igdb": "crack-the-pack",
+   "steam": "4614210"
+  },
+  "label_en": "Crack the Pack",
+  "wikidata": "Q142313666"
+ },
+ {
+  "ids": {
+   "igdb": "unnamed-pogo-game",
+   "steam": "4925300"
+  },
+  "label_en": "Unnamed Pogo Game",
+  "wikidata": "Q142316666"
  }
 ]

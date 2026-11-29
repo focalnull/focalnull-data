@@ -854,6 +854,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "134402",
+   "igdb": "metal-slug-awakening",
+   "pcgamingwiki": "Metal_Slug:_Awakening",
+   "steam": "2963870"
+  },
+  "label_en": "Metal Slug: Awakening",
+  "wikidata": "Q127606845"
+ },
+ {
+  "ids": {
    "howlongtobeat": "129750",
    "igdb": "crashlands-2",
    "metacritic": "crashlands-2",
@@ -1170,6 +1180,38 @@
  },
  {
   "ids": {
+   "igdb": "rock-crusher",
+   "steam": "3456800"
+  },
+  "label_en": "Rock Crusher",
+  "wikidata": "Q135073845"
+ },
+ {
+  "ids": {
+   "igdb": "conveyor-belt-sushi-simulator",
+   "steam": "3536670"
+  },
+  "label_en": "Conveyor Belt Sushi Simulator",
+  "wikidata": "Q135075845"
+ },
+ {
+  "ids": {
+   "igdb": "paradise-musubi",
+   "steam": "3576360"
+  },
+  "label_en": "Paradise: Musubi",
+  "wikidata": "Q135076845"
+ },
+ {
+  "ids": {
+   "igdb": "out-of-the-ocean",
+   "steam": "3616970"
+  },
+  "label_en": "Out of the Ocean",
+  "wikidata": "Q135077845"
+ },
+ {
+  "ids": {
    "steam": "3659440"
   },
   "label_en": "FORAY",
@@ -1249,5 +1291,13 @@
   },
   "label_en": "Dwarf the Dungeonist",
   "wikidata": "Q141481845"
+ },
+ {
+  "ids": {
+   "igdb": "dont-pull-me",
+   "steam": "4423110"
+  },
+  "label_en": "Don’t Pull Me!",
+  "wikidata": "Q142317845"
  }
 ]

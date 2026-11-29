@@ -1106,6 +1106,14 @@
  },
  {
   "ids": {
+   "igdb": "anvillage",
+   "steam": "2026300"
+  },
+  "label_en": "Anvillage",
+  "wikidata": "Q135018084"
+ },
+ {
+  "ids": {
    "igdb": "upgrader",
    "steam": "2086880"
   },
@@ -1152,6 +1160,14 @@
   },
   "label_en": "Stages of Life",
   "wikidata": "Q135027084"
+ },
+ {
+  "ids": {
+   "igdb": "warlock-survivors",
+   "steam": "2352100"
+  },
+  "label_en": "Warlock Survivors",
+  "wikidata": "Q135028084"
  },
  {
   "ids": {
@@ -1293,6 +1309,14 @@
  },
  {
   "ids": {
+   "igdb": "pickscover-2",
+   "steam": "3368880"
+  },
+  "label_en": "Pickscover 2",
+  "wikidata": "Q135071084"
+ },
+ {
+  "ids": {
    "steam": "3432960"
   },
   "label_en": "Math Monster Quest",
@@ -1312,6 +1336,14 @@
   },
   "label_en": "Revive",
   "wikidata": "Q135076084"
+ },
+ {
+  "ids": {
+   "igdb": "the-organized-capy-god",
+   "steam": "3585550"
+  },
+  "label_en": "The Organized Capy God",
+  "wikidata": "Q135077084"
  },
  {
   "ids": {
@@ -1379,5 +1411,13 @@
   },
   "label_en": "Ero Girl Painter",
   "wikidata": "Q141481084"
+ },
+ {
+  "ids": {
+   "igdb": "luckrot",
+   "steam": "3823650"
+  },
+  "label_en": "Luckrot",
+  "wikidata": "Q142317084"
  }
 ]

@@ -802,6 +802,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "123597",
+   "igdb": "islands-and-trains",
+   "steam": "1957760"
+  },
+  "label_en": "Islands & Trains",
+  "wikidata": "Q125381456"
+ },
+ {
+  "ids": {
    "howlongtobeat": "103462",
    "igdb": "chef-rpg",
    "pcgamingwiki": "Chef_RPG",
@@ -1065,6 +1074,14 @@
  },
  {
   "ids": {
+   "igdb": "moonlit--2",
+   "steam": "3220470"
+  },
+  "label_en": "Moonlit",
+  "wikidata": "Q135062456"
+ },
+ {
+  "ids": {
    "igdb": "the-nutcracker-of-riepass-a-nymphs-tale-episode-2",
    "steam": "3380980"
   },
@@ -1110,6 +1127,22 @@
   },
   "label_en": "Blood & Bananas",
   "wikidata": "Q135079456"
+ },
+ {
+  "ids": {
+   "igdb": "medieval-shop-simulator--1",
+   "steam": "3753630"
+  },
+  "label_en": "Medieval Shop Simulator",
+  "wikidata": "Q135080456"
+ },
+ {
+  "ids": {
+   "igdb": "casting-whispers",
+   "steam": "2406880"
+  },
+  "label_en": "Casting Whispers",
+  "wikidata": "Q135081456"
  },
  {
   "ids": {
@@ -1174,5 +1207,21 @@
   },
   "label_en": "Vospetka Simulator",
   "wikidata": "Q141481456"
+ },
+ {
+  "ids": {
+   "igdb": "consumption-line",
+   "steam": "3919860"
+  },
+  "label_en": "Consumption Line",
+  "wikidata": "Q142316456"
+ },
+ {
+  "ids": {
+   "igdb": "rkn-block-me-telegram",
+   "steam": "886110"
+  },
+  "label_en": "RKN Block Me: Telegram",
+  "wikidata": "Q142317456"
  }
 ]

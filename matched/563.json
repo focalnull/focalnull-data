@@ -1172,6 +1172,14 @@
  },
  {
   "ids": {
+   "igdb": "trophies-a-corruption-tale",
+   "steam": "3384130"
+  },
+  "label_en": "Trophies: A Corruption Tale",
+  "wikidata": "Q135071563"
+ },
+ {
+  "ids": {
    "igdb": "o-dot-w-l-dot-one-wave-length",
    "steam": "3416680"
   },
@@ -1186,6 +1194,14 @@
   },
   "label_en": "STU THE FISHERMAN",
   "wikidata": "Q135076563"
+ },
+ {
+  "ids": {
+   "igdb": "liminal-city",
+   "steam": "3604260"
+  },
+  "label_en": "Liminal City",
+  "wikidata": "Q135077563"
  },
  {
   "ids": {
@@ -1258,6 +1274,14 @@
  },
  {
   "ids": {
+   "igdb": "silent-cleaning",
+   "steam": "3833930"
+  },
+  "label_en": "Silent Cleaning",
+  "wikidata": "Q140588563"
+ },
+ {
+  "ids": {
    "igdb": "hentai-mermaid-sirena",
    "steam": "3752510"
   },
@@ -1286,5 +1310,29 @@
  {
   "label_en": "Shock Wave: Operation JumpGate",
   "wikidata": "Q142200563"
+ },
+ {
+  "ids": {
+   "igdb": "lure-of-passion",
+   "steam": "3851570"
+  },
+  "label_en": "Lure Of Passion",
+  "wikidata": "Q142313563"
+ },
+ {
+  "ids": {
+   "igdb": "dont-let-it-starve",
+   "steam": "3930510"
+  },
+  "label_en": "Don't Let It Starve",
+  "wikidata": "Q142314563"
+ },
+ {
+  "ids": {
+   "igdb": "imperial-knights",
+   "steam": "4353650"
+  },
+  "label_en": "Imperial Knights",
+  "wikidata": "Q142317563"
  }
 ]

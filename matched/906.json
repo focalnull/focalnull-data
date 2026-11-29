@@ -923,6 +923,14 @@
  },
  {
   "ids": {
+   "igdb": "the-bunker-notes",
+   "steam": "1811190"
+  },
+  "label_en": "The Bunker Notes - Horror/Drama Visual Novel",
+  "wikidata": "Q135024906"
+ },
+ {
+  "ids": {
    "igdb": "rougle",
    "steam": "2271280"
   },
@@ -1003,6 +1011,14 @@
   },
   "label_en": "Action Fubuki",
   "wikidata": "Q135048906"
+ },
+ {
+  "ids": {
+   "igdb": "the-gif-game",
+   "steam": "2905140"
+  },
+  "label_en": "The Gif Game",
+  "wikidata": "Q135051906"
  },
  {
   "ids": {
@@ -1106,6 +1122,14 @@
  },
  {
   "ids": {
+   "igdb": "night-shift-at-the-museum",
+   "steam": "3618890"
+  },
+  "label_en": "Night Shift at the Museum",
+  "wikidata": "Q135077906"
+ },
+ {
+  "ids": {
    "igdb": "city-of-stories-the-hunters-heart-collectors-edition",
    "steam": "3712200"
   },
@@ -1176,5 +1200,21 @@
   },
   "label_en": "Sepapu",
   "wikidata": "Q141481906"
+ },
+ {
+  "ids": {
+   "igdb": "incrempire",
+   "steam": "4301300"
+  },
+  "label_en": "Incrempire",
+  "wikidata": "Q142315906"
+ },
+ {
+  "ids": {
+   "igdb": "silent-residence",
+   "steam": "3813470"
+  },
+  "label_en": "Silent Residence",
+  "wikidata": "Q142316906"
  }
 ]

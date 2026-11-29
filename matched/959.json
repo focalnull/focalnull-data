@@ -910,6 +910,14 @@
  },
  {
   "ids": {
+   "igdb": "resonant-blade",
+   "steam": "2092270"
+  },
+  "label_en": "Resonant Blade",
+  "wikidata": "Q134845959"
+ },
+ {
+  "ids": {
    "steam": "2181350"
   },
   "label_en": "SAVE THE EARTH",
@@ -975,6 +983,14 @@
   },
   "label_en": "ShadowSENSE.",
   "wikidata": "Q135017959"
+ },
+ {
+  "ids": {
+   "igdb": "cards-from-the-west",
+   "steam": "2081790"
+  },
+  "label_en": "Cards from the West",
+  "wikidata": "Q135018959"
  },
  {
   "ids": {
@@ -1112,6 +1128,14 @@
  },
  {
   "ids": {
+   "igdb": "bbs-bulletin-board-system-magica",
+   "steam": "3206390"
+  },
+  "label_en": "BBS (Bulletin Board System) Magica",
+  "wikidata": "Q135061959"
+ },
+ {
+  "ids": {
    "igdb": "mazetd",
    "steam": "3294540"
   },
@@ -1143,6 +1167,15 @@
  },
  {
   "ids": {
+   "igdb": "car-service-together",
+   "pcgamingwiki": "Car_Service_Together",
+   "steam": "3501070"
+  },
+  "label_en": "Car Service Together",
+  "wikidata": "Q135074959"
+ },
+ {
+  "ids": {
    "igdb": "frogstool",
    "steam": "3540920"
   },
@@ -1164,6 +1197,22 @@
   },
   "label_en": "Quantum Resonance",
   "wikidata": "Q135078959"
+ },
+ {
+  "ids": {
+   "igdb": "ye-guild-clerk",
+   "steam": "3715020"
+  },
+  "label_en": "Ye Guild Clerk!",
+  "wikidata": "Q135079959"
+ },
+ {
+  "ids": {
+   "igdb": "strike-and-resist",
+   "steam": "1156820"
+  },
+  "label_en": "Strike & Resist",
+  "wikidata": "Q135080959"
  },
  {
   "ids": {
@@ -1210,5 +1259,37 @@
   },
   "label_en": "Naughty Girl",
   "wikidata": "Q141480959"
+ },
+ {
+  "ids": {
+   "igdb": "no-witnesses",
+   "steam": "4961960"
+  },
+  "label_en": "No Witnesses",
+  "wikidata": "Q141481959"
+ },
+ {
+  "ids": {
+   "igdb": "rob-run",
+   "steam": "4262460"
+  },
+  "label_en": "Rob Run",
+  "wikidata": "Q142311959"
+ },
+ {
+  "ids": {
+   "igdb": "livin-the-cream-ice-cream-simulator",
+   "steam": "4621810"
+  },
+  "label_en": "Livin' the Cream: Ice Cream Simulator",
+  "wikidata": "Q142315959"
+ },
+ {
+  "ids": {
+   "igdb": "tasty-planet-final-bite",
+   "steam": "4133830"
+  },
+  "label_en": "Tasty Planet: Final Bite",
+  "wikidata": "Q142316959"
  }
 ]

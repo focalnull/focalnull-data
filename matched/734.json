@@ -1220,6 +1220,14 @@
  },
  {
   "ids": {
+   "igdb": "will-the-king-escape",
+   "steam": "3491490"
+  },
+  "label_en": "Will The King Escape?",
+  "wikidata": "Q135074734"
+ },
+ {
+  "ids": {
    "igdb": "pioneers-of-the-coast",
    "steam": "3531790"
   },
@@ -1293,5 +1301,21 @@
   },
   "label_en": "Swarm Bunker: Lust Defense",
   "wikidata": "Q141474734"
+ },
+ {
+  "ids": {
+   "igdb": "for-the-cat-sorcerers-revenge",
+   "steam": "4773180"
+  },
+  "label_en": "For The Cat! Sorcerer's Revenge",
+  "wikidata": "Q141481734"
+ },
+ {
+  "ids": {
+   "igdb": "sparkling-memories",
+   "steam": "1787120"
+  },
+  "label_en": "Sparkling Memories",
+  "wikidata": "Q142316734"
  }
 ]

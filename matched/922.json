@@ -998,6 +998,14 @@
  },
  {
   "ids": {
+   "igdb": "nivoz-running-canned",
+   "steam": "2347630"
+  },
+  "label_en": "Nivoz Running Canned",
+  "wikidata": "Q135027922"
+ },
+ {
+  "ids": {
    "igdb": "the-beast-in-the-shadows",
    "steam": "2410430"
   },
@@ -1080,6 +1088,22 @@
  },
  {
   "ids": {
+   "igdb": "driving-rogue",
+   "steam": "3088700"
+  },
+  "label_en": "Driving Rogue",
+  "wikidata": "Q135057922"
+ },
+ {
+  "ids": {
+   "igdb": "croak-cafe-from-pond-to-plate",
+   "steam": "3115890"
+  },
+  "label_en": "CROAK CAFE : FROM POND TO PLATE",
+  "wikidata": "Q135058922"
+ },
+ {
+  "ids": {
    "igdb": "bible-puzzle",
    "steam": "3175310"
   },
@@ -1101,6 +1125,14 @@
   },
   "label_en": "Wild Willy West",
   "wikidata": "Q135062922"
+ },
+ {
+  "ids": {
+   "igdb": "clawed",
+   "steam": "3394840"
+  },
+  "label_en": "Clawed",
+  "wikidata": "Q135071922"
  },
  {
   "ids": {
@@ -1186,5 +1218,28 @@
  {
   "label_en": "Art of Fauna: Cozy Puzzles+",
   "wikidata": "Q141930922"
+ },
+ {
+  "ids": {
+   "mobygames": "30211"
+  },
+  "label_en": "Virtual Chess 2",
+  "wikidata": "Q142293922"
+ },
+ {
+  "ids": {
+   "igdb": "glonk",
+   "steam": "4096800"
+  },
+  "label_en": "Glonk",
+  "wikidata": "Q142313922"
+ },
+ {
+  "ids": {
+   "igdb": "gas-n-cars",
+   "steam": "4908110"
+  },
+  "label_en": "Gas N Cars",
+  "wikidata": "Q142316922"
  }
 ]

@@ -927,11 +927,27 @@
  },
  {
   "ids": {
+   "igdb": "the-ordinary-case-of-margaret-luoni",
+   "steam": "1653270"
+  },
+  "label_en": "The ordinary case of Margaret Luoni",
+  "wikidata": "Q135022358"
+ },
+ {
+  "ids": {
    "igdb": "air-traffic-blitz-vr",
    "steam": "1716770"
   },
   "label_en": "Air Traffic BLITZ VR",
   "wikidata": "Q135023358"
+ },
+ {
+  "ids": {
+   "igdb": "yestersol",
+   "steam": "2248230"
+  },
+  "label_en": "YesterSol",
+  "wikidata": "Q135025358"
  },
  {
   "ids": {
@@ -1008,6 +1024,14 @@
  },
  {
   "ids": {
+   "igdb": "wukong-up",
+   "steam": "2820450"
+  },
+  "label_en": "WuKong Up",
+  "wikidata": "Q135049358"
+ },
+ {
+  "ids": {
    "igdb": "mr-mitty-and-the-itty-bitty-kitty-committee",
    "steam": "2982820"
   },
@@ -1023,6 +1047,14 @@
   },
   "label_en": "Alessia's Dollhouse",
   "wikidata": "Q135056358"
+ },
+ {
+  "ids": {
+   "igdb": "stellar-dawn-survivor",
+   "steam": "3071620"
+  },
+  "label_en": "Stellar Dawn: Survivor",
+  "wikidata": "Q135057358"
  },
  {
   "ids": {
@@ -1059,11 +1091,27 @@
  },
  {
   "ids": {
+   "igdb": "gorilla-showdown",
+   "steam": "3217900"
+  },
+  "label_en": "Gorilla Showdown",
+  "wikidata": "Q135062358"
+ },
+ {
+  "ids": {
    "igdb": "clean-it-up",
    "steam": "3305530"
   },
   "label_en": "Clean It Up!",
   "wikidata": "Q135065358"
+ },
+ {
+  "ids": {
+   "igdb": "the-grey-company",
+   "steam": "3337380"
+  },
+  "label_en": "Tabletop Tavern",
+  "wikidata": "Q135066358"
  },
  {
   "ids": {
@@ -1095,6 +1143,14 @@
   },
   "label_en": "Just a simulation",
   "wikidata": "Q135075358"
+ },
+ {
+  "ids": {
+   "igdb": "little-witchs-carnival",
+   "steam": "3557270"
+  },
+  "label_en": "Little Witch's Carnival",
+  "wikidata": "Q135076358"
  },
  {
   "ids": {
@@ -1182,5 +1238,13 @@
   },
   "label_en": "And Then There Was No Light",
   "wikidata": "Q141480358"
+ },
+ {
+  "ids": {
+   "igdb": "battle-on-hero-academy",
+   "steam": "3841970"
+  },
+  "label_en": "Battle On! Hero Academy",
+  "wikidata": "Q142313358"
  }
 ]

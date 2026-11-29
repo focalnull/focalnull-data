@@ -984,6 +984,15 @@
  },
  {
   "ids": {
+   "igdb": "kill-the-witch",
+   "mobygames": "255406",
+   "steam": "2878760"
+  },
+  "label_en": "KILL THE WITCH",
+  "wikidata": "Q135051163"
+ },
+ {
+  "ids": {
    "igdb": "rocketrecoil",
    "steam": "2914880"
   },
@@ -1021,6 +1030,14 @@
   },
   "label_en": "Press Paws: Idle Clicker",
   "wikidata": "Q135058163"
+ },
+ {
+  "ids": {
+   "igdb": "save-amani",
+   "steam": "3153280"
+  },
+  "label_en": "SAVE AMANI",
+  "wikidata": "Q135060163"
  },
  {
   "ids": {
@@ -1133,5 +1150,13 @@
   },
   "label_en": "Arc Aquarium",
   "wikidata": "Q141481163"
+ },
+ {
+  "ids": {
+   "igdb": "igtap-an-incremental-game-thats-also-a-platformer",
+   "steam": "4364730"
+  },
+  "label_en": "IGTAP: An Incremental Game That's Also a Platformer",
+  "wikidata": "Q142313163"
  }
 ]

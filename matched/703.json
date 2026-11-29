@@ -926,6 +926,22 @@
  },
  {
   "ids": {
+   "igdb": "undead-fortress",
+   "steam": "2343060"
+  },
+  "label_en": "Undead Fortress",
+  "wikidata": "Q135027703"
+ },
+ {
+  "ids": {
+   "igdb": "super-power-racing",
+   "steam": "2377720"
+  },
+  "label_en": "Super Power Racing",
+  "wikidata": "Q135029703"
+ },
+ {
+  "ids": {
    "howlongtobeat": "156585",
    "igdb": "the-adventures-of-nerdstan",
    "steam": "2439810"
@@ -948,6 +964,14 @@
   },
   "label_en": "Eight Balls",
   "wikidata": "Q135042703"
+ },
+ {
+  "ids": {
+   "igdb": "dunchess",
+   "steam": "2614910"
+  },
+  "label_en": "Dunchess",
+  "wikidata": "Q135043703"
  },
  {
   "ids": {
@@ -1033,6 +1057,14 @@
  },
  {
   "ids": {
+   "igdb": "breeze-of-ashes",
+   "steam": "3049620"
+  },
+  "label_en": "Breeze of Ashes",
+  "wikidata": "Q135056703"
+ },
+ {
+  "ids": {
    "igdb": "slapstick-bosses",
    "steam": "3082220"
   },
@@ -1112,6 +1144,14 @@
   },
   "label_en": "Wall Town Wonders",
   "wikidata": "Q135076703"
+ },
+ {
+  "ids": {
+   "igdb": "eggo--1",
+   "steam": "3700760"
+  },
+  "label_en": "Eggo",
+  "wikidata": "Q135079703"
  },
  {
   "ids": {
@@ -1201,5 +1241,29 @@
   },
   "label_en": "Loot Gobblin' Together",
   "wikidata": "Q141481703"
+ },
+ {
+  "ids": {
+   "igdb": "coincidences",
+   "steam": "3848750"
+  },
+  "label_en": "Coincidences?",
+  "wikidata": "Q142313703"
+ },
+ {
+  "ids": {
+   "igdb": "hentai-super-girl",
+   "steam": "1023370"
+  },
+  "label_en": "Hentai Super Girl",
+  "wikidata": "Q142316703"
+ },
+ {
+  "ids": {
+   "igdb": "bloodspill",
+   "steam": "3737680"
+  },
+  "label_en": "Bloodspill",
+  "wikidata": "Q142317703"
  }
 ]

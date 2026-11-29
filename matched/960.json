@@ -1085,6 +1085,14 @@
  },
  {
   "ids": {
+   "igdb": "under-canopies",
+   "steam": "2939510"
+  },
+  "label_en": "Under Canopies",
+  "wikidata": "Q135052960"
+ },
+ {
+  "ids": {
    "igdb": "elf-defense--1",
    "steam": "2969350"
   },
@@ -1130,6 +1138,14 @@
  },
  {
   "ids": {
+   "igdb": "penelope-pendrick-and-the-art-of-deceit",
+   "steam": "3148060"
+  },
+  "label_en": "Penelope Pendrick and the Art of Deceit",
+  "wikidata": "Q135059960"
+ },
+ {
+  "ids": {
    "igdb": "penelope-syndrome",
    "steam": "3176580"
   },
@@ -1138,11 +1154,28 @@
  },
  {
   "ids": {
+   "igdb": "starmoon-forest",
+   "steam": "3206450"
+  },
+  "label_en": "StarMoon Forest",
+  "wikidata": "Q135061960"
+ },
+ {
+  "ids": {
    "igdb": "echoes-of-the-iron-prison",
    "steam": "3236500"
   },
   "label_en": "Echoes of the Iron Prison",
   "wikidata": "Q135062960"
+ },
+ {
+  "ids": {
+   "igdb": "killer-depths",
+   "pcgamingwiki": "Killer_Depths",
+   "steam": "3294570"
+  },
+  "label_en": "Killer Depths",
+  "wikidata": "Q135064960"
  },
  {
   "ids": {
@@ -1205,6 +1238,14 @@
  },
  {
   "ids": {
+   "igdb": "connected-fates",
+   "steam": "3666320"
+  },
+  "label_en": "Connected Fates",
+  "wikidata": "Q135078960"
+ },
+ {
+  "ids": {
    "igdb": "yuuki",
    "mobygames": "193514",
    "pcgamingwiki": "Yuuki",
@@ -1249,5 +1290,37 @@
  {
   "label_en": "Megatron",
   "wikidata": "Q141981960"
+ },
+ {
+  "ids": {
+   "igdb": "tbh-task-bar-hero",
+   "steam": "3678970"
+  },
+  "label_en": "TBH: Task Bar Hero",
+  "wikidata": "Q142311960"
+ },
+ {
+  "ids": {
+   "igdb": "sons-of-the-dream-forest",
+   "steam": "2408920"
+  },
+  "label_en": "Sons Of The Dream Forest",
+  "wikidata": "Q142313960"
+ },
+ {
+  "ids": {
+   "igdb": "mini-murder-mysteries",
+   "steam": "4639520"
+  },
+  "label_en": "Mini Murder Mysteries",
+  "wikidata": "Q142315960"
+ },
+ {
+  "ids": {
+   "igdb": "hidden-things-beach-elves",
+   "steam": "4215780"
+  },
+  "label_en": "Hidden Things Beach Elves",
+  "wikidata": "Q142316960"
  }
 ]

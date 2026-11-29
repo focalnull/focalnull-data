@@ -1018,6 +1018,14 @@
  },
  {
   "ids": {
+   "igdb": "stuck-in-the-present",
+   "steam": "2980980"
+  },
+  "label_en": "Stuck in the Present",
+  "wikidata": "Q135054274"
+ },
+ {
+  "ids": {
    "igdb": "shadow-mansion",
    "steam": "3007910"
   },
@@ -1039,6 +1047,14 @@
   },
   "label_en": "Pumpkin Clicker",
   "wikidata": "Q135062274"
+ },
+ {
+  "ids": {
+   "igdb": "elestrals-clash",
+   "steam": "3277300"
+  },
+  "label_en": "Elestrals Clash!",
+  "wikidata": "Q135064274"
  },
  {
   "ids": {
@@ -1094,6 +1110,14 @@
  },
  {
   "ids": {
+   "igdb": "dead-finger-dice-a-billionaire-killing-game",
+   "steam": "3512300"
+  },
+  "label_en": "Dead Finger Dice: A Billionaire Killing Game",
+  "wikidata": "Q135075274"
+ },
+ {
+  "ids": {
    "igdb": "the-empty-house-a-dementia-interactive-experience",
    "steam": "3553600"
   },
@@ -1107,6 +1131,14 @@
   },
   "label_en": "Primordial Fate",
   "wikidata": "Q135078274"
+ },
+ {
+  "ids": {
+   "igdb": "run-quad-run",
+   "steam": "3733970"
+  },
+  "label_en": "Run Quad Run",
+  "wikidata": "Q135080274"
  },
  {
   "ids": {
@@ -1154,5 +1186,13 @@
   },
   "label_en": "After Hours Poker",
   "wikidata": "Q142092274"
+ },
+ {
+  "ids": {
+   "igdb": "keep-gambling",
+   "steam": "3720460"
+  },
+  "label_en": "Keep Gambling",
+  "wikidata": "Q142313274"
  }
 ]

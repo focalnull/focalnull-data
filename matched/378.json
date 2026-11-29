@@ -895,6 +895,15 @@
  },
  {
   "ids": {
+   "igdb": "windward-horizon",
+   "mobygames": "244687",
+   "steam": "2665460"
+  },
+  "label_en": "Windward Horizon",
+  "wikidata": "Q125524378"
+ },
+ {
+  "ids": {
    "mobygames": "147014"
   },
   "label_en": "Puzzle Inlay",
@@ -1101,11 +1110,27 @@
  },
  {
   "ids": {
+   "igdb": "hive-blight",
+   "steam": "2886620"
+  },
+  "label_en": "Hive Blight",
+  "wikidata": "Q135051378"
+ },
+ {
+  "ids": {
    "igdb": "hallway-of-horrors",
    "steam": "2983430"
   },
   "label_en": "Hallway of Horrors",
   "wikidata": "Q135054378"
+ },
+ {
+  "ids": {
+   "igdb": "lonely-house",
+   "steam": "3306140"
+  },
+  "label_en": "Lonely House",
+  "wikidata": "Q135065378"
  },
  {
   "ids": {
@@ -1115,6 +1140,14 @@
   },
   "label_en": "Sexy Memory",
   "wikidata": "Q135072378"
+ },
+ {
+  "ids": {
+   "igdb": "tree-kingdoms",
+   "steam": "3477080"
+  },
+  "label_en": "Tree Kingdoms",
+  "wikidata": "Q135074378"
  },
  {
   "ids": {
@@ -1165,5 +1198,13 @@
   },
   "label_en": "Blastroid",
   "wikidata": "Q141481378"
+ },
+ {
+  "ids": {
+   "igdb": "idle-abyss-princesses",
+   "steam": "5335850"
+  },
+  "label_en": "Idle Abyss Princesses",
+  "wikidata": "Q142316378"
  }
 ]

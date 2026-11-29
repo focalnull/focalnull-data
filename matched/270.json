@@ -1053,6 +1053,14 @@
  },
  {
   "ids": {
+   "igdb": "viral-reload-ex",
+   "steam": "2096020"
+  },
+  "label_en": "Viral Reload EX",
+  "wikidata": "Q135019270"
+ },
+ {
+  "ids": {
    "igdb": "legend-of-radiance",
    "mobygames": "186134",
    "steam": "1906800"
@@ -1085,6 +1093,15 @@
   },
   "label_en": "Can You Escape",
   "wikidata": "Q135024270"
+ },
+ {
+  "ids": {
+   "epic": "steal-it-6dff34",
+   "igdb": "steal-it--1",
+   "steam": "2329790"
+  },
+  "label_en": "Steal It",
+  "wikidata": "Q135027270"
  },
  {
   "ids": {
@@ -1127,6 +1144,22 @@
   },
   "label_en": "Ocean Desolation",
   "wikidata": "Q135049270"
+ },
+ {
+  "ids": {
+   "igdb": "zombie-god",
+   "steam": "3035320"
+  },
+  "label_en": "Zombie God",
+  "wikidata": "Q135056270"
+ },
+ {
+  "ids": {
+   "igdb": "backseat",
+   "steam": "3098050"
+  },
+  "label_en": "Backseat",
+  "wikidata": "Q135058270"
  },
  {
   "ids": {
@@ -1211,6 +1244,14 @@
  },
  {
   "ids": {
+   "igdb": "scp-short-story",
+   "steam": "3635310"
+  },
+  "label_en": "SCP: Short Story",
+  "wikidata": "Q135078270"
+ },
+ {
+  "ids": {
    "igdb": "pharaohs-purse",
    "steam": "2909090"
   },
@@ -1275,5 +1316,21 @@
   },
   "label_en": "My Pirate Husbandos",
   "wikidata": "Q141662270"
+ },
+ {
+  "ids": {
+   "igdb": "climb-the-backrooms",
+   "steam": "3575300"
+  },
+  "label_en": "Climb The Backrooms",
+  "wikidata": "Q142313270"
+ },
+ {
+  "ids": {
+   "igdb": "birdhouse",
+   "steam": "3953280"
+  },
+  "label_en": "Birdhouse",
+  "wikidata": "Q142314270"
  }
 ]

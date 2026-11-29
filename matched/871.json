@@ -1022,6 +1022,14 @@
  },
  {
   "ids": {
+   "igdb": "poly-impulse",
+   "steam": "2805260"
+  },
+  "label_en": "POLY IMPULSE",
+  "wikidata": "Q135048871"
+ },
+ {
+  "ids": {
    "igdb": "rally-arcade-classics",
    "mobygames": "235137",
    "pcgamingwiki": "Rally_Arcade_Classics",
@@ -1029,6 +1037,15 @@
   },
   "label_en": "Rally Arcade Classics",
   "wikidata": "Q135049871"
+ },
+ {
+  "ids": {
+   "igdb": "cheap-car-repair",
+   "pcgamingwiki": "Cheap_Car_Repair",
+   "steam": "2904040"
+  },
+  "label_en": "Cheap Car Repair",
+  "wikidata": "Q135051871"
  },
  {
   "ids": {
@@ -1130,6 +1147,15 @@
  },
  {
   "ids": {
+   "epic": "raging-bill-0cbe1d",
+   "igdb": "raging-bill",
+   "steam": "3710470"
+  },
+  "label_en": "RAGING BILL",
+  "wikidata": "Q135079871"
+ },
+ {
+  "ids": {
    "igdb": "phantast",
    "steam": "1496120"
   },
@@ -1195,5 +1221,21 @@
   },
   "label_en": "101 Cats in Munich",
   "wikidata": "Q141481871"
+ },
+ {
+  "ids": {
+   "igdb": "dimenshot",
+   "steam": "3897080"
+  },
+  "label_en": "Dimenshot",
+  "wikidata": "Q142315871"
+ },
+ {
+  "ids": {
+   "igdb": "herbals-tycoon",
+   "steam": "3014680"
+  },
+  "label_en": "Herbals Tycoon",
+  "wikidata": "Q142316871"
  }
 ]

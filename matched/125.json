@@ -1256,6 +1256,14 @@
  },
  {
   "ids": {
+   "igdb": "the-forbidden-flask",
+   "steam": "3243410"
+  },
+  "label_en": "The Forbidden Flask",
+  "wikidata": "Q135063125"
+ },
+ {
+  "ids": {
    "igdb": "crystal-automaton",
    "steam": "3271960"
   },
@@ -1284,6 +1292,14 @@
   },
   "label_en": "Celestia's Light",
   "wikidata": "Q135067125"
+ },
+ {
+  "ids": {
+   "igdb": "food-wagon",
+   "steam": "3434130"
+  },
+  "label_en": "Food Wagon",
+  "wikidata": "Q135073125"
  },
  {
   "ids": {
@@ -1378,5 +1394,17 @@
   },
   "label_en": "Starvault",
   "wikidata": "Q141480125"
+ },
+ {
+  "label_en": "Hololive Mahjong - Holojan -",
+  "wikidata": "Q142281125"
+ },
+ {
+  "ids": {
+   "igdb": "twisted-party",
+   "steam": "4332910"
+  },
+  "label_en": "Twisted Party",
+  "wikidata": "Q142314125"
  }
 ]

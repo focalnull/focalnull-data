@@ -735,6 +735,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "152115",
+   "igdb": "the-shimmering-horizon-and-cursed-blacksmith",
+   "steam": "1414910"
+  },
+  "label_en": "The Shimmering Horizon and Cursed Blacksmith",
+  "wikidata": "Q134990221"
+ },
+ {
+  "ids": {
    "igdb": "vaccine-delivery-simulator",
    "steam": "1540130"
   },
@@ -915,11 +924,43 @@
  },
  {
   "ids": {
+   "igdb": "shattered-dimension",
+   "steam": "3214190"
+  },
+  "label_en": "Shattered Dimension",
+  "wikidata": "Q135062221"
+ },
+ {
+  "ids": {
+   "igdb": "liquor-love-lady",
+   "steam": "3247130"
+  },
+  "label_en": "Liquor Love Lady",
+  "wikidata": "Q135063221"
+ },
+ {
+  "ids": {
+   "igdb": "pionero-capital",
+   "steam": "3275210"
+  },
+  "label_en": "Pionero Capital",
+  "wikidata": "Q135064221"
+ },
+ {
+  "ids": {
    "igdb": "sexy-memory-puzzle-bdsm-restroom",
    "steam": "3301660"
   },
   "label_en": "Sexy Memory Puzzle - BDSM Restroom",
   "wikidata": "Q135065221"
+ },
+ {
+  "ids": {
+   "igdb": "knightfall-showdown",
+   "steam": "3333830"
+  },
+  "label_en": "Knightfall Showdown",
+  "wikidata": "Q135066221"
  },
  {
   "ids": {
@@ -1026,5 +1067,21 @@
   },
   "label_en": "The Kulka",
   "wikidata": "Q141481221"
+ },
+ {
+  "ids": {
+   "igdb": "sabado",
+   "steam": "4986750"
+  },
+  "label_en": "Sabado",
+  "wikidata": "Q142314221"
+ },
+ {
+  "ids": {
+   "igdb": "not-raised-by-wolves",
+   "steam": "4008720"
+  },
+  "label_en": "Not Raised by Wolves",
+  "wikidata": "Q142317221"
  }
 ]

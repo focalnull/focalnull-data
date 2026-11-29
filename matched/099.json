@@ -1002,6 +1002,14 @@
  },
  {
   "ids": {
+   "igdb": "the-host-cataclysm",
+   "steam": "1488530"
+  },
+  "label_en": "The Host: Cataclysm",
+  "wikidata": "Q134995099"
+ },
+ {
+  "ids": {
    "igdb": "catch-them-if-you-can",
    "steam": "2128030"
   },
@@ -1048,6 +1056,14 @@
   },
   "label_en": "T.I.MO",
   "wikidata": "Q135023099"
+ },
+ {
+  "ids": {
+   "igdb": "mazey-village--1",
+   "steam": "1766240"
+  },
+  "label_en": "Mazey Village",
+  "wikidata": "Q135024099"
  },
  {
   "ids": {
@@ -1346,5 +1362,29 @@
   },
   "label_en": "The Hollow Keep",
   "wikidata": "Q141481099"
+ },
+ {
+  "ids": {
+   "igdb": "the-yard-escape-from-prison",
+   "steam": "4964620"
+  },
+  "label_en": "The Yard: Escape from Prison",
+  "wikidata": "Q141482099"
+ },
+ {
+  "ids": {
+   "igdb": "destiny-of-immortal",
+   "steam": "2377930"
+  },
+  "label_en": "Destiny of Immortal",
+  "wikidata": "Q142313099"
+ },
+ {
+  "ids": {
+   "igdb": "exploding-judo-federation",
+   "steam": "3806150"
+  },
+  "label_en": "Exploding Judo Federation",
+  "wikidata": "Q142317099"
  }
 ]

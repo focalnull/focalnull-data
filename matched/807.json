@@ -992,6 +992,14 @@
  },
  {
   "ids": {
+   "igdb": "ragdoll-mayhem-maker",
+   "steam": "2965540"
+  },
+  "label_en": "Ragdoll Tumble",
+  "wikidata": "Q135053807"
+ },
+ {
+  "ids": {
    "igdb": "hunt-the-pale-gods",
    "steam": "2997060"
   },
@@ -1153,5 +1161,33 @@
  {
   "label_en": "MegaPak Vol. 1",
   "wikidata": "Q141654807"
+ },
+ {
+  "label_en": "Casper",
+  "wikidata": "Q142088807"
+ },
+ {
+  "ids": {
+   "igdb": "uncanny-tales-the-watcher",
+   "steam": "4217690"
+  },
+  "label_en": "Uncanny Tales: The Watcher",
+  "wikidata": "Q142313807"
+ },
+ {
+  "ids": {
+   "igdb": "the-backrooms-liminal-space",
+   "steam": "4069480"
+  },
+  "label_en": "The Backrooms: Liminal Space",
+  "wikidata": "Q142316807"
+ },
+ {
+  "ids": {
+   "igdb": "arrowburst",
+   "steam": "3954780"
+  },
+  "label_en": "Arrowburst",
+  "wikidata": "Q142317807"
  }
 ]

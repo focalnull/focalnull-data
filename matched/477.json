@@ -990,12 +990,36 @@
  },
  {
   "ids": {
+   "igdb": "kritter-defend-together",
+   "steam": "2103950"
+  },
+  "label_en": "Kritter",
+  "wikidata": "Q135019477"
+ },
+ {
+  "ids": {
    "howlongtobeat": "164629",
    "igdb": "deitrus",
    "steam": "1860140"
   },
   "label_en": "Deitrus",
   "wikidata": "Q135020477"
+ },
+ {
+  "ids": {
+   "igdb": "hells-bell",
+   "steam": "1916590"
+  },
+  "label_en": "Hell's Bell",
+  "wikidata": "Q135021477"
+ },
+ {
+  "ids": {
+   "igdb": "forlorn-the-mysteries-of-highshadowland",
+   "steam": "1663000"
+  },
+  "label_en": "Forlorn: The mysteries of Highshadowland",
+  "wikidata": "Q135022477"
  },
  {
   "ids": {
@@ -1161,6 +1185,14 @@
  },
  {
   "ids": {
+   "igdb": "apokerlypse",
+   "steam": "3481020"
+  },
+  "label_en": "Apokerlypse",
+  "wikidata": "Q135074477"
+ },
+ {
+  "ids": {
    "igdb": "trump-searching-vigaro",
    "steam": "3561820"
   },
@@ -1183,6 +1215,14 @@
   },
   "label_en": "Vanakan",
   "wikidata": "Q135078477"
+ },
+ {
+  "ids": {
+   "igdb": "cave-oasis-at-shylake",
+   "steam": "3689220"
+  },
+  "label_en": "Cave Oasis at Shylake",
+  "wikidata": "Q135079477"
  },
  {
   "ids": {
@@ -1235,5 +1275,21 @@
   },
   "label_en": "Hentai Strawberry",
   "wikidata": "Q141480477"
+ },
+ {
+  "ids": {
+   "igdb": "love-love-mystery-club",
+   "steam": "3904990"
+  },
+  "label_en": "Love Love Mystery Club",
+  "wikidata": "Q142313477"
+ },
+ {
+  "ids": {
+   "igdb": "neuron-activation",
+   "steam": "3978110"
+  },
+  "label_en": "Neuron Activation",
+  "wikidata": "Q142316477"
  }
 ]

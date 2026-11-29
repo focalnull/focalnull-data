@@ -1049,6 +1049,14 @@
  },
  {
   "ids": {
+   "igdb": "gemporium",
+   "steam": "2836100"
+  },
+  "label_en": "Gemporium: A Cute Mining Sim",
+  "wikidata": "Q135049829"
+ },
+ {
+  "ids": {
    "howlongtobeat": "155874",
    "igdb": "daisy-dangerous",
    "steam": "2902320"
@@ -1099,6 +1107,14 @@
  },
  {
   "ids": {
+   "igdb": "laundry-simulator--2",
+   "steam": "3144450"
+  },
+  "label_en": "Laundry Simulator 2026",
+  "wikidata": "Q135059829"
+ },
+ {
+  "ids": {
    "igdb": "the-most-perfect-revenge-in-the-world",
    "mobygames": "237945",
    "steam": "3202710"
@@ -1123,6 +1139,22 @@
  },
  {
   "ids": {
+   "igdb": "find-this-pixel-anomaly--1",
+   "steam": "3290400"
+  },
+  "label_en": "Find This Pixel Anomaly",
+  "wikidata": "Q135064829"
+ },
+ {
+  "ids": {
+   "igdb": "thrustme-too",
+   "steam": "3351860"
+  },
+  "label_en": "Thrustme Too",
+  "wikidata": "Q135066829"
+ },
+ {
+  "ids": {
    "igdb": "aerostrike",
    "steam": "3425240"
   },
@@ -1139,11 +1171,35 @@
  },
  {
   "ids": {
+   "igdb": "invasion-survivors",
+   "steam": "3575500"
+  },
+  "label_en": "Invasion Survivors",
+  "wikidata": "Q135076829"
+ },
+ {
+  "ids": {
    "igdb": "paws-against-the-world",
    "steam": "3616450"
   },
   "label_en": "Paws Against the World",
   "wikidata": "Q135077829"
+ },
+ {
+  "ids": {
+   "igdb": "mageye",
+   "steam": "3658230"
+  },
+  "label_en": "MAGEYE",
+  "wikidata": "Q135078829"
+ },
+ {
+  "ids": {
+   "igdb": "my-heavens-dale",
+   "steam": "3708250"
+  },
+  "label_en": "My Heaven's Dale",
+  "wikidata": "Q135079829"
  },
  {
   "ids": {
@@ -1211,5 +1267,13 @@
   },
   "label_en": "Emoji Battlefield: Sky Massacre",
   "wikidata": "Q141481829"
+ },
+ {
+  "ids": {
+   "igdb": "laugh-track",
+   "steam": "3765430"
+  },
+  "label_en": "Laugh Track",
+  "wikidata": "Q142317829"
  }
 ]

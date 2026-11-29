@@ -317,6 +317,18 @@
   "wikidata": "Q66796059"
  },
  {
+  "enwiki": "I Am Jesus Christ",
+  "ids": {
+   "epic": "i-am-jesus-christ-7ca517",
+   "igdb": "i-am-jesus-christ",
+   "metacritic": "i-am-jesus-christ",
+   "pcgamingwiki": "I_Am_Jesus_Christ",
+   "steam": "1198970"
+  },
+  "label_en": "I Am Jesus Christ",
+  "wikidata": "Q77748059"
+ },
+ {
   "ids": {
    "howlongtobeat": "21736",
    "igdb": "do-not-fall",
@@ -926,6 +938,14 @@
  },
  {
   "ids": {
+   "igdb": "holiday-motel-simulator",
+   "steam": "2812420"
+  },
+  "label_en": "Holiday Motel Simulator",
+  "wikidata": "Q135009059"
+ },
+ {
+  "ids": {
    "steam": "2224850"
   },
   "label_en": "EMPTY SHELL: PROLOGUE",
@@ -949,6 +969,17 @@
   },
   "label_en": "GHOSTWARE: Arena of the Dead",
   "wikidata": "Q135021059"
+ },
+ {
+  "ids": {
+   "gog": "game/hail_to_the_rainbow",
+   "howlongtobeat": "153672",
+   "igdb": "hail-to-the-rainbow",
+   "pcgamingwiki": "Hail_to_the_Rainbow",
+   "steam": "1699230"
+  },
+  "label_en": "Hail to the Rainbow",
+  "wikidata": "Q135023059"
  },
  {
   "ids": {
@@ -1208,5 +1239,13 @@
   },
   "label_en": "Pixel Boy 2: The Castle Revenge",
   "wikidata": "Q141480059"
+ },
+ {
+  "ids": {
+   "igdb": "forgetax",
+   "steam": "5245810"
+  },
+  "label_en": "ForgeTax",
+  "wikidata": "Q142313059"
  }
 ]

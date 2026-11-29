@@ -1001,6 +1001,14 @@
  },
  {
   "ids": {
+   "igdb": "beware-the-depths",
+   "steam": "2796250"
+  },
+  "label_en": "Beware the Depths",
+  "wikidata": "Q135048637"
+ },
+ {
+  "ids": {
    "howlongtobeat": "102365",
    "igdb": "the-motel",
    "steam": "2829450"
@@ -1026,11 +1034,27 @@
  },
  {
   "ids": {
+   "igdb": "alchemy-mastery",
+   "steam": "2928880"
+  },
+  "label_en": "Alchemy Mastery",
+  "wikidata": "Q135052637"
+ },
+ {
+  "ids": {
    "igdb": "mars-mirage",
    "steam": "2960300"
   },
   "label_en": "Mars Mirage",
   "wikidata": "Q135053637"
+ },
+ {
+  "ids": {
+   "igdb": "orbit--4",
+   "steam": "2990710"
+  },
+  "label_en": "Orbit",
+  "wikidata": "Q135054637"
  },
  {
   "ids": {
@@ -1052,6 +1076,14 @@
  },
  {
   "ids": {
+   "igdb": "demon-dust",
+   "steam": "3080050"
+  },
+  "label_en": "DEMON DUST",
+  "wikidata": "Q135057637"
+ },
+ {
+  "ids": {
    "igdb": "difficult-times-2",
    "steam": "3107970"
   },
@@ -1065,6 +1097,14 @@
   },
   "label_en": "Wyvern Creations Crossbow Hunter",
   "wikidata": "Q135059637"
+ },
+ {
+  "ids": {
+   "igdb": "tears-apart",
+   "steam": "3166920"
+  },
+  "label_en": "Tears Apart",
+  "wikidata": "Q135060637"
  },
  {
   "ids": {
@@ -1165,9 +1205,18 @@
  {
   "ids": {
    "igdb": "moon-sweepers",
+   "mobygames": "271236",
    "steam": "5335510"
   },
   "label_en": "Moon Sweepers",
   "wikidata": "Q142236637"
+ },
+ {
+  "ids": {
+   "igdb": "trafficity",
+   "steam": "5185750"
+  },
+  "label_en": "Trafficity",
+  "wikidata": "Q142313637"
  }
 ]

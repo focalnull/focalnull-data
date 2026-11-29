@@ -840,6 +840,14 @@
  },
  {
   "ids": {
+   "igdb": "endless-dream--1",
+   "steam": "2416830"
+  },
+  "label_en": "Endless Dream",
+  "wikidata": "Q134965081"
+ },
+ {
+  "ids": {
    "igdb": "rescuers2019",
    "pcgamingwiki": "Rescuers2019",
    "steam": "1203430"
@@ -1051,6 +1059,14 @@
  },
  {
   "ids": {
+   "igdb": "portal-brawlers",
+   "steam": "2876370"
+  },
+  "label_en": "Portal Brawlers",
+  "wikidata": "Q135051081"
+ },
+ {
+  "ids": {
    "igdb": "island-sex-and-survival",
    "mobygames": "226818",
    "steam": "2911250"
@@ -1118,6 +1134,14 @@
  },
  {
   "ids": {
+   "igdb": "minute-man",
+   "steam": "3670900"
+  },
+  "label_en": "Minute Man",
+  "wikidata": "Q135079081"
+ },
+ {
+  "ids": {
    "igdb": "memory-lost-pairs",
    "steam": "1792380"
   },
@@ -1163,5 +1187,29 @@
  {
   "label_en": "Hegemonia",
   "wikidata": "Q142119081"
+ },
+ {
+  "ids": {
+   "igdb": "cheese-rolling",
+   "steam": "3809440"
+  },
+  "label_en": "Cheese Rolling",
+  "wikidata": "Q142312081"
+ },
+ {
+  "ids": {
+   "igdb": "how-to-make-an-atomic-bomb-in-your-garden",
+   "steam": "3700980"
+  },
+  "label_en": "How to Make an Atomic Bomb in Your Garden",
+  "wikidata": "Q142313081"
+ },
+ {
+  "ids": {
+   "igdb": "one-last-clip",
+   "steam": "3774940"
+  },
+  "label_en": "One Last Clip",
+  "wikidata": "Q142316081"
  }
 ]

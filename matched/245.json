@@ -966,6 +966,14 @@
  },
  {
   "ids": {
+   "igdb": "threads-of-war",
+   "steam": "2917630"
+  },
+  "label_en": "Threads of War",
+  "wikidata": "Q135052245"
+ },
+ {
+  "ids": {
    "igdb": "twizzle-puzzle-horses",
    "steam": "2948060"
   },
@@ -1028,6 +1036,14 @@
  },
  {
   "ids": {
+   "igdb": "proton-and-electron",
+   "steam": "3334360"
+  },
+  "label_en": "Proton & Electron",
+  "wikidata": "Q135066245"
+ },
+ {
+  "ids": {
    "igdb": "pi--1",
    "steam": "3374280"
   },
@@ -1049,6 +1065,14 @@
   },
   "label_en": "Chat Ragdoll Racing",
   "wikidata": "Q135075245"
+ },
+ {
+  "ids": {
+   "igdb": "we-dont-cry-zombie-survival",
+   "steam": "3552970"
+  },
+  "label_en": "We Don't Cry: Zombie Survival",
+  "wikidata": "Q135076245"
  },
  {
   "ids": {
@@ -1118,5 +1142,21 @@
   },
   "label_en": "All Army Attack",
   "wikidata": "Q142153245"
+ },
+ {
+  "ids": {
+   "igdb": "lazy-witchs-factory",
+   "steam": "3971650"
+  },
+  "label_en": "Lazy Witch's Factory",
+  "wikidata": "Q142314245"
+ },
+ {
+  "ids": {
+   "igdb": "shrieking-darkness",
+   "steam": "2199750"
+  },
+  "label_en": "Shrieking Darkness",
+  "wikidata": "Q142317245"
  }
 ]

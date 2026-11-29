@@ -970,6 +970,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "124884",
+   "igdb": "earth-of-oryn",
+   "pcgamingwiki": "Earth_of_Oryn",
+   "steam": "1972450"
+  },
+  "label_en": "Earth of Oryn",
+  "wikidata": "Q135017083"
+ },
+ {
+  "ids": {
    "igdb": "the-faction",
    "mobygames": "193402",
    "steam": "2026280"
@@ -1060,6 +1070,14 @@
  },
  {
   "ids": {
+   "igdb": "evil-doll",
+   "steam": "2548500"
+  },
+  "label_en": "Evil Doll",
+  "wikidata": "Q135042083"
+ },
+ {
+  "ids": {
    "igdb": "hentai-swapy-puzzle",
    "mobygames": "210559",
    "steam": "2631570"
@@ -1091,6 +1109,14 @@
   },
   "label_en": "Arena Survivors",
   "wikidata": "Q135050083"
+ },
+ {
+  "ids": {
+   "igdb": "impawlse",
+   "steam": "2943250"
+  },
+  "label_en": "Impawlse",
+  "wikidata": "Q135053083"
  },
  {
   "ids": {
@@ -1142,6 +1168,14 @@
  },
  {
   "ids": {
+   "igdb": "circuit-stance",
+   "steam": "3180830"
+  },
+  "label_en": "Circuit Stance",
+  "wikidata": "Q135061083"
+ },
+ {
+  "ids": {
    "igdb": "ribbet",
    "steam": "3209330"
   },
@@ -1180,6 +1214,15 @@
  },
  {
   "ids": {
+   "igdb": "laundering-simulator",
+   "pcgamingwiki": "Laundering_Simulator",
+   "steam": "3432750"
+  },
+  "label_en": "Laundering Simulator",
+  "wikidata": "Q135073083"
+ },
+ {
+  "ids": {
    "epic": "streamlandsdefense-629996",
    "igdb": "streamlands-defense",
    "mobygames": "241460",
@@ -1187,6 +1230,22 @@
   },
   "label_en": "Streamlands: Defense",
   "wikidata": "Q135074083"
+ },
+ {
+  "ids": {
+   "igdb": "pixel-fortress-tower-defense",
+   "steam": "3506050"
+  },
+  "label_en": "Pixel Fortress: Tower Defense",
+  "wikidata": "Q135075083"
+ },
+ {
+  "ids": {
+   "igdb": "aker-fern-2",
+   "steam": "3546540"
+  },
+  "label_en": "Aker Fern 2",
+  "wikidata": "Q135076083"
  },
  {
   "ids": {
@@ -1264,5 +1323,21 @@
   },
   "label_en": "Adventure Springs Bakery",
   "wikidata": "Q141482083"
+ },
+ {
+  "ids": {
+   "igdb": "demon-lord-just-a-block",
+   "steam": "3720420"
+  },
+  "label_en": "Demon Lord: Just a Block",
+  "wikidata": "Q142313083"
+ },
+ {
+  "ids": {
+   "igdb": "sign-broken-kether",
+   "steam": "3788590"
+  },
+  "label_en": "Sign: Broken Kether",
+  "wikidata": "Q142317083"
  }
 ]

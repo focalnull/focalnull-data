@@ -968,6 +968,14 @@
  },
  {
   "ids": {
+   "igdb": "the-case-of-the-worst-day-ever",
+   "steam": "3279410"
+  },
+  "label_en": "The Case of the Worst Day Ever",
+  "wikidata": "Q134965435"
+ },
+ {
+  "ids": {
    "igdb": "pixel-art-monster-color-by-number",
    "mobygames": "188517",
    "pcgamingwiki": "Pixel_Art_Monster_-_Color_by_Number",
@@ -975,6 +983,14 @@
   },
   "label_en": "Pixel Art Monster - Color by Number",
   "wikidata": "Q134967435"
+ },
+ {
+  "ids": {
+   "igdb": "super-space-arcade",
+   "steam": "1442050"
+  },
+  "label_en": "Super Space Arcade",
+  "wikidata": "Q134990435"
  },
  {
   "ids": {
@@ -1057,6 +1073,14 @@
   },
   "label_en": "Hauma - A Detective Noir Story - Prologue",
   "wikidata": "Q135031435"
+ },
+ {
+  "ids": {
+   "igdb": "the-farming-frontier",
+   "steam": "2468970"
+  },
+  "label_en": "The Farming Frontier",
+  "wikidata": "Q135032435"
  },
  {
   "ids": {
@@ -1173,6 +1197,24 @@
  },
  {
   "ids": {
+   "gog": "game/tombwater",
+   "igdb": "tombwater",
+   "mobygames": "258365",
+   "steam": "3308200"
+  },
+  "label_en": "Tombwater",
+  "wikidata": "Q135065435"
+ },
+ {
+  "ids": {
+   "igdb": "macho-harvest-muscular-harvest-puzzle",
+   "steam": "3518620"
+  },
+  "label_en": "Macho Harvest ~ Muscular Harvest Puzzle ~",
+  "wikidata": "Q135075435"
+ },
+ {
+  "ids": {
    "steam": "3599700"
   },
   "label_en": "Chopper Extractor",
@@ -1237,5 +1279,13 @@
   },
   "label_en": "Shadow Dungeon",
   "wikidata": "Q141481435"
+ },
+ {
+  "ids": {
+   "igdb": "economy-bros",
+   "steam": "2248620"
+  },
+  "label_en": "Economy Bros",
+  "wikidata": "Q142317435"
  }
 ]

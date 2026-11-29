@@ -926,6 +926,15 @@
  },
  {
   "ids": {
+   "igdb": "echoes-of-the-living",
+   "pcgamingwiki": "Echoes_of_the_Living",
+   "steam": "2173460"
+  },
+  "label_en": "Echoes of the Living",
+  "wikidata": "Q135014962"
+ },
+ {
+  "ids": {
    "igdb": "fantasy-survivors",
    "steam": "2220870"
   },
@@ -970,6 +979,22 @@
  },
  {
   "ids": {
+   "igdb": "the-blue-stars",
+   "steam": "2450090"
+  },
+  "label_en": "The Blue Stars",
+  "wikidata": "Q135031962"
+ },
+ {
+  "ids": {
+   "igdb": "nuclear-gladiators-3000",
+   "steam": "2488430"
+  },
+  "label_en": "Nuclear Gladiators 3000",
+  "wikidata": "Q135032962"
+ },
+ {
+  "ids": {
    "howlongtobeat": "141539",
    "igdb": "dmvr",
    "steam": "2543150"
@@ -1008,6 +1033,14 @@
   },
   "label_en": "Beacon of Havoc",
   "wikidata": "Q135047962"
+ },
+ {
+  "ids": {
+   "igdb": "killbeat",
+   "steam": "2808530"
+  },
+  "label_en": "KILLBEAT",
+  "wikidata": "Q135048962"
  },
  {
   "ids": {
@@ -1244,5 +1277,29 @@
  {
   "label_en": "Elevador",
   "wikidata": "Q141981962"
+ },
+ {
+  "ids": {
+   "igdb": "s-mail",
+   "steam": "3649700"
+  },
+  "label_en": "S-Mail",
+  "wikidata": "Q142313962"
+ },
+ {
+  "ids": {
+   "igdb": "chest-buster",
+   "steam": "4624560"
+  },
+  "label_en": "Chest Buster",
+  "wikidata": "Q142315962"
+ },
+ {
+  "ids": {
+   "igdb": "package-chaos",
+   "steam": "4996190"
+  },
+  "label_en": "Package chaos",
+  "wikidata": "Q142316962"
  }
 ]

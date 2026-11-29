@@ -1179,6 +1179,14 @@
  },
  {
   "ids": {
+   "igdb": "deadwire",
+   "steam": "2995100"
+  },
+  "label_en": "DeadWire",
+  "wikidata": "Q135054754"
+ },
+ {
+  "ids": {
    "igdb": "the-breakup-arena",
    "steam": "3020570"
   },
@@ -1267,6 +1275,14 @@
  },
  {
   "ids": {
+   "igdb": "cats-and-cows",
+   "steam": "3492380"
+  },
+  "label_en": "Cats and Cows",
+  "wikidata": "Q135074754"
+ },
+ {
+  "ids": {
    "igdb": "wild-boar-survival",
    "steam": "3532470"
   },
@@ -1283,11 +1299,29 @@
  },
  {
   "ids": {
+   "igdb": "changelog",
+   "steam": "3654800"
+  },
+  "label_en": "Changelog",
+  "wikidata": "Q135078754"
+ },
+ {
+  "ids": {
    "igdb": "war-grid-hero",
    "steam": "3703530"
   },
   "label_en": "War Grid Hero",
   "wikidata": "Q135079754"
+ },
+ {
+  "ids": {
+   "gog": "game/brigador_killers",
+   "igdb": "brigador-killers",
+   "pcgamingwiki": "Brigador_Killers",
+   "steam": "903930"
+  },
+  "label_en": "Brigador Killers",
+  "wikidata": "Q135080754"
  },
  {
   "ids": {
@@ -1353,10 +1387,26 @@
  },
  {
   "ids": {
+   "igdb": "100-casino-cats",
+   "steam": "4118400"
+  },
+  "label_en": "100 Casino Cats",
+  "wikidata": "Q141480754"
+ },
+ {
+  "ids": {
    "igdb": "paw-loot",
    "steam": "3890170"
   },
   "label_en": "Paw Loot",
   "wikidata": "Q141481754"
+ },
+ {
+  "ids": {
+   "igdb": "express-no-6",
+   "steam": "4137880"
+  },
+  "label_en": "Express No. 6",
+  "wikidata": "Q142316754"
  }
 ]

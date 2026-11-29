@@ -891,6 +891,16 @@
  },
  {
   "ids": {
+   "gog": "game/daymare_town",
+   "igdb": "daymare-town--2",
+   "pcgamingwiki": "Daymare_Town",
+   "steam": "2619240"
+  },
+  "label_en": "Daymare Town",
+  "wikidata": "Q134965193"
+ },
+ {
+  "ids": {
    "steam": "2993390"
   },
   "label_en": "Tech Disorder Playtest",
@@ -947,6 +957,14 @@
  },
  {
   "ids": {
+   "igdb": "gawr-gura-quest-for-bread",
+   "steam": "2054520"
+  },
+  "label_en": "Gawr Gura: Quest for Bread",
+  "wikidata": "Q135018193"
+ },
+ {
+  "ids": {
    "steam": "1901200"
   },
   "label_en": "FPS Game: Dev Test",
@@ -979,6 +997,14 @@
  },
  {
   "ids": {
+   "igdb": "jetpack-birdie",
+   "steam": "2327090"
+  },
+  "label_en": "JETPACK BIRDIE",
+  "wikidata": "Q135027193"
+ },
+ {
+  "ids": {
    "igdb": "soulvester-vs-lil-beezey",
    "steam": "2368510"
   },
@@ -1004,6 +1030,14 @@
  },
  {
   "ids": {
+   "igdb": "the-masquerade",
+   "steam": "2595530"
+  },
+  "label_en": "The Masquerade",
+  "wikidata": "Q135043193"
+ },
+ {
+  "ids": {
    "igdb": "jump-penguin-final",
    "steam": "2703170"
   },
@@ -1017,6 +1051,23 @@
   },
   "label_en": "Beer Factory Crew",
   "wikidata": "Q135047193"
+ },
+ {
+  "ids": {
+   "igdb": "over-the-top-wwi",
+   "pcgamingwiki": "Over_The_Top:_WWI",
+   "steam": "2778610"
+  },
+  "label_en": "Over The Top: WWI",
+  "wikidata": "Q135048193"
+ },
+ {
+  "ids": {
+   "igdb": "fallen-king",
+   "steam": "2814720"
+  },
+  "label_en": "Fallen King",
+  "wikidata": "Q135049193"
  },
  {
   "ids": {
@@ -1121,12 +1172,38 @@
   "wikidata": "Q135074193"
  },
  {
+  "enwiki": "Gambonanza",
+  "ids": {
+   "igdb": "gambonanza",
+   "pcgamingwiki": "Gambonanza",
+   "steam": "3509230"
+  },
+  "label_en": "Gambonanza",
+  "wikidata": "Q135075193"
+ },
+ {
+  "ids": {
+   "igdb": "the-gassal",
+   "steam": "3590040"
+  },
+  "label_en": "The Gassal",
+  "wikidata": "Q135077193"
+ },
+ {
   "ids": {
    "igdb": "sereno",
    "steam": "3676600"
   },
   "label_en": "Sereno",
   "wikidata": "Q135079193"
+ },
+ {
+  "ids": {
+   "igdb": "forest-asylum-2",
+   "steam": "3727830"
+  },
+  "label_en": "Forest Asylum 2",
+  "wikidata": "Q135080193"
  },
  {
   "ids": {
@@ -1163,6 +1240,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "163975",
+   "igdb": "out-of-the-park-baseball-26",
+   "mobygames": "238960",
+   "steam": "3116890"
+  },
+  "label_en": "Out of the Park Baseball 26",
+  "wikidata": "Q140361193"
+ },
+ {
+  "ids": {
    "igdb": "heroes-of-lust-and-magic",
    "steam": "4636370"
   },
@@ -1183,5 +1270,29 @@
   },
   "label_en": "FarmVille: Tropic Escape",
   "wikidata": "Q141732193"
+ },
+ {
+  "ids": {
+   "igdb": "seek-girl-vii",
+   "steam": "1464930"
+  },
+  "label_en": "Seek Girl VII",
+  "wikidata": "Q142313193"
+ },
+ {
+  "ids": {
+   "igdb": "im-on-observation-duty-8",
+   "steam": "2564960"
+  },
+  "label_en": "I'm on Observation Duty 8",
+  "wikidata": "Q142314193"
+ },
+ {
+  "ids": {
+   "igdb": "auto-snakes-in-outer-space",
+   "steam": "4122810"
+  },
+  "label_en": "Auto Snakes in Outer Space",
+  "wikidata": "Q142317193"
  }
 ]

@@ -879,6 +879,14 @@
  },
  {
   "ids": {
+   "igdb": "unmurk",
+   "steam": "1923960"
+  },
+  "label_en": "Unmurk",
+  "wikidata": "Q135021595"
+ },
+ {
+  "ids": {
    "igdb": "under-dead",
    "steam": "2339050"
   },
@@ -893,6 +901,16 @@
   },
   "label_en": "Europa One",
   "wikidata": "Q135031595"
+ },
+ {
+  "ids": {
+   "epic": "pizza-bandit-ae97d2",
+   "howlongtobeat": "169446",
+   "igdb": "pizza-bandit",
+   "steam": "2475010"
+  },
+  "label_en": "Pizza Bandit",
+  "wikidata": "Q135032595"
  },
  {
   "ids": {
@@ -1101,5 +1119,21 @@
   },
   "label_en": "Totenkampf: Anime Waifus vs WW2 Zombies",
   "wikidata": "Q141481595"
+ },
+ {
+  "ids": {
+   "igdb": "deadland-fallen-apartment",
+   "steam": "3347620"
+  },
+  "label_en": "Deadland: Fallen Apartment",
+  "wikidata": "Q142314595"
+ },
+ {
+  "ids": {
+   "igdb": "our-bad-ending",
+   "steam": "4585000"
+  },
+  "label_en": "Our Bad Ending",
+  "wikidata": "Q142317595"
  }
 ]

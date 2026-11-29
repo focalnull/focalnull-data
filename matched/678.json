@@ -898,6 +898,14 @@
  },
  {
   "ids": {
+   "igdb": "ailia",
+   "steam": "1677100"
+  },
+  "label_en": "AiliA",
+  "wikidata": "Q135022678"
+ },
+ {
+  "ids": {
    "igdb": "corridors",
    "steam": "1798880"
   },
@@ -964,6 +972,14 @@
   },
   "label_en": "Glimpse",
   "wikidata": "Q135045678"
+ },
+ {
+  "ids": {
+   "igdb": "adorable-dog-gnomeageddon",
+   "steam": "2721020"
+  },
+  "label_en": "Adorable Dog: Gnomeageddon",
+  "wikidata": "Q135046678"
  },
  {
   "ids": {
@@ -1042,6 +1058,22 @@
  },
  {
   "ids": {
+   "igdb": "despondent",
+   "steam": "3109070"
+  },
+  "label_en": "Despondent",
+  "wikidata": "Q135058678"
+ },
+ {
+  "ids": {
+   "igdb": "bloomtale",
+   "steam": "3168520"
+  },
+  "label_en": "BloomTale",
+  "wikidata": "Q135060678"
+ },
+ {
+  "ids": {
    "igdb": "the-great-yokai-of-the-haunted-halls",
    "mobygames": "236110",
    "steam": "3226890"
@@ -1063,6 +1095,14 @@
   },
   "label_en": "All Hail Gloop!",
   "wikidata": "Q135064678"
+ },
+ {
+  "ids": {
+   "igdb": "ashes-of-morgravia",
+   "steam": "3316960"
+  },
+  "label_en": "Ashes of Morgravia",
+  "wikidata": "Q135065678"
  },
  {
   "ids": {
@@ -1147,5 +1187,22 @@
   },
   "label_en": "101 Dogs Hidden in Istanbul",
   "wikidata": "Q141481678"
+ },
+ {
+  "ids": {
+   "epic": "emergency-call-the-firefighting-simulation-3-36b04f",
+   "igdb": "emergency-call-the-firefighting-simulation-3",
+   "steam": "3447070"
+  },
+  "label_en": "Emergency Call: The Firefighting Simulation 3",
+  "wikidata": "Q142313678"
+ },
+ {
+  "ids": {
+   "igdb": "i-need-to-fix-my-dream-car-but-i-work-at-a-junkyard",
+   "steam": "3889540"
+  },
+  "label_en": "I Need to Fix My Dream Car (But I Work at a Junkyard)",
+  "wikidata": "Q142316678"
  }
 ]

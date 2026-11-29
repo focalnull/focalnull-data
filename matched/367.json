@@ -15,6 +15,7 @@
  {
   "enwiki": "Mortal Kombat vs. DC Universe",
   "ids": {
+   "howlongtobeat": "6210",
    "igdb": "mortal-kombat-vs-dc-universe",
    "metacritic": "mortal-kombat-vs-dc-universe",
    "mobygames": "38544"
@@ -1077,6 +1078,14 @@
  },
  {
   "ids": {
+   "igdb": "unko-technica",
+   "steam": "3101010"
+  },
+  "label_en": "UNKO TECHNICA",
+  "wikidata": "Q135058367"
+ },
+ {
+  "ids": {
    "igdb": "ultra-sudoku",
    "steam": "3130160"
   },
@@ -1100,6 +1109,14 @@
  },
  {
   "ids": {
+   "igdb": "oreplant",
+   "steam": "3377860"
+  },
+  "label_en": "OrePlant",
+  "wikidata": "Q135071367"
+ },
+ {
+  "ids": {
    "igdb": "coffin-delivery",
    "steam": "3409680"
   },
@@ -1108,11 +1125,36 @@
  },
  {
   "ids": {
+   "epic": "the-greenening-cf0300",
+   "igdb": "the-greenening",
+   "steam": "3441280"
+  },
+  "label_en": "The Greenening",
+  "wikidata": "Q135073367"
+ },
+ {
+  "ids": {
    "igdb": "zero-point-survivor",
    "steam": "3476600"
   },
   "label_en": "Zero Point Survivor",
   "wikidata": "Q135074367"
+ },
+ {
+  "ids": {
+   "igdb": "ice-cream-simulator",
+   "steam": "3515530"
+  },
+  "label_en": "Ice Cream Simulator",
+  "wikidata": "Q135075367"
+ },
+ {
+  "ids": {
+   "igdb": "cake-up",
+   "steam": "3557380"
+  },
+  "label_en": "Cake Up",
+  "wikidata": "Q135076367"
  },
  {
   "ids": {
@@ -1136,6 +1178,17 @@
   },
   "label_en": "Keepers of the Forest",
   "wikidata": "Q135081367"
+ },
+ {
+  "enwiki": "Upin & Ipin Universe",
+  "ids": {
+   "epic": "upin-and-ipin-universe-7f76f9",
+   "igdb": "upin-and-ipin-universe",
+   "pcgamingwiki": "Upin_&_Ipin_Universe",
+   "steam": "3401920"
+  },
+  "label_en": "Upin & Ipin Universe",
+  "wikidata": "Q135191367"
  },
  {
   "ids": {
@@ -1193,5 +1246,13 @@
   },
   "label_en": "Ethan's Watch",
   "wikidata": "Q141481367"
+ },
+ {
+  "ids": {
+   "igdb": "apology-video",
+   "steam": "4720690"
+  },
+  "label_en": "Apology Video",
+  "wikidata": "Q142317367"
  }
 ]

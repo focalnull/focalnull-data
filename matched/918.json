@@ -1088,6 +1088,14 @@
  },
  {
   "ids": {
+   "igdb": "meal-mystery-escape-room",
+   "steam": "3115860"
+  },
+  "label_en": "Meal: Mystery Escape Room",
+  "wikidata": "Q135058918"
+ },
+ {
+  "ids": {
    "steam": "3147240"
   },
   "label_en": "SuperNovem",
@@ -1121,6 +1129,14 @@
  },
  {
   "ids": {
+   "igdb": "everdark-undead-apocalypse",
+   "steam": "3324980"
+  },
+  "label_en": "EVERDARK: Undead Apocalypse",
+  "wikidata": "Q135065918"
+ },
+ {
+  "ids": {
    "steam": "3355120"
   },
   "label_en": "Ghosts Attack",
@@ -1148,6 +1164,14 @@
  },
  {
   "ids": {
+   "igdb": "an-imp-and-an-impostor",
+   "steam": "3499270"
+  },
+  "label_en": "An Imp and an Imposter",
+  "wikidata": "Q135074918"
+ },
+ {
+  "ids": {
    "igdb": "the-room-in-a-glass-box",
    "steam": "3619950"
   },
@@ -1161,6 +1185,14 @@
   },
   "label_en": "Silver Malfeasant",
   "wikidata": "Q135078918"
+ },
+ {
+  "ids": {
+   "igdb": "wonder-of-blue",
+   "steam": "3712860"
+  },
+  "label_en": "Wonder of Blue",
+  "wikidata": "Q135079918"
  },
  {
   "ids": {
@@ -1235,5 +1267,13 @@
   },
   "label_en": "Magenta Down",
   "wikidata": "Q142026918"
+ },
+ {
+  "ids": {
+   "igdb": "butcher-of-the-north",
+   "steam": "3916370"
+  },
+  "label_en": "Butcher of the North",
+  "wikidata": "Q142316918"
  }
 ]

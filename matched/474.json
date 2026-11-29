@@ -855,6 +855,27 @@
   "wikidata": "Q129323474"
  },
  {
+  "enwiki": "Lorn's Lure",
+  "ids": {
+   "igdb": "lorns-lure",
+   "mobygames": "230837",
+   "pcgamingwiki": "Lorn's_Lure",
+   "steam": "1417930"
+  },
+  "label_en": "Lorn's Lure",
+  "wikidata": "Q130723474"
+ },
+ {
+  "enwiki": "Crawlco Block Knockers",
+  "ids": {
+   "igdb": "crawlco-block-knockers",
+   "pcgamingwiki": "Crawlco_Block_Knockers",
+   "steam": "1069850"
+  },
+  "label_en": "Crawlco Block Knockers",
+  "wikidata": "Q131152474"
+ },
+ {
   "ids": {
    "igdb": "anyones-diary",
    "mobygames": "161584"
@@ -1000,6 +1021,14 @@
  },
  {
   "ids": {
+   "igdb": "hiraeth--1",
+   "steam": "2646160"
+  },
+  "label_en": "Hiraeth",
+  "wikidata": "Q135044474"
+ },
+ {
+  "ids": {
    "igdb": "into-the-noid",
    "steam": "2675610"
   },
@@ -1030,6 +1059,14 @@
   },
   "label_en": "Learning to Bear",
   "wikidata": "Q135048474"
+ },
+ {
+  "ids": {
+   "igdb": "backpacker-guild",
+   "steam": "2824000"
+  },
+  "label_en": "Backpacker Guild",
+  "wikidata": "Q135049474"
  },
  {
   "ids": {
@@ -1064,6 +1101,14 @@
   },
   "label_en": "Dead Room",
   "wikidata": "Q135054474"
+ },
+ {
+  "ids": {
+   "igdb": "kadin-the-soul-eater",
+   "steam": "3011190"
+  },
+  "label_en": "Kadin the Soul Eater",
+  "wikidata": "Q135055474"
  },
  {
   "ids": {
@@ -1136,6 +1181,14 @@
   },
   "label_en": "Abandoned Continent",
   "wikidata": "Q135073474"
+ },
+ {
+  "ids": {
+   "igdb": "touhou-crawl",
+   "steam": "3601130"
+  },
+  "label_en": "Touhou Crawl",
+  "wikidata": "Q135077474"
  },
  {
   "ids": {
@@ -1215,5 +1268,21 @@
   },
   "label_en": "No Hesitation",
   "wikidata": "Q141481474"
+ },
+ {
+  "ids": {
+   "igdb": "polyarmory-high-calibre-love",
+   "steam": "4220820"
+  },
+  "label_en": "Polyarmory: High Calibre Love",
+  "wikidata": "Q142313474"
+ },
+ {
+  "ids": {
+   "igdb": "glisynth",
+   "steam": "3880410"
+  },
+  "label_en": "Glisynth",
+  "wikidata": "Q142316474"
  }
 ]

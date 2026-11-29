@@ -945,6 +945,15 @@
   "wikidata": "Q131151951"
  },
  {
+  "ids": {
+   "igdb": "tower-factory",
+   "pcgamingwiki": "Tower_Factory",
+   "steam": "2707490"
+  },
+  "label_en": "Tower Factory",
+  "wikidata": "Q132127951"
+ },
+ {
   "label_en": "CUT THEM OFF",
   "wikidata": "Q132222951"
  },
@@ -1027,6 +1036,14 @@
  },
  {
   "ids": {
+   "igdb": "aetherial",
+   "steam": "1966390"
+  },
+  "label_en": "Aetherial",
+  "wikidata": "Q135016951"
+ },
+ {
+  "ids": {
    "igdb": "toys-paradise",
    "steam": "2017920"
   },
@@ -1085,6 +1102,14 @@
   },
   "label_en": "Behind the Frame: The Finest Scenery VR",
   "wikidata": "Q135026951"
+ },
+ {
+  "ids": {
+   "igdb": "gangs-of-asia",
+   "steam": "2382670"
+  },
+  "label_en": "Gangs Of Asia",
+  "wikidata": "Q135029951"
  },
  {
   "ids": {
@@ -1162,6 +1187,15 @@
  },
  {
   "ids": {
+   "epic": "colonies-of-the-remnant-1df9eb",
+   "igdb": "colonies-of-the-remnant",
+   "steam": "2872600"
+  },
+  "label_en": "Colonies of The Remnant",
+  "wikidata": "Q135050951"
+ },
+ {
+  "ids": {
    "igdb": "pickup-n-packup",
    "steam": "2939070"
   },
@@ -1226,6 +1260,14 @@
  },
  {
   "ids": {
+   "igdb": "sprouting-depths",
+   "steam": "3665830"
+  },
+  "label_en": "Sprouting Depths",
+  "wikidata": "Q135078951"
+ },
+ {
+  "ids": {
    "igdb": "hexogin",
    "mobygames": "205835",
    "pcgamingwiki": "Hexogin",
@@ -1276,5 +1318,37 @@
   },
   "label_en": "Parking in Tight Spaces",
   "wikidata": "Q141439951"
+ },
+ {
+  "ids": {
+   "igdb": "the-ice-is-watching",
+   "steam": "4367760"
+  },
+  "label_en": "The Ice Is Watching",
+  "wikidata": "Q141481951"
+ },
+ {
+  "ids": {
+   "igdb": "kaigrad",
+   "steam": "1530760"
+  },
+  "label_en": "Kaigrad",
+  "wikidata": "Q142313951"
+ },
+ {
+  "ids": {
+   "igdb": "saga-and-seeker",
+   "steam": "3522640"
+  },
+  "label_en": "Saga & Seeker",
+  "wikidata": "Q142315951"
+ },
+ {
+  "ids": {
+   "igdb": "ain-dodo",
+   "steam": "1144280"
+  },
+  "label_en": "Ain Dodo",
+  "wikidata": "Q142316951"
  }
 ]

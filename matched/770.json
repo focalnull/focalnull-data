@@ -981,6 +981,15 @@
  },
  {
   "ids": {
+   "igdb": "lock-and-key-a-magical-girl-mystery",
+   "mobygames": "248699",
+   "steam": "1803850"
+  },
+  "label_en": "Lock & Key: A Magical Girl Mystery",
+  "wikidata": "Q135024770"
+ },
+ {
+  "ids": {
    "igdb": "candy-lattice",
    "steam": "2379340"
   },
@@ -1032,6 +1041,14 @@
   },
   "label_en": "Simply Snake",
   "wikidata": "Q135049770"
+ },
+ {
+  "ids": {
+   "igdb": "void-carrier",
+   "steam": "2866750"
+  },
+  "label_en": "Void Carrier",
+  "wikidata": "Q135050770"
  },
  {
   "ids": {
@@ -1153,11 +1170,27 @@
  },
  {
   "ids": {
+   "igdb": "coffie-simulator",
+   "steam": "3453530"
+  },
+  "label_en": "Coffie Simulator",
+  "wikidata": "Q135073770"
+ },
+ {
+  "ids": {
    "igdb": "focus-simulator",
    "steam": "3492690"
   },
   "label_en": "Focus Simulator",
   "wikidata": "Q135074770"
+ },
+ {
+  "ids": {
+   "igdb": "cargo-simulator",
+   "steam": "3573430"
+  },
+  "label_en": "Cargo Simulator",
+  "wikidata": "Q135076770"
  },
  {
   "ids": {
@@ -1249,6 +1282,14 @@
  },
  {
   "ids": {
+   "igdb": "the-midnighters",
+   "steam": "4057670"
+  },
+  "label_en": "The Midnighters",
+  "wikidata": "Q141480770"
+ },
+ {
+  "ids": {
    "igdb": "sqr-2--1"
   },
   "label_en": "Sqr 2",
@@ -1260,5 +1301,21 @@
   },
   "label_en": "W-Ring: The Double Rings",
   "wikidata": "Q141752770"
+ },
+ {
+  "ids": {
+   "igdb": "insects-awaken",
+   "steam": "2374000"
+  },
+  "label_en": "Insects Awaken",
+  "wikidata": "Q142313770"
+ },
+ {
+  "ids": {
+   "igdb": "pussy-2",
+   "steam": "1045340"
+  },
+  "label_en": "Pussy 2",
+  "wikidata": "Q142316770"
  }
 ]

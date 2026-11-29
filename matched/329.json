@@ -945,11 +945,31 @@
  },
  {
   "ids": {
+   "epic": "nova-roma-80e0f1",
+   "gog": "game/nova_roma",
+   "howlongtobeat": "130002",
+   "igdb": "nova-roma",
+   "pcgamingwiki": "Nova_Roma",
+   "steam": "2426530"
+  },
+  "label_en": "Nova Roma",
+  "wikidata": "Q135031329"
+ },
+ {
+  "ids": {
    "igdb": "car-factory",
    "steam": "2501680"
   },
   "label_en": "Car Factory",
   "wikidata": "Q135033329"
+ },
+ {
+  "ids": {
+   "igdb": "faire-trade",
+   "steam": "2526560"
+  },
+  "label_en": "Faire Trade",
+  "wikidata": "Q135034329"
  },
  {
   "ids": {
@@ -974,6 +994,14 @@
   },
   "label_en": "Project Apparatus",
   "wikidata": "Q135047329"
+ },
+ {
+  "ids": {
+   "igdb": "aquapark-tycoon",
+   "steam": "2819470"
+  },
+  "label_en": "Aquapark Tycoon",
+  "wikidata": "Q135049329"
  },
  {
   "ids": {
@@ -1028,6 +1056,14 @@
  },
  {
   "ids": {
+   "igdb": "absolution-of-the-dead",
+   "steam": "3250430"
+  },
+  "label_en": "Absolution of the Dead",
+  "wikidata": "Q135063329"
+ },
+ {
+  "ids": {
    "igdb": "swimsuit-girl-battle-to-avoid",
    "mobygames": "234081",
    "steam": "3279140"
@@ -1063,6 +1099,14 @@
   },
   "label_en": "Lucky Lord: The Coin Pusher of Fate",
   "wikidata": "Q135072329"
+ },
+ {
+  "ids": {
+   "igdb": "money-trails",
+   "steam": "3440190"
+  },
+  "label_en": "Money Trails",
+  "wikidata": "Q135073329"
  },
  {
   "ids": {
@@ -1140,5 +1184,9 @@
   },
   "label_en": "Astralis: Dawnblades",
   "wikidata": "Q141481329"
+ },
+ {
+  "label_en": "Nemurenu Yoru no Chīsana Ohanashi",
+  "wikidata": "Q142242329"
  }
 ]

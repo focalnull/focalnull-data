@@ -896,6 +896,14 @@
  },
  {
   "ids": {
+   "igdb": "carrot-revenge",
+   "steam": "2157230"
+  },
+  "label_en": "Carrot Revenge",
+  "wikidata": "Q135014700"
+ },
+ {
+  "ids": {
    "howlongtobeat": "124887",
    "steam": "2207480"
   },
@@ -1052,6 +1060,15 @@
  },
  {
   "ids": {
+   "igdb": "ritual-party",
+   "mobygames": "255352",
+   "steam": "3140720"
+  },
+  "label_en": "Ritual Party",
+  "wikidata": "Q135059700"
+ },
+ {
+  "ids": {
    "howlongtobeat": "160432",
    "igdb": "shadowhand-solitaire",
    "steam": "3199380"
@@ -1119,6 +1136,14 @@
   },
   "label_en": "Gun Shooting Range Aim Master",
   "wikidata": "Q135078700"
+ },
+ {
+  "ids": {
+   "igdb": "island-supermarket-simulator",
+   "steam": "3700210"
+  },
+  "label_en": "Island Supermarket Simulator",
+  "wikidata": "Q135079700"
  },
  {
   "ids": {
@@ -1193,5 +1218,21 @@
  {
   "label_en": "Flame of Valhalla",
   "wikidata": "Q141494700"
+ },
+ {
+  "ids": {
+   "igdb": "midnight-sin",
+   "steam": "3877070"
+  },
+  "label_en": "Midnight Sin",
+  "wikidata": "Q142313700"
+ },
+ {
+  "ids": {
+   "igdb": "ecopunk",
+   "steam": "4033610"
+  },
+  "label_en": "Ecopunk",
+  "wikidata": "Q142316700"
  }
 ]

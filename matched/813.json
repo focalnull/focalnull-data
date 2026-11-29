@@ -972,6 +972,14 @@
  },
  {
   "ids": {
+   "igdb": "cult-of-the-sons",
+   "steam": "1571570"
+  },
+  "label_en": "Cult of the Sons",
+  "wikidata": "Q134991813"
+ },
+ {
+  "ids": {
    "igdb": "bsurfing",
    "steam": "1644600"
   },
@@ -985,6 +993,14 @@
   },
   "label_en": "Kai Yuan",
   "wikidata": "Q135014813"
+ },
+ {
+  "ids": {
+   "igdb": "evil-of-fate",
+   "steam": "2212680"
+  },
+  "label_en": "Evil Of Fate",
+  "wikidata": "Q135015813"
  },
  {
   "ids": {
@@ -1089,6 +1105,14 @@
  },
  {
   "ids": {
+   "igdb": "gem-miner-td",
+   "steam": "2835780"
+  },
+  "label_en": "Gem Miner TD",
+  "wikidata": "Q135049813"
+ },
+ {
+  "ids": {
    "igdb": "menticide",
    "steam": "3022540"
   },
@@ -1102,6 +1126,14 @@
   },
   "label_en": "Forecursed",
   "wikidata": "Q135056813"
+ },
+ {
+  "ids": {
+   "igdb": "cloudtop-chaos",
+   "steam": "3084840"
+  },
+  "label_en": "Cloudtop Chaos",
+  "wikidata": "Q135057813"
  },
  {
   "ids": {
@@ -1211,6 +1243,15 @@
  },
  {
   "ids": {
+   "igdb": "little-witch-inuko",
+   "mobygames": "256126",
+   "steam": "3706400"
+  },
+  "label_en": "Little Witch Inuko",
+  "wikidata": "Q135079813"
+ },
+ {
+  "ids": {
    "igdb": "squareworld-unpixeled",
    "pcgamingwiki": "SquareWorld_Unpixeled",
    "steam": "950810"
@@ -1256,5 +1297,29 @@
   },
   "label_en": "Periapsis: Gravity Slingshot",
   "wikidata": "Q141481813"
+ },
+ {
+  "ids": {
+   "igdb": "cafe-business-manager",
+   "steam": "4026480"
+  },
+  "label_en": "Cafe Business Manager",
+  "wikidata": "Q142313813"
+ },
+ {
+  "ids": {
+   "igdb": "put-back-stuff",
+   "steam": "5130150"
+  },
+  "label_en": "Put Back Stuff",
+  "wikidata": "Q142316813"
+ },
+ {
+  "ids": {
+   "igdb": "undead-tide-lights-defense",
+   "steam": "4508060"
+  },
+  "label_en": "Undead Tide: Light's Defense",
+  "wikidata": "Q142317813"
  }
 ]

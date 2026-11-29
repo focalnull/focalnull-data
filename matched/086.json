@@ -1114,6 +1114,14 @@
  },
  {
   "ids": {
+   "igdb": "liekki",
+   "steam": "2454750"
+  },
+  "label_en": "Liekki",
+  "wikidata": "Q135032086"
+ },
+ {
+  "ids": {
    "igdb": "kart-life",
    "steam": "2492910"
   },
@@ -1146,11 +1154,27 @@
  },
  {
   "ids": {
+   "igdb": "gobocore-goblin-rescue-squad",
+   "steam": "2844440"
+  },
+  "label_en": "Gobocore: Goblin Rescue Squad Autobattler",
+  "wikidata": "Q135050086"
+ },
+ {
+  "ids": {
    "igdb": "feed-the-beast",
    "steam": "2876440"
   },
   "label_en": "Feed The Beast",
   "wikidata": "Q135051086"
+ },
+ {
+  "ids": {
+   "igdb": "a-surgery-beyond-the-heart",
+   "steam": "2943310"
+  },
+  "label_en": "A surgery Beyond The Heart",
+  "wikidata": "Q135053086"
  },
  {
   "ids": {
@@ -1202,6 +1226,14 @@
  },
  {
   "ids": {
+   "igdb": "terra-fighters",
+   "steam": "3209360"
+  },
+  "label_en": "Terra Fighters",
+  "wikidata": "Q135062086"
+ },
+ {
+  "ids": {
    "igdb": "dont-look-back--3",
    "steam": "3241480"
   },
@@ -1249,6 +1281,14 @@
  },
  {
   "ids": {
+   "igdb": "hillshade-farm",
+   "steam": "3585520"
+  },
+  "label_en": "Hillshade Farm",
+  "wikidata": "Q135077086"
+ },
+ {
+  "ids": {
    "howlongtobeat": "159656",
    "igdb": "gods-of-sand",
    "steam": "1431230"
@@ -1292,5 +1332,36 @@
   },
   "label_en": "Sex Shop Simulator: X-RAY Desire",
   "wikidata": "Q141481086"
+ },
+ {
+  "ids": {
+   "mobygames": "25499"
+  },
+  "label_en": "The Taking of Beverly Hills",
+  "wikidata": "Q142307086"
+ },
+ {
+  "ids": {
+   "igdb": "fell-and-sell",
+   "steam": "4627110"
+  },
+  "label_en": "Fell & Sell",
+  "wikidata": "Q142313086"
+ },
+ {
+  "ids": {
+   "igdb": "divines-howl",
+   "steam": "3794270"
+  },
+  "label_en": "Divine's Howl",
+  "wikidata": "Q142316086"
+ },
+ {
+  "ids": {
+   "igdb": "mothkeep",
+   "steam": "3920300"
+  },
+  "label_en": "Mothkeep",
+  "wikidata": "Q142317086"
  }
 ]

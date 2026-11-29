@@ -871,6 +871,14 @@
  },
  {
   "ids": {
+   "igdb": "noslrac",
+   "steam": "2184030"
+  },
+  "label_en": "Noslrac",
+  "wikidata": "Q135015219"
+ },
+ {
+  "ids": {
    "howlongtobeat": "147261",
    "igdb": "clean-the-sea",
    "mobygames": "224229",
@@ -886,6 +894,14 @@
   },
   "label_en": "Summa Expeditionis",
   "wikidata": "Q135018219"
+ },
+ {
+  "ids": {
+   "igdb": "secrets-of-temple-isle",
+   "steam": "1842680"
+  },
+  "label_en": "Wacambria Island",
+  "wikidata": "Q135020219"
  },
  {
   "ids": {
@@ -906,6 +922,14 @@
   },
   "label_en": "Battle Train",
   "wikidata": "Q135023219"
+ },
+ {
+  "ids": {
+   "igdb": "up-step-maid",
+   "steam": "2285990"
+  },
+  "label_en": "Up Step Maid",
+  "wikidata": "Q135026219"
  },
  {
   "ids": {
@@ -949,6 +973,22 @@
   },
   "label_en": "The Colony 2044",
   "wikidata": "Q135043219"
+ },
+ {
+  "ids": {
+   "igdb": "flow-of-war",
+   "steam": "2637210"
+  },
+  "label_en": "Flow Of War",
+  "wikidata": "Q135044219"
+ },
+ {
+  "ids": {
+   "igdb": "wolf-knight-memoir",
+   "steam": "2673560"
+  },
+  "label_en": "Wolf Knight Memoir",
+  "wikidata": "Q135045219"
  },
  {
   "ids": {
@@ -1055,6 +1095,17 @@
   "wikidata": "Q135065219"
  },
  {
+  "enwiki": "The Royal Writ",
+  "ids": {
+   "epic": "the-royal-writ-d126dc",
+   "igdb": "the-royal-writ",
+   "pcgamingwiki": "The_Royal_Writ",
+   "steam": "3333700"
+  },
+  "label_en": "The Royal Writ",
+  "wikidata": "Q135066219"
+ },
+ {
   "ids": {
    "igdb": "move-dash-rush",
    "steam": "3404110"
@@ -1085,6 +1136,22 @@
   },
   "label_en": "Dead Silence - Echoes of the Damned",
   "wikidata": "Q135076219"
+ },
+ {
+  "ids": {
+   "igdb": "gumshoe-detective-agency-the-first-case",
+   "steam": "3632910"
+  },
+  "label_en": "Gumshoe Detective Agency: The First Case",
+  "wikidata": "Q135078219"
+ },
+ {
+  "ids": {
+   "igdb": "can-you-clear-up-to-100-stages",
+   "steam": "3729610"
+  },
+  "label_en": "Can you clear up to 100 stages?",
+  "wikidata": "Q135080219"
  },
  {
   "ids": {

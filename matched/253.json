@@ -1065,6 +1065,14 @@
  },
  {
   "ids": {
+   "igdb": "blueprint-bob",
+   "steam": "3215120"
+  },
+  "label_en": "Blueprint Bob",
+  "wikidata": "Q135062253"
+ },
+ {
+  "ids": {
    "howlongtobeat": "165364",
    "igdb": "from-the-other-side",
    "mobygames": "237883",
@@ -1075,11 +1083,27 @@
  },
  {
   "ids": {
+   "igdb": "past-mistakes-act-i",
+   "steam": "3302660"
+  },
+  "label_en": "Past Mistakes -  Act I",
+  "wikidata": "Q135065253"
+ },
+ {
+  "ids": {
    "igdb": "attack-of-the-dead--1",
    "steam": "3366270"
   },
   "label_en": "Attack Of The Dead",
   "wikidata": "Q135067253"
+ },
+ {
+  "ids": {
+   "igdb": "tiny-auto-knights",
+   "steam": "3405540"
+  },
+  "label_en": "Tiny Auto Knights",
+  "wikidata": "Q135072253"
  },
  {
   "ids": {
@@ -1101,6 +1125,14 @@
   },
   "label_en": "Sword Duel",
   "wikidata": "Q135078253"
+ },
+ {
+  "ids": {
+   "igdb": "slime-match-adventure",
+   "steam": "3732840"
+  },
+  "label_en": "Slime Match Adventure",
+  "wikidata": "Q135080253"
  },
  {
   "ids": {
@@ -1153,5 +1185,21 @@
   },
   "label_en": "Palauan Dominatrixes Are the Best",
   "wikidata": "Q141481253"
+ },
+ {
+  "ids": {
+   "igdb": "cut-that-wire",
+   "steam": "3498650"
+  },
+  "label_en": "Cut That Wire",
+  "wikidata": "Q142314253"
+ },
+ {
+  "ids": {
+   "igdb": "submerge",
+   "steam": "4180620"
+  },
+  "label_en": "Submerge",
+  "wikidata": "Q142317253"
  }
 ]

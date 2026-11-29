@@ -1234,6 +1234,15 @@
  },
  {
   "ids": {
+   "igdb": "dinoblade",
+   "pcgamingwiki": "Dinoblade",
+   "steam": "3440070"
+  },
+  "label_en": "Dinoblade",
+  "wikidata": "Q135073327"
+ },
+ {
+  "ids": {
    "igdb": "love-cult",
    "mobygames": "244441",
    "steam": "3474870"
@@ -1348,5 +1357,21 @@
   },
   "label_en": "JIAOHUN",
   "wikidata": "Q141695327"
+ },
+ {
+  "ids": {
+   "igdb": "lovelorn-sanatorium-iii",
+   "steam": "2307120"
+  },
+  "label_en": "Lovelorn Sanatorium Ⅲ",
+  "wikidata": "Q142313327"
+ },
+ {
+  "ids": {
+   "igdb": "can-your-otaku-cabinet-grow-a-beautiful-girl",
+   "steam": "4289150"
+  },
+  "label_en": "Can Your Otaku Cabinet Grow a Beautiful Girl?",
+  "wikidata": "Q142314327"
  }
 ]

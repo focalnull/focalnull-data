@@ -1114,6 +1114,22 @@
  },
  {
   "ids": {
+   "igdb": "paddle-protectors",
+   "steam": "2617360"
+  },
+  "label_en": "Paddle Protectors",
+  "wikidata": "Q135043742"
+ },
+ {
+  "ids": {
+   "igdb": "hoku-shrine",
+   "steam": "2685850"
+  },
+  "label_en": "Hoku Shrine",
+  "wikidata": "Q135045742"
+ },
+ {
+  "ids": {
    "igdb": "crazy-monster",
    "steam": "2723170"
   },
@@ -1180,6 +1196,14 @@
  },
  {
   "ids": {
+   "igdb": "trouble-in-cookie-town",
+   "steam": "3142130"
+  },
+  "label_en": "Trouble in Cookie Town",
+  "wikidata": "Q135059742"
+ },
+ {
+  "ids": {
    "igdb": "project-bengal",
    "steam": "3229020"
   },
@@ -1194,6 +1218,14 @@
   },
   "label_en": "Fatrifice 3",
   "wikidata": "Q135064742"
+ },
+ {
+  "ids": {
+   "igdb": "honu",
+   "steam": "3318830"
+  },
+  "label_en": "Honu",
+  "wikidata": "Q135065742"
  },
  {
   "ids": {
@@ -1342,5 +1374,13 @@
   },
   "label_en": "Stickman 3D Tennis: Deluxe",
   "wikidata": "Q141481742"
+ },
+ {
+  "ids": {
+   "igdb": "you-are-the-weapon",
+   "steam": "2056250"
+  },
+  "label_en": "You are the Weapon",
+  "wikidata": "Q142316742"
  }
 ]

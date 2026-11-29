@@ -1037,11 +1037,27 @@
  },
  {
   "ids": {
+   "igdb": "roguewake",
+   "steam": "2756460"
+  },
+  "label_en": "Lucky Pirate Deck",
+  "wikidata": "Q135047558"
+ },
+ {
+  "ids": {
    "igdb": "tchunk",
    "steam": "2793270"
   },
   "label_en": "Tchunk",
   "wikidata": "Q135048558"
+ },
+ {
+  "ids": {
+   "igdb": "melting-encyclopedia",
+   "steam": "2826670"
+  },
+  "label_en": "Melting Encyclopedia",
+  "wikidata": "Q135049558"
  },
  {
   "ids": {
@@ -1087,6 +1103,14 @@
  },
  {
   "ids": {
+   "igdb": "my-infamous-dungeon",
+   "steam": "3136320"
+  },
+  "label_en": "My Infamous Dungeon",
+  "wikidata": "Q135059558"
+ },
+ {
+  "ids": {
    "igdb": "sleepy-heroes",
    "steam": "3164490"
   },
@@ -1100,6 +1124,14 @@
   },
   "label_en": "Cyberstray 101",
   "wikidata": "Q135062558"
+ },
+ {
+  "ids": {
+   "igdb": "unfoldink",
+   "steam": "3252250"
+  },
+  "label_en": "Unfoldink",
+  "wikidata": "Q135063558"
  },
  {
   "ids": {
@@ -1155,6 +1187,14 @@
   },
   "label_en": "Kwyjibo Adventure",
   "wikidata": "Q135077558"
+ },
+ {
+  "ids": {
+   "igdb": "hope-harrison",
+   "steam": "3647620"
+  },
+  "label_en": "Hope Harrison",
+  "wikidata": "Q135078558"
  },
  {
   "ids": {
@@ -1249,5 +1289,21 @@
   },
   "label_en": "Bloxorz",
   "wikidata": "Q142123558"
+ },
+ {
+  "ids": {
+   "igdb": "crusaders-quest-mini",
+   "steam": "4038990"
+  },
+  "label_en": "Crusaders Quest : Mini",
+  "wikidata": "Q142313558"
+ },
+ {
+  "ids": {
+   "igdb": "london-echoes-of-the-past",
+   "steam": "3725910"
+  },
+  "label_en": "London: Echoes of the Past",
+  "wikidata": "Q142314558"
  }
 ]

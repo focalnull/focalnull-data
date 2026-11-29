@@ -942,6 +942,14 @@
  },
  {
   "ids": {
+   "igdb": "werewolves-revenge--1",
+   "steam": "1867320"
+  },
+  "label_en": "Werewolves Revenge",
+  "wikidata": "Q135020592"
+ },
+ {
+  "ids": {
    "igdb": "merchant-in-dungeon",
    "mobygames": "231188",
    "steam": "1671490"
@@ -1017,6 +1025,14 @@
   },
   "label_en": "Guns of Succubus 2",
   "wikidata": "Q135032592"
+ },
+ {
+  "ids": {
+   "igdb": "placid-plastic-deck-a-quiet-quest",
+   "steam": "2510020"
+  },
+  "label_en": "Placid Plastic Deck - A Quiet Quest",
+  "wikidata": "Q135033592"
  },
  {
   "ids": {
@@ -1146,6 +1162,22 @@
  },
  {
   "ids": {
+   "igdb": "paperlands",
+   "steam": "3196370"
+  },
+  "label_en": "Paperlands",
+  "wikidata": "Q135061592"
+ },
+ {
+  "ids": {
+   "igdb": "diner-bros-2",
+   "steam": "3253150"
+  },
+  "label_en": "Diner Bros 2",
+  "wikidata": "Q135063592"
+ },
+ {
+  "ids": {
    "igdb": "stay-alive-my-son-pc",
    "steam": "3284310"
   },
@@ -1162,11 +1194,35 @@
  },
  {
   "ids": {
+   "igdb": "blacksmith-simulator--1",
+   "steam": "3384840"
+  },
+  "label_en": "Blacksmith Simulator",
+  "wikidata": "Q135071592"
+ },
+ {
+  "ids": {
+   "igdb": "vaulted-valor",
+   "steam": "3417600"
+  },
+  "label_en": "Vaulted Valor",
+  "wikidata": "Q135072592"
+ },
+ {
+  "ids": {
    "igdb": "studio-scream-verse-one",
    "steam": "3485890"
   },
   "label_en": "STUDIO SCREAM - VERSE ONE",
   "wikidata": "Q135074592"
+ },
+ {
+  "ids": {
+   "igdb": "moving-simulator",
+   "steam": "3525060"
+  },
+  "label_en": "Moving Simulator",
+  "wikidata": "Q135075592"
  },
  {
   "ids": {
@@ -1261,5 +1317,21 @@
   },
   "label_en": "Maimai DX Circle",
   "wikidata": "Q141598592"
+ },
+ {
+  "ids": {
+   "igdb": "antivirus-survivors-2003-professional",
+   "pcgamingwiki": "Antivirus_Survivors_2003_Professional"
+  },
+  "label_en": "Antivirus Survivors 2003 Professional",
+  "wikidata": "Q142263592"
+ },
+ {
+  "ids": {
+   "igdb": "vampire-the-masquerade-oaths-and-ashes",
+   "steam": "4191110"
+  },
+  "label_en": "Vampire: The Masquerade - Oaths and Ashes",
+  "wikidata": "Q142317592"
  }
 ]

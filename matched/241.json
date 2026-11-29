@@ -350,6 +350,7 @@
   "wikidata": "Q48350241"
  },
  {
+  "enwiki": "Bubble Bobble Old & New",
   "ids": {
    "howlongtobeat": "23862",
    "igdb": "bubble-bobble-old-and-new",
@@ -1092,6 +1093,14 @@
  },
  {
   "ids": {
+   "igdb": "granvir",
+   "steam": "2743460"
+  },
+  "label_en": "Granvir",
+  "wikidata": "Q135047241"
+ },
+ {
+  "ids": {
    "igdb": "slimes-are-the-strongest",
    "mobygames": "221319",
    "steam": "2816530"
@@ -1234,6 +1243,15 @@
  },
  {
   "ids": {
+   "igdb": "mysteries-of-fangclaw",
+   "mobygames": "251395",
+   "steam": "3437540"
+  },
+  "label_en": "Mysteries Of FangClaw",
+  "wikidata": "Q135073241"
+ },
+ {
+  "ids": {
    "igdb": "stolen-blood",
    "steam": "3510920"
   },
@@ -1247,6 +1265,22 @@
   },
   "label_en": "Drones Of Destruction",
   "wikidata": "Q135076241"
+ },
+ {
+  "ids": {
+   "igdb": "microfisher",
+   "steam": "3633940"
+  },
+  "label_en": "microFISHER",
+  "wikidata": "Q135078241"
+ },
+ {
+  "ids": {
+   "igdb": "chernobots",
+   "steam": "3679190"
+  },
+  "label_en": "Chernobots",
+  "wikidata": "Q135079241"
  },
  {
   "ids": {
@@ -1308,5 +1342,29 @@
   },
   "label_en": "Doodle Snitch",
   "wikidata": "Q141572241"
+ },
+ {
+  "ids": {
+   "igdb": "epido--1",
+   "steam": "1012630"
+  },
+  "label_en": "Epido",
+  "wikidata": "Q142313241"
+ },
+ {
+  "ids": {
+   "igdb": "five-nights-with-maids",
+   "steam": "4771580"
+  },
+  "label_en": "Five Nights with Maids",
+  "wikidata": "Q142316241"
+ },
+ {
+  "ids": {
+   "igdb": "ctesiphon",
+   "steam": "3808730"
+  },
+  "label_en": "Ctesiphon",
+  "wikidata": "Q142317241"
  }
 ]

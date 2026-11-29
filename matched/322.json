@@ -897,6 +897,14 @@
  },
  {
   "ids": {
+   "igdb": "it-consumes",
+   "steam": "2371060"
+  },
+  "label_en": "It Consumes",
+  "wikidata": "Q135029322"
+ },
+ {
+  "ids": {
    "epic": "barrett-foster-chatper-one-3c91e2",
    "igdb": "barrett-foster-chapter-one",
    "mobygames": "204834",
@@ -990,6 +998,22 @@
  },
  {
   "ids": {
+   "igdb": "beachhead-gold-edition",
+   "steam": "2950610"
+  },
+  "label_en": "BeachHead Gold Edition",
+  "wikidata": "Q135053322"
+ },
+ {
+  "ids": {
+   "igdb": "cube-crawler--1",
+   "steam": "2981860"
+  },
+  "label_en": "Cube Crawler",
+  "wikidata": "Q135054322"
+ },
+ {
+  "ids": {
    "igdb": "eggplant--2",
    "mobygames": "231072",
    "steam": "3070180"
@@ -1033,6 +1057,14 @@
  },
  {
   "ids": {
+   "igdb": "liminal-shroud",
+   "steam": "3336620"
+  },
+  "label_en": "Liminal Shroud",
+  "wikidata": "Q135066322"
+ },
+ {
+  "ids": {
    "igdb": "synthwave-tunnel",
    "steam": "3376640"
   },
@@ -1049,11 +1081,27 @@
  },
  {
   "ids": {
+   "igdb": "hit--2",
+   "steam": "3555410"
+  },
+  "label_en": "HIT",
+  "wikidata": "Q135076322"
+ },
+ {
+  "ids": {
    "igdb": "study-arcade",
    "steam": "3595440"
   },
   "label_en": "Study Arcade",
   "wikidata": "Q135077322"
+ },
+ {
+  "ids": {
+   "igdb": "widget-warriors",
+   "steam": "3682070"
+  },
+  "label_en": "Widget Warriors",
+  "wikidata": "Q135079322"
  },
  {
   "ids": {
@@ -1107,5 +1155,29 @@
   },
   "label_en": "Dub Together",
   "wikidata": "Q141671322"
+ },
+ {
+  "ids": {
+   "igdb": "nordhold-origins",
+   "steam": "3086510"
+  },
+  "label_en": "Nordhold: Origins",
+  "wikidata": "Q142313322"
+ },
+ {
+  "ids": {
+   "igdb": "tales-beyond-the-tomb-route-86",
+   "steam": "3860920"
+  },
+  "label_en": "Tales Beyond the Tomb: Route 86",
+  "wikidata": "Q142314322"
+ },
+ {
+  "ids": {
+   "igdb": "clicker-kids",
+   "steam": "4355950"
+  },
+  "label_en": "Clicker Kids",
+  "wikidata": "Q142317322"
  }
 ]

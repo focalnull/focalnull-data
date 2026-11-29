@@ -1055,6 +1055,22 @@
  },
  {
   "ids": {
+   "igdb": "double-it",
+   "steam": "3587090"
+  },
+  "label_en": "Double It",
+  "wikidata": "Q135077129"
+ },
+ {
+  "ids": {
+   "igdb": "soul-cauldron",
+   "steam": "3629300"
+  },
+  "label_en": "Soul Cauldron",
+  "wikidata": "Q135078129"
+ },
+ {
+  "ids": {
    "steam": "3723940"
   },
   "label_en": "Stellar: Chroma Codex",
@@ -1108,5 +1124,29 @@
   },
   "label_en": "Porn Star Fake Interview",
   "wikidata": "Q141481129"
+ },
+ {
+  "ids": {
+   "igdb": "flippy-the-spider",
+   "steam": "5155970"
+  },
+  "label_en": "Flippy the Spider",
+  "wikidata": "Q141482129"
+ },
+ {
+  "ids": {
+   "igdb": "normal-golf-game--1",
+   "steam": "3510740"
+  },
+  "label_en": "Normal Golf Game",
+  "wikidata": "Q142313129"
+ },
+ {
+  "ids": {
+   "igdb": "idle-gumball-machine",
+   "steam": "3724490"
+  },
+  "label_en": "Idle Gumball Machine",
+  "wikidata": "Q142314129"
  }
 ]

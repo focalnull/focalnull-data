@@ -1337,6 +1337,14 @@
  },
  {
   "ids": {
+   "igdb": "the-red-cathedral",
+   "steam": "3239710"
+  },
+  "label_en": "The Red Cathedral",
+  "wikidata": "Q135063040"
+ },
+ {
+  "ids": {
    "igdb": "flibbius-mcdoogle-and-the-mysterious-flying-machine",
    "mobygames": "242459",
    "steam": "3296920"
@@ -1386,11 +1394,27 @@
  },
  {
   "ids": {
+   "igdb": "master-of-balance",
+   "steam": "3583940"
+  },
+  "label_en": "Master of Balance",
+  "wikidata": "Q135077040"
+ },
+ {
+  "ids": {
    "igdb": "framed-fear",
    "steam": "3625360"
   },
   "label_en": "Framed Fear",
   "wikidata": "Q135078040"
+ },
+ {
+  "ids": {
+   "igdb": "shuffles-n-scuffles",
+   "steam": "3719450"
+  },
+  "label_en": "Shuffles 'n Scuffles",
+  "wikidata": "Q135080040"
  },
  {
   "ids": {
@@ -1419,7 +1443,7 @@
    "pcgamingwiki": "Lords_of_the_Fallen_II",
    "steam": "4767480"
   },
-  "label_en": "Lords of the Fallen 2",
+  "label_en": "Lords of the Fallen II",
   "wikidata": "Q135904040"
  },
  {
@@ -1446,5 +1470,20 @@
   },
   "label_en": "Escape from Playtime",
   "wikidata": "Q141559040"
+ },
+ {
+  "ids": {
+   "mobygames": "804"
+  },
+  "label_en": "The Journeyman Project: Turbo!",
+  "wikidata": "Q142311040"
+ },
+ {
+  "ids": {
+   "igdb": "succubus-waifu",
+   "steam": "1184400"
+  },
+  "label_en": "Succubus Waifu",
+  "wikidata": "Q142314040"
  }
 ]

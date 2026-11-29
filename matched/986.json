@@ -726,6 +726,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "131661",
+   "igdb": "sophie-starlight-whispers",
+   "metacritic": "sophie-starlight-whispers",
+   "steam": "1562140"
+  },
+  "label_en": "Sophie: Starlight Whispers",
+  "wikidata": "Q122980986"
+ },
+ {
+  "ids": {
    "igdb": "fruit-factory",
    "mobygames": "21078",
    "steam": "1098480"
@@ -904,6 +914,16 @@
  },
  {
   "ids": {
+   "gog": "game/spark_in_the_dark",
+   "igdb": "spark-in-the-dark",
+   "pcgamingwiki": "Spark_in_the_Dark",
+   "steam": "1315180"
+  },
+  "label_en": "Spark in the Dark",
+  "wikidata": "Q134968986"
+ },
+ {
+  "ids": {
    "igdb": "the-neon-mate",
    "steam": "1334970"
   },
@@ -950,6 +970,14 @@
   },
   "label_en": "Deceased",
   "wikidata": "Q134994986"
+ },
+ {
+  "ids": {
+   "igdb": "diggergun",
+   "steam": "1968180"
+  },
+  "label_en": "DIGGERGUN",
+  "wikidata": "Q135016986"
  },
  {
   "ids": {
@@ -1031,6 +1059,16 @@
   },
   "label_en": "Piecing It Together",
   "wikidata": "Q135044986"
+ },
+ {
+  "ids": {
+   "gog": "game/the_crimson_maid",
+   "igdb": "the-crimson-maid",
+   "pcgamingwiki": "The_Crimson_Maid",
+   "steam": "2695260"
+  },
+  "label_en": "The Crimson Maid",
+  "wikidata": "Q135045986"
  },
  {
   "ids": {
@@ -1147,6 +1185,14 @@
  },
  {
   "ids": {
+   "igdb": "ryzy-nyil",
+   "steam": "3582270"
+  },
+  "label_en": "RYZY NYIL",
+  "wikidata": "Q135076986"
+ },
+ {
+  "ids": {
    "steam": "3622570"
   },
   "label_en": "Sorter (Early Access)",
@@ -1213,5 +1259,44 @@
   },
   "label_en": "Dungeon Devotion",
   "wikidata": "Q141480986"
+ },
+ {
+  "ids": {
+   "igdb": "scam-with-your-friends",
+   "steam": "4954910"
+  },
+  "label_en": "Scam With Your Friends",
+  "wikidata": "Q142312986"
+ },
+ {
+  "ids": {
+   "igdb": "maid-cafe-simulator--1",
+   "steam": "3232690"
+  },
+  "label_en": "Maid Cafe Simulator",
+  "wikidata": "Q142313986"
+ },
+ {
+  "ids": {
+   "igdb": "hero-road-online",
+   "steam": "1730910"
+  },
+  "label_en": "Hero Road Online",
+  "wikidata": "Q142315986"
+ },
+ {
+  "ids": {
+   "igdb": "net-24h-vietnamese-internet-cafe-simulator",
+   "steam": "2253980"
+  },
+  "label_en": "Net 24h: Vietnamese Internet Cafe Simulator",
+  "wikidata": "Q142316986"
+ },
+ {
+  "ids": {
+   "steam": "4960150"
+  },
+  "label_en": "Radio Rain",
+  "wikidata": "Q142329986"
  }
 ]

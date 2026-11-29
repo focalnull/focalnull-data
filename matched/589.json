@@ -1026,6 +1026,14 @@
  },
  {
   "ids": {
+   "igdb": "before-fate",
+   "steam": "1866920"
+  },
+  "label_en": "Before Fate",
+  "wikidata": "Q135020589"
+ },
+ {
+  "ids": {
    "igdb": "suspect-enemy",
    "mobygames": "187048",
    "steam": "1671330"
@@ -1091,6 +1099,14 @@
   },
   "label_en": "Erotic Dream Puzzle",
   "wikidata": "Q135033589"
+ },
+ {
+  "ids": {
+   "igdb": "astral-outcast",
+   "steam": "2568800"
+  },
+  "label_en": "Astral Outcast",
+  "wikidata": "Q135042589"
  },
  {
   "ids": {
@@ -1177,6 +1193,22 @@
  },
  {
   "ids": {
+   "igdb": "pascals-requiem",
+   "steam": "3224780"
+  },
+  "label_en": "Pascal's Requiem",
+  "wikidata": "Q135062589"
+ },
+ {
+  "ids": {
+   "igdb": "suqare-hired-gun",
+   "steam": "3314260"
+  },
+  "label_en": "Suqare: Hired Gun",
+  "wikidata": "Q135065589"
+ },
+ {
+  "ids": {
    "steam": "3344420"
   },
   "label_en": "Clocknockers 3",
@@ -1204,6 +1236,15 @@
   },
   "label_en": "Robbery Day",
   "wikidata": "Q135075589"
+ },
+ {
+  "ids": {
+   "epic": "the-wellmonts-case-52a12a",
+   "igdb": "the-wellmonts-case",
+   "steam": "3648400"
+  },
+  "label_en": "The Wellmonts Case",
+  "wikidata": "Q135078589"
  },
  {
   "ids": {
@@ -1260,5 +1301,21 @@
   },
   "label_en": "Pure Idle",
   "wikidata": "Q141481589"
+ },
+ {
+  "ids": {
+   "igdb": "channel-4-midnight",
+   "steam": "4310570"
+  },
+  "label_en": "Channel 4 Midnight",
+  "wikidata": "Q142314589"
+ },
+ {
+  "ids": {
+   "igdb": "lilys-lil-video-shop",
+   "steam": "3958020"
+  },
+  "label_en": "Lily's Lil Video Shop!",
+  "wikidata": "Q142317589"
  }
 ]

@@ -1072,6 +1072,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "140475",
+   "igdb": "rose-and-locket",
+   "steam": "1697850"
+  },
+  "label_en": "Rose and Locket",
+  "wikidata": "Q135023035"
+ },
+ {
+  "ids": {
    "steam": "1762300"
   },
   "label_en": "Jackpot Bennaction - B08 : Discover The Mystery Combination",
@@ -1148,6 +1157,14 @@
  },
  {
   "ids": {
+   "igdb": "amadeus-a-riddle-for-thee-episode-1-waltz",
+   "steam": "2772940"
+  },
+  "label_en": "Amadeus: A Riddle for Thee ~ Episode 1 ~ Waltz",
+  "wikidata": "Q135048035"
+ },
+ {
+  "ids": {
    "howlongtobeat": "147204",
    "igdb": "deep-sleep-the-beggining",
    "steam": "2842680"
@@ -1202,10 +1219,28 @@
  },
  {
   "ids": {
+   "gog": "game/love_n_life_happy_student",
+   "igdb": "love-n-life-happy-student",
+   "steam": "3149980"
+  },
+  "label_en": "Love n Life: Happy Student",
+  "wikidata": "Q135060035"
+ },
+ {
+  "ids": {
    "steam": "3179720"
   },
   "label_en": "Voices in the Dark",
   "wikidata": "Q135061035"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "164547",
+   "igdb": "luck-and-loot",
+   "steam": "3208110"
+  },
+  "label_en": "Luck & Loot",
+  "wikidata": "Q135062035"
  },
  {
   "ids": {
@@ -1242,6 +1277,14 @@
  },
  {
   "ids": {
+   "igdb": "bookey-manor",
+   "steam": "3431720"
+  },
+  "label_en": "Bookey Manor",
+  "wikidata": "Q135073035"
+ },
+ {
+  "ids": {
    "igdb": "zovid27-the-last-vaccine",
    "steam": "3463560"
   },
@@ -1263,6 +1306,22 @@
   },
   "label_en": "Vampire Prison",
   "wikidata": "Q135077035"
+ },
+ {
+  "ids": {
+   "igdb": "re-dot-dive-wonderland",
+   "steam": "3625350"
+  },
+  "label_en": "Re.dive Wonderland",
+  "wikidata": "Q135078035"
+ },
+ {
+  "ids": {
+   "igdb": "service-please",
+   "steam": "3669600"
+  },
+  "label_en": "Service Please",
+  "wikidata": "Q135079035"
  },
  {
   "ids": {
@@ -1327,5 +1386,29 @@
   },
   "label_en": "Deflect",
   "wikidata": "Q141482035"
+ },
+ {
+  "ids": {
+   "igdb": "laughing-to-die",
+   "steam": "2182400"
+  },
+  "label_en": "Laughing to Die",
+  "wikidata": "Q142313035"
+ },
+ {
+  "ids": {
+   "igdb": "sex-idler",
+   "steam": "4612060"
+  },
+  "label_en": "Sex Idler",
+  "wikidata": "Q142314035"
+ },
+ {
+  "ids": {
+   "igdb": "ultratap",
+   "steam": "4218520"
+  },
+  "label_en": "Ultratap",
+  "wikidata": "Q142317035"
  }
 ]

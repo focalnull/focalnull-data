@@ -988,6 +988,14 @@
  },
  {
   "ids": {
+   "igdb": "the-perfect-pencil",
+   "steam": "1858810"
+  },
+  "label_en": "The Perfect Pencil",
+  "wikidata": "Q135020454"
+ },
+ {
+  "ids": {
    "igdb": "the-castle-of-time",
    "steam": "1915330"
   },
@@ -1001,6 +1009,14 @@
   },
   "label_en": "Quiet Valley 2",
   "wikidata": "Q135022454"
+ },
+ {
+  "ids": {
+   "igdb": "colossus-eternal-blight",
+   "steam": "1722800"
+  },
+  "label_en": "Colossus - Eternal Blight",
+  "wikidata": "Q135023454"
  },
  {
   "ids": {
@@ -1096,6 +1112,14 @@
  },
  {
   "ids": {
+   "igdb": "fortress-fury--1",
+   "steam": "3010920"
+  },
+  "label_en": "Fortress Fury",
+  "wikidata": "Q135055454"
+ },
+ {
+  "ids": {
    "steam": "3041260"
   },
   "label_en": "The Mission Exorcist",
@@ -1146,6 +1170,14 @@
  },
  {
   "ids": {
+   "igdb": "drone-modern-warfare",
+   "steam": "3380860"
+  },
+  "label_en": "Drone:Modern Warfare",
+  "wikidata": "Q135071454"
+ },
+ {
+  "ids": {
    "igdb": "the-chroma-from-the-wasteland",
    "steam": "3444010"
   },
@@ -1175,6 +1207,14 @@
   },
   "label_en": "CATpillAr",
   "wikidata": "Q135079454"
+ },
+ {
+  "ids": {
+   "igdb": "our-town-hero",
+   "steam": "3752630"
+  },
+  "label_en": "Our Town Hero",
+  "wikidata": "Q135080454"
  },
  {
   "ids": {
@@ -1225,5 +1265,13 @@
   },
   "label_en": "Beer Clicker",
   "wikidata": "Q141481454"
+ },
+ {
+  "ids": {
+   "igdb": "a-smithing-game",
+   "steam": "4541460"
+  },
+  "label_en": "A Smithing Game",
+  "wikidata": "Q142317454"
  }
 ]

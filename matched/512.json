@@ -812,6 +812,16 @@
   "wikidata": "Q133520512"
  },
  {
+  "enwiki": "Consume Me",
+  "ids": {
+   "howlongtobeat": "169285",
+   "igdb": "consume-me",
+   "steam": "2359120"
+  },
+  "label_en": "Consume Me",
+  "wikidata": "Q133786512"
+ },
+ {
   "ids": {
    "igdb": "back-in-time--1",
    "steam": "3564520"
@@ -965,6 +975,14 @@
  },
  {
   "ids": {
+   "igdb": "deep-loop",
+   "steam": "2433670"
+  },
+  "label_en": "Deep Loop",
+  "wikidata": "Q135031512"
+ },
+ {
+  "ids": {
    "igdb": "matchmaker-dungeon-heart",
    "mobygames": "228707",
    "steam": "2507570"
@@ -1072,11 +1090,27 @@
  },
  {
   "ids": {
+   "igdb": "slasher--1",
+   "steam": "3135270"
+  },
+  "label_en": "Slasher",
+  "wikidata": "Q135059512"
+ },
+ {
+  "ids": {
    "igdb": "trapped-family-vacation",
    "steam": "3163730"
   },
   "label_en": "Trapped: Family Vacation",
   "wikidata": "Q135060512"
+ },
+ {
+  "ids": {
+   "igdb": "fatal-train",
+   "steam": "3193920"
+  },
+  "label_en": "Fatal Train",
+  "wikidata": "Q135061512"
  },
  {
   "ids": {
@@ -1116,6 +1150,15 @@
   },
   "label_en": "Cat Paws And Dungeon",
   "wikidata": "Q135074512"
+ },
+ {
+  "ids": {
+   "igdb": "maris-magical-deliveries",
+   "mobygames": "251574",
+   "steam": "3563380"
+  },
+  "label_en": "Mari's Magical Deliveries",
+  "wikidata": "Q135076512"
  },
  {
   "ids": {
@@ -1202,5 +1245,21 @@
   },
   "label_en": "Phantom Floor",
   "wikidata": "Q141481512"
+ },
+ {
+  "ids": {
+   "igdb": "slinkie-dinkie",
+   "steam": "4015260"
+  },
+  "label_en": "Slinkie Dinkie",
+  "wikidata": "Q142313512"
+ },
+ {
+  "ids": {
+   "igdb": "captain-hardcore",
+   "steam": "1190600"
+  },
+  "label_en": "Captain Hardcore",
+  "wikidata": "Q142314512"
  }
 ]

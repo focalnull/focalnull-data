@@ -998,6 +998,14 @@
  },
  {
   "ids": {
+   "igdb": "raise",
+   "steam": "1859550"
+  },
+  "label_en": "Raise",
+  "wikidata": "Q134964847"
+ },
+ {
+  "ids": {
    "howlongtobeat": "147926",
    "igdb": "wet-cute-girls",
    "mobygames": "233079",
@@ -1145,6 +1153,15 @@
   },
   "label_en": "California Swingers Club - Season 1: Sea Swap",
   "wikidata": "Q135048847"
+ },
+ {
+  "ids": {
+   "gog": "game/olga_episode_1",
+   "igdb": "olga-episode-1",
+   "steam": "2836740"
+  },
+  "label_en": "Olga - Episode 1",
+  "wikidata": "Q135049847"
  },
  {
   "ids": {
@@ -1362,5 +1379,29 @@
  {
   "label_en": "Gravity Falls Mystery Shack Attack",
   "wikidata": "Q142227847"
+ },
+ {
+  "ids": {
+   "igdb": "widget-idle",
+   "steam": "4634570"
+  },
+  "label_en": "Widget Idle",
+  "wikidata": "Q142313847"
+ },
+ {
+  "ids": {
+   "igdb": "naked-story",
+   "steam": "1092000"
+  },
+  "label_en": "Naked Story",
+  "wikidata": "Q142316847"
+ },
+ {
+  "ids": {
+   "igdb": "cloudrooms",
+   "steam": "4652340"
+  },
+  "label_en": "Cloudrooms",
+  "wikidata": "Q142317847"
  }
 ]

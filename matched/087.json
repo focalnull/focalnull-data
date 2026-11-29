@@ -210,6 +210,7 @@
   "wikidata": "Q15178087"
  },
  {
+  "enwiki": "America's Army 3",
   "ids": {
    "howlongtobeat": "426",
    "igdb": "americas-army-3",
@@ -1031,6 +1032,22 @@
  },
  {
   "ids": {
+   "igdb": "quest-industries",
+   "steam": "2736900"
+  },
+  "label_en": "Quest Industries",
+  "wikidata": "Q135047087"
+ },
+ {
+  "ids": {
+   "igdb": "pager",
+   "steam": "2810550"
+  },
+  "label_en": "PAGER",
+  "wikidata": "Q135049087"
+ },
+ {
+  "ids": {
    "igdb": "hard-chip",
    "steam": "2844290"
   },
@@ -1165,6 +1182,14 @@
  },
  {
   "ids": {
+   "igdb": "paper-bride-7-lethal-bond",
+   "steam": "3627790"
+  },
+  "label_en": "Paper Bride 7 Lethal Bond",
+  "wikidata": "Q135078087"
+ },
+ {
+  "ids": {
    "igdb": "fungus-world",
    "steam": "3722220"
   },
@@ -1232,5 +1257,21 @@
   },
   "label_en": "Polda 5.5",
   "wikidata": "Q141709087"
+ },
+ {
+  "ids": {
+   "igdb": "ukrainian-warfare-gostomel-heroes",
+   "steam": "3902520"
+  },
+  "label_en": "Ukrainian Warfare: Gostomel Heroes",
+  "wikidata": "Q142313087"
+ },
+ {
+  "ids": {
+   "igdb": "sail-girl",
+   "steam": "3957240"
+  },
+  "label_en": "Sail Girl",
+  "wikidata": "Q142317087"
  }
 ]

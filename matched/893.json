@@ -940,6 +940,14 @@
  },
  {
   "ids": {
+   "igdb": "out-of-stock",
+   "steam": "1938750"
+  },
+  "label_en": "Out of Stock!",
+  "wikidata": "Q135021893"
+ },
+ {
+  "ids": {
    "igdb": "draw-music",
    "steam": "1689570"
   },
@@ -1006,6 +1014,14 @@
  },
  {
   "ids": {
+   "igdb": "scurri",
+   "steam": "2904690"
+  },
+  "label_en": "Scurri",
+  "wikidata": "Q135051893"
+ },
+ {
+  "ids": {
    "igdb": "the-biggleboss-incident",
    "mobygames": "245442",
    "steam": "2967630"
@@ -1062,6 +1078,14 @@
   },
   "label_en": "SPORTAL",
   "wikidata": "Q135059893"
+ },
+ {
+  "ids": {
+   "igdb": "screw-dive",
+   "steam": "3204880"
+  },
+  "label_en": "Screw Dive",
+  "wikidata": "Q135061893"
  },
  {
   "ids": {
@@ -1189,5 +1213,21 @@
   },
   "label_en": "Lobotomy",
   "wikidata": "Q141481893"
+ },
+ {
+  "ids": {
+   "igdb": "class-of-09-puzzle-showdown",
+   "steam": "3861730"
+  },
+  "label_en": "Class of '09: Puzzle Showdown",
+  "wikidata": "Q142313893"
+ },
+ {
+  "ids": {
+   "igdb": "flyinside-flight-simulator",
+   "steam": "862390"
+  },
+  "label_en": "FlyInside Flight Simulator",
+  "wikidata": "Q142316893"
  }
 ]

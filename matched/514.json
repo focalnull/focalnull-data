@@ -712,6 +712,18 @@
   "wikidata": "Q130706514"
  },
  {
+  "enwiki": "Half Sword",
+  "ids": {
+   "epic": "half-sword-99f48a",
+   "howlongtobeat": "140814",
+   "igdb": "half-sword",
+   "pcgamingwiki": "Half_Sword",
+   "steam": "2397300"
+  },
+  "label_en": "Half Sword",
+  "wikidata": "Q130721514"
+ },
+ {
   "ids": {
    "igdb": "dreams-of-aether",
    "pcgamingwiki": "Dreams_of_Aether",
@@ -793,6 +805,14 @@
   },
   "label_en": "CARTOONITE",
   "wikidata": "Q135026514"
+ },
+ {
+  "ids": {
+   "igdb": "arcane-tower-survivors",
+   "steam": "2433850"
+  },
+  "label_en": "Arcane Tower Survivors",
+  "wikidata": "Q135031514"
  },
  {
   "ids": {
@@ -887,6 +907,14 @@
  },
  {
   "ids": {
+   "igdb": "billgard",
+   "steam": "3043690"
+  },
+  "label_en": "Billgard",
+  "wikidata": "Q135056514"
+ },
+ {
+  "ids": {
    "igdb": "shells-shooter",
    "steam": "3104860"
   },
@@ -927,6 +955,14 @@
  },
  {
   "ids": {
+   "igdb": "theralite",
+   "steam": "3445690"
+  },
+  "label_en": "Theralite",
+  "wikidata": "Q135073514"
+ },
+ {
+  "ids": {
    "igdb": "project-gravity--1",
    "steam": "3482490"
   },
@@ -939,6 +975,14 @@
   },
   "label_en": "Newbinis!",
   "wikidata": "Q135075514"
+ },
+ {
+  "ids": {
+   "igdb": "interstellar-espionage-inc",
+   "steam": "3563480"
+  },
+  "label_en": "Interstellar Espionage Inc.",
+  "wikidata": "Q135076514"
  },
  {
   "ids": {
@@ -1011,5 +1055,29 @@
   },
   "label_en": "Pixel Art Coloring Book 2",
   "wikidata": "Q141481514"
+ },
+ {
+  "ids": {
+   "igdb": "geforce-8800-gtx-20-years-of-a-legend",
+   "steam": "4910040"
+  },
+  "label_en": "GeForce 8800 GTX: 20 Years of a Legend",
+  "wikidata": "Q142313514"
+ },
+ {
+  "ids": {
+   "igdb": "pizza-slice",
+   "steam": "1385290"
+  },
+  "label_en": "Pizza Slice",
+  "wikidata": "Q142314514"
+ },
+ {
+  "ids": {
+   "igdb": "staden-under-gamlestaden",
+   "steam": "1079570"
+  },
+  "label_en": "Staden under Gamlestaden",
+  "wikidata": "Q142317514"
  }
 ]

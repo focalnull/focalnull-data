@@ -1250,6 +1250,15 @@
  },
  {
   "ids": {
+   "igdb": "unchained--2",
+   "pcgamingwiki": "Unchained",
+   "steam": "3234310"
+  },
+  "label_en": "UNCHAINED",
+  "wikidata": "Q135062895"
+ },
+ {
+  "ids": {
    "igdb": "sweet-wedding",
    "mobygames": "232969",
    "steam": "3263720"
@@ -1345,6 +1354,15 @@
  },
  {
   "ids": {
+   "igdb": "an-eggstremely-hard-game",
+   "mobygames": "265135",
+   "steam": "4112070"
+  },
+  "label_en": "An Eggstremely Hard Game",
+  "wikidata": "Q140073895"
+ },
+ {
+  "ids": {
    "mobygames": "76594"
   },
   "label_en": "Andes Attack",
@@ -1357,5 +1375,21 @@
   },
   "label_en": "Endless Defense",
   "wikidata": "Q141481895"
+ },
+ {
+  "ids": {
+   "igdb": "ravenous",
+   "steam": "3873400"
+  },
+  "label_en": "Ravenous",
+  "wikidata": "Q142315895"
+ },
+ {
+  "ids": {
+   "igdb": "meiqi-season1",
+   "steam": "1159360"
+  },
+  "label_en": "MeiQi: Season1",
+  "wikidata": "Q142316895"
  }
 ]

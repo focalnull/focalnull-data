@@ -1122,6 +1122,14 @@
  },
  {
   "ids": {
+   "igdb": "cult-of-the-child-eater",
+   "steam": "3170640"
+  },
+  "label_en": "Cult of the Child Eater",
+  "wikidata": "Q135060753"
+ },
+ {
+  "ids": {
    "igdb": "slimepocalypse",
    "steam": "3200980"
   },
@@ -1153,6 +1161,14 @@
   },
   "label_en": "Memento Mori",
   "wikidata": "Q135072753"
+ },
+ {
+  "ids": {
+   "igdb": "ministry-of-truth-false-memory",
+   "steam": "3492150"
+  },
+  "label_en": "MINISTRY OF TRUTH: 1984",
+  "wikidata": "Q135074753"
  },
  {
   "ids": {
@@ -1248,5 +1264,13 @@
  {
   "label_en": "Madden NFL 27 Arcade Edition",
   "wikidata": "Q141926753"
+ },
+ {
+  "ids": {
+   "igdb": "maid-cafe-coop",
+   "steam": "3887470"
+  },
+  "label_en": "Maid Cafe Coop",
+  "wikidata": "Q142316753"
  }
 ]

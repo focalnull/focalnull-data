@@ -750,6 +750,19 @@
  },
  {
   "ids": {
+   "epic": "super-fantasy-kingdom-faf14a",
+   "gog": "game/super_fantasy_kingdom",
+   "howlongtobeat": "132567",
+   "igdb": "super-fantasy-kingdom",
+   "metacritic": "super-fantasy-kingdom",
+   "pcgamingwiki": "Super_Fantasy_Kingdom",
+   "steam": "2289750"
+  },
+  "label_en": "Super Fantasy Kingdom",
+  "wikidata": "Q123181211"
+ },
+ {
+  "ids": {
    "igdb": "mindfield",
    "steam": "2587250"
   },
@@ -952,6 +965,14 @@
  },
  {
   "ids": {
+   "igdb": "critter-crossfire",
+   "steam": "2644230"
+  },
+  "label_en": "Critter Crossfire",
+  "wikidata": "Q134965211"
+ },
+ {
+  "ids": {
    "igdb": "fate-in-the-darkness",
    "steam": "1365810"
   },
@@ -1071,6 +1092,14 @@
  },
  {
   "ids": {
+   "igdb": "an-action-roguelite-for-when-you-have-20-minutes-to-spare",
+   "steam": "2354200"
+  },
+  "label_en": "An Action Roguelite for when you have 20 minutes to spare",
+  "wikidata": "Q135028211"
+ },
+ {
+  "ids": {
    "igdb": "crescent-quest",
    "steam": "2421510"
   },
@@ -1084,6 +1113,14 @@
   },
   "label_en": "Fritz - Your chess coach",
   "wikidata": "Q135032211"
+ },
+ {
+  "ids": {
+   "igdb": "heroes-suck",
+   "steam": "2497980"
+  },
+  "label_en": "Heroes Suck",
+  "wikidata": "Q135033211"
  },
  {
   "ids": {
@@ -1264,11 +1301,27 @@
  },
  {
   "ids": {
+   "igdb": "snowy-memories",
+   "steam": "3436750"
+  },
+  "label_en": "SNOWY MEMORIES",
+  "wikidata": "Q135073211"
+ },
+ {
+  "ids": {
    "igdb": "goat-survivor",
    "steam": "3470660"
   },
   "label_en": "Goat Survivor",
   "wikidata": "Q135074211"
+ },
+ {
+  "ids": {
+   "igdb": "its-johns-house",
+   "steam": "3552200"
+  },
+  "label_en": "It's John's House",
+  "wikidata": "Q135076211"
  },
  {
   "ids": {
@@ -1284,6 +1337,14 @@
   },
   "label_en": "Grocer-Craze",
   "wikidata": "Q135078211"
+ },
+ {
+  "ids": {
+   "igdb": "wasteland-shop-simulator",
+   "steam": "3729160"
+  },
+  "label_en": "Wasteland Shop Simulator",
+  "wikidata": "Q135080211"
  },
  {
   "ids": {
@@ -1326,6 +1387,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "56665",
+   "igdb": "rise-of-venice-beyond-the-sea",
+   "mobygames": "62502",
+   "steam": "260860"
+  },
+  "label_en": "Rise of Venice: Beyond the Sea",
+  "wikidata": "Q140400211"
+ },
+ {
+  "ids": {
    "steam": "2657560"
   },
   "label_en": "Sponge Break",
@@ -1340,7 +1411,23 @@
   "wikidata": "Q141480211"
  },
  {
+  "ids": {
+   "igdb": "birb",
+   "steam": "4364930"
+  },
+  "label_en": "Birb",
+  "wikidata": "Q141481211"
+ },
+ {
   "label_en": "Legends of Taria",
   "wikidata": "Q141913211"
+ },
+ {
+  "ids": {
+   "igdb": "how-much-for-the-body-in-the-freezer",
+   "steam": "4645760"
+  },
+  "label_en": "How Much for the Body in the Freezer",
+  "wikidata": "Q142314211"
  }
 ]

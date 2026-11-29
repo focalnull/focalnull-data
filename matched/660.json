@@ -829,6 +829,14 @@
  },
  {
   "ids": {
+   "igdb": "masters-of-mayhem",
+   "steam": "1496970"
+  },
+  "label_en": "Impostors",
+  "wikidata": "Q134964660"
+ },
+ {
+  "ids": {
    "howlongtobeat": "68079",
    "igdb": "slime-san-blackbirds-kraken",
    "mobygames": "93051",
@@ -916,6 +924,14 @@
   },
   "label_en": "Tide of Thieves",
   "wikidata": "Q135019660"
+ },
+ {
+  "ids": {
+   "igdb": "the-forgotten-castle",
+   "steam": "1870460"
+  },
+  "label_en": "The Forgotten Castle",
+  "wikidata": "Q135020660"
  },
  {
   "ids": {
@@ -1019,6 +1035,22 @@
  },
  {
   "ids": {
+   "igdb": "werner-waffenwerke-arms-tycoon",
+   "steam": "3048030"
+  },
+  "label_en": "Werner Waffenwerke: Arms Tycoon",
+  "wikidata": "Q135056660"
+ },
+ {
+  "ids": {
+   "igdb": "embers-verge",
+   "steam": "3081000"
+  },
+  "label_en": "Ember's verge",
+  "wikidata": "Q135057660"
+ },
+ {
+  "ids": {
    "igdb": "crazy-battle-pets",
    "steam": "3139480"
   },
@@ -1035,6 +1067,14 @@
  },
  {
   "ids": {
+   "igdb": "the-travelers",
+   "steam": "3316690"
+  },
+  "label_en": "the travelers",
+  "wikidata": "Q135065660"
+ },
+ {
+  "ids": {
    "igdb": "whisperstring",
    "steam": "3346760"
   },
@@ -1048,6 +1088,14 @@
   },
   "label_en": "A Very Merry Nightmare",
   "wikidata": "Q135072660"
+ },
+ {
+  "ids": {
+   "igdb": "livetale",
+   "steam": "3568810"
+  },
+  "label_en": "LiveTale",
+  "wikidata": "Q135076660"
  },
  {
   "ids": {
@@ -1124,5 +1172,21 @@
   },
   "label_en": "Grass Toucher",
   "wikidata": "Q141480660"
+ },
+ {
+  "ids": {
+   "igdb": "clockwork-cleanup",
+   "steam": "4158400"
+  },
+  "label_en": "Clockwork Cleanup",
+  "wikidata": "Q142313660"
+ },
+ {
+  "ids": {
+   "igdb": "apocalypse-delivery-service",
+   "steam": "2992180"
+  },
+  "label_en": "Apocalypse Delivery Service",
+  "wikidata": "Q142316660"
  }
 ]

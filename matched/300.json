@@ -1047,6 +1047,14 @@
  },
  {
   "ids": {
+   "igdb": "roxy-raccoon-3-troubles-in-time",
+   "steam": "2745910"
+  },
+  "label_en": "Roxy Raccoon 3: Troubles in Time",
+  "wikidata": "Q135047300"
+ },
+ {
+  "ids": {
    "igdb": "sticky-clicker",
    "steam": "2850810"
   },
@@ -1069,6 +1077,14 @@
   },
   "label_en": "Exorcist Onmyoji",
   "wikidata": "Q135053300"
+ },
+ {
+  "ids": {
+   "igdb": "fentanyl-edition",
+   "steam": "3035890"
+  },
+  "label_en": "Fentanyl Edition",
+  "wikidata": "Q135056300"
  },
  {
   "ids": {
@@ -1159,6 +1175,14 @@
  },
  {
   "ids": {
+   "igdb": "band-of-mercenaries",
+   "steam": "1975470"
+  },
+  "label_en": "Band of Mercenaries",
+  "wikidata": "Q135081300"
+ },
+ {
+  "ids": {
    "igdb": "al-qmrah-restaurant",
    "steam": "2071300"
   },
@@ -1220,5 +1244,29 @@
  {
   "label_en": "Fox & Fabric: Dress Up Games",
   "wikidata": "Q142092300"
+ },
+ {
+  "ids": {
+   "igdb": "cure-a-hospital-simulator",
+   "steam": "2786550"
+  },
+  "label_en": "Cure: A Hospital Simulator",
+  "wikidata": "Q142313300"
+ },
+ {
+  "ids": {
+   "igdb": "sugar-sugar-sugarcoat",
+   "steam": "2722200"
+  },
+  "label_en": "Sugar,sugar,sugarcoat",
+  "wikidata": "Q142314300"
+ },
+ {
+  "ids": {
+   "igdb": "i-will-never-fall-for-my-tsundere-classmate-so-i-will-just-date-a-background-character-instead",
+   "steam": "3427870"
+  },
+  "label_en": "I Will Never Fall for My Tsundere Classmate, so I Will Just Date a Background Character Instead!",
+  "wikidata": "Q142317300"
  }
 ]

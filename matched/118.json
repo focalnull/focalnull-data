@@ -847,6 +847,25 @@
  },
  {
   "ids": {
+   "igdb": "rusty-seas",
+   "steam": "2050070"
+  },
+  "label_en": "Rusty Seas",
+  "wikidata": "Q135018118"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "114030",
+   "igdb": "dying-breed",
+   "mobygames": "247881",
+   "pcgamingwiki": "Dying_Breed",
+   "steam": "2088550"
+  },
+  "label_en": "Dying Breed",
+  "wikidata": "Q135019118"
+ },
+ {
+  "ids": {
    "igdb": "conveyance",
    "steam": "1838100"
   },
@@ -944,6 +963,14 @@
  },
  {
   "ids": {
+   "igdb": "observe",
+   "steam": "2738190"
+  },
+  "label_en": "Observe",
+  "wikidata": "Q135047118"
+ },
+ {
+  "ids": {
    "howlongtobeat": "152111",
    "igdb": "dont-forget",
    "steam": "2775690"
@@ -958,6 +985,14 @@
   },
   "label_en": "Region: Gear D",
   "wikidata": "Q135049118"
+ },
+ {
+  "ids": {
+   "igdb": "the-witchs-redemption",
+   "steam": "2845430"
+  },
+  "label_en": "The Witch's Redemption",
+  "wikidata": "Q135050118"
  },
  {
   "ids": {
@@ -1044,6 +1079,14 @@
   },
   "label_en": "A Happy Place",
   "wikidata": "Q135073118"
+ },
+ {
+  "ids": {
+   "igdb": "100-singapore-cats",
+   "steam": "3466460"
+  },
+  "label_en": "100 Singapore Cats",
+  "wikidata": "Q135074118"
  },
  {
   "ids": {
@@ -1135,5 +1178,29 @@
   },
   "label_en": "Inseco",
   "wikidata": "Q141482118"
+ },
+ {
+  "ids": {
+   "igdb": "cicadamata",
+   "steam": "3817250"
+  },
+  "label_en": "Cicadamata\"",
+  "wikidata": "Q142313118"
+ },
+ {
+  "ids": {
+   "igdb": "friendly-steps",
+   "steam": "4279630"
+  },
+  "label_en": "Friendly Steps",
+  "wikidata": "Q142314118"
+ },
+ {
+  "ids": {
+   "igdb": "the-buried-pillars",
+   "steam": "4032940"
+  },
+  "label_en": "The Buried Pillars",
+  "wikidata": "Q142316118"
  }
 ]

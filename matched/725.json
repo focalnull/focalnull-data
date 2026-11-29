@@ -1082,6 +1082,14 @@
  },
  {
   "ids": {
+   "igdb": "miss-peacock",
+   "steam": "2616200"
+  },
+  "label_en": "Miss Peacock",
+  "wikidata": "Q135043725"
+ },
+ {
+  "ids": {
    "howlongtobeat": "157387",
    "igdb": "alruna-and-the-necro-industrialists",
    "mobygames": "231712",
@@ -1100,11 +1108,27 @@
  },
  {
   "ids": {
+   "igdb": "rusted-sea",
+   "steam": "2722780"
+  },
+  "label_en": "Rusted Sea",
+  "wikidata": "Q135046725"
+ },
+ {
+  "ids": {
    "igdb": "mystic-guardians-slide",
    "steam": "2832820"
   },
   "label_en": "Mystic Guardians Slide",
   "wikidata": "Q135049725"
+ },
+ {
+  "ids": {
+   "igdb": "the-time-game",
+   "steam": "2865190"
+  },
+  "label_en": "The Time Game",
+  "wikidata": "Q135050725"
  },
  {
   "ids": {
@@ -1114,6 +1138,14 @@
   },
   "label_en": "EXOcars",
   "wikidata": "Q135051725"
+ },
+ {
+  "ids": {
+   "igdb": "nomu",
+   "steam": "2931370"
+  },
+  "label_en": "NOMU",
+  "wikidata": "Q135052725"
  },
  {
   "ids": {
@@ -1165,11 +1197,43 @@
  },
  {
   "ids": {
+   "igdb": "your-story-games-with-death",
+   "steam": "3257780"
+  },
+  "label_en": "Your Story: Games with Death",
+  "wikidata": "Q135063725"
+ },
+ {
+  "ids": {
    "igdb": "no-dot-8-high-school",
    "steam": "3421860"
   },
   "label_en": "NO.8 High School",
   "wikidata": "Q135072725"
+ },
+ {
+  "ids": {
+   "igdb": "plates-of-peril",
+   "steam": "3451820"
+  },
+  "label_en": "Plates of Peril",
+  "wikidata": "Q135073725"
+ },
+ {
+  "ids": {
+   "igdb": "tomb-of-the-bloodletter",
+   "steam": "3531630"
+  },
+  "label_en": "Tomb of the Bloodletter",
+  "wikidata": "Q135075725"
+ },
+ {
+  "ids": {
+   "igdb": "mystic-jumper",
+   "steam": "3571640"
+  },
+  "label_en": "Mystic Jumper",
+  "wikidata": "Q135076725"
  },
  {
   "ids": {
@@ -1186,6 +1250,14 @@
   },
   "label_en": "Demonbyte",
   "wikidata": "Q135078725"
+ },
+ {
+  "ids": {
+   "igdb": "gunblade-ranger",
+   "steam": "3702140"
+  },
+  "label_en": "Fusion Slash",
+  "wikidata": "Q135079725"
  },
  {
   "ids": {
@@ -1239,5 +1311,29 @@
   },
   "label_en": "Nemunai",
   "wikidata": "Q141480725"
+ },
+ {
+  "ids": {
+   "igdb": "ares-virus2",
+   "steam": "1980240"
+  },
+  "label_en": "Ares Virus2",
+  "wikidata": "Q142313725"
+ },
+ {
+  "ids": {
+   "igdb": "lost-in-the-woods",
+   "steam": "3815140"
+  },
+  "label_en": "Lost in the Woods",
+  "wikidata": "Q142316725"
+ },
+ {
+  "ids": {
+   "igdb": "deserter-prologue",
+   "steam": "3688740"
+  },
+  "label_en": "Deserter: Prologue",
+  "wikidata": "Q142317725"
  }
 ]

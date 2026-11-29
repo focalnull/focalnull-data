@@ -1096,6 +1096,16 @@
   "wikidata": "Q126696850"
  },
  {
+  "ids": {
+   "howlongtobeat": "153437",
+   "igdb": "berserk-bits",
+   "pcgamingwiki": "Berserk_B.I.T.S",
+   "steam": "2348540"
+  },
+  "label_en": "Berserk B.I.T.S",
+  "wikidata": "Q127296850"
+ },
+ {
   "enwiki": "Resonite",
   "ids": {
    "igdb": "resonite--1",
@@ -1202,6 +1212,14 @@
  },
  {
   "ids": {
+   "igdb": "gus-game",
+   "steam": "2407780"
+  },
+  "label_en": "Gus Game",
+  "wikidata": "Q135030850"
+ },
+ {
+  "ids": {
    "igdb": "god-of-stickfights",
    "steam": "2483630"
   },
@@ -1259,6 +1277,14 @@
   },
   "label_en": "Tails of Glimmervale",
   "wikidata": "Q135048850"
+ },
+ {
+  "ids": {
+   "igdb": "drunken-rogue",
+   "steam": "2836990"
+  },
+  "label_en": "Drunken Rogue",
+  "wikidata": "Q135049850"
  },
  {
   "ids": {
@@ -1456,5 +1482,29 @@
   },
   "label_en": "Night Rolls Cozy Store",
   "wikidata": "Q141481850"
+ },
+ {
+  "ids": {
+   "igdb": "the-onion-voting-simulator-3d",
+   "steam": "5372440"
+  },
+  "label_en": "The Onion Voting Simulator 3D",
+  "wikidata": "Q142313850"
+ },
+ {
+  "ids": {
+   "igdb": "levelup-with-100-cyber-girlfriend",
+   "steam": "2421320"
+  },
+  "label_en": "Levelup With 100 Cyber Girlfriend",
+  "wikidata": "Q142316850"
+ },
+ {
+  "ids": {
+   "igdb": "rocket-scrapyard",
+   "steam": "5484410"
+  },
+  "label_en": "Rocket Scrapyard",
+  "wikidata": "Q142317850"
  }
 ]

@@ -1021,6 +1021,15 @@
  },
  {
   "ids": {
+   "igdb": "winds-of-arcana-ruination",
+   "pcgamingwiki": "Winds_Of_Arcana:_Ruination",
+   "steam": "2201910"
+  },
+  "label_en": "Winds Of Arcana: Ruination",
+  "wikidata": "Q135015568"
+ },
+ {
+  "ids": {
    "igdb": "magic-or-machinations",
    "steam": "2107590"
   },
@@ -1177,6 +1186,14 @@
  },
  {
   "ids": {
+   "igdb": "planet-strike",
+   "steam": "3137000"
+  },
+  "label_en": "Planet Strike",
+  "wikidata": "Q135059568"
+ },
+ {
+  "ids": {
    "mobygames": "231199",
    "steam": "3164950"
   },
@@ -1328,5 +1345,25 @@
   },
   "label_en": "The Sorting Bureau",
   "wikidata": "Q141481568"
+ },
+ {
+  "label_en": "Trinea",
+  "wikidata": "Q142247568"
+ },
+ {
+  "ids": {
+   "igdb": "landscaper-simulator",
+   "steam": "3959530"
+  },
+  "label_en": "Landscaper Simulator",
+  "wikidata": "Q142314568"
+ },
+ {
+  "ids": {
+   "igdb": "sakura-knight",
+   "steam": "1209330"
+  },
+  "label_en": "Sakura Knight",
+  "wikidata": "Q142317568"
  }
 ]

@@ -934,6 +934,14 @@
  },
  {
   "ids": {
+   "igdb": "turnip-mountain",
+   "steam": "2138410"
+  },
+  "label_en": "Turnip Mountain",
+  "wikidata": "Q135014312"
+ },
+ {
+  "ids": {
    "igdb": "the-last-lover",
    "steam": "2189580"
   },
@@ -1011,6 +1019,14 @@
   },
   "label_en": "The Knowledge of Hermit",
   "wikidata": "Q135044312"
+ },
+ {
+  "ids": {
+   "igdb": "shadowstrikevr",
+   "steam": "2707000"
+  },
+  "label_en": "ShadowStrikeVR",
+  "wikidata": "Q135046312"
  },
  {
   "ids": {
@@ -1124,6 +1140,30 @@
  },
  {
   "ids": {
+   "igdb": "gold-for-retirement",
+   "steam": "3513800"
+  },
+  "label_en": "Gold for Retirement",
+  "wikidata": "Q135075312"
+ },
+ {
+  "ids": {
+   "igdb": "beekeeper-simulator",
+   "steam": "3555210"
+  },
+  "label_en": "Beekeeper Simulator",
+  "wikidata": "Q135076312"
+ },
+ {
+  "ids": {
+   "igdb": "kings-of-cratia",
+   "steam": "3594980"
+  },
+  "label_en": "Kings of Cratia",
+  "wikidata": "Q135077312"
+ },
+ {
+  "ids": {
    "igdb": "combat-master-battle-to-death",
    "steam": "3636840"
   },
@@ -1199,5 +1239,21 @@
   },
   "label_en": "New York Mysteries 2: High Voltage",
   "wikidata": "Q141479312"
+ },
+ {
+  "ids": {
+   "igdb": "nostos",
+   "steam": "943150"
+  },
+  "label_en": "Nostos",
+  "wikidata": "Q142313312"
+ },
+ {
+  "ids": {
+   "igdb": "membrillo-hid-my-socks",
+   "steam": "4075590"
+  },
+  "label_en": "Membrillo Hid My Socks",
+  "wikidata": "Q142314312"
  }
 ]

@@ -756,6 +756,14 @@
  },
  {
   "ids": {
+   "igdb": "emuurom",
+   "steam": "1634360"
+  },
+  "label_en": "EMUUROM",
+  "wikidata": "Q130732194"
+ },
+ {
+  "ids": {
    "howlongtobeat": "164458",
    "igdb": "edge-of-memories",
    "pcgamingwiki": "Edge_of_Memories",
@@ -893,6 +901,14 @@
  },
  {
   "ids": {
+   "igdb": "soggy-beans",
+   "steam": "2636430"
+  },
+  "label_en": "Soggy Beans",
+  "wikidata": "Q135044194"
+ },
+ {
+  "ids": {
    "igdb": "brutal-katana",
    "mobygames": "233279",
    "steam": "2741610"
@@ -958,6 +974,14 @@
  },
  {
   "ids": {
+   "igdb": "feeding-the-velociraptors",
+   "steam": "3066100"
+  },
+  "label_en": "Feeding The Velociraptors",
+  "wikidata": "Q135057194"
+ },
+ {
+  "ids": {
    "igdb": "pink-devil",
    "steam": "3096310"
   },
@@ -1007,11 +1031,27 @@
  },
  {
   "ids": {
+   "igdb": "pixelegend",
+   "steam": "3470080"
+  },
+  "label_en": "Pixelegend",
+  "wikidata": "Q135074194"
+ },
+ {
+  "ids": {
    "igdb": "corridor-exit-8",
    "steam": "3676450"
   },
   "label_en": "Corridor Exit 8",
   "wikidata": "Q135079194"
+ },
+ {
+  "ids": {
+   "igdb": "dawn--2",
+   "steam": "3727930"
+  },
+  "label_en": "Dawn",
+  "wikidata": "Q135080194"
  },
  {
   "ids": {
@@ -1075,5 +1115,29 @@
   },
   "label_en": "Hentai Elf: Elaria",
   "wikidata": "Q141482194"
+ },
+ {
+  "ids": {
+   "igdb": "halcyon-days-at-taoyuan",
+   "steam": "2678830"
+  },
+  "label_en": "Halcyon Days at Taoyuan",
+  "wikidata": "Q142313194"
+ },
+ {
+  "ids": {
+   "igdb": "pleasure-cruise",
+   "steam": "3987810"
+  },
+  "label_en": "Pleasure Cruise",
+  "wikidata": "Q142314194"
+ },
+ {
+  "ids": {
+   "igdb": "no-im-not-a-voenkom",
+   "steam": "4155010"
+  },
+  "label_en": "No, I'm not a Voenkom",
+  "wikidata": "Q142317194"
  }
 ]

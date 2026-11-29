@@ -963,6 +963,14 @@
  },
  {
   "ids": {
+   "igdb": "prism-shift",
+   "steam": "3522820"
+  },
+  "label_en": "Prism Shift",
+  "wikidata": "Q134965522"
+ },
+ {
+  "ids": {
    "igdb": "virus-popper",
    "mobygames": "146195",
    "steam": "1269890"
@@ -1172,11 +1180,35 @@
  },
  {
   "ids": {
+   "igdb": "cozy-organizer",
+   "steam": "3415240"
+  },
+  "label_en": "Cozy Organizer",
+  "wikidata": "Q135072522"
+ },
+ {
+  "ids": {
    "igdb": "drone-dash",
    "steam": "3445720"
   },
   "label_en": "Drone Dash",
   "wikidata": "Q135073522"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-sanctum",
+   "steam": "3646380"
+  },
+  "label_en": "The Last Sanctum",
+  "wikidata": "Q135078522"
+ },
+ {
+  "ids": {
+   "igdb": "asterika-phantom-rose-refrain",
+   "steam": "3690850"
+  },
+  "label_en": "Asterika: Phantom Rose Refrain",
+  "wikidata": "Q135079522"
  },
  {
   "ids": {
@@ -1238,5 +1270,13 @@
   },
   "label_en": "Farm Manager",
   "wikidata": "Q141481522"
+ },
+ {
+  "ids": {
+   "igdb": "inverted-angel",
+   "steam": "2894960"
+  },
+  "label_en": "Inverted Angel",
+  "wikidata": "Q142313522"
  }
 ]

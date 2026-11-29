@@ -1018,6 +1018,14 @@
  },
  {
   "ids": {
+   "igdb": "jitter",
+   "steam": "2877660"
+  },
+  "label_en": "Jitter",
+  "wikidata": "Q135051126"
+ },
+ {
+  "ids": {
    "igdb": "find-the-lost-lights",
    "steam": "2913030"
   },
@@ -1031,6 +1039,14 @@
   },
   "label_en": "War of Zanzor III: Birth of Unity",
   "wikidata": "Q135053126"
+ },
+ {
+  "ids": {
+   "igdb": "separated",
+   "steam": "2976110"
+  },
+  "label_en": "Separated",
+  "wikidata": "Q135054126"
  },
  {
   "ids": {
@@ -1086,6 +1102,14 @@
  },
  {
   "ids": {
+   "igdb": "street-food-simulator",
+   "steam": "3330840"
+  },
+  "label_en": "Street Food Simulator",
+  "wikidata": "Q135066126"
+ },
+ {
+  "ids": {
    "steam": "3362070"
   },
   "label_en": "PizzaDefense",
@@ -1101,11 +1125,28 @@
  },
  {
   "ids": {
+   "igdb": "game",
+   "steam": "3400310"
+  },
+  "label_en": "GAME",
+  "wikidata": "Q135072126"
+ },
+ {
+  "ids": {
    "mobygames": "237532",
    "steam": "3467280"
   },
   "label_en": "Dominated By: Yandere Goth Girlfriend",
   "wikidata": "Q135074126"
+ },
+ {
+  "ids": {
+   "igdb": "prison-escape-simulator",
+   "mobygames": "245571",
+   "steam": "3507120"
+  },
+  "label_en": "Prison Escape Simulator",
+  "wikidata": "Q135075126"
  },
  {
   "ids": {
@@ -1176,5 +1217,13 @@
   },
   "label_en": "Chronicles of Arcadia",
   "wikidata": "Q141733126"
+ },
+ {
+  "ids": {
+   "igdb": "invokyr",
+   "steam": "3883570"
+  },
+  "label_en": "Invokyr",
+  "wikidata": "Q142313126"
  }
 ]

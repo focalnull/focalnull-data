@@ -1232,6 +1232,14 @@
  },
  {
   "ids": {
+   "igdb": "neo-light",
+   "steam": "2983530"
+  },
+  "label_en": "Neo Light",
+  "wikidata": "Q135054387"
+ },
+ {
+  "ids": {
    "igdb": "sakura-the-jirai-kei-magical-girl",
    "mobygames": "236297",
    "steam": "3009640"
@@ -1398,5 +1406,13 @@
   },
   "label_en": "JDM: Ph4ntom Driver",
   "wikidata": "Q141770387"
+ },
+ {
+  "ids": {
+   "igdb": "obey-the-voice",
+   "steam": "3919190"
+  },
+  "label_en": "Obey the Voice",
+  "wikidata": "Q142313387"
  }
 ]

@@ -901,6 +901,15 @@
  },
  {
   "ids": {
+   "igdb": "samurai-ronins-path",
+   "pcgamingwiki": "Samurai_Simulator",
+   "steam": "1208170"
+  },
+  "label_en": "Samurai Simulator",
+  "wikidata": "Q134968109"
+ },
+ {
+  "ids": {
    "howlongtobeat": "141616",
    "igdb": "paperklay",
    "mobygames": "242739",
@@ -908,6 +917,15 @@
   },
   "label_en": "PaperKlay",
   "wikidata": "Q134981109"
+ },
+ {
+  "ids": {
+   "igdb": "rise-of-piracy",
+   "mobygames": "255878",
+   "steam": "1400660"
+  },
+  "label_en": "Rise of Piracy",
+  "wikidata": "Q134990109"
  },
  {
   "ids": {
@@ -985,6 +1003,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "151317",
+   "igdb": "uberich-advent-sinners",
+   "steam": "2323200"
+  },
+  "label_en": "Uberich: Advent Sinners",
+  "wikidata": "Q135027109"
+ },
+ {
+  "ids": {
    "igdb": "colonization-simulator",
    "steam": "2352680"
   },
@@ -1014,6 +1041,14 @@
   },
   "label_en": "Slow Rise",
   "wikidata": "Q135043109"
+ },
+ {
+  "ids": {
+   "igdb": "fomo",
+   "steam": "2632690"
+  },
+  "label_en": "FoMO",
+  "wikidata": "Q135044109"
  },
  {
   "ids": {
@@ -1100,6 +1135,30 @@
  },
  {
   "ids": {
+   "igdb": "orbi-universo-ii",
+   "steam": "3210330"
+  },
+  "label_en": "Orbi Universo II",
+  "wikidata": "Q135062109"
+ },
+ {
+  "ids": {
+   "igdb": "gun-of-fate-the-silver-gun-of-ylia",
+   "steam": "3242510"
+  },
+  "label_en": "Gun Of Fate : The Silver Gun Of Ylia",
+  "wikidata": "Q135063109"
+ },
+ {
+  "ids": {
+   "igdb": "aleae",
+   "steam": "3298780"
+  },
+  "label_en": "Aleae",
+  "wikidata": "Q135065109"
+ },
+ {
+  "ids": {
    "igdb": "fatal-pursuit",
    "steam": "3330360"
   },
@@ -1113,6 +1172,14 @@
   },
   "label_en": "Your Mother",
   "wikidata": "Q135072109"
+ },
+ {
+  "ids": {
+   "igdb": "smokin-potions",
+   "steam": "3433720"
+  },
+  "label_en": "Smokin Potions",
+  "wikidata": "Q135073109"
  },
  {
   "ids": {
@@ -1214,5 +1281,29 @@
   },
   "label_en": "SkySavior Helicopter Services",
   "wikidata": "Q141481109"
+ },
+ {
+  "ids": {
+   "igdb": "dub-night-live",
+   "steam": "5099290"
+  },
+  "label_en": "Dub Night Live",
+  "wikidata": "Q141482109"
+ },
+ {
+  "ids": {
+   "igdb": "eslabong",
+   "steam": "4560660"
+  },
+  "label_en": "Eslabong",
+  "wikidata": "Q142313109"
+ },
+ {
+  "ids": {
+   "igdb": "a-gays-life",
+   "steam": "1147500"
+  },
+  "label_en": "A Gay's Life",
+  "wikidata": "Q142314109"
  }
 ]

@@ -1157,6 +1157,14 @@
  },
  {
   "ids": {
+   "igdb": "the-good-colony",
+   "steam": "2278360"
+  },
+  "label_en": "Fear Followers",
+  "wikidata": "Q135026042"
+ },
+ {
+  "ids": {
    "howlongtobeat": "141180",
    "mobygames": "205960",
    "steam": "2384600"
@@ -1257,6 +1265,14 @@
  },
  {
   "ids": {
+   "igdb": "cinnabar-nights",
+   "steam": "3029380"
+  },
+  "label_en": "Cinnabar Nights",
+  "wikidata": "Q135056042"
+ },
+ {
+  "ids": {
    "igdb": "pushika",
    "steam": "3061200"
   },
@@ -1270,6 +1286,15 @@
   },
   "label_en": "Aurye Clicker",
   "wikidata": "Q135058042"
+ },
+ {
+  "ids": {
+   "igdb": "kings-of-hell",
+   "pcgamingwiki": "Kings_of_Hell",
+   "steam": "3120020"
+  },
+  "label_en": "Kings of Hell",
+  "wikidata": "Q135059042"
  },
  {
   "ids": {
@@ -1307,11 +1332,27 @@
  },
  {
   "ids": {
+   "igdb": "wrath-and-retribution",
+   "steam": "3367520"
+  },
+  "label_en": "Wrath and Retribution",
+  "wikidata": "Q135071042"
+ },
+ {
+  "ids": {
    "igdb": "hephep-fever-retold",
    "steam": "3398180"
   },
   "label_en": "Hephep Fever : Retold",
   "wikidata": "Q135072042"
+ },
+ {
+  "ids": {
+   "igdb": "shroomwood",
+   "steam": "3504020"
+  },
+  "label_en": "Shroomwood",
+  "wikidata": "Q135075042"
  },
  {
   "ids": {
@@ -1329,6 +1370,22 @@
   },
   "label_en": "Luna and the Sea",
   "wikidata": "Q135077042"
+ },
+ {
+  "ids": {
+   "igdb": "the-magnificent-scoundrels",
+   "steam": "3625600"
+  },
+  "label_en": "The Magnificent Scoundrels",
+  "wikidata": "Q135078042"
+ },
+ {
+  "ids": {
+   "igdb": "mathbits",
+   "steam": "3669500"
+  },
+  "label_en": "Mathbits",
+  "wikidata": "Q135079042"
  },
  {
   "ids": {
@@ -1399,5 +1456,21 @@
  {
   "label_en": "Pusheen's Place",
   "wikidata": "Q141914042"
+ },
+ {
+  "ids": {
+   "igdb": "worlds-upon-the-wind",
+   "steam": "3640430"
+  },
+  "label_en": "Worlds Upon The Wind",
+  "wikidata": "Q142314042"
+ },
+ {
+  "ids": {
+   "igdb": "juicy-hentai",
+   "steam": "1042270"
+  },
+  "label_en": "Juicy Hentai",
+  "wikidata": "Q142316042"
  }
 ]

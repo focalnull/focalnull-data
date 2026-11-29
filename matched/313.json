@@ -687,6 +687,17 @@
   "wikidata": "Q122826313"
  },
  {
+  "enwiki": "Deep Rock Galactic: Rogue Core",
+  "ids": {
+   "howlongtobeat": "138796",
+   "igdb": "deep-rock-galactic-rogue-core",
+   "pcgamingwiki": "Deep_Rock_Galactic:_Rogue_Core",
+   "steam": "2605790"
+  },
+  "label_en": "Deep Rock Galactic: Rogue Core",
+  "wikidata": "Q122971313"
+ },
+ {
   "ids": {
    "igdb": "neon-little-soul",
    "steam": "2479510"
@@ -893,6 +904,14 @@
  },
  {
   "ids": {
+   "igdb": "co-operation-multiturn",
+   "steam": "2097840"
+  },
+  "label_en": "Co OPERATION: MultiTurn",
+  "wikidata": "Q135019313"
+ },
+ {
+  "ids": {
    "igdb": "planet-after-us",
    "steam": "1909030"
   },
@@ -998,6 +1017,15 @@
  },
  {
   "ids": {
+   "igdb": "a-case-of-fraud",
+   "pcgamingwiki": "A_Case_of_Fraud",
+   "steam": "3036350"
+  },
+  "label_en": "A Case of Fraud",
+  "wikidata": "Q135056313"
+ },
+ {
+  "ids": {
    "igdb": "danger-and-deadlier",
    "steam": "3070350"
   },
@@ -1063,6 +1091,14 @@
  },
  {
   "ids": {
+   "igdb": "a-fathers-tale",
+   "steam": "3407960"
+  },
+  "label_en": "A Father's Tale",
+  "wikidata": "Q135072313"
+ },
+ {
+  "ids": {
    "igdb": "alphafurry",
    "mobygames": "236602",
    "steam": "3439600"
@@ -1077,6 +1113,14 @@
   },
   "label_en": "Race Jam",
   "wikidata": "Q135074313"
+ },
+ {
+  "ids": {
+   "igdb": "file-tricks",
+   "steam": "3513190"
+  },
+  "label_en": "File Tricks",
+  "wikidata": "Q135075313"
  },
  {
   "ids": {
@@ -1145,5 +1189,44 @@
   },
   "label_en": "Melody Friends",
   "wikidata": "Q141481313"
+ },
+ {
+  "ids": {
+   "steam": "5335690"
+  },
+  "label_en": "Attention Addicted NEET",
+  "wikidata": "Q142294313"
+ },
+ {
+  "ids": {
+   "igdb": "tohotopia",
+   "steam": "3774440"
+  },
+  "label_en": "Tohotopia",
+  "wikidata": "Q142313313"
+ },
+ {
+  "ids": {
+   "igdb": "snowbot",
+   "steam": "4243940"
+  },
+  "label_en": "SnowBot",
+  "wikidata": "Q142314313"
+ },
+ {
+  "ids": {
+   "igdb": "dr-dominoes",
+   "steam": "4404610"
+  },
+  "label_en": "DR Dominoes",
+  "wikidata": "Q142316313"
+ },
+ {
+  "ids": {
+   "igdb": "whats-the-password",
+   "steam": "4095490"
+  },
+  "label_en": "What's the Password?",
+  "wikidata": "Q142317313"
  }
 ]

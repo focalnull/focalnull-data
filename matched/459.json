@@ -799,6 +799,7 @@
    "gog": "game/the_blood_of_dawnwalker",
    "howlongtobeat": "144338",
    "igdb": "the-blood-of-dawnwalker",
+   "mobygames": "267884",
    "pcgamingwiki": "The_Blood_of_Dawnwalker",
    "steam": "3751260"
   },
@@ -1086,6 +1087,14 @@
  },
  {
   "ids": {
+   "igdb": "smasher--2",
+   "steam": "3103640"
+  },
+  "label_en": "Smasher",
+  "wikidata": "Q135058459"
+ },
+ {
+  "ids": {
    "igdb": "grind-rush",
    "steam": "3133950"
   },
@@ -1113,6 +1122,22 @@
   },
   "label_en": "Kalnazar",
   "wikidata": "Q135071459"
+ },
+ {
+  "ids": {
+   "igdb": "go-forward-survivors",
+   "steam": "3519700"
+  },
+  "label_en": "Go Forward Survivors",
+  "wikidata": "Q135075459"
+ },
+ {
+  "ids": {
+   "igdb": "horde-arena",
+   "steam": "3561610"
+  },
+  "label_en": "Horde Arena",
+  "wikidata": "Q135076459"
  },
  {
   "ids": {
@@ -1181,5 +1206,21 @@
   },
   "label_en": "Q.U.B.E: Incremental TD",
   "wikidata": "Q141481459"
+ },
+ {
+  "ids": {
+   "igdb": "silent-shark",
+   "steam": "4705650"
+  },
+  "label_en": "Silent Shark",
+  "wikidata": "Q142316459"
+ },
+ {
+  "ids": {
+   "igdb": "radiotext",
+   "steam": "3418160"
+  },
+  "label_en": "Radiotext",
+  "wikidata": "Q142317459"
  }
 ]

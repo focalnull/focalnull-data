@@ -1144,6 +1144,14 @@
  },
  {
   "ids": {
+   "igdb": "knight-of-nevermore",
+   "steam": "2786600"
+  },
+  "label_en": "Knight of Nevermore",
+  "wikidata": "Q135048393"
+ },
+ {
+  "ids": {
    "igdb": "hororo-megurus-bing-ball",
    "steam": "2821680"
   },
@@ -1175,6 +1183,14 @@
   },
   "label_en": "Captive: You Are My Idol",
   "wikidata": "Q135053393"
+ },
+ {
+  "ids": {
+   "igdb": "excoverse",
+   "steam": "3039230"
+  },
+  "label_en": "Excoverse",
+  "wikidata": "Q135056393"
  },
  {
   "ids": {
@@ -1226,6 +1242,15 @@
  },
  {
   "ids": {
+   "gog": "game/fusty_dungeon",
+   "igdb": "fusty-dungeon",
+   "steam": "3410670"
+  },
+  "label_en": "Fusty Dungeon",
+  "wikidata": "Q135072393"
+ },
+ {
+  "ids": {
    "steam": "3477620"
   },
   "label_en": "Through The Ages",
@@ -1238,6 +1263,22 @@
   },
   "label_en": "The Unknown",
   "wikidata": "Q135075393"
+ },
+ {
+  "ids": {
+   "igdb": "liar-luna",
+   "steam": "3640720"
+  },
+  "label_en": "Liar Luna",
+  "wikidata": "Q135078393"
+ },
+ {
+  "ids": {
+   "igdb": "deadline-delivery",
+   "steam": "3745310"
+  },
+  "label_en": "DEADLINE DELIVERY",
+  "wikidata": "Q135080393"
  },
  {
   "ids": {
@@ -1292,5 +1333,13 @@
   },
   "label_en": "Super Wash Simulator",
   "wikidata": "Q141481393"
+ },
+ {
+  "ids": {
+   "igdb": "marisa-return-the-book",
+   "steam": "3737620"
+  },
+  "label_en": "Marisa! Return The Book!",
+  "wikidata": "Q142313393"
  }
 ]

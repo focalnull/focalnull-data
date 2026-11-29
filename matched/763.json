@@ -1018,6 +1018,14 @@
  },
  {
   "ids": {
+   "igdb": "the-ranchers",
+   "steam": "1501310"
+  },
+  "label_en": "The Ranchers",
+  "wikidata": "Q134990763"
+ },
+ {
+  "ids": {
    "igdb": "pogoppl",
    "steam": "1640220"
   },
@@ -1165,6 +1173,14 @@
  },
  {
   "ids": {
+   "igdb": "chicken-with-robot-legs",
+   "steam": "2866220"
+  },
+  "label_en": "Chicken with Robot Legs",
+  "wikidata": "Q135050763"
+ },
+ {
+  "ids": {
    "steam": "2899640"
   },
   "label_en": "Apocalypse Slave x Warlord",
@@ -1259,6 +1275,15 @@
  },
  {
   "ids": {
+   "igdb": "anxiety-puppy",
+   "mobygames": "255386",
+   "steam": "3350190"
+  },
+  "label_en": "Anxiety Puppy",
+  "wikidata": "Q135066763"
+ },
+ {
+  "ids": {
    "howlongtobeat": "167234",
    "igdb": "xenobreakers-classic-tower-defense",
    "mobygames": "240728",
@@ -1284,6 +1309,30 @@
   },
   "label_en": "My Gambian Boyfriend",
   "wikidata": "Q135073763"
+ },
+ {
+  "ids": {
+   "igdb": "dark-trip",
+   "steam": "3492640"
+  },
+  "label_en": "Dark Trip",
+  "wikidata": "Q135074763"
+ },
+ {
+  "ids": {
+   "igdb": "my-tiny-landscape",
+   "steam": "3655260"
+  },
+  "label_en": "My Tiny Landscape",
+  "wikidata": "Q135078763"
+ },
+ {
+  "ids": {
+   "igdb": "tezzel-the-tilemakers-tale",
+   "steam": "3703730"
+  },
+  "label_en": "Tezzel: The Tilemaker's Tale",
+  "wikidata": "Q135079763"
  },
  {
   "ids": {
@@ -1361,5 +1410,21 @@
   },
   "label_en": "ConnecTitty",
   "wikidata": "Q141480763"
+ },
+ {
+  "ids": {
+   "igdb": "anymaker",
+   "steam": "4435340"
+  },
+  "label_en": "Anymaker",
+  "wikidata": "Q142313763"
+ },
+ {
+  "ids": {
+   "igdb": "chopped-up",
+   "steam": "4231470"
+  },
+  "label_en": "Chopped Up",
+  "wikidata": "Q142316763"
  }
 ]

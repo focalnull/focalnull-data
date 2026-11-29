@@ -872,6 +872,22 @@
  },
  {
   "ids": {
+   "igdb": "video-horror-society",
+   "pcgamingwiki": "Video_Horror_Society",
+   "steam": "611360"
+  },
+  "wikidata": "Q130721362"
+ },
+ {
+  "ids": {
+   "igdb": "diorama",
+   "steam": "2887460"
+  },
+  "label_en": "Another Home",
+  "wikidata": "Q130723362"
+ },
+ {
+  "ids": {
    "epic": "unknown-tapes-884873",
    "howlongtobeat": "161483",
    "igdb": "unknown-tapes",
@@ -1104,6 +1120,14 @@
  },
  {
   "ids": {
+   "igdb": "nonentity-galaxy",
+   "steam": "3129930"
+  },
+  "label_en": "Nonentity Galaxy",
+  "wikidata": "Q135059362"
+ },
+ {
+  "ids": {
    "igdb": "dinosaurs-in-place",
    "steam": "3305650"
   },
@@ -1140,6 +1164,22 @@
   },
   "label_en": "Deductopia Chapter 1: Bring Your Pet to School Day",
   "wikidata": "Q135075362"
+ },
+ {
+  "ids": {
+   "igdb": "comic-store-simulator",
+   "steam": "3557190"
+  },
+  "label_en": "Comic Store Simulator",
+  "wikidata": "Q135076362"
+ },
+ {
+  "ids": {
+   "igdb": "becoming-a-king",
+   "steam": "3597020"
+  },
+  "label_en": "Becoming a King",
+  "wikidata": "Q135077362"
  },
  {
   "ids": {
@@ -1194,5 +1234,13 @@
   },
   "label_en": "Autumn Waifu",
   "wikidata": "Q141480362"
+ },
+ {
+  "ids": {
+   "igdb": "log-riders",
+   "steam": "4082750"
+  },
+  "label_en": "Log Riders",
+  "wikidata": "Q142313362"
  }
 ]

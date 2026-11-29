@@ -793,6 +793,14 @@
  },
  {
   "ids": {
+   "igdb": "arc-tracker",
+   "steam": "2476680"
+  },
+  "label_en": "Arc Tracker",
+  "wikidata": "Q134965108"
+ },
+ {
+  "ids": {
    "steam": "1208160"
   },
   "label_en": "Adventures in Space",
@@ -1025,6 +1033,23 @@
  },
  {
   "ids": {
+   "epic": "journey-to-the-void-7c17b3",
+   "igdb": "journey-to-the-void",
+   "steam": "3210490"
+  },
+  "label_en": "Journey to the Void",
+  "wikidata": "Q135062108"
+ },
+ {
+  "ids": {
+   "igdb": "quantum-curse",
+   "steam": "3242500"
+  },
+  "label_en": "Quantum Curse",
+  "wikidata": "Q135063108"
+ },
+ {
+  "ids": {
    "igdb": "gordy--1",
    "steam": "3271310"
   },
@@ -1041,11 +1066,27 @@
  },
  {
   "ids": {
+   "igdb": "coal-llc",
+   "steam": "3361510"
+  },
+  "label_en": "Coal LLC",
+  "wikidata": "Q135067108"
+ },
+ {
+  "ids": {
    "igdb": "ship-of-love",
    "steam": "3369370"
   },
   "label_en": "Ship of Love",
   "wikidata": "Q135071108"
+ },
+ {
+  "ids": {
+   "igdb": "roulette-dungeon",
+   "steam": "3399930"
+  },
+  "label_en": "Roulette Dungeon",
+  "wikidata": "Q135072108"
  },
  {
   "ids": {
@@ -1122,5 +1163,21 @@
  {
   "label_en": "Formula Circus",
   "wikidata": "Q142081108"
+ },
+ {
+  "ids": {
+   "igdb": "profits-2167-planetary-resource-optimization-and-freight-infrastructure-technician-simulator",
+   "steam": "4534000"
+  },
+  "label_en": "PROFITS 2167: Planetary Resource Optimization & Freight Infrastructure Technician Simulator",
+  "wikidata": "Q142314108"
+ },
+ {
+  "ids": {
+   "igdb": "the-run",
+   "steam": "3447920"
+  },
+  "label_en": "The Run",
+  "wikidata": "Q142317108"
  }
 ]

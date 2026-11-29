@@ -931,6 +931,15 @@
  },
  {
   "ids": {
+   "igdb": "gaucho-and-the-grassland",
+   "mobygames": "245073",
+   "steam": "1670830"
+  },
+  "label_en": "Gaucho and the Grassland",
+  "wikidata": "Q135022582"
+ },
+ {
+  "ids": {
    "igdb": "faded-memories-video-game-edition",
    "steam": "1794190"
   },
@@ -1049,6 +1058,14 @@
  },
  {
   "ids": {
+   "igdb": "ao-containment-breach",
+   "steam": "2892560"
+  },
+  "label_en": "AO: Containment Breach",
+  "wikidata": "Q135051582"
+ },
+ {
+  "ids": {
    "igdb": "project-starcrash",
    "steam": "2927590"
   },
@@ -1104,6 +1121,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "164822",
+   "igdb": "am-i-nima",
+   "pcgamingwiki": "Am_I_Nima",
+   "steam": "3224600"
+  },
+  "label_en": "Am I Nima",
+  "wikidata": "Q135062582"
+ },
+ {
+  "ids": {
    "igdb": "galactic-simulator",
    "mobygames": "237882",
    "steam": "3313930"
@@ -1143,6 +1170,15 @@
   },
   "label_en": "FP Racer",
   "wikidata": "Q135075582"
+ },
+ {
+  "ids": {
+   "igdb": "pinball-with-a-gun",
+   "pcgamingwiki": "Pinball_with_a_Gun",
+   "steam": "3566120"
+  },
+  "label_en": "Pinball with a Gun",
+  "wikidata": "Q135076582"
  },
  {
   "ids": {
@@ -1216,5 +1252,21 @@
   },
   "label_en": "Skunny: Desert Raid",
   "wikidata": "Q142116582"
+ },
+ {
+  "ids": {
+   "igdb": "warleague",
+   "steam": "2249550"
+  },
+  "label_en": "WarLeague",
+  "wikidata": "Q142314582"
+ },
+ {
+  "ids": {
+   "igdb": "stocks",
+   "steam": "3688790"
+  },
+  "label_en": "Stocks",
+  "wikidata": "Q142317582"
  }
 ]

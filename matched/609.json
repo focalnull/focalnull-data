@@ -196,6 +196,15 @@
   "wikidata": "Q10863609"
  },
  {
+  "enwiki": "Camelot Unchained",
+  "ids": {
+   "igdb": "camelot-unchained",
+   "steam": "3997970"
+  },
+  "label_en": "Camelot Unchained",
+  "wikidata": "Q16267609"
+ },
+ {
   "enwiki": "Dogfight 1951",
   "label_en": "Dogfight 1951",
   "wikidata": "Q18206609"
@@ -1010,6 +1019,14 @@
  },
  {
   "ids": {
+   "igdb": "explorers-of-esmar",
+   "steam": "3046740"
+  },
+  "label_en": "Explorers of Esmar",
+  "wikidata": "Q135056609"
+ },
+ {
+  "ids": {
    "steam": "3107480"
   },
   "label_en": "The Pi Game: Infinite Quest",
@@ -1100,5 +1117,21 @@
   },
   "label_en": "Skunny",
   "wikidata": "Q142116609"
+ },
+ {
+  "ids": {
+   "igdb": "v-katsu",
+   "steam": "856620"
+  },
+  "label_en": "V-Katsu",
+  "wikidata": "Q142313609"
+ },
+ {
+  "ids": {
+   "igdb": "gspot-master",
+   "steam": "1154650"
+  },
+  "label_en": "GSpot Master",
+  "wikidata": "Q142314609"
  }
 ]

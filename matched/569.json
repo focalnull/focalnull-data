@@ -1120,6 +1120,14 @@
  },
  {
   "ids": {
+   "igdb": "wanderling",
+   "steam": "2859530"
+  },
+  "label_en": "Wanderling",
+  "wikidata": "Q135050569"
+ },
+ {
+  "ids": {
    "igdb": "the-courage-to-be-disliked",
    "steam": "2892350"
   },
@@ -1161,6 +1169,14 @@
   },
   "label_en": "Old School Tower Defense",
   "wikidata": "Q135057569"
+ },
+ {
+  "ids": {
+   "igdb": "unto-deepest-depths",
+   "steam": "3106600"
+  },
+  "label_en": "Unto Deepest Depths",
+  "wikidata": "Q135058569"
  },
  {
   "ids": {
@@ -1259,6 +1275,15 @@
   "wikidata": "Q135453569"
  },
  {
+  "ids": {
+   "igdb": "ashes-of-the-singularity-ii",
+   "pcgamingwiki": "Ashes_of_the_Singularity_II",
+   "steam": "3499790"
+  },
+  "label_en": "Ashes of the Singularity II",
+  "wikidata": "Q135668569"
+ },
+ {
   "enwiki": "That Night, Steeped by Blood River",
   "ids": {
    "howlongtobeat": "85351",
@@ -1282,5 +1307,29 @@
   },
   "label_en": "High Roller Penny",
   "wikidata": "Q141062569"
+ },
+ {
+  "ids": {
+   "igdb": "sandwich-plus-1",
+   "steam": "4511900"
+  },
+  "label_en": "Sandwich +1",
+  "wikidata": "Q141481569"
+ },
+ {
+  "ids": {
+   "igdb": "dont-mess-with-bober",
+   "steam": "3177010"
+  },
+  "label_en": "Don't Mess With Bober",
+  "wikidata": "Q142314569"
+ },
+ {
+  "ids": {
+   "igdb": "overvakerne",
+   "steam": "3567200"
+  },
+  "label_en": "Overvåkerne",
+  "wikidata": "Q142317569"
  }
 ]

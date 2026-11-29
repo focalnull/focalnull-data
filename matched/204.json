@@ -986,6 +986,14 @@
  },
  {
   "ids": {
+   "igdb": "scenes-from-the-heart",
+   "steam": "3364520"
+  },
+  "label_en": "Scenes from the Heart - Part 1",
+  "wikidata": "Q135067204"
+ },
+ {
+  "ids": {
    "igdb": "brightgunner",
    "steam": "3470190"
   },
@@ -1007,6 +1015,14 @@
   },
   "label_en": "Murder in Crayontopia",
   "wikidata": "Q135076204"
+ },
+ {
+  "ids": {
+   "igdb": "animacircus",
+   "steam": "3590590"
+  },
+  "label_en": "AnimaCircus",
+  "wikidata": "Q135077204"
  },
  {
   "ids": {
@@ -1074,5 +1090,29 @@
   },
   "label_en": "Loop Firefighters",
   "wikidata": "Q141481204"
+ },
+ {
+  "ids": {
+   "igdb": "internet-survivor-survivors",
+   "steam": "4625810"
+  },
+  "label_en": "Internet Survivor Survivors",
+  "wikidata": "Q142314204"
+ },
+ {
+  "ids": {
+   "igdb": "slyders",
+   "steam": "2607870"
+  },
+  "label_en": "Slyders",
+  "wikidata": "Q142316204"
+ },
+ {
+  "ids": {
+   "igdb": "sporbs",
+   "steam": "4241840"
+  },
+  "label_en": "Sporbs",
+  "wikidata": "Q142317204"
  }
 ]

@@ -991,6 +991,14 @@
  },
  {
   "ids": {
+   "igdb": "lokko",
+   "steam": "1810630"
+  },
+  "label_en": "Lokko",
+  "wikidata": "Q135024894"
+ },
+ {
+  "ids": {
    "igdb": "blobi-sprint",
    "steam": "2270960"
   },
@@ -1147,6 +1155,14 @@
  },
  {
   "ids": {
+   "igdb": "alchemist-journey-of-the-soul",
+   "steam": "3115240"
+  },
+  "label_en": "Alchemist: Journey of the Soul",
+  "wikidata": "Q135058894"
+ },
+ {
+  "ids": {
    "igdb": "futanaris-secret-the-forest",
    "mobygames": "231666",
    "steam": "3204940"
@@ -1195,11 +1211,51 @@
  },
  {
   "ids": {
+   "igdb": "doom-spiral",
+   "steam": "3458890"
+  },
+  "label_en": "DOOM SPIRAL",
+  "wikidata": "Q135073894"
+ },
+ {
+  "ids": {
    "igdb": "maze-of-perdition",
    "steam": "3497920"
   },
   "label_en": "Maze of Perdition",
   "wikidata": "Q135074894"
+ },
+ {
+  "ids": {
+   "igdb": "etiquette-elegance",
+   "steam": "3538500"
+  },
+  "label_en": "Etiquette Elegance",
+  "wikidata": "Q135075894"
+ },
+ {
+  "ids": {
+   "igdb": "shifting-to-the-backrooms",
+   "steam": "3578460"
+  },
+  "label_en": "Shifting To The Backrooms",
+  "wikidata": "Q135076894"
+ },
+ {
+  "ids": {
+   "igdb": "gamblers-table",
+   "steam": "3618390"
+  },
+  "label_en": "Gamblers Table",
+  "wikidata": "Q135077894"
+ },
+ {
+  "ids": {
+   "igdb": "gat-rat",
+   "steam": "3661740"
+  },
+  "label_en": "GAT RAT",
+  "wikidata": "Q135078894"
  },
  {
   "ids": {
@@ -1305,6 +1361,14 @@
   "wikidata": "Q139791894"
  },
  {
+  "ids": {
+   "igdb": "dawson-oaks-trailer-park",
+   "steam": "3640200"
+  },
+  "label_en": "Dawson Oaks Trailer Park",
+  "wikidata": "Q141481894"
+ },
+ {
   "label_en": "Groundbound",
   "wikidata": "Q141671894"
  },
@@ -1312,5 +1376,13 @@
   "enwiki": "Shot Rider",
   "label_en": "Shot Rider",
   "wikidata": "Q142142894"
+ },
+ {
+  "ids": {
+   "igdb": "99day-survival-guide",
+   "steam": "3850230"
+  },
+  "label_en": "99Day Survival Guide",
+  "wikidata": "Q142315894"
  }
 ]

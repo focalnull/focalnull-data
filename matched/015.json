@@ -1068,11 +1068,27 @@
  },
  {
   "ids": {
+   "igdb": "dread-protocol",
+   "steam": "2629280"
+  },
+  "label_en": "Dread Protocol",
+  "wikidata": "Q135044015"
+ },
+ {
+  "ids": {
    "igdb": "bunny-hungry",
    "steam": "2667010"
   },
   "label_en": "bunny hungry",
   "wikidata": "Q135045015"
+ },
+ {
+  "ids": {
+   "igdb": "from-the-ground",
+   "steam": "2696930"
+  },
+  "label_en": "FROM THE GROUND",
+  "wikidata": "Q135046015"
  },
  {
   "ids": {
@@ -1121,6 +1137,14 @@
   },
   "label_en": "Temple of Lily",
   "wikidata": "Q135054015"
+ },
+ {
+  "ids": {
+   "igdb": "fantasy-clicker",
+   "steam": "3003730"
+  },
+  "label_en": "Fantasy Clicker",
+  "wikidata": "Q135055015"
  },
  {
   "ids": {
@@ -1203,6 +1227,17 @@
   },
   "label_en": "Slime Climb",
   "wikidata": "Q135073015"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "170972",
+   "igdb": "astro-prospector",
+   "mobygames": "245004",
+   "pcgamingwiki": "Astro_Prospector",
+   "steam": "3503440"
+  },
+  "label_en": "Astro Prospector",
+  "wikidata": "Q135075015"
  },
  {
   "ids": {
@@ -1311,5 +1346,21 @@
   },
   "label_en": "Market Simulator: Miami Beach",
   "wikidata": "Q141482015"
+ },
+ {
+  "ids": {
+   "igdb": "love-is-all-around-2",
+   "steam": "3282390"
+  },
+  "label_en": "Love Is All Around 2",
+  "wikidata": "Q142313015"
+ },
+ {
+  "ids": {
+   "igdb": "screenside-fisher",
+   "steam": "4270850"
+  },
+  "label_en": "Screenside Fisher",
+  "wikidata": "Q142314015"
  }
 ]

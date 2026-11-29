@@ -1048,6 +1048,14 @@
  },
  {
   "ids": {
+   "igdb": "typing-ninja",
+   "steam": "2862700"
+  },
+  "label_en": "Typing Ninja",
+  "wikidata": "Q135050663"
+ },
+ {
+  "ids": {
    "igdb": "trilingual",
    "steam": "2961000"
   },
@@ -1273,5 +1281,21 @@
  {
   "label_en": "Mini Football Legends",
   "wikidata": "Q141926663"
+ },
+ {
+  "ids": {
+   "igdb": "dungeons-and-dynasties--1",
+   "steam": "5101960"
+  },
+  "label_en": "Dungeons & Dynasties",
+  "wikidata": "Q142313663"
+ },
+ {
+  "ids": {
+   "igdb": "blood-high",
+   "steam": "4077400"
+  },
+  "label_en": "Blood High!",
+  "wikidata": "Q142316663"
  }
 ]

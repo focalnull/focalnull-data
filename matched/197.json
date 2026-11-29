@@ -394,6 +394,14 @@
  },
  {
   "ids": {
+   "igdb": "ultimate-godspeed",
+   "steam": "1435750"
+  },
+  "label_en": "Ultimate Godspeed",
+  "wikidata": "Q117748197"
+ },
+ {
+  "ids": {
    "howlongtobeat": "151711",
    "igdb": "rooftop-renegade",
    "mobygames": "199665",
@@ -1025,6 +1033,14 @@
  },
  {
   "ids": {
+   "igdb": "ferret-frenzy",
+   "steam": "3184590"
+  },
+  "label_en": "Ferret Frenzy",
+  "wikidata": "Q135061197"
+ },
+ {
+  "ids": {
    "igdb": "politburo-simulator",
    "steam": "3213420"
   },
@@ -1045,6 +1061,14 @@
   },
   "label_en": "HeightMaster",
   "wikidata": "Q135066197"
+ },
+ {
+  "ids": {
+   "igdb": "noble-legacy",
+   "steam": "3372710"
+  },
+  "label_en": "Noble Legacy",
+  "wikidata": "Q135071197"
  },
  {
   "ids": {
@@ -1070,6 +1094,22 @@
  },
  {
   "ids": {
+   "igdb": "the-novice-animal-kingdom",
+   "steam": "3551350"
+  },
+  "label_en": "The Novice: Animal Kingdom",
+  "wikidata": "Q135076197"
+ },
+ {
+  "ids": {
+   "igdb": "blade-of-jinshu",
+   "steam": "3590120"
+  },
+  "label_en": "Blade of Jinshu",
+  "wikidata": "Q135077197"
+ },
+ {
+  "ids": {
    "igdb": "signal--5",
    "steam": "3632010"
   },
@@ -1082,6 +1122,14 @@
   },
   "label_en": "hgmGame-wolf",
   "wikidata": "Q135079197"
+ },
+ {
+  "ids": {
+   "igdb": "i-commissioned-some-snails-4",
+   "steam": "3728030"
+  },
+  "label_en": "I commissioned some snails 4",
+  "wikidata": "Q135080197"
  },
  {
   "ids": {
@@ -1123,5 +1171,29 @@
   },
   "label_en": "Incremental Ragebait",
   "wikidata": "Q141481197"
+ },
+ {
+  "ids": {
+   "igdb": "loser-got-isekaid-sex-side-jobs-and-odd-tasks",
+   "steam": "4175440"
+  },
+  "label_en": "Loser Got Isekai’d: Sex, Side Jobs, and Odd Tasks",
+  "wikidata": "Q142314197"
+ },
+ {
+  "ids": {
+   "igdb": "terminal-hacker",
+   "steam": "547010"
+  },
+  "label_en": "Terminal Hacker",
+  "wikidata": "Q142316197"
+ },
+ {
+  "ids": {
+   "igdb": "tea-party-simulator-2015",
+   "steam": "363620"
+  },
+  "label_en": "Tea Party Simulator 2015",
+  "wikidata": "Q142317197"
  }
 ]

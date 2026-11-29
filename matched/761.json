@@ -944,6 +944,14 @@
  },
  {
   "ids": {
+   "igdb": "pulsar-crash",
+   "steam": "1295290"
+  },
+  "label_en": "Pulsar Crash",
+  "wikidata": "Q134968761"
+ },
+ {
+  "ids": {
    "igdb": "battle-star-asteroids",
    "steam": "1570320"
   },
@@ -985,6 +993,14 @@
  },
  {
   "ids": {
+   "igdb": "hand-cannon-janky-reality",
+   "steam": "1876360"
+  },
+  "label_en": "Hand Cannon: Janky Reality",
+  "wikidata": "Q135020761"
+ },
+ {
+  "ids": {
    "steam": "1803440"
   },
   "label_en": "Unnamed Arcade Engine",
@@ -1022,6 +1038,22 @@
   },
   "label_en": "B.E.S.T",
   "wikidata": "Q135030761"
+ },
+ {
+  "ids": {
+   "igdb": "dino-ramen-express",
+   "steam": "2480100"
+  },
+  "label_en": "Dino Ramen Express",
+  "wikidata": "Q135032761"
+ },
+ {
+  "ids": {
+   "igdb": "the-spiral",
+   "steam": "2577020"
+  },
+  "label_en": "The Spiral",
+  "wikidata": "Q135042761"
  },
  {
   "ids": {
@@ -1109,6 +1141,15 @@
  },
  {
   "ids": {
+   "igdb": "express-car-wash-simulator",
+   "pcgamingwiki": "Express_Car_Wash_Simulator",
+   "steam": "3111030"
+  },
+  "label_en": "Express Car Wash Simulator",
+  "wikidata": "Q135058761"
+ },
+ {
+  "ids": {
    "steam": "3142900"
   },
   "label_en": "Wizard of OZ: Hidden Objects",
@@ -1129,6 +1170,15 @@
   },
   "label_en": "Bots N-BLOOM",
   "wikidata": "Q135063761"
+ },
+ {
+  "ids": {
+   "igdb": "100-hidden-capybaras",
+   "mobygames": "245241",
+   "steam": "3288020"
+  },
+  "label_en": "100 Hidden Capybaras",
+  "wikidata": "Q135064761"
  },
  {
   "ids": {
@@ -1159,6 +1209,14 @@
   },
   "label_en": "Chick Defender",
   "wikidata": "Q135078761"
+ },
+ {
+  "ids": {
+   "igdb": "fantasy-monster-hunt",
+   "steam": "3703380"
+  },
+  "label_en": "Fantasy Monster Hunt",
+  "wikidata": "Q135079761"
  },
  {
   "ids": {
@@ -1223,5 +1281,21 @@
   },
   "label_en": "Cats in Paint",
   "wikidata": "Q141480761"
+ },
+ {
+  "ids": {
+   "igdb": "my-little-spider",
+   "steam": "3854330"
+  },
+  "label_en": "My Little Spider",
+  "wikidata": "Q142313761"
+ },
+ {
+  "ids": {
+   "igdb": "curse-of-resthaven",
+   "steam": "3796150"
+  },
+  "label_en": "Curse of Resthaven",
+  "wikidata": "Q142316761"
  }
 ]

@@ -783,6 +783,15 @@
  },
  {
   "ids": {
+   "gog": "game/haunted_lands",
+   "igdb": "haunted-lands",
+   "steam": "2980900"
+  },
+  "label_en": "Haunted Lands: Burial Grounds",
+  "wikidata": "Q130732115"
+ },
+ {
+  "ids": {
    "igdb": "brantsteele"
   },
   "label_en": "BrantSteele",
@@ -988,6 +997,22 @@
  },
  {
   "ids": {
+   "igdb": "the-saint",
+   "steam": "3005210"
+  },
+  "label_en": "The Saint",
+  "wikidata": "Q135055115"
+ },
+ {
+  "ids": {
+   "igdb": "sweyet-dreaming-emulator-the-familiar-discomfort-of-the-unpredictable",
+   "steam": "3063200"
+  },
+  "label_en": "SWEYET(etc.)",
+  "wikidata": "Q135057115"
+ },
+ {
+  "ids": {
    "igdb": "idle-lust-succubus-in-training",
    "mobygames": "229787",
    "steam": "3151900"
@@ -1031,6 +1056,15 @@
  },
  {
   "ids": {
+   "epic": "clicker-kingdom-151020",
+   "igdb": "clicker-kingdom",
+   "steam": "3298880"
+  },
+  "label_en": "Clicker Kingdom",
+  "wikidata": "Q135065115"
+ },
+ {
+  "ids": {
    "igdb": "catch-the-beaukes",
    "steam": "3330450"
   },
@@ -1071,6 +1105,14 @@
  },
  {
   "ids": {
+   "igdb": "100-india-cats",
+   "steam": "3466450"
+  },
+  "label_en": "100 India Cats",
+  "wikidata": "Q135074115"
+ },
+ {
+  "ids": {
    "steam": "3547890"
   },
   "label_en": "Motorcross Simulator",
@@ -1083,6 +1125,14 @@
   },
   "label_en": "Market Street Tycoon Simulator",
   "wikidata": "Q135078115"
+ },
+ {
+  "ids": {
+   "igdb": "labyrainth",
+   "steam": "3672600"
+  },
+  "label_en": "LabyrAInth",
+  "wikidata": "Q135079115"
  },
  {
   "ids": {
@@ -1174,5 +1224,21 @@
  {
   "label_en": "Manic Digger",
   "wikidata": "Q141848115"
+ },
+ {
+  "ids": {
+   "igdb": "ytbb",
+   "steam": "1837200"
+  },
+  "label_en": "Ytbb",
+  "wikidata": "Q142313115"
+ },
+ {
+  "ids": {
+   "igdb": "sweet-succubus-home",
+   "steam": "3225060"
+  },
+  "label_en": "Sweet Succubus Home",
+  "wikidata": "Q142314115"
  }
 ]

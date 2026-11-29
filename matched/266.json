@@ -872,6 +872,14 @@
  },
  {
   "ids": {
+   "igdb": "dolven",
+   "steam": "2369850"
+  },
+  "label_en": "Dolven",
+  "wikidata": "Q135029266"
+ },
+ {
+  "ids": {
    "howlongtobeat": "143196",
    "mobygames": "208943",
    "steam": "2424440"
@@ -1019,11 +1027,35 @@
  },
  {
   "ids": {
+   "igdb": "a-difficult-game-about-wheelchair",
+   "steam": "3406090"
+  },
+  "label_en": "a Difficult game about Wheelchair",
+  "wikidata": "Q135072266"
+ },
+ {
+  "ids": {
    "igdb": "forest-mansion-incident",
    "steam": "3511340"
   },
   "label_en": "Forest Mansion Incident",
   "wikidata": "Q135075266"
+ },
+ {
+  "ids": {
+   "igdb": "abrez",
+   "steam": "3593000"
+  },
+  "label_en": "Abrez",
+  "wikidata": "Q135077266"
+ },
+ {
+  "ids": {
+   "igdb": "relaxing-farm-merge-tales",
+   "steam": "3733620"
+  },
+  "label_en": "Relaxing Farm: Merge Tales",
+  "wikidata": "Q135080266"
  },
  {
   "ids": {
@@ -1094,5 +1126,21 @@
   },
   "label_en": "Unicycle Together",
   "wikidata": "Q141481266"
+ },
+ {
+  "ids": {
+   "igdb": "fickle-card-legend",
+   "steam": "4087980"
+  },
+  "label_en": "Fickle Card Legend",
+  "wikidata": "Q142313266"
+ },
+ {
+  "ids": {
+   "igdb": "the-floor-above",
+   "steam": "3951680"
+  },
+  "label_en": "The Floor Above",
+  "wikidata": "Q142314266"
  }
 ]

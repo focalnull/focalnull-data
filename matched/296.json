@@ -973,6 +973,14 @@
   "wikidata": "Q134981296"
  },
  {
+  "ids": {
+   "igdb": "the-boo-croo",
+   "steam": "1424540"
+  },
+  "label_en": "The Boo Croo",
+  "wikidata": "Q134990296"
+ },
+ {
   "enwiki": "Crash Nitro Kart (GBA video game)",
   "ids": {
    "igdb": "crash-nitro-kart--1",
@@ -1237,5 +1245,21 @@
   },
   "label_en": "Car Mechanic Simulator 2015: Mercedes-Benz",
   "wikidata": "Q141479296"
+ },
+ {
+  "ids": {
+   "igdb": "flipping-phantom",
+   "steam": "3866090"
+  },
+  "label_en": "Flipping Phantom",
+  "wikidata": "Q141480296"
+ },
+ {
+  "ids": {
+   "igdb": "captain-whiskers-incremental-seas",
+   "steam": "4249770"
+  },
+  "label_en": "Captain Whiskers: Incremental Seas",
+  "wikidata": "Q142313296"
  }
 ]

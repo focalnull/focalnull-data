@@ -1297,6 +1297,23 @@
  },
  {
   "ids": {
+   "igdb": "simulo",
+   "steam": "3291520"
+  },
+  "label_en": "Simulo",
+  "wikidata": "Q135064860"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "169944",
+   "igdb": "passant-a-chess-roguelike",
+   "steam": "3353100"
+  },
+  "label_en": "Passant: A Chess Roguelike",
+  "wikidata": "Q135066860"
+ },
+ {
+  "ids": {
    "howlongtobeat": "164723",
    "igdb": "end-transmission",
    "steam": "3426490"
@@ -1319,6 +1336,14 @@
   },
   "label_en": "Holiday in Europe: Czech Adventure Collector's Edition",
   "wikidata": "Q135078860"
+ },
+ {
+  "ids": {
+   "igdb": "mind-the-clown",
+   "steam": "3709810"
+  },
+  "label_en": "Mind the Clown",
+  "wikidata": "Q135079860"
  },
  {
   "ids": {
@@ -1395,5 +1420,41 @@
   },
   "label_en": "Resort Simulator",
   "wikidata": "Q141481860"
+ },
+ {
+  "label_en": "Sol Bianca",
+  "wikidata": "Q142248860"
+ },
+ {
+  "ids": {
+   "igdb": "everlane-online",
+   "mobygames": "273891"
+  },
+  "label_en": "Everlane Online",
+  "wikidata": "Q142287860"
+ },
+ {
+  "ids": {
+   "igdb": "exd-extra-dimensional",
+   "steam": "3962020"
+  },
+  "label_en": "EXD: Extra Dimensional",
+  "wikidata": "Q142313860"
+ },
+ {
+  "ids": {
+   "igdb": "dress-up-with-helene-deluxe",
+   "steam": "3721180"
+  },
+  "label_en": "Dress-Up With Helene: Deluxe!",
+  "wikidata": "Q142316860"
+ },
+ {
+  "ids": {
+   "igdb": "the-empty-eyes",
+   "steam": "4074770"
+  },
+  "label_en": "The Empty Eyes",
+  "wikidata": "Q142317860"
  }
 ]

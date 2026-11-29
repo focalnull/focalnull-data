@@ -65,6 +65,7 @@
  {
   "enwiki": "Mortal Kombat Gold",
   "ids": {
+   "howlongtobeat": "38333",
    "igdb": "mortal-kombat-gold",
    "mobygames": "3889"
   },
@@ -793,6 +794,14 @@
   "wikidata": "Q126697607"
  },
  {
+  "ids": {
+   "igdb": "sigh-of-the-abyss-shadow-bonds",
+   "steam": "1829640"
+  },
+  "label_en": "Sigh of the Abyss: Shadow Bonds",
+  "wikidata": "Q130723607"
+ },
+ {
   "enwiki": "Death Note: Killer Within",
   "ids": {
    "igdb": "death-note-killer-within",
@@ -915,6 +924,14 @@
  },
  {
   "ids": {
+   "igdb": "sphere-shootout",
+   "steam": "1924670"
+  },
+  "label_en": "Sphere Shootout",
+  "wikidata": "Q135021607"
+ },
+ {
+  "ids": {
    "igdb": "donutis-simulator",
    "steam": "1672280"
   },
@@ -954,6 +971,14 @@
   },
   "label_en": "Retro Combat",
   "wikidata": "Q135043607"
+ },
+ {
+  "ids": {
+   "igdb": "slip-and-skid",
+   "steam": "2651350"
+  },
+  "label_en": "Slip & Skid",
+  "wikidata": "Q135044607"
  },
  {
   "ids": {
@@ -1014,6 +1039,22 @@
  },
  {
   "ids": {
+   "igdb": "signal-lost--3",
+   "steam": "3079180"
+  },
+  "label_en": "SIGNAL LOST",
+  "wikidata": "Q135057607"
+ },
+ {
+  "ids": {
+   "igdb": "grooveyard",
+   "steam": "3107360"
+  },
+  "label_en": "Grooveyard",
+  "wikidata": "Q135058607"
+ },
+ {
+  "ids": {
    "igdb": "quantum-of-hope",
    "steam": "3138020"
   },
@@ -1038,12 +1079,28 @@
  },
  {
   "ids": {
+   "igdb": "tentacle-tango",
+   "steam": "3253920"
+  },
+  "label_en": "Tentacle Tango",
+  "wikidata": "Q135063607"
+ },
+ {
+  "ids": {
    "howlongtobeat": "159251",
    "igdb": "secret-cats-haunted-mansion--1",
    "steam": "3284640"
   },
   "label_en": "Hidden Cats - Haunted Mansion",
   "wikidata": "Q135064607"
+ },
+ {
+  "ids": {
+   "igdb": "cardalaxy",
+   "steam": "3314690"
+  },
+  "label_en": "Cardalaxy",
+  "wikidata": "Q135065607"
  },
  {
   "ids": {
@@ -1061,6 +1118,14 @@
   },
   "label_en": "REUNION: Autumn Leaf - FINAL RELEASE",
   "wikidata": "Q135073607"
+ },
+ {
+  "ids": {
+   "igdb": "long-knives",
+   "steam": "3486280"
+  },
+  "label_en": "Long Knives",
+  "wikidata": "Q135074607"
  },
  {
   "ids": {
@@ -1116,5 +1181,25 @@
   },
   "label_en": "Dupery",
   "wikidata": "Q141761607"
+ },
+ {
+  "ids": {
+   "igdb": "you-are-the-monster",
+   "steam": "3986670"
+  },
+  "label_en": "You Are The Monster",
+  "wikidata": "Q142313607"
+ },
+ {
+  "ids": {
+   "igdb": "dearbnb",
+   "steam": "4338180"
+  },
+  "label_en": "Dearbnb",
+  "wikidata": "Q142314607"
+ },
+ {
+  "label_en": "81 Okey",
+  "wikidata": "Q142328607"
  }
 ]

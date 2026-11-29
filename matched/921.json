@@ -1130,6 +1130,14 @@
  },
  {
   "ids": {
+   "igdb": "contract-and-control",
+   "steam": "2839180"
+  },
+  "label_en": "Contract & Control",
+  "wikidata": "Q135049921"
+ },
+ {
+  "ids": {
    "igdb": "pixelgroove",
    "steam": "2871570"
   },
@@ -1180,6 +1188,14 @@
  },
  {
   "ids": {
+   "igdb": "orcdom",
+   "steam": "3116120"
+  },
+  "label_en": "Orcdom",
+  "wikidata": "Q135058921"
+ },
+ {
+  "ids": {
    "igdb": "quiver-quest",
    "steam": "3147170"
   },
@@ -1193,6 +1209,14 @@
   },
   "label_en": "Hers' Alms",
   "wikidata": "Q135061921"
+ },
+ {
+  "ids": {
+   "igdb": "hermes-library",
+   "steam": "3264440"
+  },
+  "label_en": "Hermes Library",
+  "wikidata": "Q135063921"
  },
  {
   "ids": {
@@ -1227,6 +1251,22 @@
   },
   "label_en": "Indicate",
   "wikidata": "Q135073921"
+ },
+ {
+  "ids": {
+   "igdb": "dont-forget-to-smile",
+   "steam": "3579390"
+  },
+  "label_en": "Don't Forget to Smile",
+  "wikidata": "Q135076921"
+ },
+ {
+  "ids": {
+   "igdb": "hidden-legacy-dark-heirloom-collectors-edition",
+   "steam": "3620060"
+  },
+  "label_en": "Hidden Legacy: Dark Heirloom Collector's Edition",
+  "wikidata": "Q135077921"
  },
  {
   "ids": {
@@ -1333,5 +1373,21 @@
   },
   "label_en": "Kaguya",
   "wikidata": "Q141626921"
+ },
+ {
+  "ids": {
+   "igdb": "the-old-flesh-of-nuraga",
+   "steam": "4588930"
+  },
+  "label_en": "The Old Flesh of Nuraga",
+  "wikidata": "Q142315921"
+ },
+ {
+  "ids": {
+   "igdb": "smoke-and-lottery-simulator",
+   "steam": "4488930"
+  },
+  "label_en": "Smoke & Lottery Simulator",
+  "wikidata": "Q142316921"
  }
 ]

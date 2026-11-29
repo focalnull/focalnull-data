@@ -1196,6 +1196,14 @@
  },
  {
   "ids": {
+   "igdb": "demiurge-sacrifice",
+   "steam": "3452400"
+  },
+  "label_en": "Demiurge Sacrifice",
+  "wikidata": "Q135073743"
+ },
+ {
+  "ids": {
    "steam": "3491850"
   },
   "label_en": "Youtopia",
@@ -1207,6 +1215,15 @@
   },
   "label_en": "Total Tank Tapout",
   "wikidata": "Q135076743"
+ },
+ {
+  "ids": {
+   "igdb": "gore-rapture",
+   "mobygames": "251982",
+   "steam": "3612800"
+  },
+  "label_en": "GORE RAPTURE",
+  "wikidata": "Q135077743"
  },
  {
   "ids": {
@@ -1275,5 +1292,13 @@
  {
   "label_en": "Carmageddon 64",
   "wikidata": "Q142118743"
+ },
+ {
+  "ids": {
+   "igdb": "taipei-midsummer-nights-dream",
+   "steam": "3141580"
+  },
+  "label_en": "Taipei Midsummer Night's Dream",
+  "wikidata": "Q142316743"
  }
 ]

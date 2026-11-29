@@ -955,6 +955,14 @@
  },
  {
   "ids": {
+   "igdb": "ruvn-contest-reboot",
+   "steam": "2718160"
+  },
+  "label_en": "RUVN Contest Reboot",
+  "wikidata": "Q135046612"
+ },
+ {
+  "ids": {
    "igdb": "animal-race-party",
    "steam": "2758180"
   },
@@ -1057,6 +1065,14 @@
  },
  {
   "ids": {
+   "igdb": "oops-youre-the-hero",
+   "steam": "3166160"
+  },
+  "label_en": "Oops! You're the Hero!",
+  "wikidata": "Q135060612"
+ },
+ {
+  "ids": {
    "igdb": "the-escape-room-chronicles-ep1-the-mysterious-kumadonalds",
    "steam": "3196770"
   },
@@ -1112,6 +1128,14 @@
  },
  {
   "ids": {
+   "igdb": "frostbound",
+   "steam": "3649580"
+  },
+  "label_en": "FrostBound",
+  "wikidata": "Q135078612"
+ },
+ {
+  "ids": {
    "igdb": "shape-palette",
    "pcgamingwiki": "Shape_Palette",
    "steam": "730160"
@@ -1162,6 +1186,16 @@
  },
  {
   "ids": {
+   "gog": "game/above_the_snow",
+   "igdb": "above-the-snow",
+   "mobygames": "259772",
+   "steam": "2423760"
+  },
+  "label_en": "Above the Snow",
+  "wikidata": "Q141309612"
+ },
+ {
+  "ids": {
    "igdb": "price-for-freedom-avarice"
   },
   "label_en": "Price for Freedom: Avarice",
@@ -1186,5 +1220,21 @@
  {
   "label_en": "Kinnikuman Muscle Tag Match: Reiwa Revival Edition",
   "wikidata": "Q142139612"
+ },
+ {
+  "ids": {
+   "igdb": "jackpot-crash-course--2",
+   "steam": "3639010"
+  },
+  "label_en": "Jackpot Crash Course",
+  "wikidata": "Q142313612"
+ },
+ {
+  "ids": {
+   "igdb": "life-the-universe-and-restaurants--1",
+   "steam": "3746950"
+  },
+  "label_en": "Life, the Universe, and Restaurants",
+  "wikidata": "Q142314612"
  }
 ]

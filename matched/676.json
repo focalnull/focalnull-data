@@ -1149,6 +1149,22 @@
  },
  {
   "ids": {
+   "igdb": "azooma-escape",
+   "steam": "2896760"
+  },
+  "label_en": "Azooma Escape",
+  "wikidata": "Q135051676"
+ },
+ {
+  "ids": {
+   "igdb": "z-factor",
+   "steam": "2929880"
+  },
+  "label_en": "Z-Factor",
+  "wikidata": "Q135052676"
+ },
+ {
+  "ids": {
    "mobygames": "225296",
    "steam": "2961650"
   },
@@ -1269,6 +1285,15 @@
   "wikidata": "Q135078676"
  },
  {
+  "ids": {
+   "igdb": "chronoquartz",
+   "pcgamingwiki": "Chronoquartz",
+   "steam": "3275880"
+  },
+  "label_en": "Chronoquartz",
+  "wikidata": "Q135081676"
+ },
+ {
   "wikidata": "Q135189676"
  },
  {
@@ -1312,5 +1337,30 @@
   },
   "label_en": "Hentai Sayo",
   "wikidata": "Q141480676"
+ },
+ {
+  "ids": {
+   "gog": "game/escape_from_8bit_high",
+   "igdb": "escape-from-8-bit-high",
+   "steam": "2761220"
+  },
+  "label_en": "Escape from 8-Bit High",
+  "wikidata": "Q141655676"
+ },
+ {
+  "ids": {
+   "igdb": "rift-wizard-3",
+   "steam": "4366330"
+  },
+  "label_en": "Rift Wizard 3",
+  "wikidata": "Q142313676"
+ },
+ {
+  "ids": {
+   "igdb": "cross-concerto",
+   "steam": "2109640"
+  },
+  "label_en": "Cross Concerto",
+  "wikidata": "Q142316676"
  }
 ]

@@ -966,6 +966,25 @@
  },
  {
   "ids": {
+   "epic": "a-rats-quest-f610d5",
+   "gog": "game/a_rats_quest_the_way_back_home_season_1",
+   "igdb": "a-rats-quest-the-way-back-home",
+   "steam": "1124420"
+  },
+  "label_en": "A Rat's Quest - The Way Back Home",
+  "wikidata": "Q134967708"
+ },
+ {
+  "ids": {
+   "igdb": "neyyah",
+   "pcgamingwiki": "Neyyah",
+   "steam": "1289720"
+  },
+  "label_en": "Neyyah",
+  "wikidata": "Q134968708"
+ },
+ {
+  "ids": {
    "igdb": "retis-tormentum",
    "steam": "1492370"
   },
@@ -1122,6 +1141,22 @@
  },
  {
   "ids": {
+   "igdb": "the-uncultured",
+   "steam": "3227790"
+  },
+  "label_en": "The Uncultured",
+  "wikidata": "Q135062708"
+ },
+ {
+  "ids": {
+   "igdb": "robogal-gaga-delta-lady",
+   "steam": "3257150"
+  },
+  "label_en": "RoboGAL: Gaga Delta Lady",
+  "wikidata": "Q135063708"
+ },
+ {
+  "ids": {
    "igdb": "monitoring-all-night",
    "steam": "3286330"
   },
@@ -1151,6 +1186,23 @@
   },
   "label_en": "Kingdom Lands",
   "wikidata": "Q135073708"
+ },
+ {
+  "ids": {
+   "igdb": "bacterian",
+   "steam": "3570450"
+  },
+  "label_en": "Bacterian",
+  "wikidata": "Q135076708"
+ },
+ {
+  "ids": {
+   "igdb": "the-dark-between",
+   "mobygames": "259079",
+   "steam": "3610570"
+  },
+  "label_en": "The Dark Between",
+  "wikidata": "Q135077708"
  },
  {
   "ids": {
@@ -1258,5 +1310,29 @@
   },
   "label_en": "Escape the Urban Underground",
   "wikidata": "Q142045708"
+ },
+ {
+  "ids": {
+   "igdb": "bar-after-bar",
+   "steam": "4596010"
+  },
+  "label_en": "Bar After Bar",
+  "wikidata": "Q142313708"
+ },
+ {
+  "ids": {
+   "igdb": "franchise-hockey-manager-12",
+   "steam": "3739670"
+  },
+  "label_en": "Franchise Hockey Manager 12",
+  "wikidata": "Q142316708"
+ },
+ {
+  "ids": {
+   "igdb": "dig-for-your-lives",
+   "steam": "4151820"
+  },
+  "label_en": "Dig for Your Lives",
+  "wikidata": "Q142317708"
  }
 ]

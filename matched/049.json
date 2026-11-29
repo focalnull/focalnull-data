@@ -1090,6 +1090,14 @@
  },
  {
   "ids": {
+   "igdb": "repeat-after-death",
+   "steam": "2875510"
+  },
+  "label_en": "Repeat After Death",
+  "wikidata": "Q135051049"
+ },
+ {
+  "ids": {
    "igdb": "memory-quickie",
    "mobygames": "228388",
    "steam": "2942070"
@@ -1104,6 +1112,14 @@
   },
   "label_en": "3D PUZZLE - Old Sea Port",
   "wikidata": "Q135054049"
+ },
+ {
+  "ids": {
+   "igdb": "inkwellers",
+   "steam": "3061390"
+  },
+  "label_en": "Inkwellers",
+  "wikidata": "Q135057049"
  },
  {
   "ids": {
@@ -1285,5 +1301,13 @@
   },
   "label_en": "100 Dragon Cats",
   "wikidata": "Q141482049"
+ },
+ {
+  "ids": {
+   "igdb": "scarlet-idol",
+   "steam": "3513600"
+  },
+  "label_en": "Scarlet Idol",
+  "wikidata": "Q142313049"
  }
 ]

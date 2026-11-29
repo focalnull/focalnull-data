@@ -824,6 +824,14 @@
  },
  {
   "ids": {
+   "igdb": "royals-gambit",
+   "steam": "3597530"
+  },
+  "label_en": "Royal's Gambit",
+  "wikidata": "Q134965543"
+ },
+ {
+  "ids": {
    "howlongtobeat": "89434",
    "igdb": "geezer-gus-the-meteorite-motel",
    "steam": "1272100"
@@ -1099,6 +1107,14 @@
  },
  {
   "ids": {
+   "igdb": "ten-years-of-rain",
+   "steam": "3646940"
+  },
+  "label_en": "Ten Years of Rain",
+  "wikidata": "Q135078543"
+ },
+ {
+  "ids": {
    "howlongtobeat": "92306",
    "igdb": "game-tengoku-cruisin-mix-special",
    "steam": "663130"
@@ -1148,5 +1164,29 @@
   },
   "label_en": "A Second Before the War",
   "wikidata": "Q141479543"
+ },
+ {
+  "ids": {
+   "igdb": "sealchain",
+   "steam": "2652600"
+  },
+  "label_en": "Sealchain",
+  "wikidata": "Q142313543"
+ },
+ {
+  "ids": {
+   "igdb": "island-beekeeper",
+   "steam": "3968160"
+  },
+  "label_en": "Island Beekeeper",
+  "wikidata": "Q142314543"
+ },
+ {
+  "ids": {
+   "igdb": "halloween-filled-with-cats",
+   "steam": "4395960"
+  },
+  "label_en": "Halloween Filled With Cats",
+  "wikidata": "Q142317543"
  }
 ]

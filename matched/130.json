@@ -981,6 +981,14 @@
  },
  {
   "ids": {
+   "igdb": "operation-octo",
+   "steam": "2503550"
+  },
+  "label_en": "Operation Octo",
+  "wikidata": "Q134965130"
+ },
+ {
+  "ids": {
    "igdb": "oh-boy-more-cheese",
    "steam": "1212720"
   },
@@ -1299,6 +1307,14 @@
  },
  {
   "ids": {
+   "igdb": "arka-kraya",
+   "steam": "3362160"
+  },
+  "label_en": "ARKA KRAYA",
+  "wikidata": "Q135067130"
+ },
+ {
+  "ids": {
    "mobygames": "234819",
    "steam": "3370460"
   },
@@ -1312,6 +1328,22 @@
   },
   "label_en": "Extreme Cycling",
   "wikidata": "Q135072130"
+ },
+ {
+  "ids": {
+   "igdb": "you-die-today",
+   "steam": "3434040"
+  },
+  "label_en": "You Die Today",
+  "wikidata": "Q135073130"
+ },
+ {
+  "ids": {
+   "igdb": "isekai-revitalizer",
+   "steam": "3466660"
+  },
+  "label_en": "Isekai Revitalizer",
+  "wikidata": "Q135074130"
  },
  {
   "ids": {
@@ -1387,5 +1419,21 @@
  {
   "label_en": "Gods & Magic: Auto Battle RPG",
   "wikidata": "Q141801130"
+ },
+ {
+  "ids": {
+   "igdb": "forage-wizard",
+   "steam": "3868320"
+  },
+  "label_en": "Forage Wizard",
+  "wikidata": "Q142313130"
+ },
+ {
+  "ids": {
+   "igdb": "cherry-vx",
+   "steam": "1323620"
+  },
+  "label_en": "Cherry VX",
+  "wikidata": "Q142314130"
  }
 ]

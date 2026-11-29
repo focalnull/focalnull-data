@@ -974,6 +974,15 @@
  },
  {
   "ids": {
+   "igdb": "deconstruction-simulator",
+   "pcgamingwiki": "Deconstruction_Simulator",
+   "steam": "2487150"
+  },
+  "label_en": "Deconstruction Simulator",
+  "wikidata": "Q135032942"
+ },
+ {
+  "ids": {
    "howlongtobeat": "149576",
    "igdb": "momo-and-the-mine",
    "mobygames": "226086",
@@ -1100,6 +1109,14 @@
  },
  {
   "ids": {
+   "igdb": "cardburners",
+   "steam": "3264960"
+  },
+  "label_en": "Cardburners",
+  "wikidata": "Q135063942"
+ },
+ {
+  "ids": {
    "howlongtobeat": "164703",
    "igdb": "secret-cats-spring-festival",
    "steam": "3293970"
@@ -1115,6 +1132,14 @@
   },
   "label_en": "Cats of Mona Lisa - A hidden object game",
   "wikidata": "Q135071942"
+ },
+ {
+  "ids": {
+   "igdb": "waste-sorting",
+   "steam": "3428890"
+  },
+  "label_en": "Waste Sorting",
+  "wikidata": "Q135072942"
  },
  {
   "ids": {
@@ -1154,6 +1179,14 @@
   },
   "label_en": "HYDROPLANT Tycoon",
   "wikidata": "Q135077942"
+ },
+ {
+  "ids": {
+   "igdb": "dystopicon",
+   "steam": "3713750"
+  },
+  "label_en": "Dystopicon",
+  "wikidata": "Q135079942"
  },
  {
   "ids": {
@@ -1236,5 +1269,21 @@
  {
   "label_en": "Is It Wrong to Try to Pick Up Girls in a Dungeon? Frontier Zero",
   "wikidata": "Q142061942"
+ },
+ {
+  "ids": {
+   "igdb": "dominus-gladiatus",
+   "steam": "3572090"
+  },
+  "label_en": "Dominus Gladiatus",
+  "wikidata": "Q142313942"
+ },
+ {
+  "ids": {
+   "igdb": "oil-and-sand",
+   "steam": "3027170"
+  },
+  "label_en": "Oil and Sand",
+  "wikidata": "Q142316942"
  }
 ]

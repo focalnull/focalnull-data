@@ -886,6 +886,15 @@
  },
  {
   "ids": {
+   "gog": "game/greenhearth_necromancer",
+   "igdb": "greenhearth-necromancer",
+   "steam": "2127570"
+  },
+  "label_en": "Greenhearth Necromancer",
+  "wikidata": "Q135014092"
+ },
+ {
+  "ids": {
    "igdb": "rebels-under-the-spell-of-magic-chapter-3",
    "mobygames": "199817",
    "steam": "2177640"
@@ -1114,6 +1123,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "169960",
+   "igdb": "stario-haven-tower",
+   "mobygames": "248454",
+   "steam": "3209750"
+  },
+  "label_en": "STARIO: Haven Tower",
+  "wikidata": "Q135062092"
+ },
+ {
+  "ids": {
    "igdb": "tossdown--1",
    "mobygames": "248668",
    "steam": "3241560"
@@ -1127,6 +1146,22 @@
   },
   "label_en": "Happy Chase",
   "wikidata": "Q135064092"
+ },
+ {
+  "ids": {
+   "igdb": "kinny-and-the-cosmic-cauldron",
+   "steam": "3330210"
+  },
+  "label_en": "Kinny and the Cosmic Cauldron",
+  "wikidata": "Q135066092"
+ },
+ {
+  "ids": {
+   "igdb": "law-school",
+   "steam": "3369070"
+  },
+  "label_en": "Law School - Season 1",
+  "wikidata": "Q135071092"
  },
  {
   "ids": {
@@ -1196,5 +1231,21 @@
  {
   "label_en": "Match it",
   "wikidata": "Q142097092"
+ },
+ {
+  "ids": {
+   "igdb": "one-million-coins",
+   "steam": "5258340"
+  },
+  "label_en": "One Million Coins",
+  "wikidata": "Q142313092"
+ },
+ {
+  "ids": {
+   "igdb": "kill-the-lich",
+   "steam": "4522510"
+  },
+  "label_en": "Kill the Lich",
+  "wikidata": "Q142317092"
  }
 ]

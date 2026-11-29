@@ -1094,6 +1094,14 @@
  },
  {
   "ids": {
+   "igdb": "wild-horse-racing--1",
+   "steam": "2579620"
+  },
+  "label_en": "Wild Horse Racing",
+  "wikidata": "Q135042824"
+ },
+ {
+  "ids": {
    "igdb": "aure",
    "steam": "2620690"
   },
@@ -1167,6 +1175,15 @@
  },
  {
   "ids": {
+   "igdb": "the-oily-depths",
+   "mobygames": "254888",
+   "steam": "3113030"
+  },
+  "label_en": "The Oily Depths",
+  "wikidata": "Q135058824"
+ },
+ {
+  "ids": {
    "steam": "3144400"
   },
   "label_en": "Gold's Dungeon",
@@ -1197,6 +1214,14 @@
  },
  {
   "ids": {
+   "igdb": "after-long-night",
+   "steam": "3351650"
+  },
+  "label_en": "Long Dark Night",
+  "wikidata": "Q135066824"
+ },
+ {
+  "ids": {
    "igdb": "white-chocolate",
    "steam": "3391350"
   },
@@ -1210,6 +1235,14 @@
   },
   "label_en": "Drop 4",
   "wikidata": "Q135072824"
+ },
+ {
+  "ids": {
+   "igdb": "dungeon-escape--3",
+   "steam": "3575380"
+  },
+  "label_en": "Dungeon Escape",
+  "wikidata": "Q135076824"
  },
  {
   "ids": {
@@ -1319,5 +1352,13 @@
   },
   "label_en": "Stickman 3D Wingsuit: Deluxe",
   "wikidata": "Q141481824"
+ },
+ {
+  "ids": {
+   "igdb": "put-your-toys-away-together",
+   "steam": "5041530"
+  },
+  "label_en": "Put Your Toys Away Together!",
+  "wikidata": "Q142316824"
  }
 ]

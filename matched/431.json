@@ -934,6 +934,15 @@
   "wikidata": "Q131405431"
  },
  {
+  "ids": {
+   "igdb": "scale-the-depths",
+   "pcgamingwiki": "Scale_the_Depths",
+   "steam": "3198890"
+  },
+  "label_en": "Scale the Depths",
+  "wikidata": "Q131619431"
+ },
+ {
   "enwiki": "No Sleep for Kaname Date – From AI: The Somnium Files",
   "ids": {
    "howlongtobeat": "165840",
@@ -979,6 +988,14 @@
   },
   "label_en": "Waking",
   "wikidata": "Q134964431"
+ },
+ {
+  "ids": {
+   "igdb": "rollick-n-roll",
+   "steam": "3274880"
+  },
+  "label_en": "Rollick N' Roll",
+  "wikidata": "Q134965431"
  },
  {
   "ids": {
@@ -1198,6 +1215,14 @@
  },
  {
   "ids": {
+   "igdb": "ballest-of-them-all",
+   "steam": "3339810"
+  },
+  "label_en": "Ballest of Them All",
+  "wikidata": "Q135066431"
+ },
+ {
+  "ids": {
    "igdb": "the-ghost-treasure",
    "steam": "3380360"
   },
@@ -1301,5 +1326,29 @@
   },
   "label_en": "Hentai Demon",
   "wikidata": "Q141480431"
+ },
+ {
+  "ids": {
+   "igdb": "wireworks",
+   "steam": "4206270"
+  },
+  "label_en": "Wireworks",
+  "wikidata": "Q142313431"
+ },
+ {
+  "ids": {
+   "igdb": "sector-space",
+   "steam": "3978250"
+  },
+  "label_en": "Sector Space",
+  "wikidata": "Q142316431"
+ },
+ {
+  "ids": {
+   "igdb": "sin-castle",
+   "steam": "577180"
+  },
+  "label_en": "Sin Castle",
+  "wikidata": "Q142317431"
  }
 ]

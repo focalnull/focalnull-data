@@ -1085,6 +1085,14 @@
  },
  {
   "ids": {
+   "igdb": "island-notes",
+   "steam": "2447680"
+  },
+  "label_en": "Island Notes",
+  "wikidata": "Q135031915"
+ },
+ {
+  "ids": {
    "igdb": "quinn-and-flynn",
    "steam": "2486280"
   },
@@ -1093,11 +1101,28 @@
  },
  {
   "ids": {
+   "igdb": "aethus",
+   "steam": "2541530"
+  },
+  "label_en": "AETHUS",
+  "wikidata": "Q135041915"
+ },
+ {
+  "ids": {
    "igdb": "gabenwood-2-99-hidden-euros",
    "steam": "2584340"
   },
   "label_en": "Gabenwood 2: 99 Hidden Euros",
   "wikidata": "Q135042915"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "161385",
+   "igdb": "find-matts-cats",
+   "steam": "2624670"
+  },
+  "label_en": "Matt's Hidden Cats",
+  "wikidata": "Q135043915"
  },
  {
   "ids": {
@@ -1131,6 +1156,14 @@
   },
   "label_en": "Soda scuffle",
   "wikidata": "Q135049915"
+ },
+ {
+  "ids": {
+   "igdb": "poly-td",
+   "steam": "2871390"
+  },
+  "label_en": "Poly TD",
+  "wikidata": "Q135050915"
  },
  {
   "ids": {
@@ -1192,11 +1225,27 @@
  },
  {
   "ids": {
+   "igdb": "hyperwired",
+   "steam": "3234850"
+  },
+  "label_en": "HYPERWIRED",
+  "wikidata": "Q135062915"
+ },
+ {
+  "ids": {
    "igdb": "corner-bookshop",
    "steam": "3264390"
   },
   "label_en": "Corner BookShop",
   "wikidata": "Q135063915"
+ },
+ {
+  "ids": {
+   "igdb": "fast-lap-racing",
+   "steam": "3293060"
+  },
+  "label_en": "Fast Lap Racing",
+  "wikidata": "Q135064915"
  },
  {
   "ids": {
@@ -1278,5 +1327,29 @@
  {
   "label_en": "4nin-uchi Mahjong Jantotsu",
   "wikidata": "Q142236915"
+ },
+ {
+  "ids": {
+   "igdb": "bunkered-with-femboy",
+   "steam": "3759910"
+  },
+  "label_en": "Bunkered with Femboy",
+  "wikidata": "Q142313915"
+ },
+ {
+  "ids": {
+   "igdb": "denpa-nightmares",
+   "steam": "4222340"
+  },
+  "label_en": "Denpa Nightmares",
+  "wikidata": "Q142315915"
+ },
+ {
+  "ids": {
+   "igdb": "pippa-of-caerbannog",
+   "steam": "4918760"
+  },
+  "label_en": "Pippa of Caerbannog",
+  "wikidata": "Q142316915"
  }
 ]

@@ -1016,11 +1016,27 @@
  },
  {
   "ids": {
+   "igdb": "jeff-the-skinner",
+   "steam": "3145930"
+  },
+  "label_en": "Jeff the Skinner",
+  "wikidata": "Q135059885"
+ },
+ {
+  "ids": {
    "igdb": "over-tooned",
    "steam": "3174170"
   },
   "label_en": "Over Tooned",
   "wikidata": "Q135060885"
+ },
+ {
+  "ids": {
+   "igdb": "alteratio",
+   "steam": "3204420"
+  },
+  "label_en": "Alteratio",
+  "wikidata": "Q135061885"
  },
  {
   "ids": {
@@ -1039,6 +1055,14 @@
  },
  {
   "ids": {
+   "igdb": "comic-book-store-simulator",
+   "steam": "3354220"
+  },
+  "label_en": "Comic Book Store Simulator",
+  "wikidata": "Q135066885"
+ },
+ {
+  "ids": {
    "igdb": "double-shoulders",
    "steam": "3393620"
   },
@@ -1053,6 +1077,14 @@
   },
   "label_en": "Aquilon Lust: Sex Arcana",
   "wikidata": "Q135072885"
+ },
+ {
+  "ids": {
+   "igdb": "lichgate-tower-survivor",
+   "steam": "3458500"
+  },
+  "label_en": "Lichgate: Tower Survivor",
+  "wikidata": "Q135073885"
  },
  {
   "ids": {
@@ -1124,5 +1156,13 @@
  {
   "label_en": "Tales of the World: Material Dungeon",
   "wikidata": "Q139574885"
+ },
+ {
+  "ids": {
+   "igdb": "one-final-breath",
+   "steam": "387070"
+  },
+  "label_en": "One Final Breath",
+  "wikidata": "Q142316885"
  }
 ]

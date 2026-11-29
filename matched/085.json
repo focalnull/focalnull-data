@@ -1031,6 +1031,14 @@
  },
  {
   "ids": {
+   "igdb": "purgatory-survivors",
+   "steam": "2454830"
+  },
+  "label_en": "Purgatory Survivors",
+  "wikidata": "Q135032085"
+ },
+ {
+  "ids": {
    "igdb": "champion-of-venus-taylas-big-adventure",
    "mobygames": "214004",
    "steam": "2517190"
@@ -1084,6 +1092,14 @@
  },
  {
   "ids": {
+   "igdb": "fantastic-findings-hidden-seasons",
+   "steam": "3030650"
+  },
+  "label_en": "Fantastic Findings Hidden Seasons",
+  "wikidata": "Q135056085"
+ },
+ {
+  "ids": {
    "steam": "3062600"
   },
   "label_en": "UFOs On Stream",
@@ -1124,6 +1140,14 @@
  },
  {
   "ids": {
+   "igdb": "mazewar",
+   "steam": "3298130"
+  },
+  "label_en": "Mazewar",
+  "wikidata": "Q135065085"
+ },
+ {
+  "ids": {
    "igdb": "chef-strikes-back",
    "steam": "3329730"
   },
@@ -1148,12 +1172,36 @@
  },
  {
   "ids": {
+   "igdb": "dominova",
+   "steam": "3399130"
+  },
+  "label_en": "Dominova",
+  "wikidata": "Q135072085"
+ },
+ {
+  "ids": {
+   "igdb": "the-hatchling",
+   "steam": "3505940"
+  },
+  "label_en": "The Hatchling",
+  "wikidata": "Q135075085"
+ },
+ {
+  "ids": {
    "igdb": "champions-tactics-reforged",
    "pcgamingwiki": "Champions_Tactics_Reforged",
    "steam": "3546740"
   },
   "label_en": "Champions Tactics Reforged",
   "wikidata": "Q135076085"
+ },
+ {
+  "ids": {
+   "igdb": "screenside-station",
+   "steam": "3671060"
+  },
+  "label_en": "Screenside Station",
+  "wikidata": "Q135079085"
  },
  {
   "ids": {
@@ -1218,5 +1266,13 @@
   },
   "label_en": "Hokko Spaces",
   "wikidata": "Q141955085"
+ },
+ {
+  "ids": {
+   "igdb": "computer-shrilow",
+   "steam": "3890990"
+  },
+  "label_en": "Computer Shrilow",
+  "wikidata": "Q142317085"
  }
 ]

@@ -974,11 +974,35 @@
  },
  {
   "ids": {
+   "igdb": "seven-seas-adventures",
+   "steam": "2128430"
+  },
+  "label_en": "Seven Seas: Adventures",
+  "wikidata": "Q135014110"
+ },
+ {
+  "ids": {
+   "igdb": "lost-in-the-open",
+   "steam": "2027380"
+  },
+  "label_en": "Lost In The Open",
+  "wikidata": "Q135018110"
+ },
+ {
+  "ids": {
    "igdb": "dumb-little-robots",
    "steam": "1896720"
   },
   "label_en": "Dumb Little Robots",
   "wikidata": "Q135021110"
+ },
+ {
+  "ids": {
+   "igdb": "strikers-club",
+   "steam": "1952920"
+  },
+  "label_en": "Strikers Club",
+  "wikidata": "Q135022110"
  },
  {
   "ids": {
@@ -1116,6 +1140,14 @@
  },
  {
   "ids": {
+   "igdb": "alaric",
+   "steam": "3121810"
+  },
+  "label_en": "ALARIC",
+  "wikidata": "Q135059110"
+ },
+ {
+  "ids": {
    "igdb": "among-the-stars--3",
    "steam": "3151820"
   },
@@ -1129,6 +1161,14 @@
   },
   "label_en": "Streets of Rageness: Beat 'Em Up Fighter",
   "wikidata": "Q135062110"
+ },
+ {
+  "ids": {
+   "igdb": "elohim-eternal-ii-son-of-man",
+   "steam": "3330420"
+  },
+  "label_en": "Elohim Eternal II: Son of Man",
+  "wikidata": "Q135066110"
  },
  {
   "ids": {
@@ -1152,6 +1192,22 @@
   },
   "label_en": "Hollowglass",
   "wikidata": "Q135076110"
+ },
+ {
+  "ids": {
+   "igdb": "hired-stars",
+   "steam": "3628010"
+  },
+  "label_en": "Hired Stars",
+  "wikidata": "Q135078110"
+ },
+ {
+  "ids": {
+   "igdb": "mighty-arms",
+   "steam": "3672440"
+  },
+  "label_en": "Mighty Arms",
+  "wikidata": "Q135079110"
  },
  {
   "ids": {
@@ -1186,5 +1242,13 @@
   },
   "label_en": "Passion Industry",
   "wikidata": "Q141481110"
+ },
+ {
+  "ids": {
+   "igdb": "wires-and-whiskers",
+   "steam": "3874440"
+  },
+  "label_en": "Wires and Whiskers",
+  "wikidata": "Q142313110"
  }
 ]

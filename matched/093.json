@@ -1006,6 +1006,14 @@
  },
  {
   "ids": {
+   "igdb": "ovis-loop",
+   "steam": "2226730"
+  },
+  "label_en": "STAND-ALONE",
+  "wikidata": "Q135016093"
+ },
+ {
+  "ids": {
    "igdb": "deterrence",
    "steam": "1972960"
   },
@@ -1043,6 +1051,14 @@
   },
   "label_en": "Hard Hero",
   "wikidata": "Q135024093"
+ },
+ {
+  "ids": {
+   "igdb": "mining-survivors",
+   "steam": "2322450"
+  },
+  "label_en": "Mining Survivors",
+  "wikidata": "Q135027093"
  },
  {
   "ids": {
@@ -1148,6 +1164,15 @@
  },
  {
   "ids": {
+   "igdb": "once-upon-a-galaxy",
+   "mobygames": "232662",
+   "steam": "3062740"
+  },
+  "label_en": "Once Upon a Galaxy",
+  "wikidata": "Q135057093"
+ },
+ {
+  "ids": {
    "epic": "take-notes-4d58c9",
    "gog": "game/take_notes",
    "igdb": "take-notes",
@@ -1201,6 +1226,14 @@
  },
  {
   "ids": {
+   "igdb": "time-management",
+   "steam": "3361200"
+  },
+  "label_en": "Time Management",
+  "wikidata": "Q135067093"
+ },
+ {
+  "ids": {
    "igdb": "noox",
    "steam": "3369000"
   },
@@ -1217,11 +1250,29 @@
  },
  {
   "ids": {
+   "epic": "cinema-theater-tycoon-c5adf9",
+   "igdb": "cinema-theater-tycoon",
+   "steam": "3433110"
+  },
+  "label_en": "Cinema Theater Tycoon",
+  "wikidata": "Q135073093"
+ },
+ {
+  "ids": {
    "mobygames": "258466",
    "steam": "3465510"
   },
   "label_en": "ULYANA'S SHIFT",
   "wikidata": "Q135074093"
+ },
+ {
+  "ids": {
+   "igdb": "worming-from-home",
+   "pcgamingwiki": "Worming_from_Home",
+   "steam": "3547270"
+  },
+  "label_en": "Worming from Home",
+  "wikidata": "Q135076093"
  },
  {
   "ids": {
@@ -1231,6 +1282,14 @@
   },
   "label_en": "People and Zombies",
   "wikidata": "Q135078093"
+ },
+ {
+  "ids": {
+   "igdb": "maid-of-salvation",
+   "steam": "3721890"
+  },
+  "label_en": "Maid of Salvation",
+  "wikidata": "Q135080093"
  },
  {
   "ids": {
@@ -1297,5 +1356,21 @@
   },
   "label_en": "Necron: Aptor Quest",
   "wikidata": "Q141968093"
+ },
+ {
+  "ids": {
+   "igdb": "xenosensory",
+   "steam": "4037830"
+  },
+  "label_en": "Xenosensory",
+  "wikidata": "Q142316093"
+ },
+ {
+  "ids": {
+   "igdb": "too-many-balls",
+   "steam": "4627590"
+  },
+  "label_en": "Too Many Balls",
+  "wikidata": "Q142317093"
  }
 ]

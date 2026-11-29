@@ -942,6 +942,15 @@
  },
  {
   "ids": {
+   "gog": "game/infinitevania",
+   "igdb": "infinitevania",
+   "steam": "1983620"
+  },
+  "label_en": "Infinitevania",
+  "wikidata": "Q135017293"
+ },
+ {
+  "ids": {
    "igdb": "snow-problem",
    "mobygames": "193236",
    "steam": "2097090"
@@ -1092,6 +1101,14 @@
  },
  {
   "ids": {
+   "igdb": "piggly-pagly-boom",
+   "steam": "3069300"
+  },
+  "label_en": "Piggly Pagly Boom",
+  "wikidata": "Q135057293"
+ },
+ {
+  "ids": {
    "igdb": "dana-cipher-dead-mans-hand",
    "steam": "3098690"
   },
@@ -1107,6 +1124,14 @@
   },
   "label_en": "101 Cats Hidden in India",
   "wikidata": "Q135059293"
+ },
+ {
+  "ids": {
+   "igdb": "kite-hunter",
+   "steam": "3188350"
+  },
+  "label_en": "Kite Hunter",
+  "wikidata": "Q135061293"
  },
  {
   "ids": {
@@ -1135,6 +1160,14 @@
  },
  {
   "ids": {
+   "igdb": "kimochii-classroom",
+   "steam": "3376020"
+  },
+  "label_en": "Kimochii Classroom",
+  "wikidata": "Q135071293"
+ },
+ {
+  "ids": {
    "igdb": "elemental-surge",
    "steam": "3407150"
   },
@@ -1157,6 +1190,15 @@
  },
  {
   "ids": {
+   "igdb": "comfy-girl",
+   "mobygames": "248873",
+   "steam": "3513000"
+  },
+  "label_en": "Comfy Girl: Lofi Companion",
+  "wikidata": "Q135075293"
+ },
+ {
+  "ids": {
    "igdb": "escape-from-timokha-2-army",
    "mobygames": "255905",
    "steam": "3554450"
@@ -1171,6 +1213,14 @@
   },
   "label_en": "Reposition Defense",
   "wikidata": "Q135078293"
+ },
+ {
+  "ids": {
+   "igdb": "striatum",
+   "steam": "3680870"
+  },
+  "label_en": "Striatum",
+  "wikidata": "Q135079293"
  },
  {
   "ids": {
@@ -1211,10 +1261,34 @@
  },
  {
   "ids": {
+   "igdb": "moto-rush-reborn",
+   "steam": "2990060"
+  },
+  "label_en": "Moto Rush Reborn",
+  "wikidata": "Q137737293"
+ },
+ {
+  "ids": {
    "igdb": "cluck-and-tag",
    "steam": "4299270"
   },
   "label_en": "Cluck and Tag",
   "wikidata": "Q141481293"
+ },
+ {
+  "ids": {
+   "igdb": "thunder-spikes-volleyball",
+   "steam": "3907880"
+  },
+  "label_en": "Thunder Spikes Volleyball",
+  "wikidata": "Q142314293"
+ },
+ {
+  "ids": {
+   "igdb": "charlie-the-legend",
+   "steam": "1312150"
+  },
+  "label_en": "Charlie: The Legend",
+  "wikidata": "Q142317293"
  }
 ]

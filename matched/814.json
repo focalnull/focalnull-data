@@ -923,6 +923,14 @@
  },
  {
   "ids": {
+   "igdb": "ortho-blaze",
+   "steam": "2658550"
+  },
+  "label_en": "Ortho Blaze",
+  "wikidata": "Q135044814"
+ },
+ {
+  "ids": {
    "igdb": "legend-of-egypt-jewels-of-the-gods",
    "mobygames": "222089",
    "steam": "2688930"
@@ -950,11 +958,28 @@
  },
  {
   "ids": {
+   "igdb": "lone-dot-ai",
+   "steam": "2901990"
+  },
+  "label_en": "lone.AI",
+  "wikidata": "Q135051814"
+ },
+ {
+  "ids": {
    "igdb": "hexton",
    "steam": "2934400"
   },
   "label_en": "Hexton",
   "wikidata": "Q135052814"
+ },
+ {
+  "ids": {
+   "igdb": "lustful-butler-and-charming-sisters",
+   "mobygames": "245064",
+   "steam": "2997120"
+  },
+  "label_en": "Lustful Butler And Charming Sisters",
+  "wikidata": "Q135054814"
  },
  {
   "ids": {
@@ -1023,6 +1048,14 @@
  },
  {
   "ids": {
+   "igdb": "fluffnroll",
+   "steam": "3321020"
+  },
+  "label_en": "Fluff'n'Roll",
+  "wikidata": "Q135065814"
+ },
+ {
+  "ids": {
    "igdb": "peacebringer",
    "steam": "3351530"
   },
@@ -1043,6 +1076,30 @@
   },
   "label_en": "Poltergeist Prodigy",
   "wikidata": "Q135073814"
+ },
+ {
+  "ids": {
+   "igdb": "okinawa-journal",
+   "steam": "3494660"
+  },
+  "label_en": "Okinawa Journal",
+  "wikidata": "Q135074814"
+ },
+ {
+  "ids": {
+   "igdb": "hexa-world-3d",
+   "steam": "3535110"
+  },
+  "label_en": "HEXA-WORLD-3D",
+  "wikidata": "Q135075814"
+ },
+ {
+  "ids": {
+   "igdb": "farewell-we-see-each-other-for-the-last-time-dot-dot-dot",
+   "steam": "3615870"
+  },
+  "label_en": "Farewell, we see each other for the last time.....",
+  "wikidata": "Q135077814"
  },
  {
   "ids": {
@@ -1146,5 +1203,29 @@
   },
   "label_en": "Avenger",
   "wikidata": "Q141635814"
+ },
+ {
+  "ids": {
+   "igdb": "dissolution-of-my-self",
+   "steam": "4573760"
+  },
+  "label_en": "Dissolution of My Self",
+  "wikidata": "Q142313814"
+ },
+ {
+  "ids": {
+   "igdb": "hentai-climber",
+   "steam": "1173350"
+  },
+  "label_en": "Hentai Climber",
+  "wikidata": "Q142316814"
+ },
+ {
+  "ids": {
+   "igdb": "symptoms-of-infection",
+   "steam": "4585880"
+  },
+  "label_en": "Symptoms of Infection",
+  "wikidata": "Q142317814"
  }
 ]

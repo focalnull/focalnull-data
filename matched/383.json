@@ -1017,6 +1017,14 @@
  },
  {
   "ids": {
+   "igdb": "saucelore",
+   "steam": "2560730"
+  },
+  "label_en": "SauceLore",
+  "wikidata": "Q135042383"
+ },
+ {
+  "ids": {
    "igdb": "lunas-tale",
    "steam": "2601660"
   },
@@ -1040,6 +1048,14 @@
   },
   "label_en": "THE BRiLLiANT COUP",
   "wikidata": "Q135046383"
+ },
+ {
+  "ids": {
+   "igdb": "dala-and-the-cursed-forest",
+   "steam": "2748770"
+  },
+  "label_en": "Dala and the Cursed Forest",
+  "wikidata": "Q135047383"
  },
  {
   "ids": {
@@ -1172,6 +1188,19 @@
  },
  {
   "ids": {
+   "epic": "cat-named-mojave-7e06ad",
+   "gog": "game/cat_named_mojave",
+   "howlongtobeat": "170256",
+   "igdb": "cat-named-mojave",
+   "mobygames": "254937",
+   "pcgamingwiki": "Cat_Named_Mojave",
+   "steam": "3597880"
+  },
+  "label_en": "Cat Named Mojave",
+  "wikidata": "Q135077383"
+ },
+ {
+  "ids": {
    "igdb": "z-mission-breakout",
    "steam": "3684920"
   },
@@ -1251,5 +1280,13 @@
   },
   "label_en": "Myth Monkey Card",
   "wikidata": "Q141481383"
+ },
+ {
+  "ids": {
+   "igdb": "carefully-stamped",
+   "steam": "3771390"
+  },
+  "label_en": "Carefully Stamped",
+  "wikidata": "Q142316383"
  }
 ]

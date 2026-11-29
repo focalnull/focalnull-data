@@ -780,6 +780,24 @@
  },
  {
   "ids": {
+   "epic": "star-vortex-a093bc",
+   "igdb": "star-vortex--1",
+   "steam": "2098160"
+  },
+  "label_en": "Star Vortex",
+  "wikidata": "Q135019325"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "157714",
+   "igdb": "crossplanet",
+   "steam": "1850010"
+  },
+  "label_en": "CrossPlanet",
+  "wikidata": "Q135020325"
+ },
+ {
+  "ids": {
    "howlongtobeat": "126036",
    "mobygames": "198787",
    "pcgamingwiki": "The_Adventures_of_Micoco",
@@ -805,6 +823,14 @@
  },
  {
   "ids": {
+   "igdb": "the-ripe-blood-anthology-this-world-is-just-for-the-two-of-us",
+   "steam": "2463560"
+  },
+  "label_en": "The Ripe Blood Anthology: This World Is Just for the Two of Us",
+  "wikidata": "Q135032325"
+ },
+ {
+  "ids": {
    "howlongtobeat": "161124",
    "igdb": "electrogical",
    "steam": "2501650"
@@ -823,11 +849,27 @@
  },
  {
   "ids": {
+   "igdb": "neo-dance",
+   "steam": "2559020"
+  },
+  "label_en": "Neo Dance",
+  "wikidata": "Q135042325"
+ },
+ {
+  "ids": {
    "igdb": "hive-dive",
    "steam": "2707380"
   },
   "label_en": "Hive Dive",
   "wikidata": "Q135046325"
+ },
+ {
+  "ids": {
+   "igdb": "warfront",
+   "steam": "2746540"
+  },
+  "label_en": "Warfront",
+  "wikidata": "Q135047325"
  },
  {
   "ids": {
@@ -968,6 +1010,14 @@
  },
  {
   "ids": {
+   "igdb": "no-time-for-pants",
+   "steam": "3514440"
+  },
+  "label_en": "No Time For Pants",
+  "wikidata": "Q135075325"
+ },
+ {
+  "ids": {
    "igdb": "kill-all-enemies",
    "steam": "3555460"
   },
@@ -1012,5 +1062,21 @@
   },
   "label_en": "SpongeBob: Patty Pursuit 2",
   "wikidata": "Q136892325"
+ },
+ {
+  "ids": {
+   "igdb": "legion-breaker",
+   "steam": "4425980"
+  },
+  "label_en": "Legion Breaker",
+  "wikidata": "Q142313325"
+ },
+ {
+  "ids": {
+   "igdb": "blue-sign",
+   "steam": "4911340"
+  },
+  "label_en": "Blue Sign",
+  "wikidata": "Q142314325"
  }
 ]

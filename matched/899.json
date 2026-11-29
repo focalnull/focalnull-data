@@ -974,6 +974,14 @@
  },
  {
   "ids": {
+   "igdb": "roadside",
+   "steam": "2623970"
+  },
+  "label_en": "Roadside",
+  "wikidata": "Q135043899"
+ },
+ {
+  "ids": {
    "igdb": "glitched-out",
    "mobygames": "242613",
    "steam": "2661260"
@@ -1055,6 +1063,14 @@
  },
  {
   "ids": {
+   "igdb": "spiritual-bond-breaking-the-curse-intertwining-fates",
+   "steam": "3146610"
+  },
+  "label_en": "Spiritual Bond ~Breaking the curse, Intertwining fates~",
+  "wikidata": "Q135059899"
+ },
+ {
+  "ids": {
    "igdb": "bask-the-alchemist-frog",
    "steam": "3174410"
   },
@@ -1110,6 +1126,14 @@
   },
   "label_en": "Tragedy at Ashville Lane",
   "wikidata": "Q135072899"
+ },
+ {
+  "ids": {
+   "igdb": "rusty-foodies",
+   "steam": "3578500"
+  },
+  "label_en": "Rusty Foodies",
+  "wikidata": "Q135076899"
  },
  {
   "ids": {
@@ -1189,5 +1213,21 @@
   },
   "label_en": "101 Cats in Brussels",
   "wikidata": "Q141481899"
+ },
+ {
+  "ids": {
+   "igdb": "roommates-romance-and-ringing-hearts",
+   "steam": "3898860"
+  },
+  "label_en": "Roommates, Romance, and Ringing Hearts",
+  "wikidata": "Q142313899"
+ },
+ {
+  "ids": {
+   "igdb": "pupple-pop",
+   "steam": "4224500"
+  },
+  "label_en": "Pupple Pop",
+  "wikidata": "Q142316899"
  }
 ]

@@ -1089,6 +1089,14 @@
  },
  {
   "ids": {
+   "igdb": "starbug-troopers-the-4-horseflies-of-the-apocalypse",
+   "steam": "3160110"
+  },
+  "label_en": "Starbug Troopers : The 4 horseflies of the apocalypse",
+  "wikidata": "Q135060377"
+ },
+ {
+  "ids": {
    "steam": "3218490"
   },
   "label_en": "Spray Cola",
@@ -1116,6 +1124,30 @@
   },
   "label_en": "Final Resistance 2",
   "wikidata": "Q135071377"
+ },
+ {
+  "ids": {
+   "igdb": "campoca",
+   "steam": "3476950"
+  },
+  "label_en": "Campoca",
+  "wikidata": "Q135074377"
+ },
+ {
+  "ids": {
+   "igdb": "beyond-the-grove",
+   "steam": "3516420"
+  },
+  "label_en": "Beyond the Grove",
+  "wikidata": "Q135075377"
+ },
+ {
+  "ids": {
+   "igdb": "plinkidle",
+   "steam": "3684530"
+  },
+  "label_en": "PlinkIdle",
+  "wikidata": "Q135079377"
  },
  {
   "ids": {

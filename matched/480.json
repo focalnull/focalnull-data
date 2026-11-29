@@ -923,6 +923,14 @@
  },
  {
   "ids": {
+   "igdb": "forgot",
+   "steam": "1558800"
+  },
+  "label_en": "Forgot",
+  "wikidata": "Q134991480"
+ },
+ {
+  "ids": {
    "igdb": "shadow-falls",
    "steam": "1621480"
   },
@@ -936,6 +944,14 @@
   },
   "label_en": "Welme",
   "wikidata": "Q135015480"
+ },
+ {
+  "ids": {
+   "igdb": "second-dreamer",
+   "steam": "1992650"
+  },
+  "label_en": "Second Dreamer",
+  "wikidata": "Q135017480"
  },
  {
   "ids": {
@@ -1010,6 +1026,14 @@
  },
  {
   "ids": {
+   "igdb": "runehaven",
+   "steam": "2676030"
+  },
+  "label_en": "Runehaven",
+  "wikidata": "Q135045480"
+ },
+ {
+  "ids": {
    "igdb": "shlemo",
    "steam": "2713110"
   },
@@ -1050,6 +1074,14 @@
   },
   "label_en": "Wanderer's Shade",
   "wikidata": "Q135053480"
+ },
+ {
+  "ids": {
+   "igdb": "aztlan-codex-el-codice-de-los-ancestros",
+   "steam": "3011570"
+  },
+  "label_en": "El Norte Survival",
+  "wikidata": "Q135055480"
  },
  {
   "ids": {
@@ -1112,6 +1144,15 @@
  },
  {
   "ids": {
+   "gog": "game/hotel_tales",
+   "igdb": "hotel-tales",
+   "steam": "3413800"
+  },
+  "label_en": "Hotel Tales",
+  "wikidata": "Q135072480"
+ },
+ {
+  "ids": {
    "igdb": "goo-hunter",
    "steam": "3444740"
   },
@@ -1133,6 +1174,14 @@
   },
   "label_en": "Casino Roulette: Roulettist",
   "wikidata": "Q135077480"
+ },
+ {
+  "ids": {
+   "igdb": "meathook",
+   "steam": "3644930"
+  },
+  "label_en": "MEATHOOK",
+  "wikidata": "Q135078480"
  },
  {
   "ids": {

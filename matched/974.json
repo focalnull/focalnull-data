@@ -850,6 +850,14 @@
  },
  {
   "ids": {
+   "igdb": "damned-2",
+   "steam": "2221390"
+  },
+  "label_en": "Damned 2",
+  "wikidata": "Q135015974"
+ },
+ {
+  "ids": {
    "igdb": "shackles-of-ellswyn",
    "mobygames": "207361",
    "steam": "2019240"
@@ -911,6 +919,23 @@
   },
   "label_en": "HeliVR Simulator",
   "wikidata": "Q135026974"
+ },
+ {
+  "ids": {
+   "igdb": "ancestral-players",
+   "steam": "2349430"
+  },
+  "label_en": "Ancestral Players",
+  "wikidata": "Q135027974"
+ },
+ {
+  "ids": {
+   "igdb": "project-mist",
+   "pcgamingwiki": "Project_Mist",
+   "steam": "2383130"
+  },
+  "label_en": "Project: Mist",
+  "wikidata": "Q135029974"
  },
  {
   "ids": {
@@ -1126,5 +1151,29 @@
  {
   "label_en": "Jardineiro",
   "wikidata": "Q141981974"
+ },
+ {
+  "ids": {
+   "igdb": "the-emperor-and-state",
+   "steam": "2716930"
+  },
+  "label_en": "The Emperor and State",
+  "wikidata": "Q142313974"
+ },
+ {
+  "ids": {
+   "igdb": "future-love-space-machine-glimmer-deck",
+   "steam": "946110"
+  },
+  "label_en": "Future Love Space Machine: Glimmer Deck",
+  "wikidata": "Q142315974"
+ },
+ {
+  "ids": {
+   "igdb": "terminal-lucidity",
+   "steam": "4154810"
+  },
+  "label_en": "Terminal Lucidity",
+  "wikidata": "Q142316974"
  }
 ]

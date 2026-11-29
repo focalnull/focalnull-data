@@ -895,6 +895,14 @@
  },
  {
   "ids": {
+   "igdb": "slumberers-universe",
+   "steam": "2140980"
+  },
+  "label_en": "Slumberer's Universe",
+  "wikidata": "Q135014369"
+ },
+ {
+  "ids": {
    "igdb": "clockwork-owl",
    "steam": "2192460"
   },
@@ -988,6 +996,14 @@
   },
   "label_en": "Getting Out Alive",
   "wikidata": "Q135042369"
+ },
+ {
+  "ids": {
+   "igdb": "mirrors-of-epiphany",
+   "steam": "2643000"
+  },
+  "label_en": "Mirrors of Epiphany",
+  "wikidata": "Q135044369"
  },
  {
   "ids": {
@@ -1091,6 +1107,22 @@
  },
  {
   "ids": {
+   "igdb": "the-path-home",
+   "steam": "3409620"
+  },
+  "label_en": "The Path Home",
+  "wikidata": "Q135072369"
+ },
+ {
+  "ids": {
+   "igdb": "ruby-journey",
+   "steam": "3441200"
+  },
+  "label_en": "Ruby Journey",
+  "wikidata": "Q135073369"
+ },
+ {
+  "ids": {
    "igdb": "fish-can-run-2",
    "steam": "3515810"
   },
@@ -1104,6 +1136,14 @@
   },
   "label_en": "Furry Company",
   "wikidata": "Q135076369"
+ },
+ {
+  "ids": {
+   "igdb": "super-movie-tycoon",
+   "steam": "3639380"
+  },
+  "label_en": "Super Movie Tycoon",
+  "wikidata": "Q135078369"
  },
  {
   "ids": {
@@ -1140,5 +1180,21 @@
   },
   "label_en": "Welcome to Cathouse",
   "wikidata": "Q141479369"
+ },
+ {
+  "ids": {
+   "igdb": "my-party-is-grinding",
+   "steam": "4952980"
+  },
+  "label_en": "My Party Is Grinding",
+  "wikidata": "Q142313369"
+ },
+ {
+  "ids": {
+   "igdb": "anime-and-your-life",
+   "steam": "973240"
+  },
+  "label_en": "Anime and Your Life",
+  "wikidata": "Q142317369"
  }
 ]

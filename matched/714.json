@@ -1030,6 +1030,14 @@
  },
  {
   "ids": {
+   "igdb": "salmon-man",
+   "steam": "2654710"
+  },
+  "label_en": "Salmon Man",
+  "wikidata": "Q135044714"
+ },
+ {
+  "ids": {
    "epic": "orphans-19d8aa",
    "howlongtobeat": "167341",
    "igdb": "orphans--1",
@@ -1109,6 +1117,14 @@
  },
  {
   "ids": {
+   "igdb": "fathoms",
+   "steam": "3050170"
+  },
+  "label_en": "Fathoms",
+  "wikidata": "Q135056714"
+ },
+ {
+  "ids": {
    "steam": "3082710"
   },
   "label_en": "Merman Jump King",
@@ -1157,6 +1173,14 @@
  },
  {
   "ids": {
+   "igdb": "frenzy-force",
+   "steam": "3257330"
+  },
+  "label_en": "Frenzy Force",
+  "wikidata": "Q135063714"
+ },
+ {
+  "ids": {
    "steam": "3318090"
   },
   "label_en": "Evil Mana",
@@ -1178,10 +1202,34 @@
  },
  {
   "ids": {
+   "igdb": "void-drift",
+   "steam": "3491090"
+  },
+  "label_en": "Void Drift",
+  "wikidata": "Q135074714"
+ },
+ {
+  "ids": {
+   "igdb": "the-blessing-of-airon",
+   "steam": "3611900"
+  },
+  "label_en": "The Blessing of Airon",
+  "wikidata": "Q135077714"
+ },
+ {
+  "ids": {
    "steam": "3653260"
   },
   "label_en": "Sporting Goods Shop: Prologue",
   "wikidata": "Q135078714"
+ },
+ {
+  "ids": {
+   "igdb": "winnie-the-pooh-hops-for-honey",
+   "steam": "3701910"
+  },
+  "label_en": "Winnie-the-Pooh Hops for Honey",
+  "wikidata": "Q135079714"
  },
  {
   "ids": {
@@ -1270,5 +1318,29 @@
   },
   "label_en": "Cyndy",
   "wikidata": "Q141800714"
+ },
+ {
+  "ids": {
+   "igdb": "rat-game",
+   "steam": "3347910"
+  },
+  "label_en": "Rat Game",
+  "wikidata": "Q142313714"
+ },
+ {
+  "ids": {
+   "igdb": "new-life",
+   "steam": "913780"
+  },
+  "label_en": "New Life",
+  "wikidata": "Q142316714"
+ },
+ {
+  "ids": {
+   "igdb": "touhou-defense-tale-ai-test-in-touhou",
+   "steam": "4738660"
+  },
+  "label_en": "Touhou Defense Tale: AI Test in Touhou",
+  "wikidata": "Q142317714"
  }
 ]

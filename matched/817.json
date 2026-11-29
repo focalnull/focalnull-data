@@ -1065,6 +1065,14 @@
  },
  {
   "ids": {
+   "igdb": "sky-harvest",
+   "steam": "2482840"
+  },
+  "label_en": "Sky Harvest",
+  "wikidata": "Q135032817"
+ },
+ {
+  "ids": {
    "igdb": "fittest-fire",
    "steam": "2537510"
   },
@@ -1078,6 +1086,23 @@
   },
   "label_en": "Horizon's Mirage",
   "wikidata": "Q135042817"
+ },
+ {
+  "ids": {
+   "igdb": "sex-house-orgy-party",
+   "mobygames": "245603",
+   "steam": "2658650"
+  },
+  "label_en": "Barbara: Sex Story",
+  "wikidata": "Q135044817"
+ },
+ {
+  "ids": {
+   "igdb": "lost-in-hieroglyphs-a-hidden-objects-expedition",
+   "steam": "2689000"
+  },
+  "label_en": "Lost in Hieroglyphs: A Hidden Objects Expedition",
+  "wikidata": "Q135045817"
  },
  {
   "ids": {
@@ -1110,6 +1135,14 @@
   },
   "label_en": "XiuzhenWorld",
   "wikidata": "Q135050817"
+ },
+ {
+  "ids": {
+   "igdb": "ducking-grenades",
+   "steam": "2934660"
+  },
+  "label_en": "Ducking Grenades",
+  "wikidata": "Q135052817"
  },
  {
   "ids": {
@@ -1190,6 +1223,14 @@
   },
   "label_en": "The Throng",
   "wikidata": "Q135072817"
+ },
+ {
+  "ids": {
+   "igdb": "radio-ghosts",
+   "steam": "3494790"
+  },
+  "label_en": "Radio Ghosts",
+  "wikidata": "Q135074817"
  },
  {
   "ids": {
@@ -1281,5 +1322,21 @@
   },
   "label_en": "Molluscarium",
   "wikidata": "Q141481817"
+ },
+ {
+  "ids": {
+   "igdb": "slimeward",
+   "steam": "3913270"
+  },
+  "label_en": "Slimeward",
+  "wikidata": "Q142313817"
+ },
+ {
+  "ids": {
+   "igdb": "medieval-businessman",
+   "steam": "3034400"
+  },
+  "label_en": "Medieval Businessman",
+  "wikidata": "Q142316817"
  }
 ]

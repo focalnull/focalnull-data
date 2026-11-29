@@ -936,6 +936,14 @@
  },
  {
   "ids": {
+   "igdb": "re-night",
+   "steam": "2372240"
+  },
+  "label_en": "Re:Night",
+  "wikidata": "Q135029417"
+ },
+ {
+  "ids": {
    "igdb": "gate-one",
    "steam": "2429580"
   },
@@ -995,6 +1003,22 @@
  },
  {
   "ids": {
+   "igdb": "backrooms-2005",
+   "steam": "2787110"
+  },
+  "label_en": "Backrooms - 2005",
+  "wikidata": "Q135048417"
+ },
+ {
+  "ids": {
+   "igdb": "haetae-guardians",
+   "steam": "2854210"
+  },
+  "label_en": "HaeTae: Guardians",
+  "wikidata": "Q135050417"
+ },
+ {
+  "ids": {
    "howlongtobeat": "168097",
    "igdb": "bump-superbrawl",
    "mobygames": "237106",
@@ -1021,6 +1045,31 @@
   },
   "label_en": "Cowboys vs Monsters",
   "wikidata": "Q135054417"
+ },
+ {
+  "ids": {
+   "igdb": "holy-shot",
+   "mobygames": "259437",
+   "steam": "3040180"
+  },
+  "label_en": "Holy Shot",
+  "wikidata": "Q135056417"
+ },
+ {
+  "ids": {
+   "igdb": "retro-relics",
+   "steam": "3072760"
+  },
+  "label_en": "Retro Relics",
+  "wikidata": "Q135057417"
+ },
+ {
+  "ids": {
+   "igdb": "princess-of-the-water-lilies",
+   "steam": "3102340"
+  },
+  "label_en": "Princess of the Water Lilies",
+  "wikidata": "Q135058417"
  },
  {
   "ids": {
@@ -1073,6 +1122,14 @@
  },
  {
   "ids": {
+   "igdb": "hells-8th-avenue-mioris-mysterious-notebook",
+   "steam": "3641720"
+  },
+  "label_en": "Hell's 8th Avenue: Miori's Mysterious Notebook",
+  "wikidata": "Q135078417"
+ },
+ {
+  "ids": {
    "igdb": "heroes-of-eroticism-amorous-advances",
    "mobygames": "230175",
    "steam": "2328970"
@@ -1111,5 +1168,21 @@
   },
   "label_en": "Puzzle Journey",
   "wikidata": "Q141480417"
+ },
+ {
+  "ids": {
+   "igdb": "furry-angel-take-in",
+   "steam": "2910460"
+  },
+  "label_en": "Furry Angel Take In",
+  "wikidata": "Q142313417"
+ },
+ {
+  "ids": {
+   "igdb": "witchroid-vania-a-magical-girls-fantastical-adventures",
+   "steam": "2615430"
+  },
+  "label_en": "Witchroid Vania: A Magical Girl’s Fantastical Adventures",
+  "wikidata": "Q142317417"
  }
 ]

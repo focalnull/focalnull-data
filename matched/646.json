@@ -224,6 +224,17 @@
   "wikidata": "Q63195646"
  },
  {
+  "enwiki": "Deadhaus Sonata",
+  "ids": {
+   "epic": "deadhaus-sonata-c091df",
+   "igdb": "deadhaus-sonata",
+   "pcgamingwiki": "Deadhaus_Sonata",
+   "steam": "1142050"
+  },
+  "label_en": "Deadhaus Sonata",
+  "wikidata": "Q65040646"
+ },
+ {
   "enwiki": "Overwatch (2023 video game)",
   "ids": {
    "howlongtobeat": "94137",
@@ -856,6 +867,14 @@
  },
  {
   "ids": {
+   "igdb": "beyond-enemy-lines-vietnam",
+   "steam": "1467270"
+  },
+  "label_en": "Beyond Enemy Lines - Vietnam",
+  "wikidata": "Q134990646"
+ },
+ {
+  "ids": {
    "igdb": "hi-poker-3d-texas-holdem",
    "steam": "1631200"
   },
@@ -879,6 +898,17 @@
   },
   "label_en": "Alpaca Rancher",
   "wikidata": "Q135015646"
+ },
+ {
+  "ids": {
+   "epic": "beacon-of-neyda-22dd2e",
+   "gog": "game/beacon_of_neyda",
+   "howlongtobeat": "152143",
+   "igdb": "beacon-of-neyda",
+   "steam": "2000970"
+  },
+  "label_en": "Beacon of Neyda",
+  "wikidata": "Q135017646"
  },
  {
   "ids": {
@@ -961,6 +991,14 @@
  },
  {
   "ids": {
+   "igdb": "doggy-dont-care",
+   "steam": "2438180"
+  },
+  "label_en": "Doggy Don't Care",
+  "wikidata": "Q135031646"
+ },
+ {
+  "ids": {
    "igdb": "missile-wars",
    "steam": "2476170"
   },
@@ -982,6 +1020,14 @@
   },
   "label_en": "Metal Casket",
   "wikidata": "Q135043646"
+ },
+ {
+  "ids": {
+   "igdb": "dark-age-gladiator",
+   "steam": "2652460"
+  },
+  "label_en": "Dark Age Gladiator",
+  "wikidata": "Q135044646"
  },
  {
   "ids": {
@@ -1118,6 +1164,22 @@
  },
  {
   "ids": {
+   "igdb": "mustscream",
+   "steam": "3568460"
+  },
+  "label_en": "MustScream",
+  "wikidata": "Q135076646"
+ },
+ {
+  "ids": {
+   "igdb": "balloomia-sky-playground",
+   "steam": "3607560"
+  },
+  "label_en": "Balloomia: Sky Playground",
+  "wikidata": "Q135077646"
+ },
+ {
+  "ids": {
    "igdb": "module-miner",
    "steam": "3697170"
   },
@@ -1161,10 +1223,26 @@
  },
  {
   "ids": {
+   "igdb": "rabbit-simulator--1",
+   "steam": "2343380"
+  },
+  "label_en": "Rabbit Simulator",
+  "wikidata": "Q141479646"
+ },
+ {
+  "ids": {
    "igdb": "milf-solitaire-lust-collector",
    "steam": "4293360"
   },
   "label_en": "Milf Solitaire: Lust Collector",
   "wikidata": "Q141481646"
+ },
+ {
+  "ids": {
+   "igdb": "coloring-voxels",
+   "steam": "3634590"
+  },
+  "label_en": "Coloring Voxels",
+  "wikidata": "Q142313646"
  }
 ]

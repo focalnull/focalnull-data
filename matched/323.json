@@ -834,6 +834,14 @@
  },
  {
   "ids": {
+   "igdb": "angst-a-tale-of-survival",
+   "steam": "2949910"
+  },
+  "label_en": "ANGST: A TALE OF SURVIVAL",
+  "wikidata": "Q134965323"
+ },
+ {
+  "ids": {
    "steam": "929340"
   },
   "label_en": "Spire of Sorcery: Prologue",
@@ -1153,5 +1161,29 @@
   },
   "label_en": "Wings of Aviora",
   "wikidata": "Q141481323"
+ },
+ {
+  "ids": {
+   "igdb": "six-braves",
+   "steam": "1821570"
+  },
+  "label_en": "Six Braves",
+  "wikidata": "Q142313323"
+ },
+ {
+  "ids": {
+   "igdb": "cult-nation",
+   "steam": "3897540"
+  },
+  "label_en": "Cult Nation",
+  "wikidata": "Q142314323"
+ },
+ {
+  "ids": {
+   "igdb": "blonde",
+   "steam": "1054390"
+  },
+  "label_en": "Blonde",
+  "wikidata": "Q142316323"
  }
 ]

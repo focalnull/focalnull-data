@@ -1047,6 +1047,14 @@
  },
  {
   "ids": {
+   "igdb": "mole-maiden",
+   "steam": "2000780"
+  },
+  "label_en": "Mole Maiden",
+  "wikidata": "Q135017643"
+ },
+ {
+  "ids": {
    "igdb": "obedient-servant",
    "mobygames": "199406",
    "steam": "2111420"
@@ -1141,6 +1149,22 @@
  },
  {
   "ids": {
+   "igdb": "following-seas",
+   "steam": "2895440"
+  },
+  "label_en": "Following Seas",
+  "wikidata": "Q135051643"
+ },
+ {
+  "ids": {
+   "igdb": "fleetbreakers",
+   "steam": "2929040"
+  },
+  "label_en": "Fleetbreakers",
+  "wikidata": "Q135052643"
+ },
+ {
+  "ids": {
    "howlongtobeat": "157033",
    "igdb": "sparedevil",
    "pcgamingwiki": "Sparedevil",
@@ -1166,6 +1190,14 @@
  },
  {
   "ids": {
+   "igdb": "iah-internet-war",
+   "steam": "304770"
+  },
+  "label_en": "IAH: INTERNET WAR",
+  "wikidata": "Q135056643"
+ },
+ {
+  "ids": {
    "igdb": "high-spirits",
    "mobygames": "244456",
    "steam": "3080290"
@@ -1180,6 +1212,14 @@
   },
   "label_en": "My Dear Delirium",
   "wikidata": "Q135058643"
+ },
+ {
+  "ids": {
+   "igdb": "chicos-rebound",
+   "steam": "3139060"
+  },
+  "label_en": "Chico's Rebound",
+  "wikidata": "Q135059643"
  },
  {
   "ids": {
@@ -1240,6 +1280,14 @@
  },
  {
   "ids": {
+   "igdb": "phantom-incident",
+   "steam": "3527080"
+  },
+  "label_en": "Phantom Incident",
+  "wikidata": "Q135075643"
+ },
+ {
+  "ids": {
    "igdb": "funfair-billionaire",
    "steam": "3567660"
   },
@@ -1253,6 +1301,22 @@
   },
   "label_en": "Depth Dwellers (1994)",
   "wikidata": "Q135077643"
+ },
+ {
+  "ids": {
+   "igdb": "tale-of-excalibun",
+   "steam": "3650770"
+  },
+  "label_en": "Tale of Excalibun",
+  "wikidata": "Q135078643"
+ },
+ {
+  "ids": {
+   "igdb": "beyond-the-space-wall",
+   "steam": "3697370"
+  },
+  "label_en": "Beyond The Space Wall",
+  "wikidata": "Q135079643"
  },
  {
   "ids": {
@@ -1284,5 +1348,13 @@
   },
   "label_en": "Two Portals: A Gemstone Puzzle Game",
   "wikidata": "Q141479643"
+ },
+ {
+  "ids": {
+   "igdb": "a-weird-game-about-sausage",
+   "steam": "4691990"
+  },
+  "label_en": "A Weird Game About Sausage",
+  "wikidata": "Q142313643"
  }
 ]

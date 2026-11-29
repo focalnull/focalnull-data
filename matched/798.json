@@ -1031,6 +1031,15 @@
  },
  {
   "ids": {
+   "igdb": "7-days-blood-moons",
+   "pcgamingwiki": "7_Days_Blood_Moons",
+   "steam": "2312280"
+  },
+  "label_en": "7 Days Blood Moons",
+  "wikidata": "Q135026798"
+ },
+ {
+  "ids": {
    "igdb": "puzzlepops-plus",
    "steam": "2345590"
   },
@@ -1178,6 +1187,14 @@
  },
  {
   "ids": {
+   "igdb": "trials-of-yarbil",
+   "steam": "3320710"
+  },
+  "label_en": "Trials of Yarbil",
+  "wikidata": "Q135065798"
+ },
+ {
+  "ids": {
    "igdb": "bucket-truck-vr-simulator",
    "steam": "3351120"
   },
@@ -1190,6 +1207,14 @@
   },
   "label_en": "Xappy Ship",
   "wikidata": "Q135071798"
+ },
+ {
+  "ids": {
+   "igdb": "whitematter",
+   "steam": "3454540"
+  },
+  "label_en": "Whitematter",
+  "wikidata": "Q135073798"
  },
  {
   "ids": {
@@ -1221,6 +1246,14 @@
   },
   "label_en": "Claustromania",
   "wikidata": "Q135078798"
+ },
+ {
+  "ids": {
+   "igdb": "into-the-depths--2",
+   "steam": "3705150"
+  },
+  "label_en": "Into The Depths",
+  "wikidata": "Q135079798"
  },
  {
   "ids": {
@@ -1304,5 +1337,21 @@
   },
   "label_en": "Chiki Chiki Machine Mō Race: Kenken to Black Maō no Ijiwaru Daisakusen",
   "wikidata": "Q142111798"
+ },
+ {
+  "ids": {
+   "igdb": "loop-dungeon-incremental",
+   "steam": "4621970"
+  },
+  "label_en": "Loop Dungeon: Incremental",
+  "wikidata": "Q142313798"
+ },
+ {
+  "ids": {
+   "igdb": "hg-adventure",
+   "steam": "1865010"
+  },
+  "label_en": "HG Adventure",
+  "wikidata": "Q142316798"
  }
 ]

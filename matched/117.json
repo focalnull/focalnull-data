@@ -752,6 +752,15 @@
  },
  {
   "ids": {
+   "igdb": "eventide-matter",
+   "pcgamingwiki": "Eventide_Matter",
+   "steam": "2455780"
+  },
+  "label_en": "Eventide Matter",
+  "wikidata": "Q135032117"
+ },
+ {
+  "ids": {
    "steam": "2518910"
   },
   "label_en": "Bluejay's Quest",
@@ -805,6 +814,14 @@
   },
   "label_en": "Infinite Blue",
   "wikidata": "Q135048117"
+ },
+ {
+  "ids": {
+   "igdb": "deck-vs-doom",
+   "steam": "2811780"
+  },
+  "label_en": "Deck Vs Doom",
+  "wikidata": "Q135049117"
  },
  {
   "ids": {
@@ -874,6 +891,14 @@
  },
  {
   "ids": {
+   "igdb": "cat-island-petrichor",
+   "steam": "3181890"
+  },
+  "label_en": "Cat Island Petrichor",
+  "wikidata": "Q135061117"
+ },
+ {
+  "ids": {
    "igdb": "ars-vox-arcana",
    "steam": "3242830"
   },
@@ -914,11 +939,53 @@
  },
  {
   "ids": {
+   "igdb": "forsaker-dingding-and-blade",
+   "mobygames": "248315",
+   "steam": "3433940"
+  },
+  "label_en": "Forsaker : DingDing&Blade",
+  "wikidata": "Q135073117"
+ },
+ {
+  "ids": {
+   "igdb": "100-greece-cats",
+   "steam": "3466440"
+  },
+  "label_en": "100 Greece Cats",
+  "wikidata": "Q135074117"
+ },
+ {
+  "ids": {
    "igdb": "toilet-battle",
    "steam": "3548010"
   },
   "label_en": "Toilet Battle",
   "wikidata": "Q135076117"
+ },
+ {
+  "ids": {
+   "igdb": "mahjong-solitaire-pro",
+   "steam": "3586670"
+  },
+  "label_en": "Mahjong Solitaire Pro",
+  "wikidata": "Q135077117"
+ },
+ {
+  "ids": {
+   "igdb": "prison-escape-simulator-dig-out",
+   "pcgamingwiki": "Prison_Escape_Simulator:_Dig_Out",
+   "steam": "3672720"
+  },
+  "label_en": "Prison Escape Simulator: Dig Out",
+  "wikidata": "Q135079117"
+ },
+ {
+  "ids": {
+   "igdb": "catastrophe--1",
+   "steam": "3723450"
+  },
+  "label_en": "CATASTROPHE",
+  "wikidata": "Q135080117"
  },
  {
   "ids": {
@@ -979,6 +1046,14 @@
  },
  {
   "ids": {
+   "igdb": "message-from-aliens",
+   "steam": "1858720"
+  },
+  "label_en": "Message From Aliens",
+  "wikidata": "Q141482117"
+ },
+ {
+  "ids": {
    "steam": "5467590"
   },
   "label_en": "IRON FURY",
@@ -986,5 +1061,21 @@
  },
  {
   "wikidata": "Q142173117"
+ },
+ {
+  "ids": {
+   "igdb": "moon-corona",
+   "steam": "4405880"
+  },
+  "label_en": "Moon Corona",
+  "wikidata": "Q142314117"
+ },
+ {
+  "ids": {
+   "igdb": "desktop-heroes--1",
+   "steam": "3734200"
+  },
+  "label_en": "Desktop Heroes",
+  "wikidata": "Q142317117"
  }
 ]

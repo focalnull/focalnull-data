@@ -171,6 +171,7 @@
   "wikidata": "Q38279025"
  },
  {
+  "enwiki": "Marauder (1982 video game)",
   "ids": {
    "igdb": "marauder",
    "mobygames": "41173"
@@ -214,6 +215,15 @@
   },
   "label_en": "The Hong Kong Massacre",
   "wikidata": "Q64212025"
+ },
+ {
+  "ids": {
+   "igdb": "perfect-world-mobile",
+   "metacritic": "perfect-world-mobile",
+   "steam": "2715240"
+  },
+  "label_en": "Perfect World Mobile",
+  "wikidata": "Q97279025"
  },
  {
   "enwiki": "Later Alligator",
@@ -1031,6 +1041,14 @@
  },
  {
   "ids": {
+   "igdb": "dungeons-and-kingdoms--1",
+   "steam": "3092110"
+  },
+  "label_en": "Dungeons & Kingdoms",
+  "wikidata": "Q135058025"
+ },
+ {
+  "ids": {
    "igdb": "clover-reset",
    "mobygames": "242864",
    "steam": "3239250"
@@ -1069,6 +1087,22 @@
   },
   "label_en": "Archaeology - Frozen Space",
   "wikidata": "Q135074025"
+ },
+ {
+  "ids": {
+   "igdb": "football-career-mode-26",
+   "steam": "3503540"
+  },
+  "label_en": "Football Career Mode 26",
+  "wikidata": "Q135075025"
+ },
+ {
+  "ids": {
+   "igdb": "seven-sinners",
+   "steam": "3543860"
+  },
+  "label_en": "Seven Sinners",
+  "wikidata": "Q135076025"
  },
  {
   "ids": {
@@ -1161,5 +1195,21 @@
   },
   "label_en": "Football Manager 27",
   "wikidata": "Q141612025"
+ },
+ {
+  "ids": {
+   "igdb": "dreadmyst",
+   "steam": "4241850"
+  },
+  "label_en": "Dreadmyst",
+  "wikidata": "Q142313025"
+ },
+ {
+  "ids": {
+   "igdb": "the-end-of-the-world-and-her-room",
+   "steam": "1395840"
+  },
+  "label_en": "The End of the World and Her Room",
+  "wikidata": "Q142317025"
  }
 ]

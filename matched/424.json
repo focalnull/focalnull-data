@@ -999,6 +999,14 @@
  },
  {
   "ids": {
+   "igdb": "burn-with-me",
+   "steam": "2954010"
+  },
+  "label_en": "Burn With Me",
+  "wikidata": "Q135053424"
+ },
+ {
+  "ids": {
    "igdb": "old-coin-pusher-friends-3",
    "steam": "3040390"
   },
@@ -1013,6 +1021,14 @@
   },
   "label_en": "Uka & Haruka: Hentai Puzzle 18+",
   "wikidata": "Q135057424"
+ },
+ {
+  "ids": {
+   "igdb": "cozyrama",
+   "steam": "3133020"
+  },
+  "label_en": "Your Tree",
+  "wikidata": "Q135059424"
  },
  {
   "ids": {
@@ -1039,6 +1055,14 @@
   },
   "label_en": "Riot Ride",
   "wikidata": "Q135062424"
+ },
+ {
+  "ids": {
+   "igdb": "ultimate-golf-battle",
+   "steam": "3307610"
+  },
+  "label_en": "Ultimate Golf Battle",
+  "wikidata": "Q135065424"
  },
  {
   "ids": {
@@ -1071,6 +1095,14 @@
   },
   "label_en": "Zonark",
   "wikidata": "Q135077424"
+ },
+ {
+  "ids": {
+   "igdb": "codename-twilight",
+   "steam": "3642420"
+  },
+  "label_en": "Codename:Twilight",
+  "wikidata": "Q135078424"
  },
  {
   "ids": {
@@ -1113,5 +1145,29 @@
   },
   "label_en": "101 Cats in Chennai",
   "wikidata": "Q141480424"
+ },
+ {
+  "ids": {
+   "igdb": "my-cute-roommate--1",
+   "steam": "1276610"
+  },
+  "label_en": "My Cute Roommate",
+  "wikidata": "Q142313424"
+ },
+ {
+  "ids": {
+   "igdb": "ship-explorer",
+   "steam": "3700470"
+  },
+  "label_en": "Ship Explorer",
+  "wikidata": "Q142316424"
+ },
+ {
+  "ids": {
+   "igdb": "bite-night-dine-or-die",
+   "steam": "3834480"
+  },
+  "label_en": "Bite Night: Dine or Die",
+  "wikidata": "Q142317424"
  }
 ]

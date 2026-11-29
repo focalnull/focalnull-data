@@ -1213,6 +1213,23 @@
  },
  {
   "ids": {
+   "howlongtobeat": "171037",
+   "igdb": "lotus-lost-memories",
+   "steam": "2906620"
+  },
+  "label_en": "Lotus: Lost Memories",
+  "wikidata": "Q135051947"
+ },
+ {
+  "ids": {
+   "igdb": "escape-everlit",
+   "steam": "2968970"
+  },
+  "label_en": "Escape Everlit",
+  "wikidata": "Q135053947"
+ },
+ {
+  "ids": {
    "igdb": "down-the-shaft",
    "steam": "3001760"
   },
@@ -1246,6 +1263,14 @@
  },
  {
   "ids": {
+   "igdb": "seed-of-god",
+   "steam": "3147730"
+  },
+  "label_en": "Seed of God",
+  "wikidata": "Q135059947"
+ },
+ {
+  "ids": {
    "igdb": "aiseras-ladder",
    "steam": "3176080"
   },
@@ -1267,6 +1292,14 @@
   },
   "label_en": "AlibAi",
   "wikidata": "Q135065947"
+ },
+ {
+  "ids": {
+   "igdb": "slime-attack-survivor",
+   "steam": "3428930"
+  },
+  "label_en": "Slime Attack: Survivor",
+  "wikidata": "Q135072947"
  },
  {
   "ids": {
@@ -1349,5 +1382,29 @@
   },
   "label_en": "Golf 5 MAX",
   "wikidata": "Q141973947"
+ },
+ {
+  "ids": {
+   "igdb": "change",
+   "steam": "765640"
+  },
+  "label_en": "Change",
+  "wikidata": "Q142313947"
+ },
+ {
+  "ids": {
+   "igdb": "ultimate-drummer",
+   "steam": "3646020"
+  },
+  "label_en": "Ultimate Drummer",
+  "wikidata": "Q142315947"
+ },
+ {
+  "ids": {
+   "igdb": "bush-1022",
+   "steam": "4152310"
+  },
+  "label_en": "Bush 1022",
+  "wikidata": "Q142316947"
  }
 ]

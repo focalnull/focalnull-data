@@ -1037,6 +1037,14 @@
  },
  {
   "ids": {
+   "igdb": "eldritch-climb-a-cursed-ascent",
+   "steam": "2645670"
+  },
+  "label_en": "Eldritch Climb: A Cursed Ascent",
+  "wikidata": "Q135044442"
+ },
+ {
+  "ids": {
    "howlongtobeat": "166861",
    "igdb": "mind-keeper",
    "steam": "2711210"
@@ -1068,6 +1076,22 @@
   },
   "label_en": "Same Room Same Day",
   "wikidata": "Q135051442"
+ },
+ {
+  "ids": {
+   "igdb": "dragenas",
+   "steam": "2923640"
+  },
+  "label_en": "Dragenas",
+  "wikidata": "Q135052442"
+ },
+ {
+  "ids": {
+   "igdb": "chick-that-never-skipped-a-leg-day",
+   "steam": "2985280"
+  },
+  "label_en": "Super Chick",
+  "wikidata": "Q135054442"
  },
  {
   "ids": {
@@ -1120,12 +1144,28 @@
  },
  {
   "ids": {
+   "igdb": "hardcore-circus",
+   "steam": "3308330"
+  },
+  "label_en": "Hardcore Circus",
+  "wikidata": "Q135065442"
+ },
+ {
+  "ids": {
    "igdb": "succubus-roulette",
    "mobygames": "237611",
    "steam": "3339830"
   },
   "label_en": "Succubus Roulette",
   "wikidata": "Q135066442"
+ },
+ {
+  "ids": {
+   "igdb": "sunny-blooms-garden-center",
+   "steam": "3479640"
+  },
+  "label_en": "Sunny Blooms Garden Center",
+  "wikidata": "Q135074442"
  },
  {
   "ids": {
@@ -1186,6 +1226,10 @@
   "wikidata": "Q139791442"
  },
  {
+  "label_en": "DEBUT 21",
+  "wikidata": "Q140643442"
+ },
+ {
   "ids": {
    "igdb": "dentures-and-demons-2"
   },
@@ -1199,5 +1243,21 @@
   },
   "label_en": "On Your Notebook",
   "wikidata": "Q141480442"
+ },
+ {
+  "ids": {
+   "igdb": "city-transport-simulator-2026",
+   "steam": "4148530"
+  },
+  "label_en": "City Transport Simulator 2026",
+  "wikidata": "Q142313442"
+ },
+ {
+  "ids": {
+   "igdb": "poopys-playland",
+   "steam": "3926930"
+  },
+  "label_en": "Poopy's Playland",
+  "wikidata": "Q142317442"
  }
 ]

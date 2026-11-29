@@ -879,6 +879,14 @@
  },
  {
   "ids": {
+   "igdb": "the-clubies",
+   "steam": "2538170"
+  },
+  "label_en": "The Clubies",
+  "wikidata": "Q134965157"
+ },
+ {
+  "ids": {
    "igdb": "bram-the-toymaker",
    "steam": "1406260"
   },
@@ -959,6 +967,23 @@
  },
  {
   "ids": {
+   "igdb": "whisper-of-the-swallows",
+   "steam": "2496090"
+  },
+  "label_en": "Whisper of the Swallows",
+  "wikidata": "Q135033157"
+ },
+ {
+  "ids": {
+   "igdb": "milfvania-ep-3",
+   "mobygames": "245201",
+   "steam": "2520110"
+  },
+  "label_en": "Milfvania Ep. 3",
+  "wikidata": "Q135034157"
+ },
+ {
+  "ids": {
    "howlongtobeat": "161836",
    "igdb": "parking-world-build-and-manage",
    "mobygames": "233513",
@@ -1030,6 +1055,14 @@
   },
   "label_en": "Wukong's Pool",
   "wikidata": "Q135053157"
+ },
+ {
+  "ids": {
+   "igdb": "the-depths-of-despair",
+   "steam": "2976770"
+  },
+  "label_en": "The Depths of Despair",
+  "wikidata": "Q135054157"
  },
  {
   "ids": {
@@ -1132,6 +1165,23 @@
  },
  {
   "ids": {
+   "igdb": "galaxy-critter-co",
+   "steam": "3630680"
+  },
+  "label_en": "Galaxy Critter Co.",
+  "wikidata": "Q135078157"
+ },
+ {
+  "ids": {
+   "igdb": "fallstruktur",
+   "pcgamingwiki": "FALLSTRUKTUR",
+   "steam": "3674270"
+  },
+  "label_en": "FALLSTRUKTUR",
+  "wikidata": "Q135079157"
+ },
+ {
+  "ids": {
    "igdb": "arcade-boss-simulator",
    "steam": "3725770"
   },
@@ -1198,5 +1248,37 @@
   },
   "label_en": "Adventurers Shop",
   "wikidata": "Q141481157"
+ },
+ {
+  "ids": {
+   "igdb": "path-of-idle-old-gods-rising",
+   "steam": "4243990"
+  },
+  "label_en": "Path of Idle: Old Gods Rising",
+  "wikidata": "Q142313157"
+ },
+ {
+  "ids": {
+   "igdb": "jerking-off-in-class-simulator",
+   "steam": "1224120"
+  },
+  "label_en": "Jerking Off in Class Simulator",
+  "wikidata": "Q142314157"
+ },
+ {
+  "ids": {
+   "igdb": "the-roast-coffee-shop-simulator",
+   "steam": "3561900"
+  },
+  "label_en": "The Roast: Coffee Shop Simulator",
+  "wikidata": "Q142316157"
+ },
+ {
+  "ids": {
+   "igdb": "once-upon-a-shell",
+   "steam": "4107970"
+  },
+  "label_en": "Once Upon a Shell",
+  "wikidata": "Q142317157"
  }
 ]

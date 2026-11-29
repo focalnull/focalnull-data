@@ -1105,6 +1105,14 @@
  },
  {
   "ids": {
+   "igdb": "love-in-tiny-spaces",
+   "steam": "3309380"
+  },
+  "label_en": "Love In Tiny Spaces",
+  "wikidata": "Q135065473"
+ },
+ {
+  "ids": {
    "igdb": "the-tale-of-bubble-boy",
    "steam": "3341110"
   },
@@ -1197,5 +1205,13 @@
   },
   "label_en": "The Femdom Project",
   "wikidata": "Q141481473"
+ },
+ {
+  "ids": {
+   "igdb": "simultree",
+   "steam": "3811840"
+  },
+  "label_en": "Simultree",
+  "wikidata": "Q142316473"
  }
 ]

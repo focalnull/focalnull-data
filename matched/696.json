@@ -1073,6 +1073,14 @@
  },
  {
   "ids": {
+   "igdb": "box-knight",
+   "steam": "1678650"
+  },
+  "label_en": "Box Knight",
+  "wikidata": "Q135022696"
+ },
+ {
+  "ids": {
    "igdb": "ruin-or-victory",
    "mobygames": "205933",
    "steam": "1800010"
@@ -1154,6 +1162,14 @@
   },
   "label_en": "Dungeon Settlers",
   "wikidata": "Q135048696"
+ },
+ {
+  "ids": {
+   "igdb": "crab-attack",
+   "steam": "2831900"
+  },
+  "label_en": "Crab Attack",
+  "wikidata": "Q135049696"
  },
  {
   "ids": {
@@ -1272,6 +1288,14 @@
  },
  {
   "ids": {
+   "igdb": "island-life-with-mayalala",
+   "steam": "3421080"
+  },
+  "label_en": "Island Life With Mayalala",
+  "wikidata": "Q135072696"
+ },
+ {
+  "ids": {
    "igdb": "health-insurance-claim-denier",
    "steam": "3451060"
   },
@@ -1288,6 +1312,14 @@
  },
  {
   "ids": {
+   "igdb": "fadedlands-the-reckless-squad",
+   "steam": "3530490"
+  },
+  "label_en": "Fadedlands: The Reckless Squad",
+  "wikidata": "Q135075696"
+ },
+ {
+  "ids": {
    "igdb": "the-balldragon",
    "steam": "3570160"
   },
@@ -1301,6 +1333,14 @@
   },
   "label_en": "Good Luck Crossing",
   "wikidata": "Q135077696"
+ },
+ {
+  "ids": {
+   "igdb": "beastkeepers",
+   "steam": "3652940"
+  },
+  "label_en": "Beastkeepers",
+  "wikidata": "Q135078696"
  },
  {
   "ids": {

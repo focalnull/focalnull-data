@@ -975,6 +975,14 @@
  },
  {
   "ids": {
+   "igdb": "blooming",
+   "steam": "2530280"
+  },
+  "label_en": "Blooming",
+  "wikidata": "Q135034440"
+ },
+ {
+  "ids": {
    "igdb": "fire-water-green",
    "steam": "2603800"
   },
@@ -1037,6 +1045,14 @@
   },
   "label_en": "Warp speed: Infinity",
   "wikidata": "Q135055440"
+ },
+ {
+  "ids": {
+   "igdb": "catalinas-horror-adventure",
+   "steam": "3040670"
+  },
+  "label_en": "Catalina's Horror Adventure",
+  "wikidata": "Q135056440"
  },
  {
   "ids": {
@@ -1220,5 +1236,13 @@
   },
   "label_en": "Dorodon",
   "wikidata": "Q141739440"
+ },
+ {
+  "ids": {
+   "igdb": "red-passport-ticket-to-russia",
+   "steam": "3833430"
+  },
+  "label_en": "Red Passport: Ticket to Russia",
+  "wikidata": "Q142317440"
  }
 ]

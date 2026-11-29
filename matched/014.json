@@ -771,6 +771,14 @@
  },
  {
   "ids": {
+   "igdb": "the-backrooms-investigate-and-escape",
+   "steam": "2293260"
+  },
+  "label_en": "The Backrooms: Investigate and Escape",
+  "wikidata": "Q134965014"
+ },
+ {
+  "ids": {
    "steam": "1189160"
   },
   "label_en": "Re.Poly Server",
@@ -807,6 +815,14 @@
   },
   "label_en": "Wheel Of Naughtiness",
   "wikidata": "Q135014014"
+ },
+ {
+  "ids": {
+   "igdb": "voice-of-belldona",
+   "steam": "2223420"
+  },
+  "label_en": "Voice of Belldona",
+  "wikidata": "Q135016014"
  },
  {
   "ids": {
@@ -847,6 +863,14 @@
   },
   "label_en": "Journey To Destiny",
   "wikidata": "Q135021014"
+ },
+ {
+  "ids": {
+   "igdb": "terralora",
+   "steam": "1947220"
+  },
+  "label_en": "Terralora",
+  "wikidata": "Q135022014"
  },
  {
   "ids": {
@@ -979,11 +1003,27 @@
  },
  {
   "ids": {
+   "igdb": "arinoa-conquest",
+   "steam": "3238690"
+  },
+  "label_en": "Arinoa: Conquest",
+  "wikidata": "Q135063014"
+ },
+ {
+  "ids": {
    "igdb": "quadrober-simulator",
    "steam": "3268080"
   },
   "label_en": "Quadrober Simulator",
   "wikidata": "Q135064014"
+ },
+ {
+  "ids": {
+   "igdb": "shadows-of-wyrmwood",
+   "steam": "3327710"
+  },
+  "label_en": "Shadows of Wyrmwood",
+  "wikidata": "Q135066014"
  },
  {
   "ids": {
@@ -1131,5 +1171,37 @@
   },
   "label_en": "Floppa Mining",
   "wikidata": "Q142175014"
+ },
+ {
+  "ids": {
+   "igdb": "demonic-mahjong",
+   "steam": "3444020"
+  },
+  "label_en": "Demonic Mahjong",
+  "wikidata": "Q142313014"
+ },
+ {
+  "ids": {
+   "igdb": "football-academy-manager",
+   "steam": "3852060"
+  },
+  "label_en": "Football Academy Manager",
+  "wikidata": "Q142314014"
+ },
+ {
+  "ids": {
+   "igdb": "world-war-z-vr",
+   "steam": "3362660"
+  },
+  "label_en": "World War Z VR",
+  "wikidata": "Q142316014"
+ },
+ {
+  "ids": {
+   "igdb": "saint-slayer-spear-of-sacrilege",
+   "steam": "3695650"
+  },
+  "label_en": "Saint Slayer: Spear of Sacrilege",
+  "wikidata": "Q142317014"
  }
 ]

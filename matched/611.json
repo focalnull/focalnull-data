@@ -955,6 +955,14 @@
  },
  {
   "ids": {
+   "igdb": "crossed-commands-collision",
+   "steam": "2795410"
+  },
+  "label_en": "Crossed Commands: Collision",
+  "wikidata": "Q135048611"
+ },
+ {
+  "ids": {
    "igdb": "domino-fit",
    "steam": "2894560"
   },
@@ -1064,6 +1072,15 @@
  },
  {
   "ids": {
+   "igdb": "summer-days-in-the-joyful-countryside",
+   "pcgamingwiki": "Summer_Days_in_the_Joyful_Countryside",
+   "steam": "3606380"
+  },
+  "label_en": "Summer Days in the Joyful Countryside",
+  "wikidata": "Q135077611"
+ },
+ {
+  "ids": {
    "igdb": "merica-tale",
    "steam": "3649650"
   },
@@ -1141,5 +1158,21 @@
   },
   "label_en": "Remember Me",
   "wikidata": "Q141480611"
+ },
+ {
+  "ids": {
+   "igdb": "shipshaper--1",
+   "steam": "4339280"
+  },
+  "label_en": "ShipShaper",
+  "wikidata": "Q142313611"
+ },
+ {
+  "ids": {
+   "igdb": "re-blade",
+   "steam": "3421660"
+  },
+  "label_en": "Re:Blade",
+  "wikidata": "Q142314611"
  }
 ]

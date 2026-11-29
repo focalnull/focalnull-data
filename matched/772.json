@@ -1048,6 +1048,14 @@
  },
  {
   "ids": {
+   "igdb": "lost-in-art-a-miniature-realm",
+   "steam": "2900050"
+  },
+  "label_en": "Lost in Art: a Miniature Realm",
+  "wikidata": "Q135051772"
+ },
+ {
+  "ids": {
    "igdb": "breach-the-abyss",
    "steam": "2933090"
   },
@@ -1145,6 +1153,30 @@
  },
  {
   "ids": {
+   "igdb": "beebo-and-luna",
+   "steam": "3573460"
+  },
+  "label_en": "Beebo & Luna",
+  "wikidata": "Q135076772"
+ },
+ {
+  "ids": {
+   "igdb": "resort-island-simulator",
+   "steam": "3613960"
+  },
+  "label_en": "Resort Island Simulator",
+  "wikidata": "Q135077772"
+ },
+ {
+  "ids": {
+   "igdb": "four-divine-abidings",
+   "steam": "3655580"
+  },
+  "label_en": "Four Divine Abidings",
+  "wikidata": "Q135078772"
+ },
+ {
+  "ids": {
    "igdb": "dash-island",
    "pcgamingwiki": "Dash_Island",
    "steam": "910280"
@@ -1225,5 +1257,21 @@
  {
   "label_en": "Little Medusa",
   "wikidata": "Q141539772"
+ },
+ {
+  "ids": {
+   "igdb": "vampys-big-day",
+   "steam": "4287040"
+  },
+  "label_en": "Vampy's Big Day",
+  "wikidata": "Q142313772"
+ },
+ {
+  "ids": {
+   "igdb": "gridlords",
+   "steam": "3768400"
+  },
+  "label_en": "Gridlords",
+  "wikidata": "Q142316772"
  }
 ]

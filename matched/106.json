@@ -966,6 +966,14 @@
  },
  {
   "ids": {
+   "igdb": "night-club-simulator",
+   "steam": "2943670"
+  },
+  "label_en": "Night Club Simulator",
+  "wikidata": "Q135053106"
+ },
+ {
+  "ids": {
    "igdb": "blood-lust",
    "steam": "2975350"
   },
@@ -1039,6 +1047,30 @@
  },
  {
   "ids": {
+   "igdb": "for-blood-and-glory",
+   "steam": "3369430"
+  },
+  "label_en": "For Blood And Glory",
+  "wikidata": "Q135071106"
+ },
+ {
+  "ids": {
+   "igdb": "drift-survivors",
+   "steam": "3399940"
+  },
+  "label_en": "Drift Survivors",
+  "wikidata": "Q135072106"
+ },
+ {
+  "ids": {
+   "igdb": "terrafactor",
+   "steam": "3433610"
+  },
+  "label_en": "Terrafactor",
+  "wikidata": "Q135073106"
+ },
+ {
+  "ids": {
    "igdb": "obscura-protocol",
    "steam": "3466130"
   },
@@ -1053,6 +1085,14 @@
   },
   "label_en": "Empire Game",
   "wikidata": "Q135077106"
+ },
+ {
+  "ids": {
+   "igdb": "digging-the-forgotten-cave",
+   "steam": "3628580"
+  },
+  "label_en": "Digging the Forgotten Cave",
+  "wikidata": "Q135078106"
  },
  {
   "ids": {
@@ -1092,5 +1132,45 @@
   },
   "label_en": "Hentai Weekend",
   "wikidata": "Q141481106"
+ },
+ {
+  "ids": {
+   "igdb": "the-worlds-shortest-horror-game",
+   "steam": "5101180"
+  },
+  "label_en": "The World's Shortest Horror Game",
+  "wikidata": "Q141482106"
+ },
+ {
+  "ids": {
+   "igdb": "the-spotter-dig-or-die",
+   "steam": "3976500"
+  },
+  "label_en": "The Spotter: Dig or Die",
+  "wikidata": "Q142313106"
+ },
+ {
+  "ids": {
+   "igdb": "grind-hero",
+   "steam": "3882310"
+  },
+  "label_en": "Grind Hero",
+  "wikidata": "Q142314106"
+ },
+ {
+  "ids": {
+   "igdb": "dread-trials",
+   "steam": "854080"
+  },
+  "label_en": "Dread Trials",
+  "wikidata": "Q142316106"
+ },
+ {
+  "ids": {
+   "igdb": "platzkart-simulator",
+   "steam": "1403710"
+  },
+  "label_en": "Platzkart Simulator",
+  "wikidata": "Q142317106"
  }
 ]

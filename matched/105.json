@@ -1027,6 +1027,14 @@
  },
  {
   "ids": {
+   "igdb": "the-siege-of-jeomdo",
+   "steam": "2417710"
+  },
+  "label_en": "The Siege of Jeomdo",
+  "wikidata": "Q135031105"
+ },
+ {
+  "ids": {
    "igdb": "deja-vu-the-backrooms",
    "steam": "2493670"
   },
@@ -1097,6 +1105,16 @@
   },
   "label_en": "Spellarium 6",
   "wikidata": "Q135050105"
+ },
+ {
+  "ids": {
+   "epic": "prologue-go-wayback-72ee27",
+   "igdb": "prologue-go-wayback",
+   "pcgamingwiki": "Prologue:_Go_Wayback!",
+   "steam": "2943740"
+  },
+  "label_en": "Prologue: Go Wayback!",
+  "wikidata": "Q135053105"
  },
  {
   "ids": {
@@ -1245,6 +1263,10 @@
  },
  {
   "enwiki": "NBA 2K27",
+  "ids": {
+   "igdb": "nba-2k27",
+   "steam": "4356430"
+  },
   "label_en": "NBA 2K27",
   "wikidata": "Q140744105"
  },
@@ -1254,6 +1276,14 @@
   },
   "label_en": "Chunithm Luminous Plus",
   "wikidata": "Q141328105"
+ },
+ {
+  "ids": {
+   "igdb": "night-blood-w-cutthroat-wolf",
+   "steam": "3070450"
+  },
+  "label_en": "Night Blood W: Cutthroat Wolf",
+  "wikidata": "Q141480105"
  },
  {
   "ids": {
@@ -1287,5 +1317,36 @@
   },
   "label_en": "Mimic Busters",
   "wikidata": "Q142031105"
+ },
+ {
+  "ids": {
+   "mobygames": "5056"
+  },
+  "label_en": "Zig Zag",
+  "wikidata": "Q142293105"
+ },
+ {
+  "ids": {
+   "igdb": "kalpa-of-sword",
+   "steam": "2739600"
+  },
+  "label_en": "Kalpa of Sword",
+  "wikidata": "Q142312105"
+ },
+ {
+  "ids": {
+   "igdb": "the-meter-is-running",
+   "steam": "4333460"
+  },
+  "label_en": "The Meter is Running",
+  "wikidata": "Q142314105"
+ },
+ {
+  "ids": {
+   "igdb": "the-silver-crow",
+   "steam": "4618590"
+  },
+  "label_en": "The Silver Crow",
+  "wikidata": "Q142317105"
  }
 ]

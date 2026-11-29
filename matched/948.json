@@ -1084,6 +1084,15 @@
  },
  {
   "ids": {
+   "igdb": "beacon-patrol",
+   "mobygames": "248170",
+   "steam": "2273850"
+  },
+  "label_en": "Beacon Patrol",
+  "wikidata": "Q135025948"
+ },
+ {
+  "ids": {
    "igdb": "hauntsville",
    "mobygames": "238646",
    "steam": "2348730"
@@ -1131,6 +1140,14 @@
   },
   "label_en": "Luddite Rampage",
   "wikidata": "Q135050948"
+ },
+ {
+  "ids": {
+   "igdb": "unihorn",
+   "steam": "2906700"
+  },
+  "label_en": "Unihorn",
+  "wikidata": "Q135051948"
  },
  {
   "ids": {
@@ -1182,6 +1199,22 @@
   },
   "label_en": "Retail Company Simulator: Prologue",
   "wikidata": "Q135057948"
+ },
+ {
+  "ids": {
+   "igdb": "reap-and-rush",
+   "steam": "3116700"
+  },
+  "label_en": "Rest in Peace",
+  "wikidata": "Q135058948"
+ },
+ {
+  "ids": {
+   "igdb": "millumi",
+   "steam": "3206180"
+  },
+  "label_en": "Millumi",
+  "wikidata": "Q135061948"
  },
  {
   "ids": {
@@ -1249,6 +1282,22 @@
   },
   "label_en": "Golf Up Tropical",
   "wikidata": "Q135075948"
+ },
+ {
+  "ids": {
+   "igdb": "pimbolas",
+   "steam": "3621200"
+  },
+  "label_en": "Pimbolas",
+  "wikidata": "Q135077948"
+ },
+ {
+  "ids": {
+   "igdb": "ayrton-idle",
+   "steam": "3714210"
+  },
+  "label_en": "Ayrton Idle",
+  "wikidata": "Q135079948"
  },
  {
   "ids": {
@@ -1320,5 +1369,29 @@
   },
   "label_en": "Zumba: Marble Jungle Adventure",
   "wikidata": "Q141481948"
+ },
+ {
+  "ids": {
+   "igdb": "wanking-simulator",
+   "steam": "1007840"
+  },
+  "label_en": "Wanking Simulator",
+  "wikidata": "Q142313948"
+ },
+ {
+  "ids": {
+   "igdb": "cut-cats-balls",
+   "steam": "4145450"
+  },
+  "label_en": "Cut Cats' Balls",
+  "wikidata": "Q142315948"
+ },
+ {
+  "ids": {
+   "igdb": "unanswered",
+   "steam": "4539950"
+  },
+  "label_en": "Unanswered",
+  "wikidata": "Q142316948"
  }
 ]

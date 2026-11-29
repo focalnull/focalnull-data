@@ -947,6 +947,22 @@
  },
  {
   "ids": {
+   "igdb": "day-of-the-tank",
+   "steam": "2849740"
+  },
+  "label_en": "Day Of The Tank",
+  "wikidata": "Q135050255"
+ },
+ {
+  "ids": {
+   "igdb": "roomballs",
+   "steam": "2882310"
+  },
+  "label_en": "Roomballs",
+  "wikidata": "Q135051255"
+ },
+ {
+  "ids": {
    "howlongtobeat": "159986",
    "igdb": "the-house-of-da-vinci-vr",
    "mobygames": "234974",
@@ -955,6 +971,14 @@
   },
   "label_en": "The House of Da Vinci VR",
   "wikidata": "Q135053255"
+ },
+ {
+  "ids": {
+   "igdb": "soul-brave",
+   "steam": "2980240"
+  },
+  "label_en": "Soul Brave",
+  "wikidata": "Q135054255"
  },
  {
   "ids": {
@@ -971,6 +995,14 @@
   },
   "label_en": "Cat Clean Ocean",
   "wikidata": "Q135058255"
+ },
+ {
+  "ids": {
+   "igdb": "divine-wish",
+   "steam": "3126200"
+  },
+  "label_en": "Divine Wish",
+  "wikidata": "Q135059255"
  },
  {
   "ids": {
@@ -1143,5 +1175,21 @@
   },
   "label_en": "Malaysian Dominatrixes Are the Best",
   "wikidata": "Q141481255"
+ },
+ {
+  "ids": {
+   "igdb": "hexbreakerii",
+   "steam": "3399780"
+  },
+  "label_en": "HexBreakerII",
+  "wikidata": "Q142313255"
+ },
+ {
+  "ids": {
+   "igdb": "mech-fortress",
+   "steam": "3900620"
+  },
+  "label_en": "Mech Fortress",
+  "wikidata": "Q142314255"
  }
 ]

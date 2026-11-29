@@ -931,6 +931,14 @@
  },
  {
   "ids": {
+   "igdb": "ages-of-cataria",
+   "steam": "1634390"
+  },
+  "label_en": "Ages of Cataria",
+  "wikidata": "Q134994690"
+ },
+ {
+  "ids": {
    "howlongtobeat": "156151",
    "igdb": "9-days",
    "steam": "2075720"
@@ -967,6 +975,14 @@
  },
  {
   "ids": {
+   "igdb": "a-song-of-sunlight",
+   "steam": "2263250"
+  },
+  "label_en": "A Song Of Sunlight",
+  "wikidata": "Q135025690"
+ },
+ {
+  "ids": {
    "igdb": "tartarus-longo-itinere",
    "steam": "2306450"
   },
@@ -981,6 +997,14 @@
   },
   "label_en": "Killmist Enclave",
   "wikidata": "Q135028690"
+ },
+ {
+  "ids": {
+   "igdb": "suds",
+   "steam": "2377480"
+  },
+  "label_en": "Suds",
+  "wikidata": "Q135029690"
  },
  {
   "ids": {
@@ -1043,6 +1067,14 @@
  },
  {
   "ids": {
+   "igdb": "reflex-unit-strike-ops",
+   "steam": "2992700"
+  },
+  "label_en": "Reflex Unit : Strike Ops",
+  "wikidata": "Q135054690"
+ },
+ {
+  "ids": {
    "igdb": "guns-and-bots",
    "steam": "3018600"
   },
@@ -1096,6 +1128,14 @@
   },
   "label_en": "The Professor",
   "wikidata": "Q135074690"
+ },
+ {
+  "ids": {
+   "igdb": "meow-garden",
+   "steam": "3530010"
+  },
+  "label_en": "Meows Farm",
+  "wikidata": "Q135075690"
  },
  {
   "ids": {
@@ -1174,7 +1214,24 @@
   "wikidata": "Q141752690"
  },
  {
+  "enwiki": "Red Rooster (video game)",
   "label_en": "Red Rooster",
   "wikidata": "Q141762690"
+ },
+ {
+  "ids": {
+   "igdb": "farm-to-fortune",
+   "steam": "5025010"
+  },
+  "label_en": "Farm to Fortune",
+  "wikidata": "Q142313690"
+ },
+ {
+  "ids": {
+   "igdb": "train-station-tycoon",
+   "steam": "1565490"
+  },
+  "label_en": "Train Station Tycoon",
+  "wikidata": "Q142316690"
  }
 ]

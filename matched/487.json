@@ -902,6 +902,14 @@
  },
  {
   "ids": {
+   "igdb": "dont-kill-rumble--1",
+   "steam": "2146310"
+  },
+  "label_en": "Don't Kill Rumble",
+  "wikidata": "Q135014487"
+ },
+ {
+  "ids": {
    "igdb": "married-woman-cosplay-life",
    "mobygames": "203000",
    "steam": "2197870"
@@ -1003,6 +1011,14 @@
  },
  {
   "ids": {
+   "igdb": "cryo",
+   "steam": "2564910"
+  },
+  "label_en": "CRYO",
+  "wikidata": "Q135042487"
+ },
+ {
+  "ids": {
    "igdb": "chicken-done",
    "steam": "2646760"
   },
@@ -1042,6 +1058,30 @@
   },
   "label_en": "It's Skrot-Robot Time!",
   "wikidata": "Q135048487"
+ },
+ {
+  "ids": {
+   "igdb": "exotica-2-pet-shop-simulator",
+   "steam": "2824380"
+  },
+  "label_en": "Exotica: Pet Shop Simulator 2",
+  "wikidata": "Q135049487"
+ },
+ {
+  "ids": {
+   "igdb": "the-pale-piper",
+   "steam": "2925120"
+  },
+  "label_en": "The Pale Piper",
+  "wikidata": "Q135052487"
+ },
+ {
+  "ids": {
+   "igdb": "catjinni-survivors",
+   "steam": "2955630"
+  },
+  "label_en": "Catjinni Survivors",
+  "wikidata": "Q135053487"
  },
  {
   "ids": {
@@ -1156,5 +1196,13 @@
   },
   "label_en": "Knights of MILFgaard",
   "wikidata": "Q141481487"
+ },
+ {
+  "ids": {
+   "igdb": "goth-obsession",
+   "steam": "3784580"
+  },
+  "label_en": "Goth Obsession",
+  "wikidata": "Q142313487"
  }
 ]

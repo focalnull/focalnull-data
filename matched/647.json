@@ -1140,6 +1140,17 @@
  },
  {
   "ids": {
+   "epic": "kumitantei-oldschool-slaughter-cce784",
+   "gog": "game/kumitantei_oldschool_slaughter",
+   "igdb": "kumitantei-old-school-slaughter",
+   "mobygames": "259815",
+   "steam": "2759280"
+  },
+  "label_en": "Kumitantei: Old-School Slaughter",
+  "wikidata": "Q135047647"
+ },
+ {
+  "ids": {
    "igdb": "insider-threat",
    "steam": "2796460"
   },
@@ -1153,6 +1164,14 @@
   },
   "label_en": "Ruiga Pirates: First Survivors",
   "wikidata": "Q135049647"
+ },
+ {
+  "ids": {
+   "igdb": "trasmoz-legends",
+   "steam": "2862210"
+  },
+  "label_en": "Trasmoz Legends",
+  "wikidata": "Q135050647"
  },
  {
   "ids": {
@@ -1265,6 +1284,14 @@
  },
  {
   "ids": {
+   "igdb": "club-soko",
+   "steam": "3346410"
+  },
+  "label_en": "Club Soko",
+  "wikidata": "Q135066647"
+ },
+ {
+  "ids": {
    "igdb": "charta-dungeon-ambidextrous",
    "steam": "3449860"
   },
@@ -1273,11 +1300,35 @@
  },
  {
   "ids": {
+   "igdb": "dirtbag-mahjong",
+   "steam": "3488460"
+  },
+  "label_en": "dirtbag MAHJONG",
+  "wikidata": "Q135074647"
+ },
+ {
+  "ids": {
    "igdb": "natural-selection-university",
    "steam": "3527250"
   },
   "label_en": "Natural Selection University",
   "wikidata": "Q135075647"
+ },
+ {
+  "ids": {
+   "igdb": "mr-billion",
+   "steam": "3607490"
+  },
+  "label_en": "Mr. Billion: Idle Rich Tycoon",
+  "wikidata": "Q135077647"
+ },
+ {
+  "ids": {
+   "igdb": "lost-world-survivor",
+   "steam": "3696180"
+  },
+  "label_en": "Lost World Survivor",
+  "wikidata": "Q135079647"
  },
  {
   "ids": {
@@ -1334,5 +1385,13 @@
   },
   "label_en": "Mummy's Curse",
   "wikidata": "Q140589647"
+ },
+ {
+  "ids": {
+   "igdb": "gacha-capsule-shop-simulator-akihabara",
+   "steam": "4164900"
+  },
+  "label_en": "Gacha Capsule Shop Simulator: Akihabara",
+  "wikidata": "Q142313647"
  }
 ]

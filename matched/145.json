@@ -412,6 +412,17 @@
  },
  {
   "ids": {
+   "howlongtobeat": "143920",
+   "igdb": "i-doesnt-exist",
+   "metacritic": "i-doesnt-exist-a-modern-text-adventure",
+   "mobygames": "209894",
+   "steam": "1943420"
+  },
+  "label_en": "[I] doesn't exist - a modern text adventure",
+  "wikidata": "Q117748145"
+ },
+ {
+  "ids": {
    "howlongtobeat": "93699",
    "igdb": "the-endless-empty",
    "mobygames": "162847",
@@ -911,6 +922,22 @@
  },
  {
   "ids": {
+   "igdb": "operation-terra",
+   "steam": "2593740"
+  },
+  "label_en": "Operation Terra",
+  "wikidata": "Q135043145"
+ },
+ {
+  "ids": {
+   "igdb": "indies-lies-2-fire-seed",
+   "steam": "2670960"
+  },
+  "label_en": "Indies 2: Burning Kindling",
+  "wikidata": "Q135045145"
+ },
+ {
+  "ids": {
    "igdb": "unbeatable-professional-me-with-100-girlfriends",
    "mobygames": "224054",
    "steam": "2701420"
@@ -936,6 +963,14 @@
   },
   "label_en": "Blood Bar Tycoon",
   "wikidata": "Q135048145"
+ },
+ {
+  "ids": {
+   "igdb": "dragons-and-nature",
+   "steam": "2812920"
+  },
+  "label_en": "Dragons and Nature",
+  "wikidata": "Q135049145"
  },
  {
   "ids": {
@@ -1151,5 +1186,29 @@
   },
   "label_en": "That Cloud Looks Like",
   "wikidata": "Q141482145"
+ },
+ {
+  "ids": {
+   "igdb": "money-for-girls-amortized",
+   "steam": "4833450"
+  },
+  "label_en": "Money for Girls: Amortized",
+  "wikidata": "Q142313145"
+ },
+ {
+  "ids": {
+   "igdb": "forsaken-village",
+   "steam": "4354710"
+  },
+  "label_en": "Forsaken Village",
+  "wikidata": "Q142316145"
+ },
+ {
+  "ids": {
+   "igdb": "apocalypse-secrets",
+   "steam": "3034390"
+  },
+  "label_en": "Apocalypse Secrets",
+  "wikidata": "Q142317145"
  }
 ]

@@ -899,6 +899,22 @@
  },
  {
   "ids": {
+   "igdb": "nullptr",
+   "steam": "1579650"
+  },
+  "label_en": "NULLPTR",
+  "wikidata": "Q134991990"
+ },
+ {
+  "ids": {
+   "igdb": "factory-magnate",
+   "steam": "1475310"
+  },
+  "label_en": "Factory Magnate",
+  "wikidata": "Q134994990"
+ },
+ {
+  "ids": {
    "igdb": "glass-bridge",
    "steam": "2122230"
   },
@@ -938,6 +954,14 @@
   },
   "label_en": "GoKart - NewMexico",
   "wikidata": "Q135019990"
+ },
+ {
+  "ids": {
+   "igdb": "bobo-bay",
+   "steam": "1889810"
+  },
+  "label_en": "Bobo Bay",
+  "wikidata": "Q135020990"
  },
  {
   "ids": {
@@ -1029,6 +1053,15 @@
   },
   "label_en": "Wheel Up The Hill",
   "wikidata": "Q135055990"
+ },
+ {
+  "ids": {
+   "epic": "catastrophy-0a35aa",
+   "igdb": "cat-astrophy",
+   "steam": "3059040"
+  },
+  "label_en": "Cat-Astrophy",
+  "wikidata": "Q135056990"
  },
  {
   "ids": {
@@ -1198,5 +1231,29 @@
  {
   "label_en": "My e-Farm",
   "wikidata": "Q141624990"
+ },
+ {
+  "ids": {
+   "igdb": "mandate-of-heaven",
+   "steam": "3831120"
+  },
+  "label_en": "Mandate of Heaven",
+  "wikidata": "Q142312990"
+ },
+ {
+  "ids": {
+   "igdb": "little-corners",
+   "steam": "3651310"
+  },
+  "label_en": "Little Corners",
+  "wikidata": "Q142313990"
+ },
+ {
+  "ids": {
+   "igdb": "fatal-midnight",
+   "steam": "3177120"
+  },
+  "label_en": "Fatal Midnight",
+  "wikidata": "Q142315990"
  }
 ]

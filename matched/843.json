@@ -1149,6 +1149,15 @@
  },
  {
   "ids": {
+   "igdb": "outlying-islands",
+   "mobygames": "247959",
+   "steam": "2966510"
+  },
+  "label_en": "Outlying Island",
+  "wikidata": "Q135053843"
+ },
+ {
+  "ids": {
    "igdb": "fishing-for-cats",
    "steam": "3054720"
   },
@@ -1316,5 +1325,21 @@
   },
   "label_en": "Extreme Racing Line",
   "wikidata": "Q141481843"
+ },
+ {
+  "ids": {
+   "igdb": "herror-gas-station-case",
+   "steam": "3902800"
+  },
+  "label_en": "[Herror] Gas Station Case",
+  "wikidata": "Q142313843"
+ },
+ {
+  "ids": {
+   "igdb": "gutted-infested-crypts",
+   "steam": "4677280"
+  },
+  "label_en": "Gutted: Infested Crypts",
+  "wikidata": "Q142316843"
  }
 ]

@@ -1121,6 +1121,14 @@
  },
  {
   "ids": {
+   "igdb": "bee-hero-bug-blaster",
+   "steam": "3061690"
+  },
+  "label_en": "Bee Hero: Bug Blaster",
+  "wikidata": "Q135057065"
+ },
+ {
+  "ids": {
    "igdb": "particle-accelerator--1",
    "steam": "3180400"
   },
@@ -1224,6 +1232,14 @@
  },
  {
   "ids": {
+   "igdb": "under-the-floor",
+   "steam": "3720720"
+  },
+  "label_en": "Under The Floor",
+  "wikidata": "Q135080065"
+ },
+ {
+  "ids": {
    "igdb": "universe-51-tannhauser-wars",
    "steam": "1761770"
   },
@@ -1267,5 +1283,13 @@
   },
   "label_en": "Lunar Lander",
   "wikidata": "Q141761065"
+ },
+ {
+  "ids": {
+   "igdb": "grain-rot",
+   "steam": "4450620"
+  },
+  "label_en": "Grain Rot",
+  "wikidata": "Q142313065"
  }
 ]

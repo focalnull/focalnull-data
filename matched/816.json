@@ -1032,6 +1032,24 @@
  },
  {
   "ids": {
+   "howlongtobeat": "137634",
+   "igdb": "asbury-pines",
+   "pcgamingwiki": "Asbury_Pines",
+   "steam": "2212790"
+  },
+  "label_en": "Asbury Pines",
+  "wikidata": "Q135015816"
+ },
+ {
+  "ids": {
+   "igdb": "carbox",
+   "steam": "2010100"
+  },
+  "label_en": "Carbox",
+  "wikidata": "Q135017816"
+ },
+ {
+  "ids": {
    "igdb": "poly-puzzle-primates",
    "mobygames": "188175",
    "steam": "2078160"
@@ -1162,6 +1180,14 @@
  },
  {
   "ids": {
+   "igdb": "mottainai-ghost",
+   "steam": "3085200"
+  },
+  "label_en": "MOTTAINAI GHOST",
+  "wikidata": "Q135057816"
+ },
+ {
+  "ids": {
    "igdb": "fisher-guy",
    "steam": "3112620"
   },
@@ -1199,6 +1225,14 @@
  },
  {
   "ids": {
+   "igdb": "together-in-forgotten-lands",
+   "steam": "3424990"
+  },
+  "label_en": "Together in Forgotten Lands",
+  "wikidata": "Q135072816"
+ },
+ {
+  "ids": {
    "igdb": "metro-mini-market-simulator",
    "steam": "3454910"
   },
@@ -1229,6 +1263,16 @@
   },
   "label_en": "Sisyphe's Backspace",
   "wikidata": "Q135077816"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "101208",
+   "igdb": "forsaken-realms-vahrins-call",
+   "pcgamingwiki": "Forsaken_Realms:_Vahrin's_Call",
+   "steam": "951770"
+  },
+  "label_en": "Forsaken Realms: Vahrin's Call",
+  "wikidata": "Q135080816"
  },
  {
   "ids": {
@@ -1287,5 +1331,29 @@
   },
   "label_en": "Planet Harvester: Incremental Odyssey",
   "wikidata": "Q141481816"
+ },
+ {
+  "ids": {
+   "igdb": "glad-valakas-simulator",
+   "steam": "796790"
+  },
+  "label_en": "Glad Valakas Simulator",
+  "wikidata": "Q142313816"
+ },
+ {
+  "ids": {
+   "igdb": "dont-shit-on-my-number-dollars-at-and-roof",
+   "steam": "2143950"
+  },
+  "label_en": "Don't Shit on My #!$@& Roof",
+  "wikidata": "Q142316816"
+ },
+ {
+  "ids": {
+   "igdb": "lianhai-casino",
+   "steam": "1973700"
+  },
+  "label_en": "Lianhai Casino",
+  "wikidata": "Q142317816"
  }
 ]

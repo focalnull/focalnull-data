@@ -1036,11 +1036,29 @@
  },
  {
   "ids": {
+   "gog": "game/allogloom",
+   "igdb": "allogloom",
+   "steam": "2644100"
+  },
+  "label_en": "Allogloom",
+  "wikidata": "Q135044404"
+ },
+ {
+  "ids": {
    "igdb": "good-morning-cruel-city",
    "steam": "2709990"
   },
   "label_en": "Good Morning Cruel City",
   "wikidata": "Q135046404"
+ },
+ {
+  "ids": {
+   "igdb": "panik",
+   "mobygames": "66123",
+   "steam": "2749610"
+  },
+  "label_en": "PANIK",
+  "wikidata": "Q135047404"
  },
  {
   "ids": {
@@ -1059,6 +1077,14 @@
   },
   "label_en": "Banished Stone",
   "wikidata": "Q135049404"
+ },
+ {
+  "ids": {
+   "igdb": "chicklet",
+   "steam": "2887400"
+  },
+  "label_en": "Chicklet",
+  "wikidata": "Q135051404"
  },
  {
   "ids": {
@@ -1110,6 +1136,14 @@
   },
   "label_en": "Cursemark",
   "wikidata": "Q135062404"
+ },
+ {
+  "ids": {
+   "igdb": "demigoddess",
+   "steam": "3281980"
+  },
+  "label_en": "Demigoddess!",
+  "wikidata": "Q135064404"
  },
  {
   "ids": {
@@ -1206,5 +1240,29 @@
   },
   "label_en": "Anime Dream Match: Birds",
   "wikidata": "Q141480404"
+ },
+ {
+  "ids": {
+   "igdb": "monstercakes",
+   "steam": "614910"
+  },
+  "label_en": "Monstercakes",
+  "wikidata": "Q142313404"
+ },
+ {
+  "ids": {
+   "igdb": "cards-everywhere",
+   "steam": "5063140"
+  },
+  "label_en": "Cards Everywhere!",
+  "wikidata": "Q142316404"
+ },
+ {
+  "ids": {
+   "igdb": "touhou-garden-of-the-yukkuri",
+   "steam": "5159730"
+  },
+  "label_en": "Touhou Garden of the Yukkuri",
+  "wikidata": "Q142317404"
  }
 ]

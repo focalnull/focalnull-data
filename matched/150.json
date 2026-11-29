@@ -918,6 +918,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "111472",
+   "igdb": "little-ghost",
+   "steam": "1587380"
+  },
+  "label_en": "Little Ghost",
+  "wikidata": "Q134992150"
+ },
+ {
+  "ids": {
    "igdb": "wobble-warriors",
    "steam": "2130080"
   },
@@ -989,6 +998,15 @@
  },
  {
   "ids": {
+   "igdb": "tales-of-legendary-lust-aphrodisia",
+   "mobygames": "247940",
+   "steam": "2353220"
+  },
+  "label_en": "Tales of Legendary Lust: Aphrodisia",
+  "wikidata": "Q135028150"
+ },
+ {
+  "ids": {
    "igdb": "mossroot",
    "steam": "2419500"
   },
@@ -1034,6 +1052,14 @@
   },
   "label_en": "Haunted Things",
   "wikidata": "Q135044150"
+ },
+ {
+  "ids": {
+   "igdb": "candy-bandits",
+   "steam": "2670810"
+  },
+  "label_en": "Candy Bandits",
+  "wikidata": "Q135045150"
  },
  {
   "ids": {
@@ -1115,6 +1141,22 @@
  },
  {
   "ids": {
+   "igdb": "calyx",
+   "steam": "3211850"
+  },
+  "label_en": "Calyx",
+  "wikidata": "Q135062150"
+ },
+ {
+  "ids": {
+   "igdb": "mahoroba-cat",
+   "steam": "3244270"
+  },
+  "label_en": "MAHOROBA CAT",
+  "wikidata": "Q135063150"
+ },
+ {
+  "ids": {
    "igdb": "the-last-phoenix--1",
    "steam": "3299850"
   },
@@ -1131,6 +1173,14 @@
  },
  {
   "ids": {
+   "igdb": "twinkleby",
+   "steam": "3362960"
+  },
+  "label_en": "Twinkleby",
+  "wikidata": "Q135067150"
+ },
+ {
+  "ids": {
    "steam": "3401100"
   },
   "label_en": "Unleashed Fmx",
@@ -1143,6 +1193,15 @@
   },
   "label_en": "Fantasy Tower Defense",
   "wikidata": "Q135073150"
+ },
+ {
+  "ids": {
+   "igdb": "specters-of-the-deep",
+   "mobygames": "248409",
+   "steam": "3549250"
+  },
+  "label_en": "Specters of the Deep",
+  "wikidata": "Q135076150"
  },
  {
   "ids": {
@@ -1204,5 +1263,29 @@
   },
   "label_en": "Prima Materia",
   "wikidata": "Q142145150"
+ },
+ {
+  "ids": {
+   "igdb": "escape-from-yandere",
+   "steam": "4081840"
+  },
+  "label_en": "Escape From Yandere",
+  "wikidata": "Q142313150"
+ },
+ {
+  "ids": {
+   "igdb": "blank-01",
+   "steam": "3912310"
+  },
+  "label_en": "Blank_01",
+  "wikidata": "Q142314150"
+ },
+ {
+  "ids": {
+   "igdb": "familiar-findings",
+   "steam": "3914780"
+  },
+  "label_en": "Familiar Findings",
+  "wikidata": "Q142317150"
  }
 ]

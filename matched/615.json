@@ -856,6 +856,14 @@
  },
  {
   "ids": {
+   "igdb": "summer-haze-slash-glory-days",
+   "steam": "2960800"
+  },
+  "label_en": "summer haze/glory days",
+  "wikidata": "Q130723615"
+ },
+ {
+  "ids": {
    "epic": "rogue-waters-9764d6",
    "gog": "game/rogue_waters",
    "howlongtobeat": "155716",
@@ -1120,6 +1128,22 @@
  },
  {
   "ids": {
+   "igdb": "jason-coming-of-age",
+   "steam": "3165830"
+  },
+  "label_en": "JASON, Coming of Age",
+  "wikidata": "Q135060615"
+ },
+ {
+  "ids": {
+   "igdb": "travellin-cats-in-usa",
+   "steam": "3196850"
+  },
+  "label_en": "Cats Hidden in USA",
+  "wikidata": "Q135061615"
+ },
+ {
+  "ids": {
    "igdb": "tinycraft-town",
    "steam": "3314780"
   },
@@ -1128,11 +1152,35 @@
  },
  {
   "ids": {
+   "igdb": "cs-manager",
+   "steam": "3418500"
+  },
+  "label_en": "CS Manager",
+  "wikidata": "Q135072615"
+ },
+ {
+  "ids": {
+   "igdb": "origament-a-paper-adventure",
+   "steam": "3448430"
+  },
+  "label_en": "Origament: A Paper Adventure",
+  "wikidata": "Q135073615"
+ },
+ {
+  "ids": {
    "igdb": "macro-data-refinement-simulator-shapes",
    "steam": "3525650"
   },
   "label_en": "Macro Data Refinement Simulator: Shapes",
   "wikidata": "Q135075615"
+ },
+ {
+  "ids": {
+   "igdb": "everybody-wants-my-girl",
+   "steam": "3606360"
+  },
+  "label_en": "Everybody Wants My Girl",
+  "wikidata": "Q135077615"
  },
  {
   "ids": {
@@ -1193,5 +1241,23 @@
   },
   "label_en": "Moventure",
   "wikidata": "Q141481615"
+ },
+ {
+  "ids": {
+   "epic": "black-flower-626624",
+   "gog": "game/black_flower",
+   "igdb": "black-flower",
+   "steam": "4576740"
+  },
+  "label_en": "Black Flower",
+  "wikidata": "Q141488615"
+ },
+ {
+  "ids": {
+   "igdb": "cat-isle",
+   "steam": "4018550"
+  },
+  "label_en": "Cat Isle",
+  "wikidata": "Q142314615"
  }
 ]

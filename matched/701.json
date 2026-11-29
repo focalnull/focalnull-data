@@ -1068,6 +1068,14 @@
  },
  {
   "ids": {
+   "igdb": "lost-lives",
+   "steam": "1929230"
+  },
+  "label_en": "Lost Lives",
+  "wikidata": "Q135021701"
+ },
+ {
+  "ids": {
    "igdb": "loco-sort",
    "steam": "1740130"
   },
@@ -1236,11 +1244,35 @@
  },
  {
   "ids": {
+   "igdb": "war-and-politics",
+   "steam": "3421100"
+  },
+  "label_en": "War and Politics",
+  "wikidata": "Q135072701"
+ },
+ {
+  "ids": {
+   "igdb": "game-of-grass",
+   "steam": "3451380"
+  },
+  "label_en": "Game of Grass",
+  "wikidata": "Q135073701"
+ },
+ {
+  "ids": {
    "igdb": "hidden-anime-girls",
    "steam": "3530690"
   },
   "label_en": "Hidden Anime Girls",
   "wikidata": "Q135075701"
+ },
+ {
+  "ids": {
+   "igdb": "livber-smoke-and-mirrors",
+   "steam": "3700580"
+  },
+  "label_en": "Livber: Smoke and Mirrors",
+  "wikidata": "Q135079701"
  },
  {
   "ids": {
@@ -1290,5 +1322,29 @@
   },
   "label_en": "Tank POV",
   "wikidata": "Q141481701"
+ },
+ {
+  "ids": {
+   "igdb": "deep-corp",
+   "steam": "4033080"
+  },
+  "label_en": "Deep Corp",
+  "wikidata": "Q142313701"
+ },
+ {
+  "ids": {
+   "igdb": "o2jam-the-beginning",
+   "steam": "4189880"
+  },
+  "label_en": "O2Jam: The Beginning",
+  "wikidata": "Q142316701"
+ },
+ {
+  "ids": {
+   "igdb": "sakura-hime-6",
+   "steam": "3559840"
+  },
+  "label_en": "Sakura Hime 6",
+  "wikidata": "Q142317701"
  }
 ]

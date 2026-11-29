@@ -890,6 +890,14 @@
  },
  {
   "ids": {
+   "igdb": "witch-please",
+   "steam": "1355100"
+  },
+  "label_en": "Witch Please!",
+  "wikidata": "Q134981141"
+ },
+ {
+  "ids": {
    "igdb": "the-journey-of-piggy",
    "steam": "2464770"
   },
@@ -1034,6 +1042,15 @@
  },
  {
   "ids": {
+   "igdb": "drop-pockets",
+   "mobygames": "252257",
+   "steam": "3005620"
+  },
+  "label_en": "Drop Pockets",
+  "wikidata": "Q135055141"
+ },
+ {
+  "ids": {
    "igdb": "just-date-vegan",
    "mobygames": "240625",
    "steam": "3032190"
@@ -1151,5 +1168,29 @@
   },
   "label_en": "Only Dwarves Dig Proper Holes",
   "wikidata": "Q141480141"
+ },
+ {
+  "ids": {
+   "igdb": "wishing-well-simulator",
+   "steam": "5124470"
+  },
+  "label_en": "Wishing Well Simulator",
+  "wikidata": "Q141482141"
+ },
+ {
+  "ids": {
+   "igdb": "panoptyca-idle-rpg-manager",
+   "steam": "3882730"
+  },
+  "label_en": "Panoptyca: Idle RPG Manager",
+  "wikidata": "Q142313141"
+ },
+ {
+  "ids": {
+   "igdb": "dice-in-you",
+   "steam": "4189910"
+  },
+  "label_en": "Dice In You",
+  "wikidata": "Q142314141"
  }
 ]

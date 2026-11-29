@@ -205,6 +205,10 @@
   "wikidata": "Q8017341"
  },
  {
+  "label_en": "Next King: Koi no Sennen Oukoku",
+  "wikidata": "Q11074341"
+ },
+ {
   "enwiki": "Opoona",
   "ids": {
    "igdb": "opoona",
@@ -946,6 +950,23 @@
  },
  {
   "ids": {
+   "howlongtobeat": "128267",
+   "igdb": "dead-pets-a-punk-rock-slice-of-life-sim",
+   "steam": "1851720"
+  },
+  "label_en": "Dead Pets Unleashed",
+  "wikidata": "Q135020341"
+ },
+ {
+  "ids": {
+   "igdb": "overlook",
+   "steam": "1780550"
+  },
+  "label_en": "OVERLOOK",
+  "wikidata": "Q135024341"
+ },
+ {
+  "ids": {
    "igdb": "the-last-vagabonds",
    "steam": "2247580"
   },
@@ -999,6 +1020,14 @@
  },
  {
   "ids": {
+   "igdb": "draco-and-the-seven-scales",
+   "steam": "2559690"
+  },
+  "label_en": "Draco and the Seven Scales",
+  "wikidata": "Q135042341"
+ },
+ {
+  "ids": {
    "epic": "navigating-the-labyrinth-d4a2d0",
    "igdb": "navigating-the-labyrinth",
    "mobygames": "241409",
@@ -1023,6 +1052,14 @@
   },
   "label_en": "Messorem",
   "wikidata": "Q135048341"
+ },
+ {
+  "ids": {
+   "igdb": "the-black-siege",
+   "steam": "2820010"
+  },
+  "label_en": "The Black Siege",
+  "wikidata": "Q135049341"
  },
  {
   "ids": {
@@ -1056,6 +1093,14 @@
   },
   "label_en": "Sexy Memory Puzzle - Futanari Sauna",
   "wikidata": "Q135060341"
+ },
+ {
+  "ids": {
+   "igdb": "the-hero-of-pixel-spire",
+   "steam": "3189770"
+  },
+  "label_en": "The Hero Of Pixel Spire",
+  "wikidata": "Q135061341"
  },
  {
   "ids": {
@@ -1111,6 +1156,14 @@
   },
   "label_en": "Puzzle Paradise",
   "wikidata": "Q135075341"
+ },
+ {
+  "ids": {
+   "igdb": "beach-invasion-1915-gallipoli",
+   "steam": "3556670"
+  },
+  "label_en": "Beach Invasion 1915-Gallipoli",
+  "wikidata": "Q135076341"
  },
  {
   "ids": {
@@ -1197,5 +1250,20 @@
   },
   "label_en": "Armageddon",
   "wikidata": "Q142102341"
+ },
+ {
+  "ids": {
+   "igdb": "rune-night"
+  },
+  "label_en": "Rune Night",
+  "wikidata": "Q142271341"
+ },
+ {
+  "ids": {
+   "igdb": "lovey-dovey-lockdown",
+   "steam": "2329630"
+  },
+  "label_en": "Lovey-Dovey Lockdown",
+  "wikidata": "Q142313341"
  }
 ]

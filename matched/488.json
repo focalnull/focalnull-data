@@ -95,7 +95,7 @@
  {
   "enwiki": "The Italian Job (2001 video game)",
   "ids": {
-   "igdb": "the-italian-job",
+   "igdb": "the-italian-job--1",
    "mobygames": "6124",
    "pcgamingwiki": "The_Italian_Job"
   },
@@ -1058,6 +1058,14 @@
  },
  {
   "ids": {
+   "igdb": "on-the-winds-breath",
+   "steam": "2393330"
+  },
+  "label_en": "On The Wind's Breath",
+  "wikidata": "Q135030488"
+ },
+ {
+  "ids": {
    "igdb": "sex-simulator-bdsm",
    "steam": "2432780"
   },
@@ -1216,6 +1224,14 @@
  },
  {
   "ids": {
+   "igdb": "belle-citique",
+   "steam": "3445040"
+  },
+  "label_en": "Belle Citique",
+  "wikidata": "Q135073488"
+ },
+ {
+  "ids": {
    "igdb": "it-takes-one-year-to-beat-this-game",
    "steam": "3601780"
   },
@@ -1229,6 +1245,14 @@
   },
   "label_en": "Night of the Living Skurre",
   "wikidata": "Q135078488"
+ },
+ {
+  "ids": {
+   "igdb": "heart-of-gaia",
+   "steam": "3760310"
+  },
+  "label_en": "Heart of Gaia",
+  "wikidata": "Q135080488"
  },
  {
   "ids": {
@@ -1285,5 +1309,21 @@
   },
   "label_en": "Beat Vector",
   "wikidata": "Q141481488"
+ },
+ {
+  "ids": {
+   "igdb": "tidy-up-the-halloween-shop",
+   "steam": "5316540"
+  },
+  "label_en": "Tidy Up the Halloween Shop",
+  "wikidata": "Q142313488"
+ },
+ {
+  "ids": {
+   "igdb": "mycopsychosys-project-jupiter",
+   "steam": "3785860"
+  },
+  "label_en": "Mycopsychosys: Project Jupiter",
+  "wikidata": "Q142317488"
  }
 ]

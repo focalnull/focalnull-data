@@ -918,6 +918,14 @@
  },
  {
   "ids": {
+   "igdb": "taolu",
+   "steam": "2025820"
+  },
+  "label_en": "TAOLU",
+  "wikidata": "Q135018070"
+ },
+ {
+  "ids": {
    "igdb": "motorcycle-racing-vr",
    "steam": "2086440"
   },
@@ -1153,6 +1161,14 @@
  },
  {
   "ids": {
+   "igdb": "cats-in-cozy-rooms",
+   "steam": "3432590"
+  },
+  "label_en": "Cats in Cozy Rooms",
+  "wikidata": "Q135073070"
+ },
+ {
+  "ids": {
    "mobygames": "240152",
    "steam": "3464620"
   },
@@ -1168,11 +1184,35 @@
  },
  {
   "ids": {
+   "igdb": "galanwarsong",
+   "steam": "3545810"
+  },
+  "label_en": "GalanWarSong",
+  "wikidata": "Q135076070"
+ },
+ {
+  "ids": {
    "igdb": "monster-mayhem",
    "steam": "3585220"
   },
   "label_en": "Monster Mayhem",
   "wikidata": "Q135077070"
+ },
+ {
+  "ids": {
+   "igdb": "no-mans-home",
+   "steam": "3626760"
+  },
+  "label_en": "No Man's Home",
+  "wikidata": "Q135078070"
+ },
+ {
+  "ids": {
+   "igdb": "baby-kings",
+   "steam": "3670180"
+  },
+  "label_en": "Baby Kings",
+  "wikidata": "Q135079070"
  },
  {
   "ids": {
@@ -1284,5 +1324,13 @@
   },
   "label_en": "Gift Up: Farm",
   "wikidata": "Q141482070"
+ },
+ {
+  "ids": {
+   "igdb": "journey-of-realm-dawn-dew",
+   "steam": "2678640"
+  },
+  "label_en": "Journey of Realm: Dawn Dew",
+  "wikidata": "Q142313070"
  }
 ]

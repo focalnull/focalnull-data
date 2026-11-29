@@ -1120,12 +1120,28 @@
  },
  {
   "ids": {
+   "igdb": "tattoo-removal-simulator",
+   "steam": "3143910"
+  },
+  "label_en": "Tattoo Removal Simulator",
+  "wikidata": "Q135059803"
+ },
+ {
+  "ids": {
    "igdb": "sex-interview-ice-cream",
    "mobygames": "230836",
    "steam": "3172060"
   },
   "label_en": "Sex Interview: Ice Cream",
   "wikidata": "Q135060803"
+ },
+ {
+  "ids": {
+   "igdb": "necropolis-nights",
+   "steam": "3202370"
+  },
+  "label_en": "Necropolis Nights",
+  "wikidata": "Q135061803"
  },
  {
   "ids": {
@@ -1169,11 +1185,35 @@
  },
  {
   "ids": {
+   "igdb": "merp-in-merpworld",
+   "steam": "3424550"
+  },
+  "label_en": "Merp in Merpworld",
+  "wikidata": "Q135072803"
+ },
+ {
+  "ids": {
+   "igdb": "death-drive--3",
+   "steam": "3454520"
+  },
+  "label_en": "Death Drive",
+  "wikidata": "Q135073803"
+ },
+ {
+  "ids": {
    "igdb": "steelsilk-championship",
    "steam": "3656520"
   },
   "label_en": "SteelSilk Championship",
   "wikidata": "Q135078803"
+ },
+ {
+  "ids": {
+   "igdb": "president-simulator",
+   "steam": "3705900"
+  },
+  "label_en": "President Simulator",
+  "wikidata": "Q135079803"
  },
  {
   "ids": {
@@ -1257,5 +1297,29 @@
   },
   "label_en": "8 Ball by Pokerist",
   "wikidata": "Q141480803"
+ },
+ {
+  "ids": {
+   "igdb": "supreme-war-god",
+   "steam": "3579100"
+  },
+  "label_en": "Supreme War God",
+  "wikidata": "Q142313803"
+ },
+ {
+  "ids": {
+   "igdb": "in-my-bubble",
+   "steam": "4270630"
+  },
+  "label_en": "In My Bubble",
+  "wikidata": "Q142316803"
+ },
+ {
+  "ids": {
+   "igdb": "august-night--1",
+   "steam": "3346980"
+  },
+  "label_en": "August Night",
+  "wikidata": "Q142317803"
  }
 ]

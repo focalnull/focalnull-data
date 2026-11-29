@@ -931,6 +931,14 @@
  },
  {
   "ids": {
+   "igdb": "infinium--1",
+   "steam": "2430020"
+  },
+  "label_en": "Infinium",
+  "wikidata": "Q135031429"
+ },
+ {
+  "ids": {
    "howlongtobeat": "132183",
    "igdb": "medved-hellraiser-2",
    "mobygames": "205658",
@@ -956,6 +964,14 @@
   },
   "label_en": "Chapter Wars",
   "wikidata": "Q135044429"
+ },
+ {
+  "ids": {
+   "igdb": "backrooms-facility-unknown",
+   "steam": "2750970"
+  },
+  "label_en": "Backrooms: Facility Unknown",
+  "wikidata": "Q135047429"
  },
  {
   "ids": {
@@ -1101,6 +1117,14 @@
  },
  {
   "ids": {
+   "igdb": "lumber-and-plunder",
+   "steam": "3750460"
+  },
+  "label_en": "Lumber and Plunder",
+  "wikidata": "Q135080429"
+ },
+ {
+  "ids": {
    "igdb": "running-train",
    "mobygames": "261583",
    "steam": "4630570"
@@ -1141,5 +1165,21 @@
   },
   "label_en": "Champions of Sparta",
   "wikidata": "Q141481429"
+ },
+ {
+  "ids": {
+   "igdb": "project-exhibitionist",
+   "steam": "4688700"
+  },
+  "label_en": "Project Exhibitionist",
+  "wikidata": "Q142313429"
+ },
+ {
+  "ids": {
+   "igdb": "halloween-on-goober-street",
+   "steam": "5279620"
+  },
+  "label_en": "Halloween on Goober Street",
+  "wikidata": "Q142317429"
  }
 ]

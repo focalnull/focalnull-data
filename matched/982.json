@@ -868,6 +868,15 @@
  },
  {
   "ids": {
+   "igdb": "craggenrock",
+   "mobygames": "252342",
+   "steam": "1889160"
+  },
+  "label_en": "Craggenrock",
+  "wikidata": "Q135020982"
+ },
+ {
+  "ids": {
    "epic": "beku-6423fb",
    "igdb": "beku",
    "pcgamingwiki": "Beku",
@@ -927,6 +936,14 @@
  },
  {
   "ids": {
+   "igdb": "the-tragedy-at-deer-creek",
+   "steam": "2771220"
+  },
+  "label_en": "The Tragedy at Deer Creek",
+  "wikidata": "Q135047982"
+ },
+ {
+  "ids": {
    "igdb": "escape-from-andromeda",
    "mobygames": "216764",
    "steam": "2841050"
@@ -966,6 +983,22 @@
   },
   "label_en": "Joy Life 4",
   "wikidata": "Q135055982"
+ },
+ {
+  "ids": {
+   "igdb": "jumpmap",
+   "steam": "3058710"
+  },
+  "label_en": "JumpMap",
+  "wikidata": "Q135056982"
+ },
+ {
+  "ids": {
+   "igdb": "arcade-galaxy--2",
+   "steam": "3090620"
+  },
+  "label_en": "Arcade Galaxy",
+  "wikidata": "Q135057982"
  },
  {
   "ids": {
@@ -1017,11 +1050,27 @@
  },
  {
   "ids": {
+   "igdb": "cohen-1939",
+   "steam": "3582120"
+  },
+  "label_en": "Cohen 1939",
+  "wikidata": "Q135076982"
+ },
+ {
+  "ids": {
    "igdb": "booklets-big-story",
    "steam": "3622510"
   },
   "label_en": "Booklet's Big Story",
   "wikidata": "Q135077982"
+ },
+ {
+  "ids": {
+   "igdb": "mech-builder-3d",
+   "steam": "3667150"
+  },
+  "label_en": "Mech Builder 3D",
+  "wikidata": "Q135078982"
  },
  {
   "ids": {
@@ -1087,5 +1136,21 @@
   },
   "label_en": "Hentai Sexy Nurse",
   "wikidata": "Q141481982"
+ },
+ {
+  "ids": {
+   "igdb": "berserker-onslaught",
+   "steam": "4337210"
+  },
+  "label_en": "Berserker Onslaught",
+  "wikidata": "Q142313982"
+ },
+ {
+  "ids": {
+   "igdb": "the-azure-one",
+   "steam": "4354300"
+  },
+  "label_en": "The Azure One",
+  "wikidata": "Q142316982"
  }
 ]

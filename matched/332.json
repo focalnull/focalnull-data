@@ -1083,6 +1083,30 @@
  },
  {
   "ids": {
+   "igdb": "addy",
+   "steam": "3637820"
+  },
+  "label_en": "Addy",
+  "wikidata": "Q135078332"
+ },
+ {
+  "ids": {
+   "igdb": "who-summoned-it",
+   "steam": "3682850"
+  },
+  "label_en": "Who Summoned It?",
+  "wikidata": "Q135079332"
+ },
+ {
+  "ids": {
+   "igdb": "fire-state",
+   "steam": "3738830"
+  },
+  "label_en": "Bodycam Onrecord",
+  "wikidata": "Q135080332"
+ },
+ {
+  "ids": {
    "igdb": "defect-detector",
    "steam": "2128830"
   },

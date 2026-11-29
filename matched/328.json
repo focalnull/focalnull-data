@@ -949,6 +949,14 @@
  },
  {
   "ids": {
+   "igdb": "connie-and-the-essence-of-chaos",
+   "steam": "2958210"
+  },
+  "label_en": "Connie and the Essence of Chaos",
+  "wikidata": "Q134965328"
+ },
+ {
+  "ids": {
    "pcgamingwiki": "Super_Lolicon_Puzzle_Simulator_2019",
    "steam": "973300"
   },
@@ -978,6 +986,14 @@
   },
   "label_en": "Unchosen: Forsaken",
   "wikidata": "Q134994328"
+ },
+ {
+  "ids": {
+   "igdb": "skelost",
+   "steam": "1551460"
+  },
+  "label_en": "Skelost",
+  "wikidata": "Q134995328"
  },
  {
   "ids": {
@@ -1112,6 +1128,14 @@
  },
  {
   "ids": {
+   "igdb": "disc-golf-masters",
+   "steam": "2819400"
+  },
+  "label_en": "Disc Golf Masters",
+  "wikidata": "Q135049328"
+ },
+ {
+  "ids": {
    "howlongtobeat": "152689",
    "igdb": "maple-and-rufus-the-water-robbery",
    "steam": "2851420"
@@ -1179,11 +1203,27 @@
  },
  {
   "ids": {
+   "igdb": "byteworld--1",
+   "steam": "3279000"
+  },
+  "label_en": "BYTEWORLD",
+  "wikidata": "Q135064328"
+ },
+ {
+  "ids": {
    "mobygames": "236451",
    "steam": "3336760"
   },
   "label_en": "The Feast of the End - A Night of Domination with Temptation and Terror -",
   "wikidata": "Q135066328"
+ },
+ {
+  "ids": {
+   "igdb": "the-retrospection-of-tomorrow",
+   "steam": "3376860"
+  },
+  "label_en": "The Retrospection Of Tomorrow",
+  "wikidata": "Q135071328"
  },
  {
   "ids": {
@@ -1219,6 +1259,23 @@
  },
  {
   "ids": {
+   "howlongtobeat": "170006",
+   "igdb": "bookbinding",
+   "steam": "3555780"
+  },
+  "label_en": "Bookbinding",
+  "wikidata": "Q135076328"
+ },
+ {
+  "ids": {
+   "igdb": "hate-you",
+   "steam": "3637770"
+  },
+  "label_en": "Hate You",
+  "wikidata": "Q135078328"
+ },
+ {
+  "ids": {
    "igdb": "furry-boss",
    "steam": "2089060"
   },
@@ -1250,5 +1307,29 @@
   },
   "label_en": "Spy Guy Memory Fantasy",
   "wikidata": "Q141480328"
+ },
+ {
+  "ids": {
+   "igdb": "traders-life-simulator",
+   "steam": "4235160"
+  },
+  "label_en": "Traders Life Simulator",
+  "wikidata": "Q141481328"
+ },
+ {
+  "ids": {
+   "igdb": "byakuya-museum",
+   "steam": "2399910"
+  },
+  "label_en": "Byakuya Museum",
+  "wikidata": "Q142313328"
+ },
+ {
+  "ids": {
+   "igdb": "unlight-schizochronicle",
+   "steam": "816810"
+  },
+  "label_en": "Unlight:SchizoChronicle",
+  "wikidata": "Q142317328"
  }
 ]

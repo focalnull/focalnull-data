@@ -1131,6 +1131,14 @@
  },
  {
   "ids": {
+   "igdb": "the-herd",
+   "steam": "2933210"
+  },
+  "label_en": "The Herd",
+  "wikidata": "Q135052787"
+ },
+ {
+  "ids": {
    "igdb": "x-run-3",
    "steam": "2996320"
   },
@@ -1196,11 +1204,27 @@
  },
  {
   "ids": {
+   "igdb": "set-a-watch-digital-edition",
+   "steam": "3493430"
+  },
+  "label_en": "Set a Watch: Digital Edition",
+  "wikidata": "Q135074787"
+ },
+ {
+  "ids": {
    "igdb": "dinos-td",
    "steam": "3533920"
   },
   "label_en": "Dinos TD",
   "wikidata": "Q135075787"
+ },
+ {
+  "ids": {
+   "igdb": "project-num",
+   "steam": "3614620"
+  },
+  "label_en": "Project: Num",
+  "wikidata": "Q135077787"
  },
  {
   "ids": {
@@ -1261,5 +1285,21 @@
   },
   "label_en": "100 Sherwood Cats",
   "wikidata": "Q141481787"
+ },
+ {
+  "ids": {
+   "igdb": "hariti",
+   "steam": "4018740"
+  },
+  "label_en": "Hariti",
+  "wikidata": "Q142313787"
+ },
+ {
+  "ids": {
+   "igdb": "deck-and-conn",
+   "steam": "3828500"
+  },
+  "label_en": "Deck & Conn",
+  "wikidata": "Q142316787"
  }
 ]

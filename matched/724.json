@@ -69,7 +69,7 @@
   "enwiki": "WWF WrestleMania (1989 video game)",
   "ids": {
    "igdb": "wwf-wrestlemania",
-   "mobygames": "4835",
+   "mobygames": "10520",
    "pcgamingwiki": "WWF_WrestleMania:_The_Arcade_Game"
   },
   "label_en": "WWF WrestleMania",
@@ -956,6 +956,25 @@
  },
  {
   "ids": {
+   "igdb": "mesozoikum",
+   "steam": "1680540"
+  },
+  "label_en": "MESOZOIKUM",
+  "wikidata": "Q135022724"
+ },
+ {
+  "ids": {
+   "gog": "game/cop_bastard",
+   "howlongtobeat": "166892",
+   "igdb": "cop-bastard",
+   "pcgamingwiki": "Cop_Bastard",
+   "steam": "1742440"
+  },
+  "label_en": "COP BASTARD",
+  "wikidata": "Q135023724"
+ },
+ {
+  "ids": {
    "igdb": "fliese",
    "steam": "2264550"
   },
@@ -993,6 +1012,14 @@
   },
   "label_en": "Nebula Flow",
   "wikidata": "Q135043724"
+ },
+ {
+  "ids": {
+   "igdb": "poor-artifact-maker",
+   "steam": "2685350"
+  },
+  "label_en": "POOR ARTIFACT MAKER",
+  "wikidata": "Q135045724"
  },
  {
   "ids": {
@@ -1102,6 +1129,22 @@
  },
  {
   "ids": {
+   "igdb": "stolen-realm-survivors",
+   "steam": "3228580"
+  },
+  "label_en": "Stolen Realm Survivors",
+  "wikidata": "Q135062724"
+ },
+ {
+  "ids": {
+   "igdb": "p-dot-a-c-dot-k-post-apocalyptic-cleaning-kit",
+   "steam": "3286440"
+  },
+  "label_en": "P.A.C.K. :: Post Apocalyptic Cleaning Kit",
+  "wikidata": "Q135064724"
+ },
+ {
+  "ids": {
    "igdb": "death-by-chatter",
    "mobygames": "258542",
    "steam": "3318380"
@@ -1119,10 +1162,26 @@
  },
  {
   "ids": {
+   "igdb": "treeplanter",
+   "steam": "3531490"
+  },
+  "label_en": "Treeplanter",
+  "wikidata": "Q135075724"
+ },
+ {
+  "ids": {
    "steam": "3571630"
   },
   "label_en": "Timeborn",
   "wikidata": "Q135076724"
+ },
+ {
+  "ids": {
+   "igdb": "16-cyber-personalities-survivors",
+   "steam": "3612110"
+  },
+  "label_en": "16 Cyber-Personalities: Survivors",
+  "wikidata": "Q135077724"
  },
  {
   "ids": {
@@ -1186,5 +1245,21 @@
   },
   "label_en": "Futa: Beer & Sex",
   "wikidata": "Q141800724"
+ },
+ {
+  "ids": {
+   "igdb": "paper-kite-threads-of-longing",
+   "steam": "3620740"
+  },
+  "label_en": "Paper Kite: Threads of Longing",
+  "wikidata": "Q142316724"
+ },
+ {
+  "ids": {
+   "igdb": "magic-forge-tycoon",
+   "steam": "3073070"
+  },
+  "label_en": "Magic Forge Tycoon",
+  "wikidata": "Q142317724"
  }
 ]

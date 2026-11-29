@@ -1299,6 +1299,14 @@
  },
  {
   "ids": {
+   "igdb": "love-surge",
+   "steam": "3612670"
+  },
+  "label_en": "Love Surge!",
+  "wikidata": "Q135077740"
+ },
+ {
+  "ids": {
    "igdb": "rise-from-ruin",
    "steam": "3703100"
   },
@@ -1369,5 +1377,13 @@
  {
   "label_en": "Good Pizza, Great Pizza+",
   "wikidata": "Q141914740"
+ },
+ {
+  "ids": {
+   "igdb": "ghosts-keep-out",
+   "steam": "4785570"
+  },
+  "label_en": "Ghosts Keep Out",
+  "wikidata": "Q142316740"
  }
 ]

@@ -886,6 +886,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "160593",
+   "igdb": "steel-hunters",
+   "pcgamingwiki": "Steel_Hunters",
+   "steam": "1691340"
+  },
+  "label_en": "Steel Hunters",
+  "wikidata": "Q131436046"
+ },
+ {
+  "ids": {
    "igdb": "what-the-pak",
    "steam": "2752710"
   },
@@ -934,6 +944,14 @@
   },
   "label_en": "Invasion Resistance 2",
   "wikidata": "Q134990046"
+ },
+ {
+  "ids": {
+   "igdb": "oddfauna-secret-of-the-terrabeast",
+   "steam": "1525290"
+  },
+  "label_en": "OddFauna : Secret of the Terrabeast",
+  "wikidata": "Q134991046"
  },
  {
   "ids": {
@@ -1160,6 +1178,15 @@
  },
  {
   "ids": {
+   "igdb": "the-walking-trade",
+   "pcgamingwiki": "The_Walking_Trade",
+   "steam": "3398110"
+  },
+  "label_en": "The Walking Trade",
+  "wikidata": "Q135072046"
+ },
+ {
+  "ids": {
    "mobygames": "237832",
    "steam": "3463900"
   },
@@ -1173,6 +1200,22 @@
   },
   "label_en": "Hollowroot",
   "wikidata": "Q135078046"
+ },
+ {
+  "ids": {
+   "igdb": "the-you-quiz",
+   "steam": "3669740"
+  },
+  "label_en": "Mail it to the King!",
+  "wikidata": "Q135079046"
+ },
+ {
+  "ids": {
+   "igdb": "pereelous",
+   "steam": "3719900"
+  },
+  "label_en": "Pereelous",
+  "wikidata": "Q135080046"
  },
  {
   "ids": {
@@ -1230,5 +1273,29 @@
   },
   "label_en": "CPU Invaders: Cyber Arcade",
   "wikidata": "Q141482046"
+ },
+ {
+  "ids": {
+   "igdb": "arisen-force-life-devotee-of-wukong",
+   "steam": "3279120"
+  },
+  "label_en": "Arisen Force: Life Devotee of Wukong",
+  "wikidata": "Q142313046"
+ },
+ {
+  "ids": {
+   "igdb": "monster-commanders",
+   "steam": "3029830"
+  },
+  "label_en": "Monster Commanders",
+  "wikidata": "Q142314046"
+ },
+ {
+  "ids": {
+   "igdb": "find-cats-in-the-casino",
+   "steam": "3822700"
+  },
+  "label_en": "Find Cats in the Casino",
+  "wikidata": "Q142317046"
  }
 ]

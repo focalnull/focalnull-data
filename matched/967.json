@@ -847,6 +847,14 @@
  },
  {
   "ids": {
+   "igdb": "bangkok-story-a-stray-dog",
+   "steam": "2121450"
+  },
+  "label_en": "Bangkok Story: A Stray Dog",
+  "wikidata": "Q135013967"
+ },
+ {
+  "ids": {
    "igdb": "aery-vr-dreamscape",
    "mobygames": "201844",
    "steam": "2173660"
@@ -1025,11 +1033,27 @@
  },
  {
   "ids": {
+   "igdb": "the-greys-human-abductions",
+   "steam": "3206550"
+  },
+  "label_en": "The Greys: Human Abductions",
+  "wikidata": "Q135061967"
+ },
+ {
+  "ids": {
    "igdb": "sweet-cinema",
    "steam": "3237040"
   },
   "label_en": "Sweet Cinema",
   "wikidata": "Q135062967"
+ },
+ {
+  "ids": {
+   "igdb": "it-specialist-simulator",
+   "steam": "3266090"
+  },
+  "label_en": "IT Specialist Simulator",
+  "wikidata": "Q135063967"
  },
  {
   "ids": {
@@ -1066,12 +1090,37 @@
  },
  {
   "ids": {
+   "igdb": "run-veggies",
+   "steam": "3461090"
+  },
+  "label_en": "Run, Veggies!",
+  "wikidata": "Q135073967"
+ },
+ {
+  "ids": {
    "igdb": "my-cozy-room",
    "mobygames": "244681",
    "steam": "3501510"
   },
   "label_en": "My Cozy Room",
   "wikidata": "Q135074967"
+ },
+ {
+  "ids": {
+   "igdb": "cozy-game-restoration",
+   "pcgamingwiki": "Cozy_Game_Restoration",
+   "steam": "3581230"
+  },
+  "label_en": "Cozy Game Restoration",
+  "wikidata": "Q135076967"
+ },
+ {
+  "ids": {
+   "igdb": "signal-intentions",
+   "steam": "3666670"
+  },
+  "label_en": "Signal Intentions",
+  "wikidata": "Q135078967"
  },
  {
   "ids": {
@@ -1103,5 +1152,29 @@
  {
   "label_en": "Auto Tanque",
   "wikidata": "Q141981967"
+ },
+ {
+  "ids": {
+   "igdb": "fooles-world",
+   "steam": "5134970"
+  },
+  "label_en": "Foole's World",
+  "wikidata": "Q142313967"
+ },
+ {
+  "ids": {
+   "igdb": "just-keep-fishing",
+   "steam": "4601160"
+  },
+  "label_en": "Just Keep Fishing",
+  "wikidata": "Q142315967"
+ },
+ {
+  "ids": {
+   "igdb": "order-the-new-dawn",
+   "steam": "3080070"
+  },
+  "label_en": "Order: The New Dawn",
+  "wikidata": "Q142316967"
  }
 ]

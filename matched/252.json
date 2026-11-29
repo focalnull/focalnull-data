@@ -918,6 +918,17 @@
  },
  {
   "ids": {
+   "epic": "mad-king-redemption-163145",
+   "gog": "game/mad_king_redemption",
+   "igdb": "mad-king-redemption",
+   "pcgamingwiki": "Mad_King_Redemption",
+   "steam": "2369580"
+  },
+  "label_en": "Mad King Redemption",
+  "wikidata": "Q135029252"
+ },
+ {
+  "ids": {
    "igdb": "audsdg",
    "steam": "2423770"
   },
@@ -997,6 +1008,17 @@
   },
   "label_en": "The Corridors",
   "wikidata": "Q135049252"
+ },
+ {
+  "ids": {
+   "gog": "game/mohrta",
+   "howlongtobeat": "149761",
+   "igdb": "mohrta",
+   "pcgamingwiki": "Mohrta",
+   "steam": "2881610"
+  },
+  "label_en": "Mohrta",
+  "wikidata": "Q135051252"
  },
  {
   "ids": {
@@ -1155,5 +1177,29 @@
  {
   "label_en": "Block Blast!+",
   "wikidata": "Q141931252"
+ },
+ {
+  "ids": {
+   "igdb": "guns-and-nuns-storming-hell",
+   "steam": "3818000"
+  },
+  "label_en": "Guns and Nuns: Storming Hell",
+  "wikidata": "Q142313252"
+ },
+ {
+  "ids": {
+   "igdb": "ai-pixel-battle",
+   "steam": "3994120"
+  },
+  "label_en": "AI Pixel Battle",
+  "wikidata": "Q142316252"
+ },
+ {
+  "ids": {
+   "igdb": "fleshbreak",
+   "steam": "4175650"
+  },
+  "label_en": "Fleshbreak",
+  "wikidata": "Q142317252"
  }
 ]

@@ -709,6 +709,25 @@
   "wikidata": "Q126697571"
  },
  {
+  "ids": {
+   "igdb": "painted-in-blood",
+   "steam": "2954080"
+  },
+  "label_en": "Painted In Blood",
+  "wikidata": "Q130366571"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "114595",
+   "igdb": "cleared-hot",
+   "metacritic": "cleared-hot",
+   "pcgamingwiki": "Cleared_Hot",
+   "steam": "1710820"
+  },
+  "label_en": "Cleared Hot",
+  "wikidata": "Q130481571"
+ },
+ {
   "label_en": "Lost Survivors – Island Game",
   "wikidata": "Q130485571"
  },
@@ -749,6 +768,15 @@
   },
   "label_en": "Elastic Fantastic",
   "wikidata": "Q134990571"
+ },
+ {
+  "ids": {
+   "epic": "lighthouse-of-madness-d7429f",
+   "igdb": "lighthouse-of-madness",
+   "steam": "1564060"
+  },
+  "label_en": "Lighthouse of Madness",
+  "wikidata": "Q134991571"
  },
  {
   "ids": {
@@ -899,6 +927,14 @@
  },
  {
   "ids": {
+   "igdb": "reality-drift",
+   "steam": "3078120"
+  },
+  "label_en": "Reality Drift",
+  "wikidata": "Q135057571"
+ },
+ {
+  "ids": {
    "steam": "3106520"
   },
   "label_en": "EarthRoyale 3",
@@ -947,6 +983,14 @@
  },
  {
   "ids": {
+   "igdb": "spin-forward",
+   "steam": "3343940"
+  },
+  "label_en": "Spin Forward",
+  "wikidata": "Q135066571"
+ },
+ {
+  "ids": {
    "igdb": "deep-siege",
    "steam": "3384270"
   },
@@ -990,6 +1034,23 @@
   },
   "label_en": "Liminality",
   "wikidata": "Q135077571"
+ },
+ {
+  "ids": {
+   "igdb": "cuddle-corner",
+   "steam": "3647690"
+  },
+  "label_en": "Cuddle Corner",
+  "wikidata": "Q135078571"
+ },
+ {
+  "ids": {
+   "igdb": "ego--2",
+   "mobygames": "79250",
+   "steam": "3692680"
+  },
+  "label_en": "EGO",
+  "wikidata": "Q135079571"
  },
  {
   "ids": {
@@ -1047,5 +1108,13 @@
   },
   "label_en": "Dungeon Munchies 2",
   "wikidata": "Q141678571"
+ },
+ {
+  "ids": {
+   "igdb": "we-used-to-play-here",
+   "steam": "3998890"
+  },
+  "label_en": "We Used to Play Here",
+  "wikidata": "Q142317571"
  }
 ]

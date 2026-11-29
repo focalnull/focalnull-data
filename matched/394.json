@@ -1027,6 +1027,14 @@
  },
  {
   "ids": {
+   "igdb": "explosive-track",
+   "steam": "2194480"
+  },
+  "label_en": "Explosive Track - Crazy Action Arcade Racing",
+  "wikidata": "Q135015394"
+ },
+ {
+  "ids": {
    "epic": "lifespace-traveler-1cc49a",
    "howlongtobeat": "137136",
    "igdb": "lifespace-traveler",
@@ -1071,6 +1079,14 @@
  },
  {
   "ids": {
+   "igdb": "slenderman-unbecoming",
+   "steam": "1719420"
+  },
+  "label_en": "Slenderman: Unbecoming",
+  "wikidata": "Q135023394"
+ },
+ {
+  "ids": {
    "igdb": "dark-magician",
    "steam": "1783150"
   },
@@ -1095,6 +1111,14 @@
  },
  {
   "ids": {
+   "igdb": "heist-haven",
+   "steam": "2334410"
+  },
+  "label_en": "Heist Haven",
+  "wikidata": "Q135027394"
+ },
+ {
+  "ids": {
    "igdb": "toon-tumble",
    "steam": "2372110"
   },
@@ -1116,6 +1140,15 @@
   },
   "label_en": "Recordance",
   "wikidata": "Q135031394"
+ },
+ {
+  "ids": {
+   "igdb": "the-posthumous-investigation",
+   "mobygames": "248806",
+   "steam": "2466900"
+  },
+  "label_en": "The Posthumous Investigation",
+  "wikidata": "Q135032394"
  },
  {
   "ids": {
@@ -1231,6 +1264,15 @@
   },
   "label_en": "Night of the Witch's Invasion",
   "wikidata": "Q135074394"
+ },
+ {
+  "ids": {
+   "igdb": "agent-sirius",
+   "mobygames": "259210",
+   "steam": "3517070"
+  },
+  "label_en": "Agent Sirius",
+  "wikidata": "Q135075394"
  },
  {
   "ids": {

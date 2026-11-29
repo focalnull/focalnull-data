@@ -952,6 +952,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "128666",
+   "igdb": "ars-notoria",
+   "steam": "2074620"
+  },
+  "label_en": "Ars Notoria",
+  "wikidata": "Q135018661"
+ },
+ {
+  "ids": {
    "igdb": "a-terrible-place",
    "steam": "2262410"
   },
@@ -981,6 +990,16 @@
   },
   "label_en": "Unibat",
   "wikidata": "Q135031661"
+ },
+ {
+  "ids": {
+   "gog": "game/soulquest",
+   "howlongtobeat": "144802",
+   "igdb": "soulquest--1",
+   "steam": "2512450"
+  },
+  "label_en": "SoulQuest",
+  "wikidata": "Q135033661"
  },
  {
   "ids": {
@@ -1018,6 +1037,24 @@
   },
   "label_en": "Mute Crimson DX",
   "wikidata": "Q135049661"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "168555",
+   "igdb": "oddcore",
+   "steam": "2896260"
+  },
+  "label_en": "ODDCORE",
+  "wikidata": "Q135051661"
+ },
+ {
+  "ids": {
+   "epic": "the-netcode-conflict-f81ae2",
+   "igdb": "the-netcode-conflict",
+   "steam": "2929550"
+  },
+  "label_en": "The Netcode Conflict",
+  "wikidata": "Q135052661"
  },
  {
   "ids": {
@@ -1196,5 +1233,21 @@
   },
   "label_en": "Speed Rivals: Model Trains",
   "wikidata": "Q141481661"
+ },
+ {
+  "ids": {
+   "igdb": "dread-neighbor",
+   "steam": "4111260"
+  },
+  "label_en": "Dread Neighbor",
+  "wikidata": "Q142313661"
+ },
+ {
+  "ids": {
+   "igdb": "nations--1",
+   "steam": "3898040"
+  },
+  "label_en": "Nations",
+  "wikidata": "Q142316661"
  }
 ]

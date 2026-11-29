@@ -988,6 +988,14 @@
  },
  {
   "ids": {
+   "igdb": "annum-crossroads",
+   "steam": "1181690"
+  },
+  "label_en": "Annum Crossroads",
+  "wikidata": "Q134967973"
+ },
+ {
+  "ids": {
    "igdb": "pursuit-of-redemption",
    "steam": "1313630"
   },
@@ -1119,6 +1127,14 @@
  },
  {
   "ids": {
+   "igdb": "darts-vr2-bullseye",
+   "steam": "2873180"
+  },
+  "label_en": "Darts VR 2: Bullseye",
+  "wikidata": "Q135050973"
+ },
+ {
+  "ids": {
    "igdb": "fish-idle-2-underwater-mystery",
    "steam": "2971510"
   },
@@ -1175,6 +1191,14 @@
  },
  {
   "ids": {
+   "igdb": "puni-the-florist",
+   "steam": "3396290"
+  },
+  "label_en": "Puni the Florist",
+  "wikidata": "Q135071973"
+ },
+ {
+  "ids": {
    "igdb": "any-castle",
    "steam": "3429720"
   },
@@ -1195,6 +1219,14 @@
   },
   "label_en": "Bathroom",
   "wikidata": "Q135074973"
+ },
+ {
+  "ids": {
+   "igdb": "the-journey-east-and-west",
+   "steam": "3666920"
+  },
+  "label_en": "The Journey East and West",
+  "wikidata": "Q135078973"
  },
  {
   "ids": {
@@ -1277,5 +1309,29 @@
  {
   "label_en": "Invasão",
   "wikidata": "Q141981973"
+ },
+ {
+  "ids": {
+   "igdb": "russi-dot-a-simulator",
+   "steam": "893950"
+  },
+  "label_en": "Russi.a Simulator",
+  "wikidata": "Q142313973"
+ },
+ {
+  "ids": {
+   "igdb": "tunnel-escape-fates-entwined",
+   "steam": "4285110"
+  },
+  "label_en": "Tunnel Escape Fates Entwined",
+  "wikidata": "Q142315973"
+ },
+ {
+  "ids": {
+   "igdb": "phuy--1",
+   "steam": "4132280"
+  },
+  "label_en": "Phuy",
+  "wikidata": "Q142316973"
  }
 ]

@@ -1136,6 +1136,14 @@
  },
  {
   "ids": {
+   "igdb": "color-breakers-2",
+   "steam": "2876640"
+  },
+  "label_en": "Color Breakers 2",
+  "wikidata": "Q135051088"
+ },
+ {
+  "ids": {
    "igdb": "just-futanari-2",
    "mobygames": "227648",
    "steam": "3004880"
@@ -1150,6 +1158,16 @@
   },
   "label_en": "Jasper Redds vs The Ares Belt",
   "wikidata": "Q135056088"
+ },
+ {
+  "ids": {
+   "gog": "game/shes_leaving",
+   "igdb": "shes-leaving",
+   "pcgamingwiki": "She's_Leaving",
+   "steam": "3062610"
+  },
+  "label_en": "She's Leaving",
+  "wikidata": "Q135057088"
  },
  {
   "ids": {
@@ -1215,6 +1233,14 @@
  },
  {
   "ids": {
+   "igdb": "middenmoon",
+   "steam": "3722000"
+  },
+  "label_en": "middenmoon",
+  "wikidata": "Q135080088"
+ },
+ {
+  "ids": {
    "igdb": "before-dark",
    "mobygames": "168675",
    "steam": "1440370"
@@ -1273,5 +1299,29 @@
   },
   "label_en": "Battle Puzzle 2048: Queens of the Abyss",
   "wikidata": "Q141481088"
+ },
+ {
+  "ids": {
+   "igdb": "absolutely-nothing-good",
+   "steam": "4761550"
+  },
+  "label_en": "Absolutely Nothing Good",
+  "wikidata": "Q141482088"
+ },
+ {
+  "ids": {
+   "igdb": "fishing-inc",
+   "steam": "4126480"
+  },
+  "label_en": "Fishing Inc",
+  "wikidata": "Q142313088"
+ },
+ {
+  "ids": {
+   "igdb": "freefall-95",
+   "steam": "4144510"
+  },
+  "label_en": "Freefall '95",
+  "wikidata": "Q142317088"
  }
 ]

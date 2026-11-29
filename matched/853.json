@@ -1243,6 +1243,14 @@
  },
  {
   "ids": {
+   "igdb": "the-visitor-effect",
+   "steam": "2766330"
+  },
+  "label_en": "The Visitor Effect: Not an experiment",
+  "wikidata": "Q135047853"
+ },
+ {
+  "ids": {
    "igdb": "hentai-senpai-cosmic-beauties",
    "mobygames": "224388",
    "steam": "2804250"
@@ -1276,6 +1284,14 @@
   },
   "label_en": "Botworld Odyssey",
   "wikidata": "Q135052853"
+ },
+ {
+  "ids": {
+   "igdb": "level-down--1",
+   "steam": "2966910"
+  },
+  "label_en": "Level Down",
+  "wikidata": "Q135053853"
  },
  {
   "ids": {
@@ -1324,6 +1340,14 @@
   },
   "label_en": "Robo Tennis",
   "wikidata": "Q135065853"
+ },
+ {
+  "ids": {
+   "igdb": "anomaly-13",
+   "steam": "3392380"
+  },
+  "label_en": "Anomaly 13",
+  "wikidata": "Q135071853"
  },
  {
   "ids": {
@@ -1416,5 +1440,29 @@
   },
   "label_en": "Death Run",
   "wikidata": "Q141481853"
+ },
+ {
+  "ids": {
+   "igdb": "the-narcotic-operation",
+   "steam": "3785560"
+  },
+  "label_en": "The Narcotic Operation",
+  "wikidata": "Q142313853"
+ },
+ {
+  "ids": {
+   "igdb": "final-war",
+   "steam": "3689850"
+  },
+  "label_en": "Final War",
+  "wikidata": "Q142316853"
+ },
+ {
+  "ids": {
+   "igdb": "tavern-talk-stories-dreamwalker",
+   "steam": "3500880"
+  },
+  "label_en": "Tavern Talk Stories: Dreamwalker",
+  "wikidata": "Q142317853"
  }
 ]

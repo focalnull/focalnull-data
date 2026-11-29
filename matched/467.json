@@ -830,6 +830,14 @@
  },
  {
   "ids": {
+   "igdb": "rikua",
+   "steam": "2145280"
+  },
+  "label_en": "Rikua",
+  "wikidata": "Q135014467"
+ },
+ {
+  "ids": {
    "mobygames": "200294",
    "steam": "2242820"
   },
@@ -925,6 +933,14 @@
  },
  {
   "ids": {
+   "igdb": "raidkids",
+   "steam": "2505670"
+  },
+  "label_en": "RaidKids",
+  "wikidata": "Q135033467"
+ },
+ {
+  "ids": {
    "igdb": "she-fell-off",
    "steam": "2531540"
   },
@@ -958,6 +974,23 @@
  },
  {
   "ids": {
+   "igdb": "komadori-inn",
+   "mobygames": "258264",
+   "steam": "2789410"
+  },
+  "label_en": "Komadori Inn",
+  "wikidata": "Q135048467"
+ },
+ {
+  "ids": {
+   "igdb": "flash-diving",
+   "steam": "2823720"
+  },
+  "label_en": "Flash Diving",
+  "wikidata": "Q135049467"
+ },
+ {
+  "ids": {
    "mobygames": "224130",
    "steam": "2889290"
   },
@@ -979,6 +1012,14 @@
   },
   "label_en": "Touhou Picross ~ Nazrin's Puzzles",
   "wikidata": "Q135053467"
+ },
+ {
+  "ids": {
+   "igdb": "shadeys-quest",
+   "steam": "3041640"
+  },
+  "label_en": "Shadey's Quest",
+  "wikidata": "Q135056467"
  },
  {
   "ids": {
@@ -1029,6 +1070,15 @@
  },
  {
   "ids": {
+   "igdb": "case-records-lost-night",
+   "pcgamingwiki": "Case_Records:_Lost_Night",
+   "steam": "3520330"
+  },
+  "label_en": "CASE RECORDS: Lost Night",
+  "wikidata": "Q135075467"
+ },
+ {
+  "ids": {
    "steam": "3600940"
   },
   "label_en": "Hard Jump",
@@ -1069,6 +1119,14 @@
   },
   "label_en": "Red Chat Ritual: Tsumimi Time",
   "wikidata": "Q139378467"
+ },
+ {
+  "ids": {
+   "igdb": "forensics-crime-scene-detective",
+   "steam": "3765010"
+  },
+  "label_en": "Forensics: Crime Scene Detective",
+  "wikidata": "Q140380467"
  },
  {
   "ids": {

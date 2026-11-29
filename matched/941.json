@@ -1037,6 +1037,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "169503",
+   "igdb": "elengard-ascension",
+   "steam": "2017480"
+  },
+  "label_en": "Elengard: Ascension",
+  "wikidata": "Q135017941"
+ },
+ {
+  "ids": {
    "igdb": "computer-physics-simulator-2023",
    "steam": "1828550"
   },
@@ -1084,6 +1093,14 @@
   },
   "label_en": "Stellar Serenity",
   "wikidata": "Q135030941"
+ },
+ {
+  "ids": {
+   "igdb": "non-virtual-reality-games",
+   "steam": "2449320"
+  },
+  "label_en": "Non-Virtual Reality Games",
+  "wikidata": "Q135031941"
  },
  {
   "ids": {
@@ -1186,10 +1203,34 @@
  },
  {
   "ids": {
+   "igdb": "2-hours-later",
+   "steam": "3235920"
+  },
+  "label_en": "2 Hours Later",
+  "wikidata": "Q135062941"
+ },
+ {
+  "ids": {
+   "igdb": "contra-spem-spero",
+   "steam": "3294020"
+  },
+  "label_en": "Contra Spem Spero",
+  "wikidata": "Q135064941"
+ },
+ {
+  "ids": {
    "steam": "3356230"
   },
   "label_en": "Humble Holiday Horrors",
   "wikidata": "Q135066941"
+ },
+ {
+  "ids": {
+   "igdb": "reflections-of-the-void",
+   "steam": "3395360"
+  },
+  "label_en": "Reflections of the void",
+  "wikidata": "Q135071941"
  },
  {
   "ids": {
@@ -1216,6 +1257,14 @@
   },
   "label_en": "Find My Love",
   "wikidata": "Q135074941"
+ },
+ {
+  "ids": {
+   "igdb": "survivesmith",
+   "steam": "3540570"
+  },
+  "label_en": "Survivesmith",
+  "wikidata": "Q135075941"
  },
  {
   "ids": {
@@ -1303,5 +1352,21 @@
   },
   "label_en": "Container Terminal Simulator",
   "wikidata": "Q141973941"
+ },
+ {
+  "ids": {
+   "igdb": "gamer-girl-adventure",
+   "steam": "3879760"
+  },
+  "label_en": "Gamer Girl Adventure",
+  "wikidata": "Q142315941"
+ },
+ {
+  "ids": {
+   "igdb": "trail-and-error--1",
+   "steam": "4322960"
+  },
+  "label_en": "Trail & Error",
+  "wikidata": "Q142316941"
  }
 ]

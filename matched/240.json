@@ -982,6 +982,14 @@
  },
  {
   "ids": {
+   "igdb": "terrierble-logic",
+   "steam": "2423100"
+  },
+  "label_en": "Terrierble Logic",
+  "wikidata": "Q135031240"
+ },
+ {
+  "ids": {
    "epic": "ooze-the-great-and-powerful-574ab0",
    "igdb": "ooze-the-great-and-powerful",
    "steam": "2555480"
@@ -1046,6 +1054,14 @@
   },
   "label_en": "Chaser of Light",
   "wikidata": "Q135054240"
+ },
+ {
+  "ids": {
+   "igdb": "frog-holm",
+   "steam": "3034750"
+  },
+  "label_en": "Frog Holm",
+  "wikidata": "Q135056240"
  },
  {
   "ids": {
@@ -1132,6 +1148,14 @@
  },
  {
   "ids": {
+   "igdb": "deepstone-rift",
+   "steam": "3552840"
+  },
+  "label_en": "Deepstone Rift",
+  "wikidata": "Q135076240"
+ },
+ {
+  "ids": {
    "igdb": "tiny-dino",
    "steam": "3678750"
   },
@@ -1208,5 +1232,29 @@
   },
   "label_en": "Tung Sahur Supermarket Simulator",
   "wikidata": "Q141732240"
+ },
+ {
+  "ids": {
+   "igdb": "iron-blight",
+   "steam": "4001350"
+  },
+  "label_en": "Iron Blight",
+  "wikidata": "Q142313240"
+ },
+ {
+  "ids": {
+   "igdb": "lilly-knight-and-the-three-cities-of-lust",
+   "steam": "1197770"
+  },
+  "label_en": "Lilly Knight and the Three Cities of Lust",
+  "wikidata": "Q142314240"
+ },
+ {
+  "ids": {
+   "igdb": "service-with-a-shotgun",
+   "steam": "3777020"
+  },
+  "label_en": "Service With a Shotgun",
+  "wikidata": "Q142317240"
  }
 ]

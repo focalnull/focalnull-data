@@ -102,7 +102,7 @@
   "wikidata": "Q7775285"
  },
  {
-  "label_en": "Hard Puncher Hajime no Ippo",
+  "label_en": "Hard Puncher - Hajime no Ippo",
   "wikidata": "Q11327285"
  },
  {
@@ -985,6 +985,14 @@
  },
  {
   "ids": {
+   "igdb": "cat-summoner-block-puzzle",
+   "steam": "3735750"
+  },
+  "label_en": "Cat Summoner - Block Puzzle -",
+  "wikidata": "Q135080285"
+ },
+ {
+  "ids": {
    "igdb": "astroblaster",
    "steam": "2058250"
   },
@@ -998,6 +1006,18 @@
   },
   "label_en": "۩ Tomb of the Brave ۩",
   "wikidata": "Q135453285"
+ },
+ {
+  "ids": {
+   "epic": "legacy-of-kain-ascendance-69642d",
+   "gog": "game/legacy_of_kain_ascendance",
+   "igdb": "legacy-of-kain-ascendance",
+   "mobygames": "255130",
+   "pcgamingwiki": "Legacy_of_Kain:_Ascendance",
+   "steam": "4233530"
+  },
+  "label_en": "Legacy of Kain: Ascendance",
+  "wikidata": "Q138258285"
  },
  {
   "ids": {
@@ -1017,5 +1037,29 @@
  {
   "label_en": "Jikkyō Powerful Pro Yakyū 11 Chō Ketteiban",
   "wikidata": "Q142153285"
+ },
+ {
+  "ids": {
+   "igdb": "planetary-life",
+   "steam": "2471970"
+  },
+  "label_en": "Planetary Life",
+  "wikidata": "Q142313285"
+ },
+ {
+  "ids": {
+   "igdb": "sato-killing-time-chat-dot-exe",
+   "steam": "4232190"
+  },
+  "label_en": "Sato Killing Time Chat.exe",
+  "wikidata": "Q142314285"
+ },
+ {
+  "ids": {
+   "igdb": "goblin-gnome-horn",
+   "steam": "3675060"
+  },
+  "label_en": "Goblin Gnome Horn",
+  "wikidata": "Q142316285"
  }
 ]

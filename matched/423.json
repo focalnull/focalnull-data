@@ -979,6 +979,14 @@
  },
  {
   "ids": {
+   "igdb": "backpack-survivors",
+   "steam": "2294780"
+  },
+  "label_en": "Backpack Survivors",
+  "wikidata": "Q135026423"
+ },
+ {
+  "ids": {
    "igdb": "ai-dot-cybercraft",
    "steam": "2429630"
   },
@@ -1070,6 +1078,14 @@
  },
  {
   "ids": {
+   "igdb": "infinity-sweeper",
+   "steam": "3161400"
+  },
+  "label_en": "Infinity Sweeper",
+  "wikidata": "Q135060423"
+ },
+ {
+  "ids": {
    "igdb": "slimper",
    "steam": "3191390"
   },
@@ -1094,6 +1110,14 @@
  },
  {
   "ids": {
+   "igdb": "auridia",
+   "steam": "3443080"
+  },
+  "label_en": "Auridia",
+  "wikidata": "Q135073423"
+ },
+ {
+  "ids": {
    "igdb": "through-the-fog--1",
    "steam": "3560480"
   },
@@ -1107,6 +1131,23 @@
   },
   "label_en": "Zombie Demolition: Infinite Zombie Shooter",
   "wikidata": "Q135077423"
+ },
+ {
+  "ids": {
+   "igdb": "the-count-of-monte-clicker",
+   "steam": "3641940"
+  },
+  "label_en": "The Count of Monte Clicker",
+  "wikidata": "Q135078423"
+ },
+ {
+  "ids": {
+   "igdb": "uncanny-tales-1992",
+   "mobygames": "254806",
+   "steam": "3686940"
+  },
+  "label_en": "Uncanny Tales: 1992",
+  "wikidata": "Q135079423"
  },
  {
   "ids": {
@@ -1189,5 +1230,21 @@
   },
   "label_en": "Soul Balance",
   "wikidata": "Q141481423"
+ },
+ {
+  "ids": {
+   "igdb": "neat",
+   "steam": "4300090"
+  },
+  "label_en": "Neat",
+  "wikidata": "Q142313423"
+ },
+ {
+  "ids": {
+   "igdb": "ani-idle",
+   "steam": "3795920"
+  },
+  "label_en": "Ani Idle",
+  "wikidata": "Q142317423"
  }
 ]

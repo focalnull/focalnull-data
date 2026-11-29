@@ -423,6 +423,14 @@
   "wikidata": "Q109783923"
  },
  {
+  "ids": {
+   "igdb": "wild-ice",
+   "steam": "1572260"
+  },
+  "label_en": "Wild Ice",
+  "wikidata": "Q109789923"
+ },
+ {
   "enwiki": "The Quarry (video game)",
   "ids": {
    "howlongtobeat": "105741",
@@ -1208,6 +1216,14 @@
  },
  {
   "ids": {
+   "igdb": "pastopia",
+   "steam": "3264490"
+  },
+  "label_en": "Pastopia",
+  "wikidata": "Q135063923"
+ },
+ {
+  "ids": {
    "igdb": "dread-it",
    "steam": "3293300"
   },
@@ -1224,10 +1240,26 @@
  },
  {
   "ids": {
+   "igdb": "freezia",
+   "steam": "3355790"
+  },
+  "label_en": "FREEZIA",
+  "wikidata": "Q135066923"
+ },
+ {
+  "ids": {
    "steam": "3394890"
   },
   "label_en": "Amazing Tictactoe",
   "wikidata": "Q135071923"
+ },
+ {
+  "ids": {
+   "igdb": "touhou-volleyball-danmaku",
+   "steam": "3428330"
+  },
+  "label_en": "Touhou Volleyball Danmaku",
+  "wikidata": "Q135072923"
  },
  {
   "ids": {
@@ -1290,5 +1322,21 @@
   },
   "label_en": "Merge Hidden",
   "wikidata": "Q141481923"
+ },
+ {
+  "ids": {
+   "igdb": "no-fox-season",
+   "steam": "3759670"
+  },
+  "label_en": "No Fox Season",
+  "wikidata": "Q142315923"
+ },
+ {
+  "ids": {
+   "igdb": "insert-item-apocalypse",
+   "steam": "2991730"
+  },
+  "label_en": "Insert Item Apocalypse",
+  "wikidata": "Q142316923"
  }
 ]

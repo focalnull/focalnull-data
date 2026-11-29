@@ -1127,6 +1127,15 @@
  },
  {
   "ids": {
+   "igdb": "master-of-command",
+   "pcgamingwiki": "Master_of_Command",
+   "steam": "2878450"
+  },
+  "label_en": "Master of Command",
+  "wikidata": "Q135051153"
+ },
+ {
+  "ids": {
    "igdb": "rivers-of-chaos",
    "steam": "2914250"
   },
@@ -1166,6 +1175,15 @@
   },
   "label_en": "Choice Matters",
   "wikidata": "Q135058153"
+ },
+ {
+  "ids": {
+   "igdb": "skatehouse",
+   "pcgamingwiki": "Skatehouse",
+   "steam": "3153020"
+  },
+  "label_en": "Skatehouse",
+  "wikidata": "Q135060153"
  },
  {
   "ids": {
@@ -1224,6 +1242,14 @@
  },
  {
   "ids": {
+   "igdb": "legend-of-hiraq",
+   "steam": "3630620"
+  },
+  "label_en": "Legend of Hiraq",
+  "wikidata": "Q135078153"
+ },
+ {
+  "ids": {
    "steam": "3725520"
   },
   "label_en": "Ding!",
@@ -1273,5 +1299,29 @@
   },
   "label_en": "101 Cats in Vancouver",
   "wikidata": "Q141481153"
+ },
+ {
+  "ids": {
+   "igdb": "mahouteq",
+   "steam": "3793580"
+  },
+  "label_en": "Mahouteq!",
+  "wikidata": "Q142313153"
+ },
+ {
+  "ids": {
+   "igdb": "forgive-or-finalize",
+   "steam": "4478420"
+  },
+  "label_en": "Forgive or Finalize",
+  "wikidata": "Q142314153"
+ },
+ {
+  "ids": {
+   "igdb": "ploink",
+   "steam": "3929350"
+  },
+  "label_en": "Ploink",
+  "wikidata": "Q142317153"
  }
 ]

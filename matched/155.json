@@ -834,6 +834,15 @@
  },
  {
   "ids": {
+   "epic": "project-vesperi-c8d013",
+   "igdb": "project-vesperi",
+   "steam": "2536670"
+  },
+  "label_en": "Project Vesperi",
+  "wikidata": "Q134965155"
+ },
+ {
+  "ids": {
    "igdb": "our-defense-2021",
    "steam": "1358000"
   },
@@ -912,6 +921,14 @@
  },
  {
   "ids": {
+   "igdb": "beyond-r-rule-ripper",
+   "steam": "2551380"
+  },
+  "label_en": "Beyond R: Rule Ripper",
+  "wikidata": "Q135042155"
+ },
+ {
+  "ids": {
    "igdb": "i-want-to-go-home",
    "steam": "2634700"
   },
@@ -968,6 +985,14 @@
  },
  {
   "ids": {
+   "igdb": "tea-for-sana",
+   "steam": "2976880"
+  },
+  "label_en": "Tea for Sana",
+  "wikidata": "Q135054155"
+ },
+ {
+  "ids": {
    "igdb": "accident-liquidator",
    "steam": "3032630"
   },
@@ -981,6 +1006,23 @@
   },
   "label_en": "Kizunare Fable",
   "wikidata": "Q135057155"
+ },
+ {
+  "ids": {
+   "igdb": "warlord-awaji",
+   "steam": "3123060"
+  },
+  "label_en": "Warlord: Awaji",
+  "wikidata": "Q135059155"
+ },
+ {
+  "ids": {
+   "epic": "mushdash-75c4c9",
+   "igdb": "mush-dash",
+   "steam": "3153140"
+  },
+  "label_en": "Mush Dash",
+  "wikidata": "Q135060155"
  },
  {
   "ids": {
@@ -1033,6 +1075,22 @@
  },
  {
   "ids": {
+   "igdb": "negotiations-have-failed",
+   "steam": "3401430"
+  },
+  "label_en": "Negotiations Have Failed!",
+  "wikidata": "Q135072155"
+ },
+ {
+  "ids": {
+   "igdb": "black-pieces-move-first",
+   "steam": "3434710"
+  },
+  "label_en": "Black Pieces Move First",
+  "wikidata": "Q135073155"
+ },
+ {
+  "ids": {
    "steam": "3468450"
   },
   "label_en": "Blackjack & Hookers",
@@ -1061,6 +1119,14 @@
   },
   "label_en": "your cattle",
   "wikidata": "Q135077155"
+ },
+ {
+  "ids": {
+   "igdb": "little-witch-survivors",
+   "steam": "3630410"
+  },
+  "label_en": "Little Witch Survivors",
+  "wikidata": "Q135078155"
  },
  {
   "ids": {
@@ -1124,11 +1190,45 @@
   "wikidata": "Q141481155"
  },
  {
+  "ids": {
+   "howlongtobeat": "29957",
+   "igdb": "fetch",
+   "pcgamingwiki": "Fetch",
+   "steam": "549190"
+  },
+  "label_en": "Fetch",
+  "wikidata": "Q141613155"
+ },
+ {
   "label_en": "Little Prince Tyger",
   "wikidata": "Q141696155"
  },
  {
   "label_en": "Blopi World",
   "wikidata": "Q142227155"
+ },
+ {
+  "ids": {
+   "igdb": "love-wish-2",
+   "steam": "1174690"
+  },
+  "label_en": "Love Wish 2",
+  "wikidata": "Q142313155"
+ },
+ {
+  "ids": {
+   "igdb": "syn-chorus-01-the-new-life",
+   "steam": "2730530"
+  },
+  "label_en": "Syn-Chorus 01: The New Life",
+  "wikidata": "Q142314155"
+ },
+ {
+  "ids": {
+   "igdb": "bip-and-bop",
+   "steam": "4048740"
+  },
+  "label_en": "Bip and Bop",
+  "wikidata": "Q142317155"
  }
 ]

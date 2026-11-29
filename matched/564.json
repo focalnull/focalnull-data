@@ -122,7 +122,8 @@
   "ids": {
    "howlongtobeat": "2262",
    "igdb": "dash-of-destruction",
-   "metacritic": "dash-of-destruction"
+   "metacritic": "dash-of-destruction",
+   "mobygames": "38273"
   },
   "label_en": "Dash of Destruction",
   "wikidata": "Q5226564"
@@ -1189,6 +1190,14 @@
  },
  {
   "ids": {
+   "igdb": "zhigu-military-exorcist",
+   "steam": "2927030"
+  },
+  "label_en": "Zhigu Military Exorcist",
+  "wikidata": "Q135052564"
+ },
+ {
+  "ids": {
    "igdb": "somnifuge",
    "steam": "2957970"
   },
@@ -1221,10 +1230,26 @@
  },
  {
   "ids": {
+   "igdb": "echoes-of-the-architects",
+   "steam": "3136490"
+  },
+  "label_en": "Echoes of the Architects",
+  "wikidata": "Q135059564"
+ },
+ {
+  "ids": {
    "steam": "3165040"
   },
   "label_en": "Marshal: The End of The Western Era",
   "wikidata": "Q135060564"
+ },
+ {
+  "ids": {
+   "igdb": "welcome-to-elderfield",
+   "steam": "3195440"
+  },
+  "label_en": "Welcome to Elderfield",
+  "wikidata": "Q135061564"
  },
  {
   "ids": {
@@ -1276,11 +1301,36 @@
  },
  {
   "ids": {
+   "igdb": "recharge-rc-high-voltage",
+   "steam": "3484640"
+  },
+  "label_en": "ReCharge RC: High Voltage",
+  "wikidata": "Q135074564"
+ },
+ {
+  "ids": {
+   "igdb": "ai-and-the-demon-and-the-curse-of-lust",
+   "mobygames": "248708",
+   "steam": "3523690"
+  },
+  "label_en": "Ai & the Demon & the Curse of Lust",
+  "wikidata": "Q135075564"
+ },
+ {
+  "ids": {
    "igdb": "ascension-gamebook",
    "steam": "3647380"
   },
   "label_en": "Ascension Gamebook",
   "wikidata": "Q135078564"
+ },
+ {
+  "ids": {
+   "igdb": "fat-goblins",
+   "steam": "2450350"
+  },
+  "label_en": "Fat Goblins",
+  "wikidata": "Q135080564"
  },
  {
   "ids": {
@@ -1337,5 +1387,21 @@
   },
   "label_en": "Ski-E-O! Ski Resort Tycoon",
   "wikidata": "Q142166564"
+ },
+ {
+  "ids": {
+   "igdb": "mmo98",
+   "steam": "3907940"
+  },
+  "label_en": "MMO98",
+  "wikidata": "Q142313564"
+ },
+ {
+  "ids": {
+   "igdb": "post-office-tidy-up",
+   "steam": "5174540"
+  },
+  "label_en": "Post Office: Tidy Up",
+  "wikidata": "Q142317564"
  }
 ]

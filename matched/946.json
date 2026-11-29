@@ -914,6 +914,14 @@
  },
  {
   "ids": {
+   "igdb": "who-the-fuck-ate-grandma",
+   "steam": "1756100"
+  },
+  "label_en": "Who The Fuck Ate Grandma ?",
+  "wikidata": "Q135023946"
+ },
+ {
+  "ids": {
    "igdb": "grab-n-throw",
    "steam": "1813590"
   },
@@ -1045,6 +1053,14 @@
  },
  {
   "ids": {
+   "igdb": "sips-and-sonnets",
+   "steam": "3176190"
+  },
+  "label_en": "Sips and Sonnets",
+  "wikidata": "Q135060946"
+ },
+ {
+  "ids": {
    "steam": "3206110"
   },
   "label_en": "Beast Island",
@@ -1081,6 +1097,14 @@
   },
   "label_en": "Pest Control Simulator",
   "wikidata": "Q135072946"
+ },
+ {
+  "ids": {
+   "igdb": "witchs-brew-love-and-lattes",
+   "steam": "3621170"
+  },
+  "label_en": "Witch's Brew: Love and Lattes",
+  "wikidata": "Q135077946"
  },
  {
   "ids": {
@@ -1158,5 +1182,13 @@
   },
   "label_en": "Crownrats",
   "wikidata": "Q141481946"
+ },
+ {
+  "ids": {
+   "igdb": "gal-vs-village",
+   "steam": "4102700"
+  },
+  "label_en": "Gal Vs Village",
+  "wikidata": "Q142316946"
  }
 ]

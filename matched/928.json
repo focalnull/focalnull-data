@@ -975,6 +975,14 @@
  },
  {
   "ids": {
+   "igdb": "shadow-stalker",
+   "steam": "2364290"
+  },
+  "label_en": "Shadow Stalker",
+  "wikidata": "Q135028928"
+ },
+ {
+  "ids": {
    "igdb": "shark-shark--1",
    "mobygames": "212769",
    "steam": "2410640"
@@ -1138,6 +1146,15 @@
  },
  {
   "ids": {
+   "igdb": "backyard-digger",
+   "mobygames": "258534",
+   "steam": "3264640"
+  },
+  "label_en": "Backyard Digger",
+  "wikidata": "Q135063928"
+ },
+ {
+  "ids": {
    "igdb": "ad-astra-sci-fi-tower-defense",
    "steam": "3355750"
   },
@@ -1241,5 +1258,29 @@
   },
   "label_en": "Bombun",
   "wikidata": "Q141711928"
+ },
+ {
+  "ids": {
+   "igdb": "sort-the-capybaras",
+   "steam": "5130480"
+  },
+  "label_en": "Sort the Capybaras",
+  "wikidata": "Q142313928"
+ },
+ {
+  "ids": {
+   "igdb": "helena-cloud-district",
+   "steam": "5190580"
+  },
+  "label_en": "Helena: Cloud District",
+  "wikidata": "Q142315928"
+ },
+ {
+  "ids": {
+   "igdb": "this-is-golf",
+   "steam": "4450570"
+  },
+  "label_en": "This Is Golf",
+  "wikidata": "Q142316928"
  }
 ]

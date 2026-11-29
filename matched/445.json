@@ -902,6 +902,14 @@
  },
  {
   "ids": {
+   "igdb": "shopkeeper-simulator--1",
+   "steam": "1057580"
+  },
+  "label_en": "Shopkeeper Simulator",
+  "wikidata": "Q134967445"
+ },
+ {
+  "ids": {
    "igdb": "crazy-projectile",
    "steam": "1262790"
   },
@@ -1125,11 +1133,27 @@
  },
  {
   "ids": {
+   "igdb": "vestigia-joust",
+   "steam": "3220180"
+  },
+  "label_en": "Vestigia: Joust",
+  "wikidata": "Q135062445"
+ },
+ {
+  "ids": {
    "igdb": "switch-box",
    "steam": "3282350"
   },
   "label_en": "Switch Box",
   "wikidata": "Q135064445"
+ },
+ {
+  "ids": {
+   "igdb": "papercraft-tactics",
+   "steam": "3380700"
+  },
+  "label_en": "Papercraft Tactics",
+  "wikidata": "Q135071445"
  },
  {
   "ids": {
@@ -1150,11 +1174,27 @@
  },
  {
   "ids": {
+   "igdb": "rock-island",
+   "steam": "3561030"
+  },
+  "label_en": "Rock Island",
+  "wikidata": "Q135076445"
+ },
+ {
+  "ids": {
    "igdb": "invasive-species",
    "steam": "3643560"
   },
   "label_en": "Invasive Species",
   "wikidata": "Q135078445"
+ },
+ {
+  "ids": {
+   "igdb": "memoria-altera",
+   "steam": "3688120"
+  },
+  "label_en": "Memoria Altera",
+  "wikidata": "Q135079445"
  },
  {
   "ids": {
@@ -1230,5 +1270,29 @@
   },
   "label_en": "Forest Escape: Last Train",
   "wikidata": "Q142153445"
+ },
+ {
+  "ids": {
+   "igdb": "succubus-connect",
+   "steam": "1435010"
+  },
+  "label_en": "Succubus Connect!",
+  "wikidata": "Q142313445"
+ },
+ {
+  "ids": {
+   "igdb": "one-more-6ix",
+   "steam": "4168750"
+  },
+  "label_en": "One More 6ix",
+  "wikidata": "Q142316445"
+ },
+ {
+  "ids": {
+   "igdb": "syrup-2-candy-alchemy-rpg",
+   "steam": "3946750"
+  },
+  "label_en": "Syrup 2: Candy Alchemy RPG",
+  "wikidata": "Q142317445"
  }
 ]

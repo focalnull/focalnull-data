@@ -1021,6 +1021,22 @@
  },
  {
   "ids": {
+   "igdb": "quantum-beast",
+   "steam": "2893000"
+  },
+  "label_en": "Quantum Beast",
+  "wikidata": "Q135051585"
+ },
+ {
+  "ids": {
+   "igdb": "shop-town-dooter",
+   "steam": "2927710"
+  },
+  "label_en": "Shop Town Dooter",
+  "wikidata": "Q135052585"
+ },
+ {
+  "ids": {
    "igdb": "undead-paradise",
    "steam": "2958680"
   },
@@ -1076,11 +1092,27 @@
  },
  {
   "ids": {
+   "igdb": "mahjong-sex-and-girls",
+   "steam": "3196120"
+  },
+  "label_en": "Mahjong, Sex & Girls",
+  "wikidata": "Q135061585"
+ },
+ {
+  "ids": {
    "igdb": "broad-daylight",
    "steam": "3224560"
   },
   "label_en": "Broad Daylight",
   "wikidata": "Q135062585"
+ },
+ {
+  "ids": {
+   "igdb": "ortunia-mysteries-where-did-everybody-go",
+   "steam": "3284320"
+  },
+  "label_en": "Ortunia Mysteries: Where Did Everybody Go?",
+  "wikidata": "Q135064585"
  },
  {
   "ids": {
@@ -1124,6 +1156,14 @@
   },
   "label_en": "Robotic Arm Simulator",
   "wikidata": "Q135075585"
+ },
+ {
+  "ids": {
+   "igdb": "concerto-on-white-cajon-story",
+   "steam": "3693720"
+  },
+  "label_en": "Concerto on White: Cajon Story",
+  "wikidata": "Q135079585"
  },
  {
   "ids": {
@@ -1183,5 +1223,21 @@
   },
   "label_en": "FishPond",
   "wikidata": "Q141481585"
+ },
+ {
+  "ids": {
+   "igdb": "beach-defense-zombie-invasion",
+   "steam": "4754260"
+  },
+  "label_en": "Beach Defense: Zombie Invasion",
+  "wikidata": "Q142314585"
+ },
+ {
+  "ids": {
+   "igdb": "hydra-heli",
+   "steam": "3858850"
+  },
+  "label_en": "Hydra Heli",
+  "wikidata": "Q142317585"
  }
 ]

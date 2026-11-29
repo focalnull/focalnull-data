@@ -1026,6 +1026,22 @@
  },
  {
   "ids": {
+   "igdb": "galactic-speed-legends",
+   "steam": "1626450"
+  },
+  "label_en": "Galactic Speed Legends",
+  "wikidata": "Q134994565"
+ },
+ {
+  "ids": {
+   "igdb": "adaptory",
+   "steam": "2201620"
+  },
+  "label_en": "Adaptory",
+  "wikidata": "Q135015565"
+ },
+ {
+  "ids": {
    "igdb": "moonbeam",
    "steam": "2246410"
   },
@@ -1064,6 +1080,15 @@
   },
   "label_en": "Why Me",
   "wikidata": "Q135021565"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "114256",
+   "igdb": "a-sisters-journey",
+   "steam": "1730790"
+  },
+  "label_en": "A Sister's Journey",
+  "wikidata": "Q135023565"
  },
  {
   "ids": {
@@ -1195,6 +1220,30 @@
  },
  {
   "ids": {
+   "igdb": "bards-fault",
+   "steam": "3195470"
+  },
+  "label_en": "BARD'S FAULT",
+  "wikidata": "Q135061565"
+ },
+ {
+  "ids": {
+   "igdb": "unemployment-simulator-2018",
+   "steam": "3252360"
+  },
+  "label_en": "Unemployment Simulator 2018",
+  "wikidata": "Q135063565"
+ },
+ {
+  "ids": {
+   "igdb": "my-recycling-center-2",
+   "steam": "3343920"
+  },
+  "label_en": "My Recycling Center 2",
+  "wikidata": "Q135066565"
+ },
+ {
+  "ids": {
    "mobygames": "241129",
    "steam": "3384140"
   },
@@ -1282,5 +1331,13 @@
   },
   "label_en": "Judge Sim",
   "wikidata": "Q141481565"
+ },
+ {
+  "ids": {
+   "igdb": "glad-valakas-cyberban",
+   "steam": "1043860"
+  },
+  "label_en": "Glad Valakas: Cyberban",
+  "wikidata": "Q142317565"
  }
 ]

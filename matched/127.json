@@ -1034,6 +1034,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "177605",
+   "igdb": "hey-stranger-i-dare-you-to-love-me",
+   "steam": "1703220"
+  },
+  "label_en": "Hey Stranger! I Dare You to Love Me!",
+  "wikidata": "Q135023127"
+ },
+ {
+  "ids": {
    "igdb": "multris",
    "steam": "1768350"
   },
@@ -1080,6 +1089,15 @@
   },
   "label_en": "HENTAI 18+",
   "wikidata": "Q135042127"
+ },
+ {
+  "ids": {
+   "igdb": "keep-the-heroes-out",
+   "mobygames": "251476",
+   "steam": "2592340"
+  },
+  "label_en": "Keep the Heroes Out",
+  "wikidata": "Q135043127"
  },
  {
   "ids": {
@@ -1162,6 +1180,15 @@
   },
   "label_en": "Sticks Aim Trainer",
   "wikidata": "Q135067127"
+ },
+ {
+  "ids": {
+   "igdb": "magical-girl-opal",
+   "mobygames": "244908",
+   "steam": "3466680"
+  },
+  "label_en": "Magical Girl Opal",
+  "wikidata": "Q135074127"
  },
  {
   "ids": {
@@ -1259,5 +1286,37 @@
   },
   "label_en": "Lovely Anime Puzzle: Summer",
   "wikidata": "Q141481127"
+ },
+ {
+  "ids": {
+   "igdb": "heartbeat-in-thailand",
+   "steam": "3446680"
+  },
+  "label_en": "Heartbeat in Thailand",
+  "wikidata": "Q142313127"
+ },
+ {
+  "ids": {
+   "igdb": "nebel-geisterjager-the-first-lamb",
+   "steam": "2644010"
+  },
+  "label_en": "Nebel Geisterjäger: The First Lamb",
+  "wikidata": "Q142314127"
+ },
+ {
+  "ids": {
+   "igdb": "scp-resonance",
+   "steam": "1151720"
+  },
+  "label_en": "SCP: Resonance",
+  "wikidata": "Q142316127"
+ },
+ {
+  "ids": {
+   "igdb": "how-to-destroy-a-city",
+   "steam": "4386090"
+  },
+  "label_en": "How to Destroy a City",
+  "wikidata": "Q142317127"
  }
 ]

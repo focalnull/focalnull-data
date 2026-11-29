@@ -1004,6 +1004,14 @@
  },
  {
   "ids": {
+   "igdb": "curiosity--2",
+   "steam": "2984970"
+  },
+  "label_en": "Curiosity",
+  "wikidata": "Q135054439"
+ },
+ {
+  "ids": {
    "steam": "3073510"
   },
   "label_en": "Samurai Shiba",
@@ -1038,12 +1046,45 @@
  },
  {
   "ids": {
+   "igdb": "unbound-drift",
+   "steam": "3339860"
+  },
+  "label_en": "Unbound Drift",
+  "wikidata": "Q135066439"
+ },
+ {
+  "ids": {
+   "epic": "regexgame-ad5052",
+   "igdb": "regex-game",
+   "steam": "3380310"
+  },
+  "label_en": "Regex Game",
+  "wikidata": "Q135071439"
+ },
+ {
+  "ids": {
+   "igdb": "the-skeletons-are-fighting",
+   "steam": "3412330"
+  },
+  "label_en": "The Skeletons Are Fighting",
+  "wikidata": "Q135072439"
+ },
+ {
+  "ids": {
    "gog": "game/okko_the_exiled",
    "igdb": "okko-the-exiled",
    "steam": "3479420"
   },
   "label_en": "Okko The Exiled",
   "wikidata": "Q135074439"
+ },
+ {
+  "ids": {
+   "igdb": "deadliest-pigeon",
+   "steam": "3687790"
+  },
+  "label_en": "Deadliest Pigeon",
+  "wikidata": "Q135079439"
  },
  {
   "ids": {
@@ -1088,5 +1129,21 @@
   },
   "label_en": "Mercenaries Grace",
   "wikidata": "Q141581439"
+ },
+ {
+  "ids": {
+   "igdb": "mellstroy-survivor",
+   "steam": "2898940"
+  },
+  "label_en": "Mellstroy Survivor",
+  "wikidata": "Q142316439"
+ },
+ {
+  "ids": {
+   "igdb": "dreamcards",
+   "steam": "3726730"
+  },
+  "label_en": "Dreamcards",
+  "wikidata": "Q142317439"
  }
 ]

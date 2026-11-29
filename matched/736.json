@@ -275,6 +275,10 @@
   "wikidata": "Q11255736"
  },
  {
+  "label_en": "Doki Doki Poyacchio",
+  "wikidata": "Q11273736"
+ },
+ {
   "label_en": "Kaseki no Uta",
   "wikidata": "Q11400736"
  },
@@ -1161,6 +1165,15 @@
  },
  {
   "ids": {
+   "igdb": "wildwood-down",
+   "pcgamingwiki": "Wildwood_Down",
+   "steam": "2575370"
+  },
+  "label_en": "Wildwood Down",
+  "wikidata": "Q135042736"
+ },
+ {
+  "ids": {
    "igdb": "strange-investigations-becoming",
    "steam": "2616760"
   },
@@ -1201,6 +1214,14 @@
  },
  {
   "ids": {
+   "igdb": "hedgehog-and-cat-explore-the-world-action",
+   "steam": "3019770"
+  },
+  "label_en": "Hedgehog and Cat: Explore the World Action",
+  "wikidata": "Q135055736"
+ },
+ {
+  "ids": {
    "igdb": "storm-cleaner",
    "steam": "3050700"
   },
@@ -1234,6 +1255,14 @@
  },
  {
   "ids": {
+   "igdb": "the-kharzov-effect",
+   "steam": "3228900"
+  },
+  "label_en": "The Kharzov Effect",
+  "wikidata": "Q135062736"
+ },
+ {
+  "ids": {
    "epic": "tomorrows-land-14f2c6",
    "igdb": "tomorrows-land",
    "steam": "3258670"
@@ -1259,12 +1288,52 @@
  },
  {
   "ids": {
+   "igdb": "sokobos-2",
+   "steam": "3422180"
+  },
+  "label_en": "Sokobos 2",
+  "wikidata": "Q135072736"
+ },
+ {
+  "ids": {
    "igdb": "101-cats-in-london",
    "mobygames": "236677",
    "steam": "3452020"
   },
   "label_en": "101 Cats Hidden in London",
   "wikidata": "Q135073736"
+ },
+ {
+  "ids": {
+   "igdb": "lovebyte-dot-exe",
+   "steam": "3491690"
+  },
+  "label_en": "lovebyte.exe",
+  "wikidata": "Q135074736"
+ },
+ {
+  "ids": {
+   "igdb": "liese-in-the-city-of-trials",
+   "steam": "3531960"
+  },
+  "label_en": "Liese in the City of Trials",
+  "wikidata": "Q135075736"
+ },
+ {
+  "ids": {
+   "igdb": "monitor-state",
+   "steam": "3612630"
+  },
+  "label_en": "Monitor State",
+  "wikidata": "Q135077736"
+ },
+ {
+  "ids": {
+   "igdb": "bum-revenge",
+   "steam": "3702930"
+  },
+  "label_en": "Bum: Revenge",
+  "wikidata": "Q135079736"
  },
  {
   "ids": {
@@ -1318,5 +1387,13 @@
   },
   "label_en": "MXGP 26: The Official Game",
   "wikidata": "Q140959736"
+ },
+ {
+  "ids": {
+   "igdb": "inkys-sleep",
+   "steam": "3996640"
+  },
+  "label_en": "Inky's Sleep",
+  "wikidata": "Q141480736"
  }
 ]

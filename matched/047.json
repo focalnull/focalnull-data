@@ -1,5 +1,6 @@
 [
  {
+  "enwiki": "K-On! Hōkago Live!!",
   "ids": {
    "igdb": "k-on-houkago-live"
   },
@@ -993,6 +994,14 @@
  },
  {
   "ids": {
+   "igdb": "umbra-veins-of-vengeance",
+   "steam": "2414850"
+  },
+  "label_en": "Umbra: Veins of Vengeance",
+  "wikidata": "Q135031047"
+ },
+ {
+  "ids": {
    "igdb": "freddys-archives-remains-of-the-past",
    "steam": "2453570"
   },
@@ -1007,6 +1016,14 @@
   },
   "label_en": "High Strategy: Oradros",
   "wikidata": "Q135033047"
+ },
+ {
+  "ids": {
+   "igdb": "lunar-ascendant",
+   "steam": "2547090"
+  },
+  "label_en": "Lunar Ascendant",
+  "wikidata": "Q135042047"
  },
  {
   "ids": {
@@ -1112,6 +1129,14 @@
  },
  {
   "ids": {
+   "igdb": "aracore-astromining-ventures",
+   "steam": "3120200"
+  },
+  "label_en": "AraCore Astromining Ventures",
+  "wikidata": "Q135059047"
+ },
+ {
+  "ids": {
    "igdb": "miami-fighters",
    "steam": "3150310"
   },
@@ -1125,6 +1150,14 @@
   },
   "label_en": "Futanari Sex Adventures - Episode 3",
   "wikidata": "Q135061047"
+ },
+ {
+  "ids": {
+   "igdb": "dream-garden",
+   "steam": "3367600"
+  },
+  "label_en": "Dream Garden",
+  "wikidata": "Q135071047"
  },
  {
   "ids": {
@@ -1217,5 +1250,21 @@
   },
   "label_en": "Modavuj: Forest Camp",
   "wikidata": "Q141482047"
+ },
+ {
+  "ids": {
+   "igdb": "dinobones-tidy-up-the-museum",
+   "steam": "5064340"
+  },
+  "label_en": "DinoBones: Tidy Up the Museum",
+  "wikidata": "Q142313047"
+ },
+ {
+  "ids": {
+   "igdb": "zako-no-ahiru",
+   "steam": "2879980"
+  },
+  "label_en": "Zako no Ahiru",
+  "wikidata": "Q142314047"
  }
 ]

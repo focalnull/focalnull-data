@@ -747,6 +747,14 @@
  },
  {
   "ids": {
+   "igdb": "leonardos-island",
+   "steam": "1449590"
+  },
+  "label_en": "Leonardo's Island",
+  "wikidata": "Q134990505"
+ },
+ {
+  "ids": {
    "igdb": "huckleberry-fields-forever",
    "steam": "1560480"
   },
@@ -867,11 +875,36 @@
  },
  {
   "ids": {
+   "igdb": "mecha-blitz",
+   "steam": "2607180"
+  },
+  "label_en": "Mecha Blitz",
+  "wikidata": "Q135043505"
+ },
+ {
+  "ids": {
+   "igdb": "seth",
+   "steam": "2647900"
+  },
+  "label_en": "Seth",
+  "wikidata": "Q135044505"
+ },
+ {
+  "ids": {
    "igdb": "traffic-master",
    "steam": "2791320"
   },
   "label_en": "Traffic Master",
   "wikidata": "Q135048505"
+ },
+ {
+  "ids": {
+   "igdb": "moonripple-lake",
+   "pcgamingwiki": "Moonripple_Lake",
+   "steam": "2857910"
+  },
+  "label_en": "Moonripple Lake",
+  "wikidata": "Q135050505"
  },
  {
   "ids": {
@@ -923,6 +956,14 @@
  },
  {
   "ids": {
+   "igdb": "blueman",
+   "steam": "3135260"
+  },
+  "label_en": "Blueman",
+  "wikidata": "Q135059505"
+ },
+ {
+  "ids": {
    "igdb": "minimal-slide",
    "steam": "3163570"
   },
@@ -954,10 +995,37 @@
  },
  {
   "ids": {
+   "igdb": "mystery-of-the-malign",
+   "steam": "3521490"
+  },
+  "label_en": "Mystery of the Malign",
+  "wikidata": "Q135075505"
+ },
+ {
+  "ids": {
    "steam": "3602530"
   },
   "label_en": "Star Scavenger",
   "wikidata": "Q135077505"
+ },
+ {
+  "ids": {
+   "igdb": "my-silly-science-summer-in-the-past",
+   "steam": "3645710"
+  },
+  "label_en": "My Silly Science Summer in the Past",
+  "wikidata": "Q135078505"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "171355",
+   "igdb": "whos-at-the-door",
+   "mobygames": "248690",
+   "pcgamingwiki": "Who's_at_the_door?",
+   "steam": "3690010"
+  },
+  "label_en": "Who's at the door?",
+  "wikidata": "Q135079505"
  },
  {
   "ids": {
@@ -1031,5 +1099,13 @@
   },
   "label_en": "Slotbound",
   "wikidata": "Q142166505"
+ },
+ {
+  "ids": {
+   "igdb": "fish-lab",
+   "steam": "4221990"
+  },
+  "label_en": "Fish Lab",
+  "wikidata": "Q142314505"
  }
 ]

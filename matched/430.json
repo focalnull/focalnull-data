@@ -822,6 +822,14 @@
  },
  {
   "ids": {
+   "igdb": "the-ghost-and-the-phoenix",
+   "steam": "2195710"
+  },
+  "label_en": "The Ghost and The Phoenix",
+  "wikidata": "Q135015430"
+ },
+ {
+  "ids": {
    "igdb": "magus-pocus",
    "steam": "2101760"
   },
@@ -860,6 +868,15 @@
   },
   "label_en": "The Homecoming Exhibition",
   "wikidata": "Q135026430"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "156368",
+   "igdb": "blood-moon-horror",
+   "steam": "2372370"
+  },
+  "label_en": "Blood Moon Horror",
+  "wikidata": "Q135029430"
  },
  {
   "ids": {
@@ -1075,5 +1092,13 @@
   },
   "label_en": "Hentai Cute",
   "wikidata": "Q141480430"
+ },
+ {
+  "ids": {
+   "igdb": "whimsical-artefacts",
+   "steam": "3604800"
+  },
+  "label_en": "Whimsical Artefacts",
+  "wikidata": "Q142313430"
  }
 ]

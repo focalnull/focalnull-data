@@ -898,6 +898,14 @@
  },
  {
   "ids": {
+   "igdb": "intermundia-dungeons-polygons-and-magic",
+   "steam": "3447990"
+  },
+  "label_en": "Intermundia: Dungeons, Polygons & Magic",
+  "wikidata": "Q134965496"
+ },
+ {
+  "ids": {
    "igdb": "nick-logic-for-kids",
    "pcgamingwiki": "Nick_Logic_for_Kids",
    "steam": "1072760"
@@ -1164,11 +1172,27 @@
  },
  {
   "ids": {
+   "igdb": "goblin-lands",
+   "steam": "3481450"
+  },
+  "label_en": "Goblin Lands",
+  "wikidata": "Q135074496"
+ },
+ {
+  "ids": {
    "igdb": "tuna-hakes-underwater",
    "steam": "3521300"
   },
   "label_en": "tuna hake's underwater",
   "wikidata": "Q135075496"
+ },
+ {
+  "ids": {
+   "igdb": "steel-artery-train-city-builder",
+   "steam": "3602030"
+  },
+  "label_en": "Steel Artery: train-city building simulator",
+  "wikidata": "Q135077496"
  },
  {
   "ids": {
@@ -1239,5 +1263,13 @@
   },
   "label_en": "BullTales",
   "wikidata": "Q141481496"
+ },
+ {
+  "ids": {
+   "igdb": "backpack-jianghu",
+   "steam": "3972650"
+  },
+  "label_en": "Backpack Jianghu",
+  "wikidata": "Q142313496"
  }
 ]

@@ -996,6 +996,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "147512",
+   "igdb": "disco-samurai",
+   "mobygames": "259078",
+   "steam": "2576410"
+  },
+  "label_en": "Disco Samurai",
+  "wikidata": "Q135042747"
+ },
+ {
+  "ids": {
    "igdb": "unheim",
    "steam": "2686110"
   },
@@ -1034,6 +1044,14 @@
   },
   "label_en": "Nolgorb's Ordeal",
   "wikidata": "Q135051747"
+ },
+ {
+  "ids": {
+   "igdb": "orbital-crash",
+   "steam": "2932480"
+  },
+  "label_en": "OrbitalCrash",
+  "wikidata": "Q135052747"
  },
  {
   "ids": {
@@ -1115,6 +1133,48 @@
   },
   "label_en": "Snake Eat Chicken",
   "wikidata": "Q135072747"
+ },
+ {
+  "ids": {
+   "igdb": "lost-liminal",
+   "steam": "3491960"
+  },
+  "label_en": "Lost Liminal",
+  "wikidata": "Q135074747"
+ },
+ {
+  "ids": {
+   "igdb": "journey-through-the-undead",
+   "steam": "3532280"
+  },
+  "label_en": "Journey Through the Undead",
+  "wikidata": "Q135075747"
+ },
+ {
+  "ids": {
+   "igdb": "pacs-revenge",
+   "steam": "3572570"
+  },
+  "label_en": "Pac's Revenge",
+  "wikidata": "Q135076747"
+ },
+ {
+  "ids": {
+   "igdb": "the-lightkeeper--3",
+   "mobygames": "226707",
+   "pcgamingwiki": "The_Lightkeeper",
+   "steam": "3612850"
+  },
+  "label_en": "The Lightkeeper",
+  "wikidata": "Q135077747"
+ },
+ {
+  "ids": {
+   "igdb": "aquariums",
+   "steam": "3654850"
+  },
+  "label_en": "AQUARIUMS",
+  "wikidata": "Q135078747"
  },
  {
   "ids": {

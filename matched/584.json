@@ -175,14 +175,6 @@
   "wikidata": "Q24256584"
  },
  {
-  "enwiki": "Muppet Kids",
-  "ids": {
-   "igdb": "muppet-kids-letters-capital-and-small"
-  },
-  "label_en": "Muppet Kids",
-  "wikidata": "Q28126584"
- },
- {
   "enwiki": "Tokyo Afterschool Summoners",
   "ids": {
    "igdb": "tokyo-afterschool-summoners",
@@ -963,6 +955,14 @@
  },
  {
   "ids": {
+   "igdb": "swimming-dynasty",
+   "steam": "2474660"
+  },
+  "label_en": "Swimming Dynasty",
+  "wikidata": "Q135032584"
+ },
+ {
+  "ids": {
    "igdb": "frogs-also-struggle--1",
    "steam": "2509840"
   },
@@ -1050,6 +1050,14 @@
   },
   "label_en": "Tanks Logic Puzzle",
   "wikidata": "Q135060584"
+ },
+ {
+  "ids": {
+   "igdb": "trivia-about-you",
+   "steam": "3196180"
+  },
+  "label_en": "Trivia About You",
+  "wikidata": "Q135061584"
  },
  {
   "ids": {
@@ -1182,5 +1190,21 @@
   },
   "label_en": "Hentai Furry Panda",
   "wikidata": "Q141481584"
+ },
+ {
+  "ids": {
+   "igdb": "shards-of-solitude",
+   "steam": "4256690"
+  },
+  "label_en": "Shards Of Solitude",
+  "wikidata": "Q142314584"
+ },
+ {
+  "ids": {
+   "igdb": "midnight-crane",
+   "steam": "3841220"
+  },
+  "label_en": "Midnight Crane",
+  "wikidata": "Q142317584"
  }
 ]

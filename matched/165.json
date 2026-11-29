@@ -254,6 +254,7 @@
   "wikidata": "Q64021165"
  },
  {
+  "enwiki": "Super Smash Bros. for Nintendo 3DS",
   "ids": {
    "howlongtobeat": "20509",
    "mobygames": "68425"
@@ -1013,6 +1014,14 @@
  },
  {
   "ids": {
+   "igdb": "the-wedding",
+   "steam": "2777430"
+  },
+  "label_en": "The Wedding",
+  "wikidata": "Q135048165"
+ },
+ {
+  "ids": {
    "howlongtobeat": "19206",
    "igdb": "real-horror-stories-ultimate-edition",
    "mobygames": "132152",
@@ -1058,6 +1067,14 @@
  },
  {
   "ids": {
+   "igdb": "putt-in-parks",
+   "steam": "3212050"
+  },
+  "label_en": "Putt in Parks",
+  "wikidata": "Q135062165"
+ },
+ {
+  "ids": {
    "igdb": "thirsty-bird",
    "steam": "3273230"
   },
@@ -1082,6 +1099,15 @@
  },
  {
   "ids": {
+   "igdb": "roulette-hero",
+   "pcgamingwiki": "Roulette_Hero",
+   "steam": "3371510"
+  },
+  "label_en": "Roulette Hero",
+  "wikidata": "Q135071165"
+ },
+ {
+  "ids": {
    "igdb": "reapers-awakening",
    "steam": "3401750"
   },
@@ -1098,6 +1124,14 @@
  },
  {
   "ids": {
+   "igdb": "hellborn",
+   "steam": "3507930"
+  },
+  "label_en": "HellBorn",
+  "wikidata": "Q135075165"
+ },
+ {
+  "ids": {
    "igdb": "chubby-cats",
    "steam": "3588660"
   },
@@ -1111,6 +1145,15 @@
   },
   "label_en": "Puzzle Moments",
   "wikidata": "Q135078165"
+ },
+ {
+  "ids": {
+   "igdb": "taima-miko",
+   "metacritic": "taima-miko",
+   "steam": "3675160"
+  },
+  "label_en": "TAIMA MIKO",
+  "wikidata": "Q135079165"
  },
  {
   "ids": {

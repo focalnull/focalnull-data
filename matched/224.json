@@ -899,6 +899,14 @@
  },
  {
   "ids": {
+   "igdb": "laser-lightshow",
+   "steam": "2056530"
+  },
+  "label_en": "Laser Lightshow",
+  "wikidata": "Q135018224"
+ },
+ {
+  "ids": {
    "igdb": "flock-of-the-low-god-vr",
    "steam": "2093550"
   },
@@ -1021,6 +1029,14 @@
   },
   "label_en": "Robot girl's dream -RobotBattleChampionship-",
   "wikidata": "Q135047224"
+ },
+ {
+  "ids": {
+   "igdb": "intown-nightmares",
+   "steam": "2779400"
+  },
+  "label_en": "Intown Nightmares",
+  "wikidata": "Q135048224"
  },
  {
   "ids": {
@@ -1227,5 +1243,29 @@
   },
   "label_en": "Harvest Moon: Another Wonderful Life",
   "wikidata": "Q142153224"
+ },
+ {
+  "ids": {
+   "igdb": "stories-to-tell-the-stoneville-incident",
+   "steam": "4835250"
+  },
+  "label_en": "[Stories to Tell]: The Stoneville Incident",
+  "wikidata": "Q142314224"
+ },
+ {
+  "ids": {
+   "igdb": "death-penalty",
+   "steam": "4182430"
+  },
+  "label_en": "Death Penalty",
+  "wikidata": "Q142316224"
+ },
+ {
+  "ids": {
+   "igdb": "sokogram",
+   "steam": "4054100"
+  },
+  "label_en": "Sokogram",
+  "wikidata": "Q142317224"
  }
 ]

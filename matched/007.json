@@ -890,6 +890,14 @@
  },
  {
   "ids": {
+   "igdb": "billiard-of-chaos",
+   "steam": "1890630"
+  },
+  "label_en": "Billiard of Chaos",
+  "wikidata": "Q135021007"
+ },
+ {
+  "ids": {
    "howlongtobeat": "120022",
    "igdb": "dundun-vr",
    "steam": "1695870"
@@ -1112,6 +1120,14 @@
  },
  {
   "ids": {
+   "igdb": "good-dreams--1",
+   "steam": "3668350"
+  },
+  "label_en": "Good Dreams",
+  "wikidata": "Q135079007"
+ },
+ {
+  "ids": {
    "igdb": "acrochallenge",
    "steam": "3717250"
   },
@@ -1179,5 +1195,29 @@
   },
   "label_en": "Tome of Ruin: The Word Dungeon",
   "wikidata": "Q142209007"
+ },
+ {
+  "ids": {
+   "igdb": "can-em-all",
+   "steam": "5133900"
+  },
+  "label_en": "Can 'Em All",
+  "wikidata": "Q142313007"
+ },
+ {
+  "ids": {
+   "igdb": "night-shippers",
+   "steam": "3761880"
+  },
+  "label_en": "Night Shippers",
+  "wikidata": "Q142314007"
+ },
+ {
+  "ids": {
+   "igdb": "daydream-cat-dreamspirits-idle-adventure",
+   "steam": "5147000"
+  },
+  "label_en": "Daydream Cat: DreamSpirits Idle Adventure",
+  "wikidata": "Q142317007"
  }
 ]

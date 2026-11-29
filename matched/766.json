@@ -1061,6 +1061,14 @@
  },
  {
   "ids": {
+   "igdb": "the-diner-at-the-end-of-the-galaxy",
+   "steam": "2577420"
+  },
+  "label_en": "The Diner at the End of the Galaxy",
+  "wikidata": "Q135042766"
+ },
+ {
+  "ids": {
    "igdb": "prezzies",
    "steam": "2618640"
   },
@@ -1121,6 +1129,14 @@
   },
   "label_en": "Lost Meow",
   "wikidata": "Q135051766"
+ },
+ {
+  "ids": {
+   "igdb": "the-zombie-slayers",
+   "steam": "2932990"
+  },
+  "label_en": "The Zombie Slayers",
+  "wikidata": "Q135052766"
  },
  {
   "ids": {
@@ -1208,6 +1224,14 @@
   },
   "label_en": "Crystal Keepers",
   "wikidata": "Q135074766"
+ },
+ {
+  "ids": {
+   "igdb": "dads-monster-house-2-medal",
+   "steam": "3532890"
+  },
+  "label_en": "Dad's Monster House 2: MEDAL",
+  "wikidata": "Q135075766"
  },
  {
   "ids": {
@@ -1305,5 +1329,21 @@
   },
   "label_en": "Crooked Streets Of Anarchy",
   "wikidata": "Q142069766"
+ },
+ {
+  "ids": {
+   "igdb": "steamy-sextet",
+   "steam": "1154110"
+  },
+  "label_en": "Steamy Sextet",
+  "wikidata": "Q142313766"
+ },
+ {
+  "ids": {
+   "igdb": "lihiman",
+   "steam": "4504460"
+  },
+  "label_en": "Lihiman",
+  "wikidata": "Q142316766"
  }
 ]

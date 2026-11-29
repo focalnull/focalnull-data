@@ -1026,6 +1026,23 @@
  },
  {
   "ids": {
+   "igdb": "a-bumpy-ride",
+   "pcgamingwiki": "A_Bumpy_Ride",
+   "steam": "3056840"
+  },
+  "label_en": "A Bumpy Ride",
+  "wikidata": "Q135056914"
+ },
+ {
+  "ids": {
+   "igdb": "meteorite-fall",
+   "steam": "3324610"
+  },
+  "label_en": "MeteoriteFall",
+  "wikidata": "Q135065914"
+ },
+ {
+  "ids": {
    "igdb": "fari-stjornu",
    "steam": "3355550"
   },
@@ -1061,6 +1078,22 @@
   },
   "label_en": "FastShoot",
   "wikidata": "Q135074914"
+ },
+ {
+  "ids": {
+   "igdb": "vox-populi-canada-2025",
+   "steam": "3539280"
+  },
+  "label_en": "Vox Populi: Canada 2025",
+  "wikidata": "Q135075914"
+ },
+ {
+  "ids": {
+   "igdb": "astroplanet",
+   "steam": "3664250"
+  },
+  "label_en": "AstroPlanet",
+  "wikidata": "Q135078914"
  },
  {
   "ids": {
@@ -1107,5 +1140,21 @@
  {
   "label_en": "Scimagic: The Magic World Is Bugged, Fix It With Science!",
   "wikidata": "Q141873914"
+ },
+ {
+  "ids": {
+   "igdb": "tales-beyond-the-tomb-no-witnesses",
+   "steam": "4483120"
+  },
+  "label_en": "Tales Beyond the Tomb: No Witnesses",
+  "wikidata": "Q142315914"
+ },
+ {
+  "ids": {
+   "igdb": "pick-ball",
+   "steam": "4763080"
+  },
+  "label_en": "Pick Ball",
+  "wikidata": "Q142316914"
  }
 ]

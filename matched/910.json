@@ -846,6 +846,16 @@
  },
  {
   "ids": {
+   "gog": "game/airport_contraband",
+   "igdb": "airport-contraband",
+   "pcgamingwiki": "Airport_Contraband",
+   "steam": "1167820"
+  },
+  "label_en": "Airport Contraband",
+  "wikidata": "Q134967910"
+ },
+ {
+  "ids": {
    "igdb": "light-and-embers",
    "steam": "1306250"
   },
@@ -886,6 +896,14 @@
   },
   "label_en": "Festive Finds: Happy Holidays Calendar",
   "wikidata": "Q135015910"
+ },
+ {
+  "ids": {
+   "igdb": "havenhold--2",
+   "steam": "2015760"
+  },
+  "label_en": "Havenhold",
+  "wikidata": "Q135017910"
  },
  {
   "ids": {
@@ -999,6 +1017,14 @@
   },
   "label_en": "BUMPER BALLS",
   "wikidata": "Q135048910"
+ },
+ {
+  "ids": {
+   "igdb": "statecraft-corrupted-democracy",
+   "steam": "2838620"
+  },
+  "label_en": "Statecraft: Corrupted Democracy",
+  "wikidata": "Q135049910"
  },
  {
   "ids": {
@@ -1175,5 +1201,29 @@
   },
   "label_en": "Reclaim! Azhe-giiwewining",
   "wikidata": "Q141817910"
+ },
+ {
+  "ids": {
+   "igdb": "crazy-odyssey",
+   "steam": "4507620"
+  },
+  "label_en": "Crazy Odyssey",
+  "wikidata": "Q142313910"
+ },
+ {
+  "ids": {
+   "igdb": "sushiamo",
+   "steam": "4555040"
+  },
+  "label_en": "Sushiamo",
+  "wikidata": "Q142315910"
+ },
+ {
+  "ids": {
+   "igdb": "worship-demon",
+   "steam": "4172180"
+  },
+  "label_en": "Worship Demon",
+  "wikidata": "Q142316910"
  }
 ]

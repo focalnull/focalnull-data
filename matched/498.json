@@ -930,6 +930,15 @@
  },
  {
   "ids": {
+   "epic": "mimic-b2fb65",
+   "igdb": "mimic--5",
+   "steam": "2606850"
+  },
+  "label_en": "Mimic",
+  "wikidata": "Q135043498"
+ },
+ {
+  "ids": {
    "igdb": "tickle-girl",
    "mobygames": "212673",
    "steam": "2676850"
@@ -1015,6 +1024,14 @@
   },
   "label_en": "Bunker",
   "wikidata": "Q135061498"
+ },
+ {
+  "ids": {
+   "igdb": "star-ash-fleet",
+   "steam": "3310330"
+  },
+  "label_en": "Star Ash Fleet",
+  "wikidata": "Q135065498"
  },
  {
   "ids": {

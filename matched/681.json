@@ -931,6 +931,14 @@
  },
  {
   "ids": {
+   "igdb": "street-basket-challenge",
+   "steam": "2305990"
+  },
+  "label_en": "Street Basket Challenge",
+  "wikidata": "Q135026681"
+ },
+ {
+  "ids": {
    "igdb": "wat",
    "steam": "2342400"
   },
@@ -974,6 +982,14 @@
  },
  {
   "ids": {
+   "igdb": "pip-my-dice",
+   "steam": "2797650"
+  },
+  "label_en": "Pip My Dice",
+  "wikidata": "Q135048681"
+ },
+ {
+  "ids": {
    "igdb": "trap-trek-ultimate-other-me",
    "steam": "2896950"
   },
@@ -1006,6 +1022,30 @@
   },
   "label_en": "Party House",
   "wikidata": "Q135058681"
+ },
+ {
+  "ids": {
+   "igdb": "thysiastery",
+   "steam": "3140180"
+  },
+  "label_en": "THYSIASTERY",
+  "wikidata": "Q135059681"
+ },
+ {
+  "ids": {
+   "igdb": "disc-golf--2",
+   "steam": "3168640"
+  },
+  "label_en": "Disc Golf",
+  "wikidata": "Q135060681"
+ },
+ {
+  "ids": {
+   "igdb": "the-best-investor",
+   "steam": "3198760"
+  },
+  "label_en": "THE BEST INVESTOR",
+  "wikidata": "Q135061681"
  },
  {
   "ids": {
@@ -1169,5 +1209,13 @@
   },
   "label_en": "B.L.U.E. NOVA",
   "wikidata": "Q141490681"
+ },
+ {
+  "ids": {
+   "igdb": "the-pale-mimic",
+   "steam": "4415740"
+  },
+  "label_en": "The Pale Mimic",
+  "wikidata": "Q142313681"
  }
 ]

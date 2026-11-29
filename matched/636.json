@@ -1030,6 +1030,14 @@
  },
  {
   "ids": {
+   "igdb": "emergency-room-simulator",
+   "steam": "2438110"
+  },
+  "label_en": "Medical Shift - The Emergency Room Simulator",
+  "wikidata": "Q135031636"
+ },
+ {
+  "ids": {
    "igdb": "goliath--1",
    "steam": "2476030"
   },
@@ -1190,6 +1198,14 @@
  },
  {
   "ids": {
+   "igdb": "haunted-mines",
+   "steam": "3487740"
+  },
+  "label_en": "Haunted Mines",
+  "wikidata": "Q135074636"
+ },
+ {
+  "ids": {
    "steam": "3526900"
   },
   "label_en": "magic ball",
@@ -1293,5 +1309,13 @@
   },
   "label_en": "Piecework: The Jigsaw Museum",
   "wikidata": "Q141647636"
+ },
+ {
+  "ids": {
+   "igdb": "holotrials-case-covered",
+   "steam": "4252960"
+  },
+  "label_en": "HoloTrials: Case Covered",
+  "wikidata": "Q142313636"
  }
 ]

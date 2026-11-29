@@ -996,6 +996,23 @@
  },
  {
   "ids": {
+   "igdb": "e-lich-corporate-souls",
+   "steam": "2671450"
+  },
+  "label_en": "E-Lich: Corporate Souls",
+  "wikidata": "Q135045159"
+ },
+ {
+  "enwiki": "Strange Jigsaws",
+  "ids": {
+   "igdb": "strange-jigsaws",
+   "steam": "2702170"
+  },
+  "label_en": "Strange Jigsaws",
+  "wikidata": "Q135046159"
+ },
+ {
+  "ids": {
    "gog": "game/rise_eterna_war",
    "howlongtobeat": "145192",
    "igdb": "rise-eterna-war",
@@ -1030,6 +1047,14 @@
   },
   "label_en": "Unable to Exit 8",
   "wikidata": "Q135051159"
+ },
+ {
+  "ids": {
+   "igdb": "hot-pot-game",
+   "steam": "2914400"
+  },
+  "label_en": "Hot Pot Game",
+  "wikidata": "Q135052159"
  },
  {
   "ids": {
@@ -1104,6 +1129,14 @@
  },
  {
   "ids": {
+   "igdb": "butterfly-x",
+   "steam": "3468810"
+  },
+  "label_en": "Butterfly X",
+  "wikidata": "Q135074159"
+ },
+ {
+  "ids": {
    "howlongtobeat": "168887",
    "igdb": "shutterbuds",
    "steam": "3508060"
@@ -1118,6 +1151,14 @@
   },
   "label_en": "The Unrested",
   "wikidata": "Q135076159"
+ },
+ {
+  "ids": {
+   "igdb": "from-by",
+   "steam": "3630600"
+  },
+  "label_en": "from by",
+  "wikidata": "Q135078159"
  },
  {
   "ids": {
@@ -1181,5 +1222,21 @@
   },
   "label_en": "Next Patient",
   "wikidata": "Q141481159"
+ },
+ {
+  "ids": {
+   "igdb": "money-simulator-brokeville",
+   "steam": "3555430"
+  },
+  "label_en": "Money Simulator: Brokeville",
+  "wikidata": "Q142313159"
+ },
+ {
+  "ids": {
+   "igdb": "valhalla-awakening-of-valkyrie",
+   "steam": "2094250"
+  },
+  "label_en": "Valhalla: Awakening of Valkyrie",
+  "wikidata": "Q142314159"
  }
 ]

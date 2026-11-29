@@ -952,6 +952,15 @@
  },
  {
   "ids": {
+   "igdb": "past-fate",
+   "pcgamingwiki": "Past_Fate",
+   "steam": "1028510"
+  },
+  "label_en": "Past Fate",
+  "wikidata": "Q134967381"
+ },
+ {
+  "ids": {
    "igdb": "magicarnage",
    "steam": "1257620"
   },
@@ -1071,6 +1080,14 @@
  },
  {
   "ids": {
+   "igdb": "sunken-stones",
+   "steam": "2601810"
+  },
+  "label_en": "Sunken Stones",
+  "wikidata": "Q135043381"
+ },
+ {
+  "ids": {
    "igdb": "savage-girls",
    "mobygames": "211251",
    "steam": "2643420"
@@ -1086,6 +1103,15 @@
   },
   "label_en": "Clamb",
   "wikidata": "Q135046381"
+ },
+ {
+  "ids": {
+   "igdb": "subversive-memories",
+   "pcgamingwiki": "Subversive_Memories",
+   "steam": "2821110"
+  },
+  "label_en": "Subversive Memories",
+  "wikidata": "Q135049381"
  },
  {
   "ids": {
@@ -1129,6 +1155,15 @@
   },
   "label_en": "Rebel Fury",
   "wikidata": "Q135057381"
+ },
+ {
+  "ids": {
+   "igdb": "find-my-frogs",
+   "mobygames": "252252",
+   "steam": "3130800"
+  },
+  "label_en": "Find My Frogs",
+  "wikidata": "Q135059381"
  },
  {
   "ids": {
@@ -1181,11 +1216,29 @@
  },
  {
   "ids": {
+   "epic": "squawky-8c1457",
+   "igdb": "squawky",
+   "steam": "3516220"
+  },
+  "label_en": "Squawky",
+  "wikidata": "Q135075381"
+ },
+ {
+  "ids": {
    "igdb": "bonfire-barrage",
    "steam": "3558240"
   },
   "label_en": "Bonfire Barrage",
   "wikidata": "Q135076381"
+ },
+ {
+  "ids": {
+   "igdb": "kittenship-care--1",
+   "mobygames": "252522",
+   "steam": "3597770"
+  },
+  "label_en": "Kittenship Care",
+  "wikidata": "Q135077381"
  },
  {
   "ids": {
@@ -1272,5 +1325,14 @@
   },
   "label_en": "Stalker From Willowfield St.",
   "wikidata": "Q141481381"
+ },
+ {
+  "ids": {
+   "epic": "game-of-fate-b5d856",
+   "igdb": "game-of-fate-3",
+   "steam": "3406910"
+  },
+  "label_en": "Game of Fate 3",
+  "wikidata": "Q142313381"
  }
 ]

@@ -945,7 +945,8 @@
   "enwiki": "Madden NFL 26",
   "ids": {
    "howlongtobeat": "167573",
-   "igdb": "madden-nfl-26-deluxe-edition"
+   "igdb": "madden-nfl-26",
+   "steam": "3230400"
   },
   "label_en": "Madden NFL 26",
   "wikidata": "Q134699549"
@@ -1206,6 +1207,23 @@
  },
  {
   "ids": {
+   "igdb": "cyber-rats--1",
+   "mobygames": "26608",
+   "steam": "3565080"
+  },
+  "label_en": "Cyber Rats",
+  "wikidata": "Q135076549"
+ },
+ {
+  "ids": {
+   "igdb": "glow-in-the-shadows",
+   "steam": "3647120"
+  },
+  "label_en": "Glow in the Shadows",
+  "wikidata": "Q135078549"
+ },
+ {
+  "ids": {
    "igdb": "warzone--7",
    "steam": "2298160"
   },
@@ -1257,5 +1275,13 @@
   "enwiki": "Chit Chat Party!",
   "label_en": "Chit Chat Party!",
   "wikidata": "Q141497549"
+ },
+ {
+  "ids": {
+   "igdb": "hebereke-march-red-army-girls-brigade",
+   "steam": "531190"
+  },
+  "label_en": "Hebereke!: March! Red Army Girls' Brigade",
+  "wikidata": "Q142314549"
  }
 ]

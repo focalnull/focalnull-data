@@ -1147,11 +1147,27 @@
  },
  {
   "ids": {
+   "igdb": "duel-legends",
+   "steam": "3059670"
+  },
+  "label_en": "Duel Legends",
+  "wikidata": "Q135057005"
+ },
+ {
+  "ids": {
    "igdb": "floors",
    "steam": "3091480"
   },
   "label_en": "FLOORS",
   "wikidata": "Q135058005"
+ },
+ {
+  "ids": {
+   "igdb": "pixelburg",
+   "steam": "3149340"
+  },
+  "label_en": "PixelBurg",
+  "wikidata": "Q135060005"
  },
  {
   "ids": {
@@ -1179,11 +1195,35 @@
  },
  {
   "ids": {
+   "igdb": "stellar-archipelago",
+   "steam": "3295680"
+  },
+  "label_en": "Stellar Archipelago",
+  "wikidata": "Q135065005"
+ },
+ {
+  "ids": {
    "igdb": "motorcycle-night-ride",
    "steam": "3358360"
   },
   "label_en": "Motorcycle Night Ride",
   "wikidata": "Q135067005"
+ },
+ {
+  "ids": {
+   "igdb": "caller-of-the-crows",
+   "steam": "3502860"
+  },
+  "label_en": "Caller of the Crows",
+  "wikidata": "Q135075005"
+ },
+ {
+  "ids": {
+   "igdb": "cordels-and-spells",
+   "steam": "3543070"
+  },
+  "label_en": "Cordels & Spells",
+  "wikidata": "Q135076005"
  },
  {
   "ids": {
@@ -1248,5 +1288,30 @@
   },
   "label_en": "Fridge",
   "wikidata": "Q141481005"
+ },
+ {
+  "ids": {
+   "gog": "game/femboy_futa_house",
+   "igdb": "femboy-futa-house",
+   "steam": "3602290"
+  },
+  "label_en": "Femboy Futa House",
+  "wikidata": "Q142313005"
+ },
+ {
+  "ids": {
+   "igdb": "print-i-love-u",
+   "steam": "4796160"
+  },
+  "label_en": "Print I Love U",
+  "wikidata": "Q142314005"
+ },
+ {
+  "ids": {
+   "igdb": "tank-battle-classic",
+   "steam": "5086560"
+  },
+  "label_en": "Tank Battle Classic",
+  "wikidata": "Q142316005"
  }
 ]

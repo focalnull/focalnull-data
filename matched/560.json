@@ -957,6 +957,16 @@
  },
  {
   "ids": {
+   "epic": "firefighting-simulator-ignite-a21121",
+   "igdb": "firefighting-simulator-ignite",
+   "pcgamingwiki": "Firefighting_Simulator:_Ignite",
+   "steam": "1669480"
+  },
+  "label_en": "Firefighting Simulator: Ignite",
+  "wikidata": "Q135022560"
+ },
+ {
+  "ids": {
    "igdb": "unfair-souls-darkest-grind",
    "steam": "1793000"
   },
@@ -1019,6 +1029,14 @@
   },
   "label_en": "Mini Zen Garden",
   "wikidata": "Q135049560"
+ },
+ {
+  "ids": {
+   "igdb": "killer-santa-1990",
+   "steam": "2859750"
+  },
+  "label_en": "The Last Camp 1990",
+  "wikidata": "Q135050560"
  },
  {
   "ids": {
@@ -1127,11 +1145,28 @@
  },
  {
   "ids": {
+   "igdb": "39-random-achievements",
+   "steam": "3416380"
+  },
+  "label_en": "17 RANDOM ACHIEVEMENTS",
+  "wikidata": "Q135072560"
+ },
+ {
+  "ids": {
    "igdb": "demonfo",
    "steam": "3446960"
   },
   "label_en": "Demonfo",
   "wikidata": "Q135073560"
+ },
+ {
+  "ids": {
+   "epic": "sea-of-dreams-survivors-e4ddfb",
+   "igdb": "sea-of-dreams-survivors",
+   "steam": "3484590"
+  },
+  "label_en": "Sea of Dreams Survivors",
+  "wikidata": "Q135074560"
  },
  {
   "ids": {
@@ -1206,5 +1241,29 @@
   },
   "label_en": "Loot Line: Season 1",
   "wikidata": "Q141481560"
+ },
+ {
+  "ids": {
+   "igdb": "nodes-escape",
+   "steam": "2477950"
+  },
+  "label_en": "Nodes Escape",
+  "wikidata": "Q142313560"
+ },
+ {
+  "ids": {
+   "igdb": "crawling-angels",
+   "steam": "3958640"
+  },
+  "label_en": "Crawling Angels",
+  "wikidata": "Q142314560"
+ },
+ {
+  "ids": {
+   "igdb": "skybound--1",
+   "steam": "4205780"
+  },
+  "label_en": "Skybound",
+  "wikidata": "Q142317560"
  }
 ]

@@ -250,6 +250,15 @@
   "wikidata": "Q19863275"
  },
  {
+  "ids": {
+   "igdb": "rake",
+   "mobygames": "104131",
+   "steam": "386880"
+  },
+  "label_en": "Rake",
+  "wikidata": "Q47432275"
+ },
+ {
   "enwiki": "Uprising: Join or Die",
   "ids": {
    "gog": "game/uprising_join_or_die",
@@ -814,6 +823,14 @@
  },
  {
   "ids": {
+   "igdb": "a-piano-tale",
+   "steam": "1982790"
+  },
+  "label_en": "A Piano Tale",
+  "wikidata": "Q135017275"
+ },
+ {
+  "ids": {
    "steam": "1846830"
   },
   "label_en": "Gummings",
@@ -902,11 +919,28 @@
  },
  {
   "ids": {
+   "igdb": "cozy-island",
+   "steam": "2918500"
+  },
+  "label_en": "Cozy Island",
+  "wikidata": "Q135052275"
+ },
+ {
+  "ids": {
    "igdb": "barheim",
    "steam": "2980970"
   },
   "label_en": "BARHEIM",
   "wikidata": "Q135054275"
+ },
+ {
+  "ids": {
+   "igdb": "dicealot",
+   "mobygames": "248962",
+   "steam": "3035330"
+  },
+  "label_en": "Dicealot",
+  "wikidata": "Q135056275"
  },
  {
   "ids": {
@@ -924,6 +958,14 @@
   },
   "label_en": "NokNok",
   "wikidata": "Q135058275"
+ },
+ {
+  "ids": {
+   "igdb": "states-of-power",
+   "steam": "3126500"
+  },
+  "label_en": "States of Power",
+  "wikidata": "Q135059275"
  },
  {
   "ids": {
@@ -976,6 +1018,14 @@
   },
   "label_en": "Princess Maker: Children of Revelation",
   "wikidata": "Q135073275"
+ },
+ {
+  "ids": {
+   "igdb": "ending-it-today",
+   "steam": "3553690"
+  },
+  "label_en": "Ending It Today",
+  "wikidata": "Q135076275"
  },
  {
   "ids": {
@@ -1044,5 +1094,29 @@
   },
   "label_en": "The Apothecary Diaries: The False Imperial Brother",
   "wikidata": "Q141392275"
+ },
+ {
+  "ids": {
+   "igdb": "stonewards",
+   "steam": "4502710"
+  },
+  "label_en": "Stonewards",
+  "wikidata": "Q142313275"
+ },
+ {
+  "ids": {
+   "igdb": "colony-37",
+   "steam": "3869630"
+  },
+  "label_en": "Colony 37",
+  "wikidata": "Q142314275"
+ },
+ {
+  "ids": {
+   "igdb": "skibidi-jeffrey-i-want-to-cum-inside-femboy-hitler",
+   "steam": "3521250"
+  },
+  "label_en": "Skibidi Jeffrey: I Want to Cum Inside Femboy Hitler",
+  "wikidata": "Q142317275"
  }
 ]

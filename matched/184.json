@@ -880,6 +880,14 @@
  },
  {
   "ids": {
+   "igdb": "qlewds",
+   "steam": "2230840"
+  },
+  "label_en": "QLewds",
+  "wikidata": "Q135016184"
+ },
+ {
+  "ids": {
    "igdb": "once-upon-a-time-in-morocco",
    "steam": "2054230"
   },
@@ -919,6 +927,14 @@
   },
   "label_en": "The Hidden Room",
   "wikidata": "Q135024184"
+ },
+ {
+  "ids": {
+   "igdb": "the-case-of-andrew-d",
+   "steam": "2326730"
+  },
+  "label_en": "The Case of Andrew D.",
+  "wikidata": "Q135027184"
  },
  {
   "ids": {
@@ -989,6 +1005,15 @@
  },
  {
   "ids": {
+   "epic": "palm-sugar-a-village-story-61360c",
+   "igdb": "palm-sugar-a-village-story",
+   "steam": "2778220"
+  },
+  "label_en": "Palm Sugar: A Village Story",
+  "wikidata": "Q135048184"
+ },
+ {
+  "ids": {
    "igdb": "cellfish",
    "steam": "2814280"
   },
@@ -1021,11 +1046,27 @@
  },
  {
   "ids": {
+   "igdb": "trapped-out",
+   "steam": "3033430"
+  },
+  "label_en": "Trapped Out",
+  "wikidata": "Q135056184"
+ },
+ {
+  "ids": {
    "igdb": "the-gate-of-front-monster-auction",
    "steam": "3065900"
   },
   "label_en": "The gate of front: Monster Auction",
   "wikidata": "Q135057184"
+ },
+ {
+  "ids": {
+   "igdb": "darby-is-here-forever",
+   "steam": "3124020"
+  },
+  "label_en": "Darby Is Here Forever",
+  "wikidata": "Q135059184"
  },
  {
   "ids": {
@@ -1037,12 +1078,28 @@
  },
  {
   "ids": {
+   "igdb": "her-trees-puzzle-dream",
+   "steam": "3300800"
+  },
+  "label_en": "HER TREES : PUZZLE DREAM",
+  "wikidata": "Q135065184"
+ },
+ {
+  "ids": {
    "igdb": "sweet-new-year",
    "mobygames": "235418",
    "steam": "3332530"
   },
   "label_en": "Sweet New Year",
   "wikidata": "Q135066184"
+ },
+ {
+  "ids": {
+   "igdb": "hidden-dogs",
+   "steam": "3363810"
+  },
+  "label_en": "Hidden Dogs: In the Dog House",
+  "wikidata": "Q135067184"
  },
  {
   "ids": {
@@ -1058,6 +1115,38 @@
   },
   "label_en": "Mission To Fission",
   "wikidata": "Q135072184"
+ },
+ {
+  "ids": {
+   "igdb": "noir-total-deadly-party",
+   "steam": "3435580"
+  },
+  "label_en": "Noir Total : Deadly Party",
+  "wikidata": "Q135073184"
+ },
+ {
+  "ids": {
+   "igdb": "military-incremental-complex",
+   "steam": "3469750"
+  },
+  "label_en": "Military Incremental Complex",
+  "wikidata": "Q135074184"
+ },
+ {
+  "ids": {
+   "igdb": "finger-soccer--1",
+   "steam": "3509060"
+  },
+  "label_en": "Finger Soccer",
+  "wikidata": "Q135075184"
+ },
+ {
+  "ids": {
+   "igdb": "sound-of-summer-thunder",
+   "steam": "3589780"
+  },
+  "label_en": "Sound of Summer Thunder: Day 1",
+  "wikidata": "Q135077184"
  },
  {
   "ids": {
@@ -1140,5 +1229,29 @@
   },
   "label_en": "Laica",
   "wikidata": "Q141695184"
+ },
+ {
+  "ids": {
+   "igdb": "oxyrail",
+   "steam": "3907790"
+  },
+  "label_en": "OxyRail",
+  "wikidata": "Q142313184"
+ },
+ {
+  "ids": {
+   "igdb": "pumpkin-simulator",
+   "steam": "3817850"
+  },
+  "label_en": "Pumpkin Simulator",
+  "wikidata": "Q142316184"
+ },
+ {
+  "ids": {
+   "igdb": "rhythm-animal-cafe",
+   "steam": "3859210"
+  },
+  "label_en": "Rhythm Animal Café",
+  "wikidata": "Q142317184"
  }
 ]

@@ -853,6 +853,14 @@
  },
  {
   "ids": {
+   "igdb": "chop-shop",
+   "steam": "2698900"
+  },
+  "label_en": "Chop Shop",
+  "wikidata": "Q134965233"
+ },
+ {
+  "ids": {
    "igdb": "the-line--2",
    "steam": "1368770"
   },
@@ -882,6 +890,14 @@
   },
   "label_en": "VSCS-II",
   "wikidata": "Q134995233"
+ },
+ {
+  "ids": {
+   "igdb": "odyssey-of-dremidir",
+   "steam": "2134530"
+  },
+  "label_en": "Odyssey of Dremid'ir",
+  "wikidata": "Q135014233"
  },
  {
   "ids": {
@@ -944,6 +960,14 @@
  },
  {
   "ids": {
+   "igdb": "cuplex",
+   "steam": "2499100"
+  },
+  "label_en": "CUPLEX",
+  "wikidata": "Q135033233"
+ },
+ {
+  "ids": {
    "howlongtobeat": "153737",
    "igdb": "deep-under",
    "mobygames": "221663",
@@ -960,6 +984,14 @@
   },
   "label_en": "Lovanium - The Rising Suns",
   "wikidata": "Q135042233"
+ },
+ {
+  "ids": {
+   "igdb": "slimedrop-laboratory",
+   "steam": "2597400"
+  },
+  "label_en": "Slimedrop Laboratory",
+  "wikidata": "Q135043233"
  },
  {
   "ids": {
@@ -1089,6 +1121,14 @@
  },
  {
   "ids": {
+   "igdb": "operation-remode",
+   "steam": "3247350"
+  },
+  "label_en": "Operation REMODE",
+  "wikidata": "Q135063233"
+ },
+ {
+  "ids": {
    "steam": "3275610"
   },
   "label_en": "NWO - Anarchy Collapsed",
@@ -1207,5 +1247,21 @@
   },
   "label_en": "Hentai Pop Star",
   "wikidata": "Q141481233"
+ },
+ {
+  "ids": {
+   "igdb": "horny-waifu-kaiju-strike",
+   "steam": "4174910"
+  },
+  "label_en": "Horny Waifu: Kaiju Strike",
+  "wikidata": "Q142314233"
+ },
+ {
+  "ids": {
+   "igdb": "megastore-chaos",
+   "steam": "5113530"
+  },
+  "label_en": "Megastore Chaos",
+  "wikidata": "Q142317233"
  }
 ]

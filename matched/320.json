@@ -1085,6 +1085,14 @@
  },
  {
   "ids": {
+   "igdb": "a-tale-in-the-garden",
+   "steam": "3158630"
+  },
+  "label_en": "A Tale In The Garden",
+  "wikidata": "Q135060320"
+ },
+ {
+  "ids": {
    "igdb": "zagzag",
    "steam": "3189070"
   },
@@ -1109,6 +1117,14 @@
  },
  {
   "ids": {
+   "igdb": "ghostly-acres",
+   "steam": "3336610"
+  },
+  "label_en": "Ghostly Acres",
+  "wikidata": "Q135066320"
+ },
+ {
+  "ids": {
    "igdb": "hearth-storm",
    "steam": "3376590"
   },
@@ -1117,11 +1133,27 @@
  },
  {
   "ids": {
+   "igdb": "deadswitch-combat",
+   "steam": "3408170"
+  },
+  "label_en": "Deadswitch Combat",
+  "wikidata": "Q135072320"
+ },
+ {
+  "ids": {
    "igdb": "lithium--1",
    "steam": "3439740"
   },
   "label_en": "Lithium",
   "wikidata": "Q135073320"
+ },
+ {
+  "ids": {
+   "igdb": "interstice-journey-into-darkness",
+   "steam": "3514380"
+  },
+  "label_en": "Interstice: Journey into Darkness",
+  "wikidata": "Q135075320"
  },
  {
   "ids": {
@@ -1205,5 +1237,29 @@
   },
   "label_en": "KunKunNest",
   "wikidata": "Q141481320"
+ },
+ {
+  "ids": {
+   "igdb": "a-place-for-every-potion",
+   "steam": "5189500"
+  },
+  "label_en": "A Place for Every Potion",
+  "wikidata": "Q142313320"
+ },
+ {
+  "ids": {
+   "igdb": "angel-clicker",
+   "steam": "4247760"
+  },
+  "label_en": "Angel Clicker",
+  "wikidata": "Q142314320"
+ },
+ {
+  "ids": {
+   "igdb": "summer-sisters",
+   "steam": "4353630"
+  },
+  "label_en": "Summer Sisters",
+  "wikidata": "Q142317320"
  }
 ]

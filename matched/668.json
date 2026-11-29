@@ -1219,6 +1219,22 @@
  },
  {
   "ids": {
+   "igdb": "heroes-of-magic-and-steel",
+   "steam": "3226660"
+  },
+  "label_en": "Heroes of Magic and Steel",
+  "wikidata": "Q135062668"
+ },
+ {
+  "ids": {
+   "igdb": "whisper-of-yryando",
+   "steam": "3255870"
+  },
+  "label_en": "Whisper of Y'Ryando",
+  "wikidata": "Q135063668"
+ },
+ {
+  "ids": {
    "epic": "tibor-tale-of-a-kind-vampire-11fbf4",
    "gog": "game/tibor_tale_of_a_kind_vampire",
    "igdb": "tibor-tale-of-a-kind-vampire",
@@ -1253,6 +1269,14 @@
   },
   "label_en": "Green Revival",
   "wikidata": "Q135075668"
+ },
+ {
+  "ids": {
+   "igdb": "mafiosos-dice",
+   "steam": "3651780"
+  },
+  "label_en": "Mafioso's Dice",
+  "wikidata": "Q135078668"
  },
  {
   "ids": {
@@ -1306,6 +1330,18 @@
  },
  {
   "ids": {
+   "howlongtobeat": "25160",
+   "igdb": "circuit-breakers",
+   "metacritic": "circuit-breakers",
+   "mobygames": "93225",
+   "pcgamingwiki": "Circuit_Breakers",
+   "steam": "390870"
+  },
+  "label_en": "Circuit Breakers",
+  "wikidata": "Q140548668"
+ },
+ {
+  "ids": {
    "igdb": "hotspace-station"
   },
   "label_en": "Hotspace station",
@@ -1322,5 +1358,21 @@
  {
   "label_en": "Football Manager 27 Console",
   "wikidata": "Q142110668"
+ },
+ {
+  "ids": {
+   "igdb": "what-the-buck",
+   "steam": "4832970"
+  },
+  "label_en": "What the Buck?!",
+  "wikidata": "Q142313668"
+ },
+ {
+  "ids": {
+   "igdb": "cute-cute-cuties",
+   "steam": "1127390"
+  },
+  "label_en": "Cute Cute Cuties",
+  "wikidata": "Q142316668"
  }
 ]

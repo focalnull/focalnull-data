@@ -1096,6 +1096,14 @@
  },
  {
   "ids": {
+   "igdb": "trade-rivals-goblin-age",
+   "steam": "3420920"
+  },
+  "label_en": "Trade Rivals - Goblin Age",
+  "wikidata": "Q135072686"
+ },
+ {
+  "ids": {
    "steam": "3451020"
   },
   "label_en": "Banker Simulator: Prologue",
@@ -1116,6 +1124,14 @@
   },
   "label_en": "Mow Meow",
   "wikidata": "Q135075686"
+ },
+ {
+  "ids": {
+   "igdb": "emotionless-the-last-ticket",
+   "steam": "3570000"
+  },
+  "label_en": "EMOTIONLESS : The Last Ticket",
+  "wikidata": "Q135076686"
  },
  {
   "ids": {
@@ -1181,5 +1197,21 @@
   },
   "label_en": "Jiggly Strike",
   "wikidata": "Q141480686"
+ },
+ {
+  "ids": {
+   "igdb": "love-death-and-my-daughter",
+   "steam": "5105650"
+  },
+  "label_en": "Love, Death & My Daughter",
+  "wikidata": "Q142313686"
+ },
+ {
+  "ids": {
+   "igdb": "ink-shadow-zero",
+   "steam": "4282510"
+  },
+  "label_en": "Ink Shadow: Zero",
+  "wikidata": "Q142316686"
  }
 ]

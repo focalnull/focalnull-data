@@ -902,6 +902,14 @@
  },
  {
   "ids": {
+   "igdb": "ashes-of-the-past",
+   "steam": "2608410"
+  },
+  "label_en": "Ashes Of The Past",
+  "wikidata": "Q135043535"
+ },
+ {
+  "ids": {
    "igdb": "venus-puzzles",
    "steam": "2649290"
   },
@@ -932,6 +940,14 @@
   },
   "label_en": "Dark Sword: The Light of Ainn",
   "wikidata": "Q135047535"
+ },
+ {
+  "ids": {
+   "igdb": "our-doomed-bunker",
+   "steam": "2792500"
+  },
+  "label_en": "Our Doomed Bunker",
+  "wikidata": "Q135048535"
  },
  {
   "ids": {
@@ -999,6 +1015,30 @@
  },
  {
   "ids": {
+   "igdb": "schematic-void",
+   "steam": "3383260"
+  },
+  "label_en": "Schematic Void",
+  "wikidata": "Q135071535"
+ },
+ {
+  "ids": {
+   "igdb": "die-for-the-lich",
+   "steam": "3415570"
+  },
+  "label_en": "Die For The Lich",
+  "wikidata": "Q135072535"
+ },
+ {
+  "ids": {
+   "igdb": "aslimelate",
+   "steam": "3446250"
+  },
+  "label_en": "Aslimelate",
+  "wikidata": "Q135073535"
+ },
+ {
+  "ids": {
    "howlongtobeat": "170512",
    "igdb": "death-stream",
    "steam": "3522230"
@@ -1021,6 +1061,14 @@
   },
   "label_en": "Hope Deferred",
   "wikidata": "Q135077535"
+ },
+ {
+  "ids": {
+   "igdb": "mara",
+   "steam": "3646810"
+  },
+  "label_en": "Mara",
+  "wikidata": "Q135078535"
  },
  {
   "ids": {
@@ -1087,5 +1135,13 @@
   },
   "label_en": "Dinosaurium",
   "wikidata": "Q141481535"
+ },
+ {
+  "ids": {
+   "igdb": "the-plant-shop",
+   "steam": "4140530"
+  },
+  "label_en": "The Plant Shop",
+  "wikidata": "Q142313535"
  }
 ]

@@ -1011,6 +1011,14 @@
  },
  {
   "ids": {
+   "igdb": "cognition-method",
+   "steam": "1636620"
+  },
+  "label_en": "Cognition Method",
+  "wikidata": "Q134994718"
+ },
+ {
+  "ids": {
    "igdb": "putin-orcs-defender",
    "mobygames": "188304",
    "steam": "2005070"
@@ -1228,6 +1236,14 @@
  },
  {
   "ids": {
+   "igdb": "garden-ink",
+   "steam": "3421740"
+  },
+  "label_en": "Garden Ink",
+  "wikidata": "Q135072718"
+ },
+ {
+  "ids": {
    "steam": "3451580"
   },
   "label_en": "Sobakan",
@@ -1321,5 +1337,29 @@
   },
   "label_en": "Brothel Master",
   "wikidata": "Q141800718"
+ },
+ {
+  "ids": {
+   "igdb": "kiborg-arena",
+   "steam": "2796130"
+  },
+  "label_en": "Kiborg: Arena",
+  "wikidata": "Q142313718"
+ },
+ {
+  "ids": {
+   "igdb": "hushed",
+   "steam": "4532140"
+  },
+  "label_en": "Hushed",
+  "wikidata": "Q142316718"
+ },
+ {
+  "ids": {
+   "igdb": "chroma-sexy-hentai-girls",
+   "steam": "929300"
+  },
+  "label_en": "Chroma: Sexy Hentai Girls",
+  "wikidata": "Q142317718"
  }
 ]

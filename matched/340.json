@@ -1034,6 +1034,22 @@
  },
  {
   "ids": {
+   "igdb": "plants-in-rush",
+   "steam": "2526850"
+  },
+  "label_en": "Plants in Rush",
+  "wikidata": "Q135034340"
+ },
+ {
+  "ids": {
+   "igdb": "tag-league",
+   "steam": "2642310"
+  },
+  "label_en": "Tag League",
+  "wikidata": "Q135044340"
+ },
+ {
+  "ids": {
    "igdb": "steel-soul",
    "steam": "2707840"
   },
@@ -1118,6 +1134,14 @@
  },
  {
   "ids": {
+   "igdb": "camille-and-laura",
+   "steam": "3129110"
+  },
+  "label_en": "Camille and Laura",
+  "wikidata": "Q135059340"
+ },
+ {
+  "ids": {
    "steam": "3159310"
   },
   "label_en": "Slime: The Cleaner",
@@ -1149,11 +1173,28 @@
  },
  {
   "ids": {
+   "igdb": "sinoda",
+   "steam": "3475490"
+  },
+  "label_en": "Sinoda",
+  "wikidata": "Q135074340"
+ },
+ {
+  "ids": {
    "igdb": "velocity-rush",
    "steam": "3515230"
   },
   "label_en": "Velocity Rush",
   "wikidata": "Q135075340"
+ },
+ {
+  "ids": {
+   "gog": "game/hypnosis_knightprincess",
+   "igdb": "hypnosis-knight-princess",
+   "steam": "3556730"
+  },
+  "label_en": "Hypnosis Knight-Princess",
+  "wikidata": "Q135076340"
  },
  {
   "ids": {
@@ -1225,5 +1266,21 @@
   },
   "label_en": "Soap",
   "wikidata": "Q141480340"
+ },
+ {
+  "ids": {
+   "igdb": "laguna-rosa-a-long-story-with-reckless-consequences",
+   "steam": "4450390"
+  },
+  "label_en": "Laguna Rosa: A Long Story With Reckless Consequences",
+  "wikidata": "Q142313340"
+ },
+ {
+  "ids": {
+   "igdb": "death-train-samara-voronezh",
+   "steam": "3762650"
+  },
+  "label_en": "Death Train!!! Samara – Voronezh.",
+  "wikidata": "Q142317340"
  }
 ]

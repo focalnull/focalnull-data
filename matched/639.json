@@ -880,6 +880,14 @@
  },
  {
   "ids": {
+   "igdb": "runout-hothead-paws",
+   "steam": "2438120"
+  },
+  "label_en": "RunOut - Hothead Paws",
+  "wikidata": "Q135031639"
+ },
+ {
+  "ids": {
    "igdb": "my-kingdom-for-the-princess-ii",
    "mobygames": "227355",
    "steam": "2511770"
@@ -1003,6 +1011,14 @@
  },
  {
   "ids": {
+   "igdb": "ashwake",
+   "steam": "3285220"
+  },
+  "label_en": "ASHWAKE",
+  "wikidata": "Q135064639"
+ },
+ {
+  "ids": {
    "epic": "cosmic-royale-750c21",
    "igdb": "cosmic-royale--1",
    "steam": "3315830"
@@ -1089,5 +1105,13 @@
  {
   "label_en": "Mōryō Senki Madara",
   "wikidata": "Q142126639"
+ },
+ {
+  "ids": {
+   "igdb": "the-jokers-game",
+   "steam": "2983660"
+  },
+  "label_en": "The Joker's Game",
+  "wikidata": "Q142313639"
  }
 ]

@@ -972,6 +972,14 @@
  },
  {
   "ids": {
+   "igdb": "exitless",
+   "steam": "3526450"
+  },
+  "label_en": "Exitless",
+  "wikidata": "Q134965523"
+ },
+ {
+  "ids": {
    "igdb": "snake-reloaded",
    "steam": "1269900"
   },
@@ -1017,6 +1025,14 @@
   },
   "label_en": "FallingStarTown: The Ghost From Past",
   "wikidata": "Q135018523"
+ },
+ {
+  "ids": {
+   "igdb": "brave-splat",
+   "steam": "2105820"
+  },
+  "label_en": "Brave Splat",
+  "wikidata": "Q135019523"
  },
  {
   "ids": {
@@ -1187,6 +1203,14 @@
  },
  {
   "ids": {
+   "igdb": "fishtopia",
+   "steam": "3445800"
+  },
+  "label_en": "FISHTOPIA",
+  "wikidata": "Q135073523"
+ },
+ {
+  "ids": {
    "igdb": "star-rangers--2",
    "steam": "2276080"
   },
@@ -1250,5 +1274,13 @@
   },
   "label_en": "Battle Puzzle 2048: Maidens of Steel",
   "wikidata": "Q141481523"
+ },
+ {
+  "ids": {
+   "igdb": "idle-directive",
+   "steam": "4599710"
+  },
+  "label_en": "Idle_Directive",
+  "wikidata": "Q142313523"
  }
 ]

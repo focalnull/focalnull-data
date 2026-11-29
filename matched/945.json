@@ -1033,11 +1033,27 @@
  },
  {
   "ids": {
+   "igdb": "lorne",
+   "steam": "2172970"
+  },
+  "label_en": "Lorne",
+  "wikidata": "Q135014945"
+ },
+ {
+  "ids": {
    "igdb": "animal-academy",
    "steam": "2219880"
   },
   "label_en": "Animal Academy",
   "wikidata": "Q135015945"
+ },
+ {
+  "ids": {
+   "igdb": "gelli-fields",
+   "steam": "1965980"
+  },
+  "label_en": "Gelli Fields",
+  "wikidata": "Q135016945"
  },
  {
   "ids": {
@@ -1090,6 +1106,14 @@
  },
  {
   "ids": {
+   "igdb": "eonia-revelations",
+   "steam": "2487710"
+  },
+  "label_en": "EONIA Revelations",
+  "wikidata": "Q135032945"
+ },
+ {
+  "ids": {
    "igdb": "grim-hollow",
    "steam": "2542810"
   },
@@ -1122,6 +1146,14 @@
  },
  {
   "ids": {
+   "igdb": "ceo-sim-cyberpunk",
+   "steam": "2731370"
+  },
+  "label_en": "CEO Sim: Cyberpunk",
+  "wikidata": "Q135046945"
+ },
+ {
+  "ids": {
    "howlongtobeat": "158485",
    "igdb": "ash-and-adams-gobsmacked",
    "steam": "2769410"
@@ -1139,6 +1171,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "187055",
+   "igdb": "tamer-king-of-dinosaurs",
+   "steam": "3026730"
+  },
+  "label_en": "Tamer: King of Dinosaurs",
+  "wikidata": "Q135055945"
+ },
+ {
+  "ids": {
    "mobygames": "228696",
    "steam": "3089450"
   },
@@ -1152,6 +1193,14 @@
   },
   "label_en": "Torque Drift 2",
   "wikidata": "Q135058945"
+ },
+ {
+  "ids": {
+   "igdb": "dual-cat-max",
+   "steam": "3147720"
+  },
+  "label_en": "Dual Cat: Max",
+  "wikidata": "Q135059945"
  },
  {
   "ids": {
@@ -1269,6 +1318,15 @@
  },
  {
   "ids": {
+   "epic": "tattoo-shop-simulator-b27112",
+   "igdb": "tattoo-shop-simulator",
+   "steam": "4236450"
+  },
+  "label_en": "Tattoo Shop Simulator",
+  "wikidata": "Q141480945"
+ },
+ {
+  "ids": {
    "igdb": "cat-screen",
    "steam": "4406970"
   },
@@ -1278,5 +1336,21 @@
  {
   "label_en": "Super Run",
   "wikidata": "Q141805945"
+ },
+ {
+  "ids": {
+   "igdb": "forest-doesnt-care",
+   "steam": "3922100"
+  },
+  "label_en": "Forest Doesn’t Care",
+  "wikidata": "Q142313945"
+ },
+ {
+  "ids": {
+   "igdb": "flirting-with-girls-in-fantasy-world",
+   "steam": "3867230"
+  },
+  "label_en": "Flirting With Girls in Fantasy World",
+  "wikidata": "Q142316945"
  }
 ]

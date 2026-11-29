@@ -898,6 +898,14 @@
  },
  {
   "ids": {
+   "igdb": "dawn-one",
+   "steam": "2127340"
+  },
+  "label_en": "DAWN ONE",
+  "wikidata": "Q135014089"
+ },
+ {
+  "ids": {
    "igdb": "the-experiment--4",
    "mobygames": "194710",
    "steam": "2177530"
@@ -988,6 +996,14 @@
  },
  {
   "ids": {
+   "igdb": "roach-royale",
+   "steam": "2548770"
+  },
+  "label_en": "Roach Race",
+  "wikidata": "Q135042089"
+ },
+ {
+  "ids": {
    "igdb": "dracong",
    "steam": "2591020"
   },
@@ -1009,6 +1025,14 @@
   },
   "label_en": "Ascend Factory",
   "wikidata": "Q135047089"
+ },
+ {
+  "ids": {
+   "igdb": "kinsfolk",
+   "steam": "2876610"
+  },
+  "label_en": "Kinsfolk",
+  "wikidata": "Q135051089"
  },
  {
   "ids": {
@@ -1060,6 +1084,23 @@
  },
  {
   "ids": {
+   "igdb": "bot-slash-bot",
+   "steam": "3151220"
+  },
+  "label_en": "Bot/Bot",
+  "wikidata": "Q135060089"
+ },
+ {
+  "ids": {
+   "igdb": "late-emergency",
+   "pcgamingwiki": "Planty's_Residence",
+   "steam": "3181160"
+  },
+  "label_en": "Planty's residence",
+  "wikidata": "Q135061089"
+ },
+ {
+  "ids": {
    "steam": "3241520"
   },
   "label_en": "SCP: Retrieval",
@@ -1072,6 +1113,14 @@
   },
   "label_en": "Sealand Survivor",
   "wikidata": "Q135064089"
+ },
+ {
+  "ids": {
+   "igdb": "neon-spellstorm",
+   "steam": "3298080"
+  },
+  "label_en": "Neon Spellstorm",
+  "wikidata": "Q135065089"
  },
  {
   "ids": {
@@ -1144,5 +1193,21 @@
   },
   "label_en": "Red Scare",
   "wikidata": "Q141957089"
+ },
+ {
+  "ids": {
+   "igdb": "rock-bottom--3",
+   "steam": "4297840"
+  },
+  "label_en": "Rock Bottom",
+  "wikidata": "Q142313089"
+ },
+ {
+  "ids": {
+   "igdb": "find-all-christmas-2025",
+   "steam": "4160020"
+  },
+  "label_en": "Find All: Christmas 2025",
+  "wikidata": "Q142317089"
  }
 ]

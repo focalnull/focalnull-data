@@ -1309,11 +1309,27 @@
  },
  {
   "ids": {
+   "igdb": "delve-survivors",
+   "steam": "3319680"
+  },
+  "label_en": "Delve Survivors",
+  "wikidata": "Q135065771"
+ },
+ {
+  "ids": {
    "igdb": "banana-ragdoll",
    "steam": "3350790"
   },
   "label_en": "Banana Ragdoll",
   "wikidata": "Q135066771"
+ },
+ {
+  "ids": {
+   "igdb": "filiy-eclipse",
+   "steam": "3533360"
+  },
+  "label_en": "Filiy Eclipse",
+  "wikidata": "Q135075771"
  },
  {
   "ids": {
@@ -1402,5 +1418,13 @@
   },
   "label_en": "Infinite Backrooms",
   "wikidata": "Q141481771"
+ },
+ {
+  "ids": {
+   "igdb": "lunchbreak-tactics",
+   "steam": "3002240"
+  },
+  "label_en": "Lunchbreak Tactics",
+  "wikidata": "Q142316771"
  }
 ]

@@ -1040,6 +1040,14 @@
  },
  {
   "ids": {
+   "igdb": "uniduni",
+   "steam": "1305150"
+  },
+  "label_en": "UniDuni",
+  "wikidata": "Q134968897"
+ },
+ {
+  "ids": {
    "igdb": "amnons-beginning",
    "mobygames": "165694",
    "steam": "1512550"
@@ -1053,6 +1061,16 @@
   },
   "label_en": "Drakkon World Builder",
   "wikidata": "Q135013897"
+ },
+ {
+  "ids": {
+   "gog": "game/oxide_room_208",
+   "igdb": "oxide-room-208",
+   "mobygames": "259247",
+   "steam": "2217720"
+  },
+  "label_en": "Oxide Room 208",
+  "wikidata": "Q135015897"
  },
  {
   "ids": {
@@ -1071,6 +1089,14 @@
   },
   "label_en": "PornBeat Hardcore: Hot Explicit Sex",
   "wikidata": "Q135018897"
+ },
+ {
+  "ids": {
+   "igdb": "carx-drift-racing-online-2",
+   "steam": "1826420"
+  },
+  "label_en": "CarX Drift Racing Online 2",
+  "wikidata": "Q135019897"
  },
  {
   "ids": {
@@ -1139,6 +1165,14 @@
   },
   "label_en": "Hexarium",
   "wikidata": "Q135042897"
+ },
+ {
+  "ids": {
+   "igdb": "call-of-dookie",
+   "steam": "2623680"
+  },
+  "label_en": "Call Of Dookie",
+  "wikidata": "Q135043897"
  },
  {
   "ids": {
@@ -1276,6 +1310,14 @@
  },
  {
   "ids": {
+   "igdb": "dreadveil",
+   "steam": "3354760"
+  },
+  "label_en": "Dreadveil",
+  "wikidata": "Q135066897"
+ },
+ {
+  "ids": {
    "mobygames": "236871",
    "steam": "3427510"
   },
@@ -1293,11 +1335,35 @@
  },
  {
   "ids": {
+   "igdb": "tabulo",
+   "steam": "3538860"
+  },
+  "label_en": "Tabulo",
+  "wikidata": "Q135075897"
+ },
+ {
+  "ids": {
    "igdb": "cat-crazy",
    "steam": "3578310"
   },
   "label_en": "Cat Crazy",
   "wikidata": "Q135076897"
+ },
+ {
+  "ids": {
+   "igdb": "antidote-to-despair",
+   "steam": "3618660"
+  },
+  "label_en": "Antidote to despair",
+  "wikidata": "Q135077897"
+ },
+ {
+  "ids": {
+   "igdb": "the-doppel",
+   "steam": "3711330"
+  },
+  "label_en": "The Doppel",
+  "wikidata": "Q135079897"
  },
  {
   "ids": {
@@ -1331,5 +1397,17 @@
   },
   "label_en": "In The Dark",
   "wikidata": "Q135453897"
+ },
+ {
+  "label_en": "Layer2",
+  "wikidata": "Q142303897"
+ },
+ {
+  "ids": {
+   "igdb": "touhou-rinrinki-crafts-of-the-lucky-beast",
+   "steam": "3449630"
+  },
+  "label_en": "Touhou Rinrinki: Crafts of the Lucky Beast",
+  "wikidata": "Q142316897"
  }
 ]

@@ -1158,6 +1158,14 @@
  },
  {
   "ids": {
+   "igdb": "bakso-simulator-2",
+   "steam": "3354200"
+  },
+  "label_en": "Bakso Simulator 2",
+  "wikidata": "Q135066886"
+ },
+ {
+  "ids": {
    "igdb": "refence",
    "steam": "3427090"
   },
@@ -1174,6 +1182,22 @@
  },
  {
   "ids": {
+   "igdb": "operator-unknown",
+   "steam": "3497680"
+  },
+  "label_en": "Operator Unknown",
+  "wikidata": "Q135074886"
+ },
+ {
+  "ids": {
+   "igdb": "after-juice-animal-disco-mafia",
+   "steam": "3538130"
+  },
+  "label_en": "After Juice: Animal Disco Mafia",
+  "wikidata": "Q135075886"
+ },
+ {
+  "ids": {
    "igdb": "doors--7",
    "steam": "3578220"
   },
@@ -1187,6 +1211,14 @@
   },
   "label_en": "Temne",
   "wikidata": "Q135077886"
+ },
+ {
+  "ids": {
+   "igdb": "galactic-outlaws",
+   "steam": "3661630"
+  },
+  "label_en": "Galactic Outlaws",
+  "wikidata": "Q135078886"
  },
  {
   "ids": {
@@ -1257,5 +1289,21 @@
   },
   "label_en": "Chronime Puzzle: Girls",
   "wikidata": "Q141481886"
+ },
+ {
+  "ids": {
+   "igdb": "forbidden-terror-board-game",
+   "steam": "3994530"
+  },
+  "label_en": "Forbidden Terror: Board Game",
+  "wikidata": "Q142315886"
+ },
+ {
+  "ids": {
+   "igdb": "octameta",
+   "steam": "2682570"
+  },
+  "label_en": "Octameta",
+  "wikidata": "Q142316886"
  }
 ]

@@ -1024,6 +1024,14 @@
  },
  {
   "ids": {
+   "igdb": "robert-on-earth",
+   "steam": "3003050"
+  },
+  "label_en": "Robert on Earth",
+  "wikidata": "Q135054996"
+ },
+ {
+  "ids": {
    "igdb": "capital--1",
    "steam": "3059150"
   },
@@ -1040,6 +1048,14 @@
  },
  {
   "ids": {
+   "igdb": "greenhouse--2",
+   "steam": "3207210"
+  },
+  "label_en": "Greenhouse",
+  "wikidata": "Q135061996"
+ },
+ {
+  "ids": {
    "mobygames": "235477",
    "steam": "3237930"
   },
@@ -1053,6 +1069,16 @@
   },
   "label_en": "Liminal Death",
   "wikidata": "Q135063996"
+ },
+ {
+  "enwiki": "Dreadline Express",
+  "ids": {
+   "igdb": "dreadline-express",
+   "pcgamingwiki": "Dreadline_Express",
+   "steam": "3327120"
+  },
+  "label_en": "Dreadline Express",
+  "wikidata": "Q135065996"
  },
  {
   "ids": {
@@ -1102,10 +1128,27 @@
  },
  {
   "ids": {
+   "igdb": "vampirates",
+   "steam": "3623280"
+  },
+  "label_en": "Vampirates",
+  "wikidata": "Q135077996"
+ },
+ {
+  "ids": {
    "steam": "3667680"
   },
   "label_en": "Obelisk Foundry",
   "wikidata": "Q135078996"
+ },
+ {
+  "enwiki": "Mage Arena",
+  "ids": {
+   "igdb": "mage-arena",
+   "steam": "3716600"
+  },
+  "label_en": "Mage Arena",
+  "wikidata": "Q135079996"
  },
  {
   "ids": {
@@ -1175,5 +1218,21 @@
   },
   "label_en": "My Personal Alt Waifu",
   "wikidata": "Q141481996"
+ },
+ {
+  "ids": {
+   "igdb": "rinas-undercover-train-operation",
+   "steam": "4260530"
+  },
+  "label_en": "Rina's Undercover Train Operation",
+  "wikidata": "Q142313996"
+ },
+ {
+  "ids": {
+   "igdb": "path-of-the-idle-cultivator",
+   "steam": "5007580"
+  },
+  "label_en": "Path of the Idle Cultivator",
+  "wikidata": "Q142316996"
  }
 ]

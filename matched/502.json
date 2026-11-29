@@ -878,6 +878,14 @@
  },
  {
   "ids": {
+   "igdb": "solnox-grimoire-of-seasons",
+   "steam": "1993570"
+  },
+  "label_en": "Solnox - Grimoire of Seasons",
+  "wikidata": "Q135017502"
+ },
+ {
+  "ids": {
    "igdb": "speedrunners-paradise-sky-is-the-limit",
    "mobygames": "197135",
    "steam": "2105090"
@@ -919,11 +927,27 @@
  },
  {
   "ids": {
+   "igdb": "luffi-homebound",
+   "steam": "2433160"
+  },
+  "label_en": "Luffi: Homebound",
+  "wikidata": "Q135031502"
+ },
+ {
+  "ids": {
    "igdb": "fly-fly-dragon",
    "steam": "2471620"
   },
   "label_en": "Fly Fly Dragon!",
   "wikidata": "Q135032502"
+ },
+ {
+  "ids": {
+   "igdb": "shadows-of-zana",
+   "steam": "2507000"
+  },
+  "label_en": "Shadows of Zana",
+  "wikidata": "Q135033502"
  },
  {
   "ids": {
@@ -967,12 +991,28 @@
  },
  {
   "ids": {
+   "igdb": "torso-tennis",
+   "steam": "2824780"
+  },
+  "label_en": "TORSO TENNIS",
+  "wikidata": "Q135049502"
+ },
+ {
+  "ids": {
    "howlongtobeat": "151686",
    "mobygames": "224791",
    "steam": "2857880"
   },
   "label_en": "Yakuza Rogue: Yokohama massage parlor chapter",
   "wikidata": "Q135050502"
+ },
+ {
+  "ids": {
+   "igdb": "never-trust-a-fox",
+   "steam": "2890650"
+  },
+  "label_en": "Never Trust a Fox",
+  "wikidata": "Q135051502"
  },
  {
   "ids": {
@@ -989,6 +1029,14 @@
   },
   "label_en": "Cosplay Cumdump: Doing it Doujin Style",
   "wikidata": "Q135053502"
+ },
+ {
+  "ids": {
+   "igdb": "necromancer-for-a-week",
+   "steam": "2987110"
+  },
+  "label_en": "Necromancer For A Week",
+  "wikidata": "Q135054502"
  },
  {
   "ids": {
@@ -1054,6 +1102,24 @@
   },
   "label_en": "LOST TIMES",
   "wikidata": "Q135062502"
+ },
+ {
+  "ids": {
+   "igdb": "second-works",
+   "steam": "3342090"
+  },
+  "label_en": "Second Works",
+  "wikidata": "Q135066502"
+ },
+ {
+  "enwiki": "Forbidden Solitaire",
+  "ids": {
+   "gog": "game/forbidden_solitaire",
+   "igdb": "forbidden-solitaire",
+   "steam": "3414580"
+  },
+  "label_en": "Forbidden Solitaire",
+  "wikidata": "Q135072502"
  },
  {
   "ids": {
@@ -1153,5 +1219,12 @@
   },
   "label_en": "GetHigh.exe",
   "wikidata": "Q141481502"
+ },
+ {
+  "ids": {
+   "steam": "4159720"
+  },
+  "label_en": "Hack '95",
+  "wikidata": "Q142308502"
  }
 ]

@@ -1151,6 +1151,14 @@
  },
  {
   "ids": {
+   "igdb": "mirrormind",
+   "steam": "3141420"
+  },
+  "label_en": "Mirrormind",
+  "wikidata": "Q135059726"
+ },
+ {
+  "ids": {
    "igdb": "puzzle-checkers-the-rooks",
    "steam": "3200200"
   },
@@ -1164,6 +1172,14 @@
   },
   "label_en": "Hand-Holding Simulator",
   "wikidata": "Q135062726"
+ },
+ {
+  "ids": {
+   "igdb": "fantasy-hearts",
+   "steam": "3258090"
+  },
+  "label_en": "Fantasy Hearts",
+  "wikidata": "Q135063726"
  },
  {
   "ids": {
@@ -1195,6 +1211,15 @@
   },
   "label_en": "Escape from the Archives",
   "wikidata": "Q135073726"
+ },
+ {
+  "ids": {
+   "igdb": "this-isnt-just-tower-defense",
+   "pcgamingwiki": "This_Isn't_Just_Tower_Defense",
+   "steam": "3653600"
+  },
+  "label_en": "This Isn't Just Tower Defense",
+  "wikidata": "Q135078726"
  },
  {
   "ids": {
@@ -1249,5 +1274,30 @@
   },
   "label_en": "101 Cats in Seoul",
   "wikidata": "Q141480726"
+ },
+ {
+  "ids": {
+   "igdb": "office-manager",
+   "steam": "4169060"
+  },
+  "label_en": "Office Manager",
+  "wikidata": "Q141481726"
+ },
+ {
+  "ids": {
+   "igdb": "glassy-stare",
+   "steam": "3869430"
+  },
+  "label_en": "Glassy Stare",
+  "wikidata": "Q142316726"
+ },
+ {
+  "ids": {
+   "epic": "infected-mushroom-pinball-5d5e4b",
+   "igdb": "infected-mushroom-pinball",
+   "steam": "3699650"
+  },
+  "label_en": "Infected Mushroom Pinball",
+  "wikidata": "Q142317726"
  }
 ]

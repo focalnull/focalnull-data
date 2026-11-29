@@ -1010,6 +1010,24 @@
  },
  {
   "ids": {
+   "igdb": "saborus",
+   "steam": "2768030"
+  },
+  "label_en": "Saborus",
+  "wikidata": "Q135047898"
+ },
+ {
+  "ids": {
+   "gog": "game/atre_dominance_wars",
+   "igdb": "atre-dominance-wars",
+   "pcgamingwiki": "Atre:_Dominance_Wars",
+   "steam": "2805850"
+  },
+  "label_en": "Atre: Dominance Wars",
+  "wikidata": "Q135048898"
+ },
+ {
+  "ids": {
    "igdb": "pudding-juice",
    "steam": "2838220"
   },
@@ -1031,6 +1049,23 @@
   },
   "label_en": "WarOfGods 2",
   "wikidata": "Q135053898"
+ },
+ {
+  "ids": {
+   "igdb": "midnight-swamp",
+   "pcgamingwiki": "Midnight_Swamp",
+   "steam": "3025310"
+  },
+  "label_en": "Midnight Swamp",
+  "wikidata": "Q135055898"
+ },
+ {
+  "ids": {
+   "igdb": "bloodmoon-survivors",
+   "steam": "3115310"
+  },
+  "label_en": "Bloodmoon Survivors",
+  "wikidata": "Q135058898"
  },
  {
   "ids": {
@@ -1202,5 +1237,21 @@
   },
   "label_en": "One-Eyed Lee: Prologue",
   "wikidata": "Q141549898"
+ },
+ {
+  "ids": {
+   "igdb": "entertainment-simulator",
+   "steam": "1338030"
+  },
+  "label_en": "Entertainment Simulator",
+  "wikidata": "Q142315898"
+ },
+ {
+  "ids": {
+   "igdb": "the-roach-hotel",
+   "steam": "4075080"
+  },
+  "label_en": "The Roach Hotel",
+  "wikidata": "Q142316898"
  }
 ]

@@ -998,6 +998,14 @@
  },
  {
   "ids": {
+   "igdb": "sysadmin-odyssey-back-to-the-office",
+   "steam": "1794240"
+  },
+  "label_en": "SysAdmin Odyssey - Back to the office",
+  "wikidata": "Q135024583"
+ },
+ {
+  "ids": {
    "igdb": "adventure-with-the-goddess",
    "steam": "2258960"
   },
@@ -1208,6 +1216,14 @@
  },
  {
   "ids": {
+   "igdb": "death-burger",
+   "steam": "3648240"
+  },
+  "label_en": "DEATH BURGER",
+  "wikidata": "Q135078583"
+ },
+ {
+  "ids": {
    "igdb": "cyberrhapsody",
    "steam": "3693450"
   },
@@ -1247,5 +1263,21 @@
   },
   "label_en": "Hentai Hotel",
   "wikidata": "Q141480583"
+ },
+ {
+  "ids": {
+   "igdb": "deadrock-redemption",
+   "steam": "2753270"
+  },
+  "label_en": "Deadrock Redemption",
+  "wikidata": "Q142314583"
+ },
+ {
+  "ids": {
+   "igdb": "unknowz",
+   "steam": "3826300"
+  },
+  "label_en": "Unknowz",
+  "wikidata": "Q142317583"
  }
 ]

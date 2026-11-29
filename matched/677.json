@@ -932,6 +932,14 @@
  },
  {
   "ids": {
+   "igdb": "tic-tac-twelve-oclock",
+   "steam": "1490020"
+  },
+  "label_en": "TIC-TAC: Twelve o'clock",
+  "wikidata": "Q134990677"
+ },
+ {
+  "ids": {
    "steam": "1567720"
   },
   "label_en": "Streamer Dancefloor",
@@ -1052,6 +1060,14 @@
  },
  {
   "ids": {
+   "igdb": "our-journey",
+   "steam": "2720730"
+  },
+  "label_en": "Our Journey",
+  "wikidata": "Q135046677"
+ },
+ {
+  "ids": {
    "epic": "moving-houses-246974",
    "howlongtobeat": "157696",
    "igdb": "moving-houses",
@@ -1105,6 +1121,14 @@
  },
  {
   "ids": {
+   "igdb": "awaken-infinity",
+   "steam": "3168400"
+  },
+  "label_en": "Awaken Infinity",
+  "wikidata": "Q135060677"
+ },
+ {
+  "ids": {
    "steam": "3198750"
   },
   "label_en": "Kitter",
@@ -1155,6 +1179,14 @@
   },
   "label_en": "Turd Merge",
   "wikidata": "Q135075677"
+ },
+ {
+  "ids": {
+   "igdb": "the-escape-to-the-afterlife",
+   "steam": "3569560"
+  },
+  "label_en": "The Escape to the Afterlife",
+  "wikidata": "Q135076677"
  },
  {
   "ids": {
@@ -1230,5 +1262,21 @@
   },
   "label_en": "Kaelis: Seraph Protocol",
   "wikidata": "Q141499677"
+ },
+ {
+  "ids": {
+   "igdb": "osta",
+   "steam": "3997240"
+  },
+  "label_en": "Osta",
+  "wikidata": "Q142313677"
+ },
+ {
+  "ids": {
+   "igdb": "dont-let-me-fade",
+   "steam": "3837970"
+  },
+  "label_en": "Don't Let Me Fade",
+  "wikidata": "Q142316677"
  }
 ]

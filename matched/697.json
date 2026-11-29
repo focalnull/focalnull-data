@@ -1209,6 +1209,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "170393",
+   "igdb": "infect-cam",
+   "steam": "3168930"
+  },
+  "label_en": "Infect Cam",
+  "wikidata": "Q135060697"
+ },
+ {
+  "ids": {
    "igdb": "jumfrog",
    "steam": "3227490"
   },
@@ -1261,6 +1270,22 @@
   },
   "label_en": "Poor Piggy Pirate",
   "wikidata": "Q135075697"
+ },
+ {
+  "ids": {
+   "igdb": "bow-course-archery-golf",
+   "steam": "3570010"
+  },
+  "label_en": "Bow Course",
+  "wikidata": "Q135076697"
+ },
+ {
+  "ids": {
+   "igdb": "not-survivors",
+   "steam": "3610410"
+  },
+  "label_en": "Not Survivors",
+  "wikidata": "Q135077697"
  },
  {
   "ids": {
@@ -1353,5 +1378,21 @@
  {
   "label_en": "Terrable",
   "wikidata": "Q141985697"
+ },
+ {
+  "ids": {
+   "igdb": "titanic-escape-simulator",
+   "steam": "4645360"
+  },
+  "label_en": "Titanic Escape Simulator",
+  "wikidata": "Q142313697"
+ },
+ {
+  "ids": {
+   "igdb": "random-chat",
+   "steam": "2244200"
+  },
+  "label_en": "Random Chat",
+  "wikidata": "Q142316697"
  }
 ]

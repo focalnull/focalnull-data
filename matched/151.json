@@ -928,6 +928,14 @@
  },
  {
   "ids": {
+   "igdb": "teenage-wasteland",
+   "steam": "2495580"
+  },
+  "label_en": "Teenage Wasteland",
+  "wikidata": "Q135033151"
+ },
+ {
+  "ids": {
    "igdb": "death-row-escape",
    "steam": "2670780"
   },
@@ -1158,5 +1166,21 @@
   },
   "label_en": "Desktop Bouncer",
   "wikidata": "Q141482151"
+ },
+ {
+  "ids": {
+   "igdb": "shred-a-billion",
+   "steam": "5472080"
+  },
+  "label_en": "Shred a Billion",
+  "wikidata": "Q142313151"
+ },
+ {
+  "ids": {
+   "igdb": "pickle-pete",
+   "steam": "3963030"
+  },
+  "label_en": "Pickle Pete",
+  "wikidata": "Q142314151"
  }
 ]

@@ -1021,6 +1021,14 @@
  },
  {
   "ids": {
+   "igdb": "beach-vacation-simulator",
+   "steam": "2496790"
+  },
+  "label_en": "Beach Vacation Simulator",
+  "wikidata": "Q135033179"
+ },
+ {
+  "ids": {
    "igdb": "lawin-catch-the-kim",
    "steam": "2520860"
   },
@@ -1052,11 +1060,28 @@
  },
  {
   "ids": {
+   "igdb": "sables-grimoire-2",
+   "mobygames": "259253",
+   "steam": "2702740"
+  },
+  "label_en": "Sable's Grimoire 2",
+  "wikidata": "Q135046179"
+ },
+ {
+  "ids": {
    "igdb": "shield-knight",
    "steam": "2741320"
   },
   "label_en": "Shield Knight",
   "wikidata": "Q135047179"
+ },
+ {
+  "ids": {
+   "igdb": "untimely-hidden-patara",
+   "steam": "2777680"
+  },
+  "label_en": "Untimely Hidden: Patara",
+  "wikidata": "Q135048179"
  },
  {
   "ids": {
@@ -1150,6 +1175,14 @@
  },
  {
   "ids": {
+   "igdb": "kart-evolution-2025",
+   "steam": "3273710"
+  },
+  "label_en": "Kart Evolution 2025",
+  "wikidata": "Q135064179"
+ },
+ {
+  "ids": {
    "igdb": "3-dot-2m2",
    "steam": "3300590"
   },
@@ -1188,6 +1221,14 @@
   },
   "label_en": "[REC] Desolation",
   "wikidata": "Q135075179"
+ },
+ {
+  "ids": {
+   "igdb": "fuggedaboutit-farm",
+   "steam": "3550170"
+  },
+  "label_en": "Fuggedaboutit Farm",
+  "wikidata": "Q135076179"
  },
  {
   "ids": {
@@ -1244,5 +1285,13 @@
   },
   "label_en": "Don't Knock Again, Sabrina!",
   "wikidata": "Q141482179"
+ },
+ {
+  "ids": {
+   "igdb": "void-of-lilly",
+   "steam": "3866140"
+  },
+  "label_en": "Void of Lilly",
+  "wikidata": "Q142314179"
  }
 ]

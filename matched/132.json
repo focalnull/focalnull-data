@@ -846,6 +846,16 @@
  },
  {
   "ids": {
+   "igdb": "narin-the-orange-room",
+   "mobygames": "258815",
+   "pcgamingwiki": "Narin:_The_Orange_Room",
+   "steam": "2050710"
+  },
+  "label_en": "Narin: The Orange Room",
+  "wikidata": "Q135018132"
+ },
+ {
+  "ids": {
    "igdb": "vanilla-brain-exam",
    "mobygames": "219905",
    "steam": "2089180"
@@ -932,6 +942,14 @@
  },
  {
   "ids": {
+   "igdb": "dashoot-abyas-adventure",
+   "steam": "2670430"
+  },
+  "label_en": "ABYA:Paint Ball",
+  "wikidata": "Q135045132"
+ },
+ {
+  "ids": {
    "igdb": "idle-streaming-bonanza",
    "steam": "2701260"
   },
@@ -989,6 +1007,14 @@
  },
  {
   "ids": {
+   "igdb": "there-is-no-lore",
+   "steam": "3152430"
+  },
+  "label_en": "There Is No Lore",
+  "wikidata": "Q135060132"
+ },
+ {
+  "ids": {
    "igdb": "sexy-memory-puzzle-sports-car-futanari",
    "steam": "3182340"
   },
@@ -1032,11 +1058,35 @@
  },
  {
   "ids": {
+   "igdb": "scoop-n-shoot",
+   "steam": "3400500"
+  },
+  "label_en": "Scoop 'n Shoot",
+  "wikidata": "Q135072132"
+ },
+ {
+  "ids": {
    "igdb": "no-throwing",
    "steam": "3467620"
   },
   "label_en": "No throwing",
   "wikidata": "Q135074132"
+ },
+ {
+  "ids": {
+   "igdb": "locked-together",
+   "steam": "3507220"
+  },
+  "label_en": "Locked Together",
+  "wikidata": "Q135075132"
+ },
+ {
+  "ids": {
+   "igdb": "the-charity-shop",
+   "steam": "3548550"
+  },
+  "label_en": "The Charity Shop",
+  "wikidata": "Q135076132"
  },
  {
   "ids": {
@@ -1127,5 +1177,21 @@
   },
   "label_en": "HeroInc",
   "wikidata": "Q141481132"
+ },
+ {
+  "ids": {
+   "igdb": "black-hole-grow-forever",
+   "steam": "5165510"
+  },
+  "label_en": "Black Hole Grow Forever",
+  "wikidata": "Q141482132"
+ },
+ {
+  "ids": {
+   "igdb": "perfect-shot",
+   "steam": "3477950"
+  },
+  "label_en": "Perfect Shot",
+  "wikidata": "Q142316132"
  }
 ]

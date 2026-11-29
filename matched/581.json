@@ -970,6 +970,14 @@
  },
  {
   "ids": {
+   "igdb": "3d-life",
+   "steam": "1089890"
+  },
+  "label_en": "3D Life",
+  "wikidata": "Q134967581"
+ },
+ {
+  "ids": {
    "igdb": "martial-arts-brutality-premium",
    "steam": "1275490"
   },
@@ -1015,6 +1023,16 @@
   },
   "label_en": "Xheres",
   "wikidata": "Q135021581"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "124190",
+   "igdb": "out-of-action",
+   "pcgamingwiki": "Out_of_Action",
+   "steam": "1670780"
+  },
+  "label_en": "Out of Action",
+  "wikidata": "Q135022581"
  },
  {
   "ids": {
@@ -1188,6 +1206,14 @@
  },
  {
   "ids": {
+   "igdb": "a-little-perspective",
+   "steam": "3485300"
+  },
+  "label_en": "A Little Perspective",
+  "wikidata": "Q135074581"
+ },
+ {
+  "ids": {
    "igdb": "tiny-sheriff",
    "steam": "3566060"
   },
@@ -1245,5 +1271,29 @@
  {
   "label_en": "Cargo Horizons",
   "wikidata": "Q141894581"
+ },
+ {
+  "ids": {
+   "igdb": "typing-farmer",
+   "steam": "4216670"
+  },
+  "label_en": "Typing Farmer",
+  "wikidata": "Q142313581"
+ },
+ {
+  "ids": {
+   "igdb": "rote2-rotesquare",
+   "steam": "1735670"
+  },
+  "label_en": "Rote2: RoteSquare",
+  "wikidata": "Q142314581"
+ },
+ {
+  "ids": {
+   "igdb": "holocall-send-your-cheers",
+   "steam": "3439700"
+  },
+  "label_en": "HoloCall: Send Your Cheers!",
+  "wikidata": "Q142317581"
  }
 ]

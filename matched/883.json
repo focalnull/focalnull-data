@@ -1068,6 +1068,15 @@
  },
  {
   "ids": {
+   "igdb": "fun-with-ragdolls-plus",
+   "mobygames": "259410",
+   "steam": "2270540"
+  },
+  "label_en": "Fun with Ragdolls Plus",
+  "wikidata": "Q135025883"
+ },
+ {
+  "ids": {
    "igdb": "ugmania",
    "steam": "2316310"
   },
@@ -1213,6 +1222,14 @@
  },
  {
   "ids": {
+   "igdb": "3-nights-of-terror",
+   "steam": "3323800"
+  },
+  "label_en": "3 Nights of Terror",
+  "wikidata": "Q135065883"
+ },
+ {
+  "ids": {
    "steam": "3393600"
   },
   "label_en": "Singularity Strike",
@@ -1232,6 +1249,14 @@
   },
   "label_en": "Eternal Halls",
   "wikidata": "Q135074883"
+ },
+ {
+  "ids": {
+   "igdb": "darkest-descent",
+   "steam": "3661160"
+  },
+  "label_en": "Darkest Descent",
+  "wikidata": "Q135078883"
  },
  {
   "ids": {
@@ -1323,5 +1348,14 @@
   },
   "label_en": "Dodo Master",
   "wikidata": "Q141480883"
+ },
+ {
+  "ids": {
+   "gog": "game/niramare_quest_saving_a_world_that_loves_hating_me",
+   "igdb": "niramare-quest-saving-a-world-that-loves-hating-me",
+   "steam": "3841010"
+  },
+  "label_en": "Niramare Quest: Saving a World That Loves Hating Me",
+  "wikidata": "Q142315883"
  }
 ]

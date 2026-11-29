@@ -936,6 +936,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "120601",
+   "igdb": "omen-exitio-hunger",
+   "steam": "1466520"
+  },
+  "label_en": "Omen Exitio: Hunger",
+  "wikidata": "Q134990638"
+ },
+ {
+  "ids": {
    "igdb": "silent-night-a-christmas-delivery",
    "pcgamingwiki": "Silent_Night_-_A_Christmas_Delivery",
    "steam": "1630740"
@@ -1041,6 +1050,14 @@
  },
  {
   "ids": {
+   "igdb": "doppelscape",
+   "steam": "2758970"
+  },
+  "label_en": "Doppelscape",
+  "wikidata": "Q135047638"
+ },
+ {
+  "ids": {
    "igdb": "bunny-guntz",
    "steam": "2796230"
   },
@@ -1073,12 +1090,28 @@
  },
  {
   "ids": {
+   "igdb": "dating-of-the-future--1",
+   "steam": "2928900"
+  },
+  "label_en": "DATING OF THE FUTURE",
+  "wikidata": "Q135052638"
+ },
+ {
+  "ids": {
    "igdb": "awaken-hentai-dice",
    "mobygames": "233012",
    "steam": "3016920"
   },
   "label_en": "Awaken: Hentai Dice",
   "wikidata": "Q135055638"
+ },
+ {
+  "ids": {
+   "igdb": "myths-are-100-percent-true",
+   "steam": "3047510"
+  },
+  "label_en": "Myths are 100% True",
+  "wikidata": "Q135056638"
  },
  {
   "ids": {
@@ -1104,6 +1137,14 @@
   },
   "label_en": "CODE: BLUE",
   "wikidata": "Q135060638"
+ },
+ {
+  "ids": {
+   "igdb": "lightem-up",
+   "steam": "3197600"
+  },
+  "label_en": "Light'Em Up",
+  "wikidata": "Q135061638"
  },
  {
   "ids": {
@@ -1146,6 +1187,14 @@
  },
  {
   "ids": {
+   "igdb": "rainbow-unicorn-dash",
+   "steam": "3526730"
+  },
+  "label_en": "Rainbow Unicorn Dash",
+  "wikidata": "Q135075638"
+ },
+ {
+  "ids": {
    "igdb": "the-deep-creep",
    "steam": "3568380"
   },
@@ -1166,6 +1215,14 @@
   },
   "label_en": "Shininja",
   "wikidata": "Q135078638"
+ },
+ {
+  "ids": {
+   "igdb": "sub-terra",
+   "steam": "3696090"
+  },
+  "label_en": "Sub Terra",
+  "wikidata": "Q135079638"
  },
  {
   "ids": {
@@ -1215,5 +1272,13 @@
   },
   "label_en": "Slime Changer",
   "wikidata": "Q141480638"
+ },
+ {
+  "ids": {
+   "igdb": "tales-of-justice-academy-winds-arise",
+   "steam": "3834880"
+  },
+  "label_en": "Tales of Justice Academy: Winds Arise",
+  "wikidata": "Q142313638"
  }
 ]

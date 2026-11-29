@@ -1109,6 +1109,14 @@
  },
  {
   "ids": {
+   "igdb": "with-eyes-closed-season-2",
+   "steam": "3417490"
+  },
+  "label_en": "With Eyes Closed - Season 2",
+  "wikidata": "Q135072588"
+ },
+ {
+  "ids": {
    "igdb": "trapventure",
    "steam": "3485760"
   },
@@ -1123,6 +1131,22 @@
   },
   "label_en": "Switcheroo",
   "wikidata": "Q135076588"
+ },
+ {
+  "ids": {
+   "igdb": "knight-of-the-dungeon",
+   "steam": "3648620"
+  },
+  "label_en": "Knight of the Dungeon",
+  "wikidata": "Q135078588"
+ },
+ {
+  "ids": {
+   "igdb": "cat-rescue-inc",
+   "steam": "3694010"
+  },
+  "label_en": "Cat Rescue Inc.",
+  "wikidata": "Q135079588"
  },
  {
   "ids": {
@@ -1193,9 +1217,18 @@
  },
  {
   "ids": {
-   "igdb": "two-winds"
+   "igdb": "more-sushi",
+   "steam": "3950770"
   },
-  "label_en": "Two Winds",
-  "wikidata": "Q141779588"
+  "label_en": "More Sushi!",
+  "wikidata": "Q142314588"
+ },
+ {
+  "ids": {
+   "igdb": "livestream",
+   "steam": "3920890"
+  },
+  "label_en": "LiveStream",
+  "wikidata": "Q142317588"
  }
 ]

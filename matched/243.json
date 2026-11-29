@@ -952,6 +952,14 @@
  },
  {
   "ids": {
+   "igdb": "stoneguard",
+   "steam": "2704450"
+  },
+  "label_en": "Stoneguard",
+  "wikidata": "Q135046243"
+ },
+ {
+  "ids": {
    "howlongtobeat": "161263",
    "igdb": "tricky-madness",
    "mobygames": "235133",
@@ -1042,6 +1050,22 @@
  },
  {
   "ids": {
+   "igdb": "7-days",
+   "steam": "3247640"
+  },
+  "label_en": "7 Days",
+  "wikidata": "Q135063243"
+ },
+ {
+  "ids": {
+   "igdb": "clean-stack",
+   "steam": "3276530"
+  },
+  "label_en": "Clean Stack",
+  "wikidata": "Q135064243"
+ },
+ {
+  "ids": {
    "igdb": "bounce-quest",
    "steam": "3302270"
   },
@@ -1080,6 +1104,14 @@
   },
   "label_en": "Chained Backrooms",
   "wikidata": "Q135075243"
+ },
+ {
+  "ids": {
+   "igdb": "islantiles",
+   "steam": "3634010"
+  },
+  "label_en": "Islantiles",
+  "wikidata": "Q135078243"
  },
  {
   "ids": {
@@ -1130,5 +1162,37 @@
   },
   "label_en": "Hentai Abandoned",
   "wikidata": "Q141481243"
+ },
+ {
+  "ids": {
+   "igdb": "find-the-needle",
+   "steam": "5160800"
+  },
+  "label_en": "Find The Needle",
+  "wikidata": "Q142313243"
+ },
+ {
+  "ids": {
+   "igdb": "maid-moving-boxes",
+   "steam": "3917620"
+  },
+  "label_en": "Maid Moving Boxes",
+  "wikidata": "Q142314243"
+ },
+ {
+  "ids": {
+   "igdb": "rise-of-the-merchants",
+   "steam": "5031210"
+  },
+  "label_en": "Rise of the Merchants",
+  "wikidata": "Q142316243"
+ },
+ {
+  "ids": {
+   "igdb": "queens-blade-re-build",
+   "steam": "3938540"
+  },
+  "label_en": "Queen's Blade Re:Build",
+  "wikidata": "Q142317243"
  }
 ]

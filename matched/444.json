@@ -893,6 +893,14 @@
  },
  {
   "ids": {
+   "igdb": "slaves-of-magic",
+   "steam": "1442610"
+  },
+  "label_en": "Slaves of Magic",
+  "wikidata": "Q134990444"
+ },
+ {
+  "ids": {
    "igdb": "doodle-champs",
    "steam": "1618320"
   },
@@ -1131,6 +1139,14 @@
  },
  {
   "ids": {
+   "igdb": "hedgehogs-dilemma",
+   "steam": "3192120"
+  },
+  "label_en": "Hedgehog's Dilemma",
+  "wikidata": "Q135061444"
+ },
+ {
+  "ids": {
    "igdb": "orions-belt-expedition",
    "steam": "3308350"
   },
@@ -1167,6 +1183,23 @@
   },
   "label_en": "ARTIUS: Pure Imagination",
   "wikidata": "Q135077444"
+ },
+ {
+  "ids": {
+   "igdb": "annunaki-clicker",
+   "steam": "3752500"
+  },
+  "label_en": "Annunaki Clicker",
+  "wikidata": "Q135080444"
+ },
+ {
+  "ids": {
+   "igdb": "underboard",
+   "mobygames": "255018",
+   "steam": "2376610"
+  },
+  "label_en": "Underboard",
+  "wikidata": "Q135081444"
  },
  {
   "ids": {
@@ -1242,5 +1275,21 @@
   },
   "label_en": "Space Memory: Artiodactyls",
   "wikidata": "Q141480444"
+ },
+ {
+  "ids": {
+   "igdb": "soulbound-online",
+   "steam": "4369490"
+  },
+  "label_en": "Soulbound: Online",
+  "wikidata": "Q142313444"
+ },
+ {
+  "ids": {
+   "igdb": "insomnia-chapter-one",
+   "steam": "3939100"
+  },
+  "label_en": "Insomnia: Chapter One",
+  "wikidata": "Q142316444"
  }
 ]

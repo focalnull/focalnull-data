@@ -903,6 +903,14 @@
  },
  {
   "ids": {
+   "igdb": "sword-and-shield-simulator",
+   "steam": "2052650"
+  },
+  "label_en": "Sword & Shield Simulator",
+  "wikidata": "Q135018162"
+ },
+ {
+  "ids": {
    "howlongtobeat": "152897",
    "mobygames": "226565",
    "steam": "2090810"
@@ -1046,6 +1054,14 @@
  },
  {
   "ids": {
+   "igdb": "balloon-warfare",
+   "steam": "3064720"
+  },
+  "label_en": "Balloon Warfare",
+  "wikidata": "Q135057162"
+ },
+ {
+  "ids": {
    "steam": "3095630"
   },
   "label_en": "Cedric Darkstride: The Pallid",
@@ -1126,6 +1142,38 @@
  },
  {
   "ids": {
+   "igdb": "abyss-ring",
+   "steam": "3401570"
+  },
+  "label_en": "Abyss Ring",
+  "wikidata": "Q135072162"
+ },
+ {
+  "ids": {
+   "igdb": "dont-freeze-a-winter-card-survival",
+   "steam": "3435110"
+  },
+  "label_en": "Don't Freeze: A Winter Card Survival",
+  "wikidata": "Q135073162"
+ },
+ {
+  "ids": {
+   "igdb": "art-therapy-jigsaw-puzzle",
+   "steam": "3508220"
+  },
+  "label_en": "Art-Therapy: Jigsaw Puzzle",
+  "wikidata": "Q135075162"
+ },
+ {
+  "ids": {
+   "igdb": "pc-building-empire",
+   "steam": "3588630"
+  },
+  "label_en": "PC Building Empire",
+  "wikidata": "Q135077162"
+ },
+ {
+  "ids": {
    "igdb": "payasos-and-balazos",
    "steam": "3630800"
   },
@@ -1195,5 +1243,29 @@
   },
   "label_en": "Puzigo",
   "wikidata": "Q141482162"
+ },
+ {
+  "ids": {
+   "igdb": "irmao-grande-and-brasileiro-2",
+   "steam": "1569520"
+  },
+  "label_en": "Irmão Grande & Brasileiro 2",
+  "wikidata": "Q142313162"
+ },
+ {
+  "ids": {
+   "igdb": "pact-between-us",
+   "steam": "3785720"
+  },
+  "label_en": "Pact Between Us",
+  "wikidata": "Q142314162"
+ },
+ {
+  "ids": {
+   "igdb": "loophole",
+   "steam": "3629400"
+  },
+  "label_en": "Loophole",
+  "wikidata": "Q142316162"
  }
 ]

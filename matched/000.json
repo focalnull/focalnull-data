@@ -870,6 +870,14 @@
  },
  {
   "ids": {
+   "igdb": "swiftrace-canyon",
+   "steam": "2276130"
+  },
+  "label_en": "Swiftrace Canyon",
+  "wikidata": "Q135026000"
+ },
+ {
+  "ids": {
    "steam": "2318720"
   },
   "label_en": "Gunshots in the barren hills",
@@ -949,6 +957,14 @@
  },
  {
   "ids": {
+   "igdb": "ranger-force",
+   "steam": "2772020"
+  },
+  "label_en": "Ranger Force",
+  "wikidata": "Q135048000"
+ },
+ {
+  "ids": {
    "howlongtobeat": "153264",
    "igdb": "beauties-theyre-all-after-me",
    "mobygames": "226527",
@@ -1022,6 +1038,14 @@
  },
  {
   "ids": {
+   "igdb": "hand-of-hexes",
+   "steam": "3238220"
+  },
+  "label_en": "Hand of Hexes",
+  "wikidata": "Q135063000"
+ },
+ {
+  "ids": {
    "igdb": "bitricks-venture",
    "steam": "3267530"
   },
@@ -1057,6 +1081,14 @@
   },
   "label_en": "Athena's Circus",
   "wikidata": "Q135076000"
+ },
+ {
+  "ids": {
+   "igdb": "resurrection-core",
+   "steam": "3582670"
+  },
+  "label_en": "Resurrection Core",
+  "wikidata": "Q135077000"
  },
  {
   "ids": {
@@ -1147,5 +1179,21 @@
   },
   "label_en": "The Count is Down for Blood",
   "wikidata": "Q141482000"
+ },
+ {
+  "ids": {
+   "igdb": "keyboard-chaos",
+   "steam": "5182260"
+  },
+  "label_en": "Keyboard Chaos",
+  "wikidata": "Q142314000"
+ },
+ {
+  "ids": {
+   "igdb": "dawg-game--1",
+   "steam": "3720760"
+  },
+  "label_en": "Dawg Game",
+  "wikidata": "Q142317000"
  }
 ]

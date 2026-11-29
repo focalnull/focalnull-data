@@ -977,6 +977,14 @@
  },
  {
   "ids": {
+   "igdb": "ragtag-heroes--1",
+   "steam": "2067070"
+  },
+  "label_en": "Ragtag Heroes : CO-OP Deckbuilder",
+  "wikidata": "Q135018457"
+ },
+ {
+  "ids": {
    "igdb": "pep-pel",
    "mobygames": "213573",
    "steam": "2102750"
@@ -1126,6 +1134,14 @@
  },
  {
   "ids": {
+   "igdb": "glyphscape",
+   "steam": "3103690"
+  },
+  "label_en": "Glyphscape",
+  "wikidata": "Q135058457"
+ },
+ {
+  "ids": {
    "igdb": "amazon-passion",
    "steam": "3133760"
   },
@@ -1157,6 +1173,14 @@
  },
  {
   "ids": {
+   "igdb": "discopup",
+   "steam": "3380950"
+  },
+  "label_en": "DISCOPUP",
+  "wikidata": "Q135071457"
+ },
+ {
+  "ids": {
    "igdb": "spaicerocks",
    "steam": "3412990"
   },
@@ -1165,10 +1189,34 @@
  },
  {
   "ids": {
+   "igdb": "bakery-cafe-simulator",
+   "steam": "3444080"
+  },
+  "label_en": "Bakery Cafe Simulator",
+  "wikidata": "Q135073457"
+ },
+ {
+  "ids": {
    "steam": "3561300"
   },
   "label_en": "STACK OVERFLOW",
   "wikidata": "Q135076457"
+ },
+ {
+  "ids": {
+   "igdb": "bashing-brutal",
+   "steam": "3600350"
+  },
+  "label_en": "Bashing Brutal",
+  "wikidata": "Q135077457"
+ },
+ {
+  "ids": {
+   "igdb": "ragdoll-boxing-multiplayer",
+   "steam": "3643900"
+  },
+  "label_en": "Ragdoll Boxing Multiplayer",
+  "wikidata": "Q135078457"
  },
  {
   "ids": {
@@ -1227,5 +1275,36 @@
   },
   "label_en": "Packmates",
   "wikidata": "Q141480457"
+ },
+ {
+  "ids": {
+   "steam": "5569370"
+  },
+  "label_en": "Renal Spring: Focus as a Kidney",
+  "wikidata": "Q142308457"
+ },
+ {
+  "ids": {
+   "igdb": "happys-humble-burger-cult",
+   "steam": "3453910"
+  },
+  "label_en": "Happy's Humble Burger Cult",
+  "wikidata": "Q142313457"
+ },
+ {
+  "ids": {
+   "igdb": "test-release-do-not-buy",
+   "steam": "4059350"
+  },
+  "label_en": "Test Release Do Not Buy!!!",
+  "wikidata": "Q142316457"
+ },
+ {
+  "ids": {
+   "igdb": "photogenic-minds-identity",
+   "steam": "2074910"
+  },
+  "label_en": "Photogenic Minds: Identity",
+  "wikidata": "Q142317457"
  }
 ]

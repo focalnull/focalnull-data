@@ -1006,6 +1006,22 @@
  },
  {
   "ids": {
+   "igdb": "sapiens-craft-puzzle",
+   "steam": "2587230"
+  },
+  "label_en": "Sapiens Craft Puzzle",
+  "wikidata": "Q135042978"
+ },
+ {
+  "ids": {
+   "igdb": "cold-calling",
+   "steam": "2627660"
+  },
+  "label_en": "Cold Calling",
+  "wikidata": "Q135043978"
+ },
+ {
+  "ids": {
    "igdb": "there-is-no-sleep",
    "steam": "2732920"
   },
@@ -1110,11 +1126,36 @@
  },
  {
   "ids": {
+   "igdb": "the-blessed-fool--1",
+   "steam": "3396560"
+  },
+  "label_en": "The Blessed Fool",
+  "wikidata": "Q135071978"
+ },
+ {
+  "ids": {
+   "igdb": "shovelware",
+   "steam": "3430030"
+  },
+  "label_en": "Shovelware",
+  "wikidata": "Q135072978"
+ },
+ {
+  "ids": {
    "igdb": "the-haunting-of-stabbey-road",
    "steam": "3501900"
   },
   "label_en": "The Haunting Of Stabbey Road",
   "wikidata": "Q135074978"
+ },
+ {
+  "ids": {
+   "igdb": "hr-human-remains",
+   "pcgamingwiki": "HR:_Human_Remains",
+   "steam": "3541630"
+  },
+  "label_en": "HR: Human Remains",
+  "wikidata": "Q135075978"
  },
  {
   "ids": {
@@ -1202,5 +1243,21 @@
   },
   "label_en": "Hentai Akira",
   "wikidata": "Q141481978"
+ },
+ {
+  "ids": {
+   "igdb": "happy-propaganda",
+   "steam": "4950600"
+  },
+  "label_en": "Happy Propaganda",
+  "wikidata": "Q142313978"
+ },
+ {
+  "ids": {
+   "igdb": "hentai-fetish-tycoon",
+   "steam": "1147670"
+  },
+  "label_en": "Hentai Fetish Tycoon",
+  "wikidata": "Q142316978"
  }
 ]

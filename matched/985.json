@@ -841,6 +841,14 @@
  },
  {
   "ids": {
+   "igdb": "of-pawns-and-kings",
+   "steam": "1579330"
+  },
+  "label_en": "of pawns & kings",
+  "wikidata": "Q134991985"
+ },
+ {
+  "ids": {
    "igdb": "booom-slang",
    "steam": "1474790"
   },
@@ -1078,6 +1086,14 @@
  },
  {
   "ids": {
+   "igdb": "delivery-pals",
+   "steam": "3237570"
+  },
+  "label_en": "delivery pals",
+  "wikidata": "Q135062985"
+ },
+ {
+  "ids": {
    "steam": "3357680"
   },
   "label_en": "Deadwalker Chronicles",
@@ -1089,6 +1105,22 @@
   },
   "label_en": "Santa's Christmas Solitaire 3",
   "wikidata": "Q135071985"
+ },
+ {
+  "ids": {
+   "igdb": "egg-chicken-farm",
+   "steam": "3461520"
+  },
+  "label_en": "EggChickenFarm",
+  "wikidata": "Q135073985"
+ },
+ {
+  "ids": {
+   "igdb": "soul-of-the-dungeon",
+   "steam": "3582230"
+  },
+  "label_en": "Soul of the Dungeon",
+  "wikidata": "Q135076985"
  },
  {
   "ids": {
@@ -1169,6 +1201,17 @@
  },
  {
   "ids": {
+   "howlongtobeat": "180916",
+   "igdb": "strategos",
+   "mobygames": "249247",
+   "pcgamingwiki": "Strategos",
+   "steam": "3064810"
+  },
+  "label_en": "Strategos",
+  "wikidata": "Q140932985"
+ },
+ {
+  "ids": {
    "igdb": "futa-fucks-femboys",
    "steam": "3989810"
   },
@@ -1186,5 +1229,21 @@
  {
   "label_en": "Combate",
   "wikidata": "Q141981985"
+ },
+ {
+  "ids": {
+   "igdb": "sura-shattered-star",
+   "steam": "4914580"
+  },
+  "label_en": "Sura: Shattered Star",
+  "wikidata": "Q142313985"
+ },
+ {
+  "ids": {
+   "igdb": "aerofly-rc-8",
+   "steam": "1507210"
+  },
+  "label_en": "Aerofly RC 8",
+  "wikidata": "Q142316985"
  }
 ]

@@ -1091,6 +1091,22 @@
  },
  {
   "ids": {
+   "igdb": "sacrificio",
+   "steam": "3228790"
+  },
+  "label_en": "Sacrificio",
+  "wikidata": "Q135062735"
+ },
+ {
+  "ids": {
+   "igdb": "lythe-the-forgetful-witch-a-visual-novel",
+   "steam": "3318720"
+  },
+  "label_en": "Lythe The Forgetful Witch: A Visual Novel",
+  "wikidata": "Q135065735"
+ },
+ {
+  "ids": {
    "steam": "3422210"
   },
   "label_en": "Santa's Shadow",
@@ -1194,5 +1210,13 @@
  {
   "label_en": "The Office World",
   "wikidata": "Q141979735"
+ },
+ {
+  "ids": {
+   "igdb": "bleak-haven",
+   "steam": "3566840"
+  },
+  "label_en": "Bleak Haven",
+  "wikidata": "Q142316735"
  }
 ]

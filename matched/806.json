@@ -943,6 +943,15 @@
  },
  {
   "ids": {
+   "igdb": "hyperstacks",
+   "pcgamingwiki": "Hyperstacks",
+   "steam": "1046760"
+  },
+  "label_en": "Hyperstacks",
+  "wikidata": "Q134965806"
+ },
+ {
+  "ids": {
    "igdb": "playing-both-sides",
    "pcgamingwiki": "Playing_Both_Sides",
    "steam": "1142090"
@@ -1155,6 +1164,14 @@
  },
  {
   "ids": {
+   "igdb": "destroyer-burger",
+   "steam": "3261200"
+  },
+  "label_en": "DESTROYER BURGER",
+  "wikidata": "Q135063806"
+ },
+ {
+  "ids": {
    "steam": "3289600"
   },
   "label_en": "Jolly's Park",
@@ -1175,6 +1192,22 @@
   },
   "label_en": "MAKINE",
   "wikidata": "Q135066806"
+ },
+ {
+  "ids": {
+   "igdb": "luminex-quartet",
+   "steam": "3424670"
+  },
+  "label_en": "LUMINEX QUARTET",
+  "wikidata": "Q135072806"
+ },
+ {
+  "ids": {
+   "igdb": "cozy-sanctuary",
+   "steam": "3574760"
+  },
+  "label_en": "Cozy Sanctuary",
+  "wikidata": "Q135076806"
  },
  {
   "ids": {
@@ -1202,6 +1235,14 @@
   },
   "label_en": "Where The Water Tastes Like Wine: Fireside Chats",
   "wikidata": "Q135080806"
+ },
+ {
+  "ids": {
+   "igdb": "castle-forbidden",
+   "steam": "3672520"
+  },
+  "label_en": "Castle Forbidden",
+  "wikidata": "Q135081806"
  },
  {
   "ids": {
@@ -1270,5 +1311,31 @@
   },
   "label_en": "Pizza House Simulator",
   "wikidata": "Q141481806"
+ },
+ {
+  "ids": {
+   "igdb": "taking-my-dark-knight-girlfriend-to-the-corner-store",
+   "steam": "3789280"
+  },
+  "label_en": "Taking My Dark Knight Girlfriend to the Corner Store",
+  "wikidata": "Q142313806"
+ },
+ {
+  "ids": {
+   "epic": "warped-universe-f1cedb",
+   "igdb": "warped-universe",
+   "steam": "3277880"
+  },
+  "label_en": "Warped Universe",
+  "wikidata": "Q142316806"
+ },
+ {
+  "ids": {
+   "epic": "fortune-seller-218103",
+   "igdb": "fortune-seller",
+   "steam": "3874000"
+  },
+  "label_en": "Fortune Seller",
+  "wikidata": "Q142317806"
  }
 ]

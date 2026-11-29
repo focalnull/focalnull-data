@@ -838,6 +838,14 @@
   "wikidata": "Q130706075"
  },
  {
+  "ids": {
+   "igdb": "scanner-sombre",
+   "steam": "475190"
+  },
+  "label_en": "LIDAR.EXE",
+  "wikidata": "Q130732075"
+ },
+ {
   "label_en": "Ayakashi H",
   "wikidata": "Q131767075"
  },
@@ -928,6 +936,14 @@
   },
   "label_en": "Plumpy Uprising",
   "wikidata": "Q135022075"
+ },
+ {
+  "ids": {
+   "igdb": "legends-of-celestite-the-all-bearer",
+   "steam": "1699950"
+  },
+  "label_en": "Legends of Celestite RPG: The All Bearer",
+  "wikidata": "Q135023075"
  },
  {
   "ids": {
@@ -1056,6 +1072,14 @@
  },
  {
   "ids": {
+   "igdb": "mystery-of-gevaudan",
+   "steam": "3180800"
+  },
+  "label_en": "Mystery of Gevaudan",
+  "wikidata": "Q135061075"
+ },
+ {
+  "ids": {
    "steam": "3240760"
   },
   "label_en": "Lock Down",
@@ -1100,6 +1124,14 @@
   },
   "label_en": "WayPoint",
   "wikidata": "Q135072075"
+ },
+ {
+  "ids": {
+   "igdb": "cozy-forge",
+   "steam": "3432920"
+  },
+  "label_en": "Cozy Forge: Blacksmith Simulator",
+  "wikidata": "Q135073075"
  },
  {
   "ids": {
@@ -1202,5 +1234,29 @@
   },
   "label_en": "Bill Elliott's NASCAR Fast Tracks",
   "wikidata": "Q141761075"
+ },
+ {
+  "ids": {
+   "igdb": "isekai-waifu-overlord",
+   "steam": "3850550"
+  },
+  "label_en": "Isekai: Waifu Overlord",
+  "wikidata": "Q142313075"
+ },
+ {
+  "ids": {
+   "igdb": "jelly-bubble",
+   "steam": "3659090"
+  },
+  "label_en": "Jelly Bubble",
+  "wikidata": "Q142316075"
+ },
+ {
+  "ids": {
+   "igdb": "shoot-the-barrels",
+   "steam": "4332150"
+  },
+  "label_en": "Shoot The Barrels",
+  "wikidata": "Q142317075"
  }
 ]

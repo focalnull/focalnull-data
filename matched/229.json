@@ -1099,6 +1099,16 @@
  },
  {
   "ids": {
+   "epic": "military-logistics-simulator-a6e52e",
+   "igdb": "military-logistics-simulator",
+   "mobygames": "256202",
+   "steam": "2947540"
+  },
+  "label_en": "Military Logistics Simulator",
+  "wikidata": "Q135053229"
+ },
+ {
+  "ids": {
    "steam": "2979510"
   },
   "label_en": "Escape From Pleasant Falls",
@@ -1148,6 +1158,22 @@
  },
  {
   "ids": {
+   "igdb": "cerulean-invasion",
+   "steam": "3373860"
+  },
+  "label_en": "Cerulean Invasion",
+  "wikidata": "Q135071229"
+ },
+ {
+  "ids": {
+   "igdb": "little-aviary",
+   "steam": "3437350"
+  },
+  "label_en": "Woodlins",
+  "wikidata": "Q135073229"
+ },
+ {
+  "ids": {
    "steam": "3471280"
   },
   "label_en": "Liquor Store Simulator: Prologue",
@@ -1168,6 +1194,14 @@
   },
   "label_en": "My Tiny Room",
   "wikidata": "Q135078229"
+ },
+ {
+  "ids": {
+   "igdb": "hyperdrive--1",
+   "steam": "3678450"
+  },
+  "label_en": "HYPERDRIVE",
+  "wikidata": "Q135079229"
  },
  {
   "ids": {
@@ -1217,5 +1251,21 @@
   },
   "label_en": "Hentai Nami",
   "wikidata": "Q141481229"
+ },
+ {
+  "ids": {
+   "igdb": "stick-a-fork",
+   "steam": "5345040"
+  },
+  "label_en": "Stick a Fork",
+  "wikidata": "Q142314229"
+ },
+ {
+  "ids": {
+   "igdb": "hell-is-empty-demons-are-playing-apokerlypse",
+   "steam": "4559800"
+  },
+  "label_en": "Hell Is Empty, Demons Are Playing Apokerlypse",
+  "wikidata": "Q142317229"
  }
 ]

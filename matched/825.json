@@ -1219,6 +1219,14 @@
  },
  {
   "ids": {
+   "igdb": "palette-cards-and-chaos",
+   "steam": "3658670"
+  },
+  "label_en": "Palette: Cards & Chaos",
+  "wikidata": "Q135078825"
+ },
+ {
+  "ids": {
    "igdb": "horrorillo-brainrotillo",
    "steam": "3707660"
   },
@@ -1274,5 +1282,21 @@
   },
   "label_en": "Hunt Asylum Together",
   "wikidata": "Q141481825"
+ },
+ {
+  "ids": {
+   "igdb": "love-chase",
+   "steam": "2812850"
+  },
+  "label_en": "Love Chase",
+  "wikidata": "Q142313825"
+ },
+ {
+  "ids": {
+   "igdb": "pugnite",
+   "steam": "884200"
+  },
+  "label_en": "Pugnite",
+  "wikidata": "Q142316825"
  }
 ]

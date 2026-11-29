@@ -1029,6 +1029,15 @@
  },
  {
   "ids": {
+   "igdb": "ground-zero-hero",
+   "mobygames": "248666",
+   "steam": "2570580"
+  },
+  "label_en": "Ground Zero Hero",
+  "wikidata": "Q135042629"
+ },
+ {
+  "ids": {
    "igdb": "saraman-union",
    "mobygames": "211873",
    "steam": "2612270"
@@ -1081,6 +1090,14 @@
  },
  {
   "ids": {
+   "igdb": "wandness",
+   "steam": "2928690"
+  },
+  "label_en": "Wandness: WandCraft Survivor",
+  "wikidata": "Q135052629"
+ },
+ {
+  "ids": {
    "igdb": "ymn7",
    "steam": "2960110"
   },
@@ -1114,6 +1131,15 @@
  },
  {
   "ids": {
+   "igdb": "my-evil-magician-boss-suddenly-loves-me",
+   "mobygames": "251915",
+   "steam": "3197210"
+  },
+  "label_en": "My evil magician boss suddenly loves me?!",
+  "wikidata": "Q135061629"
+ },
+ {
+  "ids": {
    "igdb": "crab-crawl",
    "steam": "3254550"
   },
@@ -1138,10 +1164,28 @@
  },
  {
   "ids": {
+   "gog": "game/machick_2",
+   "igdb": "machick-2",
+   "mobygames": "248150",
+   "steam": "3449040"
+  },
+  "label_en": "Machick 2",
+  "wikidata": "Q135073629"
+ },
+ {
+  "ids": {
    "steam": "3607290"
   },
   "label_en": "Survivor's Rhythm",
   "wikidata": "Q135077629"
+ },
+ {
+  "ids": {
+   "igdb": "internet-entrepreneurship-simulator",
+   "steam": "3650140"
+  },
+  "label_en": "Internet Entrepreneurship Simulator",
+  "wikidata": "Q135078629"
  },
  {
   "ids": {

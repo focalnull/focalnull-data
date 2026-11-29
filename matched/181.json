@@ -962,6 +962,23 @@
  },
  {
   "ids": {
+   "igdb": "hyperslice",
+   "steam": "2977820"
+  },
+  "label_en": "Hyperslice",
+  "wikidata": "Q135054181"
+ },
+ {
+  "ids": {
+   "gog": "game/aris_arcanum",
+   "igdb": "aris-arcanum",
+   "steam": "3006080"
+  },
+  "label_en": "Aris Arcanum",
+  "wikidata": "Q135055181"
+ },
+ {
+  "ids": {
    "igdb": "sombra",
    "steam": "3033120"
   },
@@ -992,6 +1009,14 @@
   },
   "label_en": "Telly the TV",
   "wikidata": "Q135063181"
+ },
+ {
+  "ids": {
+   "igdb": "motocross-evolution-2025",
+   "steam": "3273720"
+  },
+  "label_en": "Motocross Evolution 2025",
+  "wikidata": "Q135064181"
  },
  {
   "ids": {
@@ -1049,6 +1074,22 @@
   },
   "label_en": "MeowWare",
   "wikidata": "Q135075181"
+ },
+ {
+  "ids": {
+   "igdb": "overcome-your-fears-caretaker",
+   "steam": "3550490"
+  },
+  "label_en": "Overcome Your Fears",
+  "wikidata": "Q135076181"
+ },
+ {
+  "ids": {
+   "igdb": "ball-and-roll",
+   "steam": "3589720"
+  },
+  "label_en": "Ball & Roll",
+  "wikidata": "Q135077181"
  },
  {
   "ids": {
@@ -1122,5 +1163,37 @@
   },
   "label_en": "Neon Fantasy: Fairies",
   "wikidata": "Q141481181"
+ },
+ {
+  "ids": {
+   "igdb": "basic-parade-or-you-should-be-depressed-dot",
+   "steam": "5023750"
+  },
+  "label_en": "Basic Parade or: \"you should be depressed.\"",
+  "wikidata": "Q141482181"
+ },
+ {
+  "ids": {
+   "igdb": "dungeonbound",
+   "steam": "5200620"
+  },
+  "label_en": "Dungeonbound",
+  "wikidata": "Q142313181"
+ },
+ {
+  "ids": {
+   "igdb": "forage-and-brew",
+   "steam": "4040210"
+  },
+  "label_en": "Forage & Brew",
+  "wikidata": "Q142314181"
+ },
+ {
+  "ids": {
+   "igdb": "infinite-cards",
+   "steam": "3833300"
+  },
+  "label_en": "Infinite Cards",
+  "wikidata": "Q142317181"
  }
 ]

@@ -1185,6 +1185,14 @@
  },
  {
   "ids": {
+   "igdb": "dungeon-weiqi",
+   "steam": "3540430"
+  },
+  "label_en": "Dungeon Weiqi",
+  "wikidata": "Q135075936"
+ },
+ {
+  "ids": {
    "igdb": "are-you-ready-vr",
    "steam": "1117500"
   },
@@ -1240,5 +1248,15 @@
   },
   "label_en": "Unemployed Nightmare Together",
   "wikidata": "Q141481936"
+ },
+ {
+  "ids": {
+   "epic": "cash-is-king-business-simulator-a674ab",
+   "gog": "game/cash_is_king_business_simulator",
+   "igdb": "cash-is-king-business-simulator",
+   "steam": "4140700"
+  },
+  "label_en": "Cash is King! Business Simulator",
+  "wikidata": "Q142315936"
  }
 ]

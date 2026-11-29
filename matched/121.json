@@ -991,6 +991,14 @@
  },
  {
   "ids": {
+   "igdb": "seekers-alliance-heros-journey",
+   "steam": "1352890"
+  },
+  "label_en": "Seekers Alliance: Hero's Journey",
+  "wikidata": "Q134981121"
+ },
+ {
+  "ids": {
    "igdb": "dung-beetle-strike",
    "steam": "1402060"
   },
@@ -1087,6 +1095,14 @@
   },
   "label_en": "Wallkill",
   "wikidata": "Q135045121"
+ },
+ {
+  "ids": {
+   "igdb": "shepherd-knight",
+   "steam": "2700790"
+  },
+  "label_en": "Shepherd Knight",
+  "wikidata": "Q135046121"
  },
  {
   "ids": {
@@ -1264,6 +1280,15 @@
  },
  {
   "ids": {
+   "gog": "game/meltopia",
+   "igdb": "meltopia",
+   "steam": "3601800"
+  },
+  "label_en": "Meltopia",
+  "wikidata": "Q141304121"
+ },
+ {
+  "ids": {
    "igdb": "elsewar",
    "steam": "4629760"
   },
@@ -1276,5 +1301,21 @@
   },
   "label_en": "OverRapid",
   "wikidata": "Q141776121"
+ },
+ {
+  "ids": {
+   "igdb": "timber-rush",
+   "steam": "4298880"
+  },
+  "label_en": "Timber Rush",
+  "wikidata": "Q142313121"
+ },
+ {
+  "ids": {
+   "igdb": "silly-survivors",
+   "steam": "4077800"
+  },
+  "label_en": "Silly Survivors",
+  "wikidata": "Q142314121"
  }
 ]

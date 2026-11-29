@@ -1074,6 +1074,14 @@
  },
  {
   "ids": {
+   "igdb": "g-rebels",
+   "steam": "2445980"
+  },
+  "label_en": "G-Rebels",
+  "wikidata": "Q135031873"
+ },
+ {
+  "ids": {
    "igdb": "kid-pilot",
    "mobygames": "227317",
    "steam": "2484570"
@@ -1124,6 +1132,15 @@
  },
  {
   "ids": {
+   "epic": "pengpong-6a92a4",
+   "igdb": "pengpong",
+   "steam": "2766910"
+  },
+  "label_en": "PengPong",
+  "wikidata": "Q135047873"
+ },
+ {
+  "ids": {
    "howlongtobeat": "167386",
    "igdb": "grandpa-high-on-retro",
    "steam": "2967320"
@@ -1149,6 +1166,14 @@
   },
   "label_en": "None Shall Intrude: Descent",
   "wikidata": "Q135055873"
+ },
+ {
+  "ids": {
+   "igdb": "stellar-dream--1",
+   "steam": "3087180"
+  },
+  "label_en": "Stellar Dream",
+  "wikidata": "Q135057873"
  },
  {
   "ids": {
@@ -1225,6 +1250,14 @@
  },
  {
   "ids": {
+   "igdb": "royal-vermin",
+   "steam": "3660580"
+  },
+  "label_en": "Royal Vermin",
+  "wikidata": "Q135078873"
+ },
+ {
+  "ids": {
    "igdb": "kooring-vr-wonderland-mecadinos-attack",
    "steam": "1001100"
   },
@@ -1284,5 +1317,29 @@
   },
   "label_en": "Chill Fishing",
   "wikidata": "Q141480873"
+ },
+ {
+  "ids": {
+   "igdb": "unlucky-mummy",
+   "steam": "4396620"
+  },
+  "label_en": "Unlucky Mummy",
+  "wikidata": "Q142313873"
+ },
+ {
+  "ids": {
+   "igdb": "do-disciplinary-committee-members-dream-of-succubi",
+   "steam": "4233960"
+  },
+  "label_en": "Do Disciplinary Committee Members Dream of Succubi?",
+  "wikidata": "Q142315873"
+ },
+ {
+  "ids": {
+   "igdb": "sukebe-orb",
+   "steam": "4198720"
+  },
+  "label_en": "Sukebe Orb",
+  "wikidata": "Q142316873"
  }
 ]

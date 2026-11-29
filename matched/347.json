@@ -895,6 +895,14 @@
  },
  {
   "ids": {
+   "igdb": "oolo",
+   "steam": "2819920"
+  },
+  "label_en": "OOLO",
+  "wikidata": "Q135049347"
+ },
+ {
+  "ids": {
    "igdb": "castaway-soul",
    "steam": "2851730"
   },
@@ -928,6 +936,22 @@
  },
  {
   "ids": {
+   "igdb": "teamfight-manager-2",
+   "steam": "3009300"
+  },
+  "label_en": "Teamfight Manager 2",
+  "wikidata": "Q135055347"
+ },
+ {
+  "ids": {
+   "igdb": "paplion",
+   "steam": "3037480"
+  },
+  "label_en": "Paplion",
+  "wikidata": "Q135056347"
+ },
+ {
+  "ids": {
    "igdb": "last-mind-standing",
    "steam": "3071100"
   },
@@ -957,6 +981,14 @@
   },
   "label_en": "Mount And Sword",
   "wikidata": "Q135060347"
+ },
+ {
+  "ids": {
+   "igdb": "waystones",
+   "steam": "3217480"
+  },
+  "label_en": "Waystones",
+  "wikidata": "Q135062347"
  },
  {
   "ids": {
@@ -1078,5 +1110,21 @@
   },
   "label_en": "Dreamworld Pogie",
   "wikidata": "Q141572347"
+ },
+ {
+  "ids": {
+   "igdb": "cartapli-fold-quest",
+   "steam": "4314560"
+  },
+  "label_en": "Cartapli: Fold Quest",
+  "wikidata": "Q142313347"
+ },
+ {
+  "ids": {
+   "igdb": "charming-girl",
+   "steam": "3971170"
+  },
+  "label_en": "Charming Girl",
+  "wikidata": "Q142317347"
  }
 ]

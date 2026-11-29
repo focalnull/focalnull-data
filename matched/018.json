@@ -1045,6 +1045,14 @@
  },
  {
   "ids": {
+   "igdb": "threshold-of-awakening",
+   "steam": "2629550"
+  },
+  "label_en": "Threshold of Awakening",
+  "wikidata": "Q135044018"
+ },
+ {
+  "ids": {
    "igdb": "xiangsheng-simulator",
    "steam": "2734310"
   },
@@ -1126,6 +1134,24 @@
  },
  {
   "ids": {
+   "epic": "monastery-ora-et-labora-12fabc",
+   "igdb": "monastery-ora-et-labora",
+   "steam": "3179120"
+  },
+  "label_en": "Monastery: Ora et Labora",
+  "wikidata": "Q135061018"
+ },
+ {
+  "ids": {
+   "igdb": "love-mansion",
+   "mobygames": "248433",
+   "steam": "3207780"
+  },
+  "label_en": "Love Mansion",
+  "wikidata": "Q135062018"
+ },
+ {
+  "ids": {
    "igdb": "lexica--2",
    "steam": "3238920"
   },
@@ -1166,12 +1192,36 @@
  },
  {
   "ids": {
+   "igdb": "battle-for-embolia--1",
+   "steam": "3462790"
+  },
+  "label_en": "Battle For Embolia",
+  "wikidata": "Q135074018"
+ },
+ {
+  "ids": {
    "howlongtobeat": "164875",
    "igdb": "driving-master-d",
    "steam": "3503390"
   },
   "label_en": "Driving Master D",
   "wikidata": "Q135075018"
+ },
+ {
+  "ids": {
+   "igdb": "samurais-odyssey",
+   "steam": "3624120"
+  },
+  "label_en": "Samurai's Odyssey",
+  "wikidata": "Q135078018"
+ },
+ {
+  "ids": {
+   "igdb": "null-train",
+   "steam": "3717840"
+  },
+  "label_en": "NULL Train",
+  "wikidata": "Q135080018"
  },
  {
   "ids": {
@@ -1239,5 +1289,21 @@
   },
   "label_en": "Dating Stories 2",
   "wikidata": "Q141482018"
+ },
+ {
+  "ids": {
+   "igdb": "cfs-chinese-football-simulator",
+   "steam": "3304320"
+  },
+  "label_en": "CFS: Chinese Football Simulator",
+  "wikidata": "Q142314018"
+ },
+ {
+  "ids": {
+   "igdb": "last-breath--1",
+   "steam": "3873040"
+  },
+  "label_en": "Last Breath",
+  "wikidata": "Q142317018"
  }
 ]

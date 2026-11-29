@@ -974,6 +974,14 @@
  },
  {
   "ids": {
+   "igdb": "prince-nikolai-and-the-vampires",
+   "steam": "1806190"
+  },
+  "label_en": "Prince Nikolai and the Vampires",
+  "wikidata": "Q134964823"
+ },
+ {
+  "ids": {
    "igdb": "dog-clicker",
    "mobygames": "232884",
    "steam": "1142530"
@@ -1006,6 +1014,16 @@
   },
   "label_en": "Quiz.com",
   "wikidata": "Q135014823"
+ },
+ {
+  "ids": {
+   "epic": "tiny-lands-2-9248d9",
+   "howlongtobeat": "152038",
+   "igdb": "tiny-lands-2",
+   "steam": "2213330"
+  },
+  "label_en": "Tiny Lands 2",
+  "wikidata": "Q135015823"
  },
  {
   "ids": {
@@ -1105,6 +1123,14 @@
  },
  {
   "ids": {
+   "igdb": "kind-heart-survivors",
+   "steam": "2803170"
+  },
+  "label_en": "Kind Heart Survivors",
+  "wikidata": "Q135048823"
+ },
+ {
+  "ids": {
    "igdb": "remington-the-ai",
    "mobygames": "220104",
    "steam": "2836260"
@@ -1172,6 +1198,22 @@
  },
  {
   "ids": {
+   "igdb": "side-alley",
+   "steam": "3085660"
+  },
+  "label_en": "Side Alley",
+  "wikidata": "Q135057823"
+ },
+ {
+  "ids": {
+   "igdb": "cult-of-pin",
+   "steam": "3144340"
+  },
+  "label_en": "PiN",
+  "wikidata": "Q135059823"
+ },
+ {
+  "ids": {
    "igdb": "underwater-cycling",
    "mobygames": "231743",
    "steam": "3231910"
@@ -1189,12 +1231,28 @@
  },
  {
   "ids": {
+   "igdb": "nothing-beyond-this-point",
+   "steam": "3321280"
+  },
+  "label_en": "Nothing Beyond This Point",
+  "wikidata": "Q135065823"
+ },
+ {
+  "ids": {
    "igdb": "chromapix",
    "mobygames": "234774",
    "steam": "3351760"
   },
   "label_en": "Chromapix",
   "wikidata": "Q135066823"
+ },
+ {
+  "ids": {
+   "igdb": "rakka-wake-01-soot",
+   "steam": "3455080"
+  },
+  "label_en": "RAKKA: WAKE 01 - SOOT",
+  "wikidata": "Q135073823"
  },
  {
   "ids": {
@@ -1250,5 +1308,13 @@
   },
   "label_en": "Gold Mining Simulator - Definitive Edition",
   "wikidata": "Q141802823"
+ },
+ {
+  "ids": {
+   "igdb": "dice-tavern-farkle-roguelike",
+   "steam": "4587610"
+  },
+  "label_en": "Dice Tavern: Farkle Roguelike",
+  "wikidata": "Q142316823"
  }
 ]

@@ -706,6 +706,18 @@
   "wikidata": "Q122825805"
  },
  {
+  "enwiki": "Rosewater (video game)",
+  "ids": {
+   "gog": "game/rosewater",
+   "howlongtobeat": "82598",
+   "igdb": "rosewater",
+   "pcgamingwiki": "Rosewater",
+   "steam": "1226670"
+  },
+  "label_en": "Rosewater",
+  "wikidata": "Q122901805"
+ },
+ {
   "ids": {
    "igdb": "sunlight-scream",
    "mobygames": "243941",
@@ -848,6 +860,14 @@
  },
  {
   "ids": {
+   "igdb": "slipways",
+   "steam": "1264280"
+  },
+  "label_en": "Slipways Classic",
+  "wikidata": "Q130731805"
+ },
+ {
+  "ids": {
    "howlongtobeat": "102532",
    "igdb": "echo--1",
    "mobygames": "212007"
@@ -930,6 +950,14 @@
   },
   "label_en": "Trained by a Succubus",
   "wikidata": "Q135025805"
+ },
+ {
+  "ids": {
+   "igdb": "slime-slayer--1",
+   "steam": "2312450"
+  },
+  "label_en": "Slime Slayer",
+  "wikidata": "Q135026805"
  },
  {
   "ids": {
@@ -1019,11 +1047,27 @@
  },
  {
   "ids": {
+   "igdb": "adventures-in-calculon",
+   "steam": "3022380"
+  },
+  "label_en": "Adventures in Calculon",
+  "wikidata": "Q135055805"
+ },
+ {
+  "ids": {
    "igdb": "vertigrowl",
    "steam": "3053770"
   },
   "label_en": "VERTIGROWL",
   "wikidata": "Q135056805"
+ },
+ {
+  "ids": {
+   "igdb": "antioma",
+   "steam": "3112220"
+  },
+  "label_en": "Antioma",
+  "wikidata": "Q135058805"
  },
  {
   "ids": {
@@ -1114,6 +1158,14 @@
  },
  {
   "ids": {
+   "igdb": "deep-space-exploitation",
+   "steam": "3656660"
+  },
+  "label_en": "Deep Space Exploitation",
+  "wikidata": "Q135078805"
+ },
+ {
+  "ids": {
    "steam": "3668830"
   },
   "label_en": "Pieces Left Behind",
@@ -1153,6 +1205,14 @@
  },
  {
   "ids": {
+   "igdb": "rhythia--1",
+   "steam": "2250500"
+  },
+  "label_en": "Rhythia",
+  "wikidata": "Q138766805"
+ },
+ {
+  "ids": {
    "pcgamingwiki": "Hino",
    "steam": "3946090"
   },
@@ -1181,5 +1241,29 @@
   },
   "label_en": "Sweetie Candy Maze: Violet Plum",
   "wikidata": "Q141481805"
+ },
+ {
+  "ids": {
+   "igdb": "aerolicious",
+   "steam": "4774170"
+  },
+  "label_en": "Aerolicious",
+  "wikidata": "Q142313805"
+ },
+ {
+  "ids": {
+   "igdb": "my-harem",
+   "steam": "1257430"
+  },
+  "label_en": "My Harem",
+  "wikidata": "Q142316805"
+ },
+ {
+  "ids": {
+   "igdb": "flippup",
+   "steam": "3854060"
+  },
+  "label_en": "FlippUp",
+  "wikidata": "Q142317805"
  }
 ]

@@ -916,6 +916,14 @@
  },
  {
   "ids": {
+   "igdb": "knockout-2-wrath-of-the-karen",
+   "steam": "2349350"
+  },
+  "label_en": "Knockout 2: Wrath of the Karen",
+  "wikidata": "Q134965048"
+ },
+ {
+  "ids": {
    "igdb": "march-of-soldiers",
    "steam": "1195610"
   },
@@ -1025,6 +1033,15 @@
   },
   "label_en": "Freight Hopper",
   "wikidata": "Q135024048"
+ },
+ {
+  "ids": {
+   "gog": "game/dreamout",
+   "igdb": "dreamout",
+   "steam": "1820100"
+  },
+  "label_en": "DREAMOUT",
+  "wikidata": "Q135025048"
  },
  {
   "ids": {
@@ -1221,11 +1238,27 @@
  },
  {
   "ids": {
+   "igdb": "fish-stick-protocol",
+   "steam": "3367500"
+  },
+  "label_en": "Fish Stick Protocol",
+  "wikidata": "Q135071048"
+ },
+ {
+  "ids": {
    "igdb": "super-debt",
    "steam": "3398160"
   },
   "label_en": "SUPER DEBT",
   "wikidata": "Q135072048"
+ },
+ {
+  "ids": {
+   "igdb": "nebula-cleanup-crew",
+   "steam": "3432070"
+  },
+  "label_en": "Nebula Cleanup Crew",
+  "wikidata": "Q135073048"
  },
  {
   "ids": {
@@ -1317,5 +1350,21 @@
   },
   "label_en": "Waifu Bunny Club",
   "wikidata": "Q141481048"
+ },
+ {
+  "ids": {
+   "igdb": "berry-bury-berry",
+   "steam": "3370870"
+  },
+  "label_en": "Berry Bury Berry",
+  "wikidata": "Q142312048"
+ },
+ {
+  "ids": {
+   "igdb": "crusaders-quest-hero-town",
+   "steam": "4126220"
+  },
+  "label_en": "Crusaders Quest: Hero Town",
+  "wikidata": "Q142313048"
  }
 ]

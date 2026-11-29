@@ -1019,6 +1019,14 @@
  },
  {
   "ids": {
+   "igdb": "crude-oil",
+   "steam": "1653020"
+  },
+  "label_en": "Crude Oil",
+  "wikidata": "Q135022354"
+ },
+ {
+  "ids": {
    "igdb": "little-garden",
    "steam": "2292030"
   },
@@ -1060,6 +1068,24 @@
   },
   "label_en": "SOULCOOM",
   "wikidata": "Q135032354"
+ },
+ {
+  "ids": {
+   "igdb": "texnoplazm",
+   "mobygames": "244545",
+   "pcgamingwiki": "TexnoPlazm",
+   "steam": "2527710"
+  },
+  "label_en": "TEXNOPLAZM",
+  "wikidata": "Q135034354"
+ },
+ {
+  "ids": {
+   "igdb": "flawed-tactics",
+   "steam": "2600970"
+  },
+  "label_en": "Flawed Tactics",
+  "wikidata": "Q135043354"
  },
  {
   "ids": {
@@ -1176,6 +1202,14 @@
  },
  {
   "ids": {
+   "igdb": "nemesis-galaxy-at-war",
+   "steam": "3475970"
+  },
+  "label_en": "Nemesis Galaxy at War",
+  "wikidata": "Q135074354"
+ },
+ {
+  "ids": {
    "steam": "3515330"
   },
   "label_en": "Warrior Adventure",
@@ -1187,6 +1221,14 @@
   },
   "label_en": "Serendia-Random Equip Draw Defense",
   "wikidata": "Q135076354"
+ },
+ {
+  "ids": {
+   "igdb": "echomnesia",
+   "steam": "3596650"
+  },
+  "label_en": "Echomnesia",
+  "wikidata": "Q135077354"
  },
  {
   "ids": {
@@ -1202,6 +1244,14 @@
   },
   "label_en": "Roulette Wheel",
   "wikidata": "Q135079354"
+ },
+ {
+  "ids": {
+   "igdb": "bruisers-2d-boxing",
+   "steam": "3740090"
+  },
+  "label_en": "Bruisers 2D Boxing",
+  "wikidata": "Q135080354"
  },
  {
   "ids": {
@@ -1231,5 +1281,13 @@
   },
   "label_en": "Kotama & Academy Citadel",
   "wikidata": "Q137536354"
+ },
+ {
+  "ids": {
+   "igdb": "towards-future",
+   "steam": "1888010"
+  },
+  "label_en": "Towards Future",
+  "wikidata": "Q142313354"
  }
 ]

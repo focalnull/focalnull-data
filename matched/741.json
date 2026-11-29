@@ -1060,6 +1060,14 @@
  },
  {
   "ids": {
+   "igdb": "jamboy-a-jelly-cious-hero",
+   "steam": "2403600"
+  },
+  "label_en": "Jamboy, a Jelly-cious Hero",
+  "wikidata": "Q135030741"
+ },
+ {
+  "ids": {
    "igdb": "boxing-simulator",
    "steam": "2479340"
   },
@@ -1102,11 +1110,29 @@
  },
  {
   "ids": {
+   "igdb": "maledictor",
+   "steam": "2723250"
+  },
+  "label_en": "MALEDICTOR",
+  "wikidata": "Q135046741"
+ },
+ {
+  "ids": {
    "mobygames": "230821",
    "steam": "2799940"
   },
   "label_en": "Sera's Adventure -Cave of Destruction-",
   "wikidata": "Q135048741"
+ },
+ {
+  "ids": {
+   "epic": "jetrunner-8028a0",
+   "igdb": "jetrunner",
+   "pcgamingwiki": "Jetrunner",
+   "steam": "2865670"
+  },
+  "label_en": "JETRUNNER",
+  "wikidata": "Q135050741"
  },
  {
   "ids": {
@@ -1166,6 +1192,15 @@
  },
  {
   "ids": {
+   "igdb": "warborne-above-ashes",
+   "mobygames": "248159",
+   "steam": "3142050"
+  },
+  "label_en": "Warborne Above Ashes",
+  "wikidata": "Q135059741"
+ },
+ {
+  "ids": {
    "igdb": "gripshot",
    "steam": "3200380"
   },
@@ -1214,6 +1249,14 @@
  },
  {
   "ids": {
+   "igdb": "terra-firma-2",
+   "steam": "3422270"
+  },
+  "label_en": "Terra Firma 2",
+  "wikidata": "Q135072741"
+ },
+ {
+  "ids": {
    "igdb": "sky-resort-3",
    "mobygames": "243766",
    "steam": "3452170"
@@ -1231,6 +1274,14 @@
  },
  {
   "ids": {
+   "igdb": "just-keep-looting",
+   "steam": "3532030"
+  },
+  "label_en": "Just Keep Looting",
+  "wikidata": "Q135075741"
+ },
+ {
+  "ids": {
    "howlongtobeat": "169923",
    "igdb": "exo-digger",
    "steam": "3612620"
@@ -1245,6 +1296,14 @@
   },
   "label_en": "Some Assembly Required",
   "wikidata": "Q135079741"
+ },
+ {
+  "ids": {
+   "igdb": "hoover-heroes",
+   "steam": "3453610"
+  },
+  "label_en": "Hoover Heroes",
+  "wikidata": "Q135081741"
  },
  {
   "ids": {

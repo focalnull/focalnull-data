@@ -1178,6 +1178,14 @@
  },
  {
   "ids": {
+   "igdb": "typing-tales",
+   "steam": "2834520"
+  },
+  "label_en": "Typing Tales",
+  "wikidata": "Q135049764"
+ },
+ {
+  "ids": {
    "howlongtobeat": "147673",
    "igdb": "scarlet-defiance-the-wall-between-us",
    "mobygames": "233235",
@@ -1261,6 +1269,14 @@
  },
  {
   "ids": {
+   "igdb": "it-unstoppable",
+   "steam": "3288250"
+  },
+  "label_en": "It: Unstoppable",
+  "wikidata": "Q135064764"
+ },
+ {
+  "ids": {
    "steam": "3350050"
   },
   "label_en": "We must survive",
@@ -1324,6 +1340,15 @@
  },
  {
   "ids": {
+   "igdb": "creepy-tale-snow-child",
+   "pcgamingwiki": "Creepy_Tale:_Snow_Child",
+   "steam": "3529690"
+  },
+  "label_en": "Creepy Tale: Snow Child",
+  "wikidata": "Q135081764"
+ },
+ {
+  "ids": {
    "igdb": "snake--3",
    "pcgamingwiki": "Snake",
    "steam": "1332800"
@@ -1380,5 +1405,21 @@
   },
   "label_en": "The Skin Stapler",
   "wikidata": "Q141603764"
+ },
+ {
+  "ids": {
+   "igdb": "museologist-tidy-up-the-museum",
+   "steam": "4964580"
+  },
+  "label_en": "Museologist: Tidy Up the Museum!",
+  "wikidata": "Q142313764"
+ },
+ {
+  "ids": {
+   "igdb": "spacetime-shooter",
+   "steam": "4314550"
+  },
+  "label_en": "Spacetime Shooter",
+  "wikidata": "Q142316764"
  }
 ]

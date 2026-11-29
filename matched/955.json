@@ -827,6 +827,14 @@
   "wikidata": "Q129504955"
  },
  {
+  "ids": {
+   "igdb": "nuclear-throne",
+   "steam": "242680"
+  },
+  "label_en": "Nuclear Throne Mobile",
+  "wikidata": "Q130731955"
+ },
+ {
   "enwiki": "Many Nights A Whisper",
   "ids": {
    "howlongtobeat": "166637",
@@ -1072,6 +1080,14 @@
  },
  {
   "ids": {
+   "igdb": "plum-road-tea-dream",
+   "steam": "3206340"
+  },
+  "label_en": "Plum Road Tea Dream",
+  "wikidata": "Q135061955"
+ },
+ {
+  "ids": {
    "howlongtobeat": "166102",
    "igdb": "flocking-hell",
    "pcgamingwiki": "Flocking_Hell",
@@ -1147,6 +1163,14 @@
  },
  {
   "ids": {
+   "igdb": "nightmarena",
+   "steam": "3666030"
+  },
+  "label_en": "Nightmarena",
+  "wikidata": "Q135078955"
+ },
+ {
+  "ids": {
    "igdb": "parallel--7",
    "steam": "3714700"
   },
@@ -1205,5 +1229,29 @@
   },
   "label_en": "Prospera",
   "wikidata": "Q141558955"
+ },
+ {
+  "ids": {
+   "igdb": "for-the-ghosts",
+   "steam": "2487390"
+  },
+  "label_en": "For the Ghosts",
+  "wikidata": "Q142313955"
+ },
+ {
+  "ids": {
+   "igdb": "sanguine-rose",
+   "steam": "1243420"
+  },
+  "label_en": "Sanguine Rose",
+  "wikidata": "Q142315955"
+ },
+ {
+  "ids": {
+   "igdb": "lythia-sigil-of-lust",
+   "steam": "3835980"
+  },
+  "label_en": "Lythia: Sigil of Lust",
+  "wikidata": "Q142316955"
  }
 ]

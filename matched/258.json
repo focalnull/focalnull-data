@@ -1200,6 +1200,14 @@
  },
  {
   "ids": {
+   "igdb": "medievaly-battle-simulator",
+   "steam": "3472300"
+  },
+  "label_en": "Medievaly: Battle Simulator",
+  "wikidata": "Q135074258"
+ },
+ {
+  "ids": {
    "igdb": "break-the-block",
    "steam": "3511640"
   },
@@ -1241,6 +1249,14 @@
  },
  {
   "ids": {
+   "igdb": "harold-rabbit-2-the-case-of-the-pastry-pirate",
+   "steam": "3807480"
+  },
+  "label_en": "Harold Rabbit 2: The Case of the Pastry Pirate",
+  "wikidata": "Q135267258"
+ },
+ {
+  "ids": {
    "igdb": "my-furry-protogen",
    "steam": "2009010"
   },
@@ -1269,5 +1285,21 @@
   },
   "label_en": "Words of Wonders: Search",
   "wikidata": "Q141480258"
+ },
+ {
+  "ids": {
+   "igdb": "origins-trading-card-game",
+   "steam": "4429430"
+  },
+  "label_en": "Origins Trading Card Game",
+  "wikidata": "Q142313258"
+ },
+ {
+  "ids": {
+   "igdb": "scratch-the-ticket",
+   "steam": "4626940"
+  },
+  "label_en": "Scratch the Ticket",
+  "wikidata": "Q142314258"
  }
 ]

@@ -1016,6 +1016,15 @@
  },
  {
   "ids": {
+   "igdb": "cowboy-life-simulator",
+   "pcgamingwiki": "Cowboy_Life_Simulator",
+   "steam": "1151380"
+  },
+  "label_en": "Cowboy Life Simulator",
+  "wikidata": "Q134967841"
+ },
+ {
+  "ids": {
    "igdb": "beat-biome",
    "steam": "1506960"
   },
@@ -1119,6 +1128,14 @@
  },
  {
   "ids": {
+   "igdb": "shroomtopia",
+   "steam": "2483440"
+  },
+  "label_en": "Shroomtopia",
+  "wikidata": "Q135032841"
+ },
+ {
+  "ids": {
    "igdb": "merc-genesis",
    "steam": "2538570"
   },
@@ -1195,6 +1212,30 @@
  },
  {
   "ids": {
+   "igdb": "idea-fix",
+   "steam": "3023620"
+  },
+  "label_en": "Idea Fix",
+  "wikidata": "Q135055841"
+ },
+ {
+  "ids": {
+   "igdb": "sheep-seeker",
+   "steam": "3113650"
+  },
+  "label_en": "Sheep Seeker",
+  "wikidata": "Q135058841"
+ },
+ {
+  "ids": {
+   "igdb": "the-wide-open-sky-is-running-out-of-catfish",
+   "steam": "3172760"
+  },
+  "label_en": "The Wide Open Sky is Running out of Catfish",
+  "wikidata": "Q135060841"
+ },
+ {
+  "ids": {
    "igdb": "eliminate-fear",
    "steam": "3290680"
   },
@@ -1219,6 +1260,23 @@
   },
   "label_en": "Lucid Blocks",
   "wikidata": "Q135074841"
+ },
+ {
+  "ids": {
+   "igdb": "warding-witches",
+   "steam": "3536520"
+  },
+  "label_en": "Warding Witches",
+  "wikidata": "Q135075841"
+ },
+ {
+  "ids": {
+   "igdb": "sudden-attack-zero-point",
+   "pcgamingwiki": "Sudden_Attack_Zero_Point",
+   "steam": "3576070"
+  },
+  "label_en": "Sudden Attack Zero Point",
+  "wikidata": "Q135076841"
  },
  {
   "ids": {
@@ -1322,5 +1380,13 @@
   },
   "label_en": "Petty Puny Planet",
   "wikidata": "Q141549841"
+ },
+ {
+  "ids": {
+   "igdb": "parcel-delivery-simulator",
+   "steam": "4078230"
+  },
+  "label_en": "Parcel Delivery Simulator",
+  "wikidata": "Q142316841"
  }
 ]

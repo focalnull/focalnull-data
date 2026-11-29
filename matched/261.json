@@ -1048,6 +1048,14 @@
  },
  {
   "ids": {
+   "igdb": "carrot-catcher",
+   "steam": "3186990"
+  },
+  "label_en": "Carrot Catcher",
+  "wikidata": "Q135061261"
+ },
+ {
+  "ids": {
    "igdb": "cemetery-warrior-6",
    "steam": "3248210"
   },
@@ -1070,6 +1078,14 @@
   },
   "label_en": "Dark Times",
   "wikidata": "Q135065261"
+ },
+ {
+  "ids": {
+   "igdb": "lover-interface",
+   "steam": "3366940"
+  },
+  "label_en": "Lover Interface",
+  "wikidata": "Q135067261"
  },
  {
   "ids": {
@@ -1190,5 +1206,29 @@
   },
   "label_en": "Rummy Odyssey",
   "wikidata": "Q141481261"
+ },
+ {
+  "ids": {
+   "igdb": "tap-tap-loot",
+   "steam": "3959890"
+  },
+  "label_en": "Tap Tap Loot",
+  "wikidata": "Q142313261"
+ },
+ {
+  "ids": {
+   "igdb": "idle-land-of-exile",
+   "steam": "3612060"
+  },
+  "label_en": "Idle Land of Exile",
+  "wikidata": "Q142314261"
+ },
+ {
+  "ids": {
+   "igdb": "goblin-buster",
+   "steam": "2482250"
+  },
+  "label_en": "Goblin Buster",
+  "wikidata": "Q142316261"
  }
 ]

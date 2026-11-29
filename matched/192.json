@@ -1036,6 +1036,14 @@
  },
  {
   "ids": {
+   "igdb": "hard-void",
+   "steam": "2978460"
+  },
+  "label_en": "HARD VOID",
+  "wikidata": "Q135054192"
+ },
+ {
+  "ids": {
    "igdb": "fast-running",
    "mobygames": "226568",
    "steam": "3033540"
@@ -1119,10 +1127,43 @@
  },
  {
   "ids": {
+   "igdb": "elton-manor-requiem-of-the-cursed-roses",
+   "mobygames": "258786",
+   "steam": "3436130"
+  },
+  "label_en": "Elton Manor: Requiem of the Cursed Roses",
+  "wikidata": "Q135073192"
+ },
+ {
+  "ids": {
    "steam": "3509650"
   },
   "label_en": "Vertical Descent",
   "wikidata": "Q135075192"
+ },
+ {
+  "ids": {
+   "igdb": "shiny-stones",
+   "steam": "3551320"
+  },
+  "label_en": "Shiny Stones",
+  "wikidata": "Q135076192"
+ },
+ {
+  "ids": {
+   "igdb": "roulette-pro-simulator",
+   "steam": "3590020"
+  },
+  "label_en": "Roulette Pro Simulator",
+  "wikidata": "Q135077192"
+ },
+ {
+  "ids": {
+   "igdb": "game-giant",
+   "steam": "3631970"
+  },
+  "label_en": "Game Giant",
+  "wikidata": "Q135078192"
  },
  {
   "ids": {
@@ -1215,5 +1256,21 @@
   },
   "label_en": "Anime Angels feat. Luca Brasil",
   "wikidata": "Q141482192"
+ },
+ {
+  "ids": {
+   "igdb": "mythic-love-iberian-legends--1",
+   "steam": "2654990"
+  },
+  "label_en": "Mythic Love: Iberian Legends",
+  "wikidata": "Q142314192"
+ },
+ {
+  "ids": {
+   "igdb": "ah-ah-ah",
+   "steam": "4574320"
+  },
+  "label_en": "Ah. Ah. Ah.",
+  "wikidata": "Q142316192"
  }
 ]

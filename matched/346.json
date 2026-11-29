@@ -1054,11 +1054,35 @@
  },
  {
   "ids": {
+   "igdb": "lily-fantasia",
+   "steam": "2527300"
+  },
+  "label_en": "Lily Fantasia",
+  "wikidata": "Q135034346"
+ },
+ {
+  "ids": {
+   "igdb": "finch-and-archie",
+   "steam": "2642500"
+  },
+  "label_en": "Finch & Archie",
+  "wikidata": "Q135044346"
+ },
+ {
+  "ids": {
    "igdb": "grudge--2",
    "steam": "2707990"
   },
   "label_en": "Grudge",
   "wikidata": "Q135046346"
+ },
+ {
+  "ids": {
+   "igdb": "nuclear-day--1",
+   "steam": "2747650"
+  },
+  "label_en": "Nuclear Day",
+  "wikidata": "Q135047346"
  },
  {
   "ids": {
@@ -1266,5 +1290,21 @@
   },
   "label_en": "Otterly Lost",
   "wikidata": "Q141551346"
+ },
+ {
+  "ids": {
+   "igdb": "moldrise--1",
+   "steam": "4519130"
+  },
+  "label_en": "Moldrise",
+  "wikidata": "Q142313346"
+ },
+ {
+  "ids": {
+   "igdb": "catapult-girls",
+   "steam": "3949720"
+  },
+  "label_en": "Catapult Girls",
+  "wikidata": "Q142317346"
  }
 ]

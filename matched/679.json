@@ -903,6 +903,16 @@
   "wikidata": "Q127513679"
  },
  {
+  "ids": {
+   "epic": "voidsayer-bb4475",
+   "gog": "game/voidsayer",
+   "igdb": "voidsayer",
+   "steam": "2754370"
+  },
+  "label_en": "Voidsayer",
+  "wikidata": "Q130265679"
+ },
+ {
   "label_en": "Ocean Odyssey",
   "wikidata": "Q132195679"
  },
@@ -970,6 +980,14 @@
  },
  {
   "ids": {
+   "igdb": "star-crystal-warriors-go",
+   "steam": "2206500"
+  },
+  "label_en": "Star Crystal Warriors Go!",
+  "wikidata": "Q135015679"
+ },
+ {
+  "ids": {
    "howlongtobeat": "135506",
    "igdb": "raiden-iii-x-mikado-maniax",
    "mobygames": "199687",
@@ -1024,6 +1042,22 @@
   },
   "label_en": "Insane Escape",
   "wikidata": "Q135027679"
+ },
+ {
+  "ids": {
+   "igdb": "timeless-rain",
+   "steam": "2401350"
+  },
+  "label_en": "Timeless Rain",
+  "wikidata": "Q135030679"
+ },
+ {
+  "ids": {
+   "igdb": "overhours",
+   "steam": "2439500"
+  },
+  "label_en": "Overhours",
+  "wikidata": "Q135031679"
  },
  {
   "ids": {
@@ -1083,6 +1117,22 @@
   },
   "label_en": "Submergent",
   "wikidata": "Q135053679"
+ },
+ {
+  "ids": {
+   "igdb": "chromatic-conundrum",
+   "steam": "3081690"
+  },
+  "label_en": "Chromatic Conundrum",
+  "wikidata": "Q135057679"
+ },
+ {
+  "ids": {
+   "igdb": "butterfly-dream",
+   "steam": "3108990"
+  },
+  "label_en": "Butterfly Dream",
+  "wikidata": "Q135058679"
  },
  {
   "ids": {
@@ -1159,6 +1209,14 @@
   },
   "label_en": "Riftbound - Legacy of The Surge",
   "wikidata": "Q135075679"
+ },
+ {
+  "ids": {
+   "igdb": "project-dreamscape",
+   "steam": "3569570"
+  },
+  "label_en": "Project Dreamscape",
+  "wikidata": "Q135076679"
  },
  {
   "ids": {
@@ -1252,5 +1310,21 @@
   },
   "label_en": "Conductor: Eternal Service",
   "wikidata": "Q141480679"
+ },
+ {
+  "ids": {
+   "igdb": "drunk-driving-simulator",
+   "steam": "3852460"
+  },
+  "label_en": "Drunk Driving Simulator",
+  "wikidata": "Q142313679"
+ },
+ {
+  "ids": {
+   "igdb": "drop-and-grow",
+   "steam": "4268890"
+  },
+  "label_en": "Drop and Grow",
+  "wikidata": "Q142316679"
  }
 ]

@@ -963,11 +963,36 @@
  },
  {
   "ids": {
+   "igdb": "beatdown-city-survivors",
+   "pcgamingwiki": "Beatdown_City_Survivors",
+   "steam": "3383040"
+  },
+  "label_en": "Beatdown City Survivors",
+  "wikidata": "Q135071518"
+ },
+ {
+  "ids": {
+   "igdb": "filtration",
+   "steam": "3415080"
+  },
+  "label_en": "Filtration",
+  "wikidata": "Q135072518"
+ },
+ {
+  "ids": {
    "igdb": "lawnmower-day",
    "steam": "3445700"
   },
   "label_en": "Lawnmower Day",
   "wikidata": "Q135073518"
+ },
+ {
+  "ids": {
+   "igdb": "our-dreadling",
+   "steam": "3482370"
+  },
+  "label_en": "Our Dreadling",
+  "wikidata": "Q135074518"
  },
  {
   "ids": {
@@ -1022,5 +1047,29 @@
   },
   "label_en": "Chess Quest: A Cozy Puzzle",
   "wikidata": "Q141481518"
+ },
+ {
+  "ids": {
+   "igdb": "warlords-battleground-extraction",
+   "steam": "3684500"
+  },
+  "label_en": "Warlords Battleground: Extraction",
+  "wikidata": "Q142313518"
+ },
+ {
+  "ids": {
+   "igdb": "quarantine-lab-sort",
+   "steam": "5345490"
+  },
+  "label_en": "Quarantine Lab Sort",
+  "wikidata": "Q142314518"
+ },
+ {
+  "ids": {
+   "igdb": "insexsity",
+   "steam": "1283280"
+  },
+  "label_en": "Insexsity",
+  "wikidata": "Q142317518"
  }
 ]

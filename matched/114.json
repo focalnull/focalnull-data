@@ -1176,10 +1176,26 @@
  },
  {
   "ids": {
+   "igdb": "mystic-tesserae",
+   "steam": "3466370"
+  },
+  "label_en": "Mystic Tesserae",
+  "wikidata": "Q135074114"
+ },
+ {
+  "ids": {
    "steam": "3506250"
   },
   "label_en": "Scare Crow",
   "wikidata": "Q135075114"
+ },
+ {
+  "ids": {
+   "igdb": "the-dark-delivers",
+   "steam": "3547920"
+  },
+  "label_en": "The Dark Delivers",
+  "wikidata": "Q135076114"
  },
  {
   "ids": {
@@ -1226,6 +1242,14 @@
  },
  {
   "ids": {
+   "igdb": "extravalence",
+   "steam": "5140550"
+  },
+  "label_en": "Extravalence",
+  "wikidata": "Q141482114"
+ },
+ {
+  "ids": {
    "howlongtobeat": "177278",
    "igdb": "midnight-wave",
    "pcgamingwiki": "Midnight_Wave",
@@ -1233,5 +1257,37 @@
   },
   "label_en": "Midnight Wave",
   "wikidata": "Q141549114"
+ },
+ {
+  "ids": {
+   "igdb": "seek-girl-iv",
+   "steam": "1212830"
+  },
+  "label_en": "Seek Girl IV",
+  "wikidata": "Q142313114"
+ },
+ {
+  "ids": {
+   "igdb": "j8-hero",
+   "steam": "3081810"
+  },
+  "label_en": "J8 Hero",
+  "wikidata": "Q142314114"
+ },
+ {
+  "ids": {
+   "igdb": "the-swashbugglers",
+   "steam": "3607470"
+  },
+  "label_en": "The Swashbugglers",
+  "wikidata": "Q142316114"
+ },
+ {
+  "ids": {
+   "igdb": "the-sushi-house",
+   "steam": "3687470"
+  },
+  "label_en": "The Sushi House",
+  "wikidata": "Q142317114"
  }
 ]

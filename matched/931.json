@@ -1012,6 +1012,17 @@
   "wikidata": "Q135015931"
  },
  {
+  "ids": {
+   "gog": "game/dancin_divas",
+   "igdb": "dancin-divas",
+   "mobygames": "251460",
+   "pcgamingwiki": "Dancin_Divas",
+   "steam": "1941370"
+  },
+  "label_en": "Dancin Divas",
+  "wikidata": "Q135021931"
+ },
+ {
   "enwiki": "Fortune's Run",
   "ids": {
    "gog": "game/fortunes_run",
@@ -1080,6 +1091,14 @@
   },
   "label_en": "Endless Maze",
   "wikidata": "Q135044931"
+ },
+ {
+  "ids": {
+   "igdb": "the-reason-for-your-smile",
+   "steam": "2693410"
+  },
+  "label_en": "The Reason for Your Smile",
+  "wikidata": "Q135045931"
  },
  {
   "ids": {
@@ -1160,6 +1179,15 @@
  },
  {
   "ids": {
+   "gog": "game/abashed",
+   "igdb": "abashed",
+   "steam": "3116230"
+  },
+  "label_en": "Abashed",
+  "wikidata": "Q135058931"
+ },
+ {
+  "ids": {
    "igdb": "idle-dino",
    "mobygames": "232832",
    "steam": "3147390"
@@ -1232,6 +1260,14 @@
   },
   "label_en": "Sokowand",
   "wikidata": "Q135076931"
+ },
+ {
+  "ids": {
+   "igdb": "pirate-sagas-the-golden-age",
+   "steam": "3620470"
+  },
+  "label_en": "Pirate Game!",
+  "wikidata": "Q135077931"
  },
  {
   "ids": {
@@ -1312,5 +1348,21 @@
   },
   "label_en": "Wriggle Apple",
   "wikidata": "Q141481931"
+ },
+ {
+  "ids": {
+   "igdb": "tidy-up-the-flower-shop",
+   "steam": "5221510"
+  },
+  "label_en": "Tidy Up the Flower Shop",
+  "wikidata": "Q142313931"
+ },
+ {
+  "ids": {
+   "igdb": "soccer-clubs",
+   "steam": "2187660"
+  },
+  "label_en": "Soccer Clubs",
+  "wikidata": "Q142315931"
  }
 ]

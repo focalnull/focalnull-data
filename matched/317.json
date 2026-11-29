@@ -1030,6 +1030,15 @@
  },
  {
   "ids": {
+   "igdb": "i-will-purify-you",
+   "mobygames": "251607",
+   "steam": "2950350"
+  },
+  "label_en": "I will purify you",
+  "wikidata": "Q135053317"
+ },
+ {
+  "ids": {
    "igdb": "submarines-2d",
    "steam": "2981750"
   },
@@ -1048,11 +1057,27 @@
  },
  {
   "ids": {
+   "igdb": "master-lemon-the-quest-for-iceland",
+   "steam": "3070390"
+  },
+  "label_en": "Master Lemon: The Quest for Iceland",
+  "wikidata": "Q135057317"
+ },
+ {
+  "ids": {
    "igdb": "you-see-me",
    "steam": "3099580"
   },
   "label_en": "You see me?",
   "wikidata": "Q135058317"
+ },
+ {
+  "ids": {
+   "igdb": "stunt-dog-adventure",
+   "steam": "3158600"
+  },
+  "label_en": "Stunt Dog Adventure",
+  "wikidata": "Q135060317"
  },
  {
   "ids": {
@@ -1112,6 +1137,14 @@
   },
   "label_en": "Between Invisible Walls",
   "wikidata": "Q135073317"
+ },
+ {
+  "ids": {
+   "igdb": "filthium-zero",
+   "steam": "3514090"
+  },
+  "label_en": "Filthium Zero",
+  "wikidata": "Q135075317"
  },
  {
   "ids": {

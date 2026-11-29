@@ -1153,6 +1153,23 @@
  },
  {
   "ids": {
+   "igdb": "fishing-pro-simulator",
+   "steam": "3517550"
+  },
+  "label_en": "Fishing Pro Simulator",
+  "wikidata": "Q135075405"
+ },
+ {
+  "ids": {
+   "igdb": "dragon-detective-a-friend-from-the-shadows",
+   "mobygames": "259374",
+   "steam": "3640850"
+  },
+  "label_en": "Dragon Detective: A Friend from the Shadows",
+  "wikidata": "Q135078405"
+ },
+ {
+  "ids": {
    "igdb": "class-reunion-chat-room",
    "steam": "2302870"
   },
@@ -1187,6 +1204,15 @@
   "wikidata": "Q138713405"
  },
  {
+  "ids": {
+   "igdb": "poly-bricks",
+   "pcgamingwiki": "Poly_Bricks",
+   "steam": "3449470"
+  },
+  "label_en": "Poly Bricks",
+  "wikidata": "Q139576405"
+ },
+ {
   "label_en": "Basketball Hall of Fame: Ultimate Hoops Challenge",
   "wikidata": "Q139770405"
  },
@@ -1211,5 +1237,21 @@
   },
   "label_en": "Bo Jackson: Two Games in One",
   "wikidata": "Q141968405"
+ },
+ {
+  "ids": {
+   "igdb": "geoplanetical",
+   "steam": "940230"
+  },
+  "label_en": "Geoplanetical",
+  "wikidata": "Q142313405"
+ },
+ {
+  "ids": {
+   "igdb": "cute-puzzle-max",
+   "steam": "963230"
+  },
+  "label_en": "Cute Puzzle MAX",
+  "wikidata": "Q142317405"
  }
 ]

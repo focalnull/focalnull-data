@@ -1026,6 +1026,14 @@
  },
  {
   "ids": {
+   "igdb": "dissociative",
+   "steam": "2903580"
+  },
+  "label_en": "Dissociative",
+  "wikidata": "Q135051858"
+ },
+ {
+  "ids": {
    "igdb": "tropical-resort-simulator",
    "steam": "2936190"
   },
@@ -1093,6 +1101,14 @@
  },
  {
   "ids": {
+   "igdb": "bark-and-catch",
+   "steam": "3353090"
+  },
+  "label_en": "Bark and Catch",
+  "wikidata": "Q135066858"
+ },
+ {
+  "ids": {
    "howlongtobeat": "162687",
    "igdb": "i-am-here-i-wont-disappear-i-am-here-i-wont-dot-dot-dot",
    "mobygames": "236300",
@@ -1100,6 +1116,14 @@
   },
   "label_en": "I Am Here, I Won't Disappear. I Am Here, I Won't...",
   "wikidata": "Q135072858"
+ },
+ {
+  "ids": {
+   "igdb": "the-dinner",
+   "steam": "3537410"
+  },
+  "label_en": "The Dinner",
+  "wikidata": "Q135075858"
  },
  {
   "ids": {
@@ -1177,5 +1201,21 @@
   },
   "label_en": "Virtual Villagers 6: Divine Destiny",
   "wikidata": "Q142209858"
+ },
+ {
+  "ids": {
+   "igdb": "spire-of-ash",
+   "steam": "4450160"
+  },
+  "label_en": "Spire of Ash",
+  "wikidata": "Q142316858"
+ },
+ {
+  "ids": {
+   "igdb": "mystery-egg-shop-simulator",
+   "steam": "3850970"
+  },
+  "label_en": "Mystery Egg Shop Simulator",
+  "wikidata": "Q142317858"
  }
 ]

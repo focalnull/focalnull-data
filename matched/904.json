@@ -1148,6 +1148,14 @@
  },
  {
   "ids": {
+   "igdb": "the-south-island",
+   "steam": "3000020"
+  },
+  "label_en": "The South Island",
+  "wikidata": "Q135054904"
+ },
+ {
+  "ids": {
    "howlongtobeat": "154225",
    "igdb": "shadow-of-pharos",
    "steam": "3025630"
@@ -1214,6 +1222,14 @@
  },
  {
   "ids": {
+   "igdb": "desktop-fishes",
+   "steam": "3618880"
+  },
+  "label_en": "Desktop Fishes",
+  "wikidata": "Q135077904"
+ },
+ {
+  "ids": {
    "igdb": "the-firestorm-is-coming",
    "steam": "3662140"
   },
@@ -1259,5 +1275,29 @@
   },
   "label_en": "The Enigma Lounge",
   "wikidata": "Q141480904"
+ },
+ {
+  "ids": {
+   "igdb": "tokyo-hotel",
+   "steam": "3902390"
+  },
+  "label_en": "Tokyo Hotel",
+  "wikidata": "Q142313904"
+ },
+ {
+  "ids": {
+   "igdb": "night-of-the-extinct",
+   "steam": "3805410"
+  },
+  "label_en": "Night of the Extinct",
+  "wikidata": "Q142315904"
+ },
+ {
+  "ids": {
+   "igdb": "purgatorys-flower",
+   "steam": "3540550"
+  },
+  "label_en": "Purgatory’s Flower",
+  "wikidata": "Q142316904"
  }
 ]

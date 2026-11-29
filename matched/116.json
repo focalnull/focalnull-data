@@ -731,6 +731,14 @@
  },
  {
   "ids": {
+   "igdb": "tailside-cozy-cafe-sim",
+   "steam": "2922570"
+  },
+  "label_en": "Tailside",
+  "wikidata": "Q125825116"
+ },
+ {
+  "ids": {
    "igdb": "atta-spot-the-oddities-in-the-strange-hotel",
    "steam": "2827450"
   },
@@ -813,6 +821,23 @@
  },
  {
   "ids": {
+   "epic": "shadows-of-soldiers-e3ca63",
+   "igdb": "shadows-of-soldiers",
+   "steam": "1401200"
+  },
+  "label_en": "Shadows of Soldiers",
+  "wikidata": "Q134990116"
+ },
+ {
+  "ids": {
+   "igdb": "restart-zero",
+   "steam": "1585310"
+  },
+  "label_en": "Restart Zero",
+  "wikidata": "Q134992116"
+ },
+ {
+  "ids": {
    "igdb": "the-blood-amulet",
    "steam": "2128610"
   },
@@ -876,6 +901,14 @@
   },
   "label_en": "Clash: Blue Mirage",
   "wikidata": "Q135027116"
+ },
+ {
+  "ids": {
+   "igdb": "arcadium-space-odyssey",
+   "steam": "2352670"
+  },
+  "label_en": "Arcadium - Space Odyssey",
+  "wikidata": "Q135028116"
  },
  {
   "ids": {
@@ -970,6 +1003,14 @@
  },
  {
   "ids": {
+   "igdb": "take-the-l",
+   "steam": "3122050"
+  },
+  "label_en": "Take the L",
+  "wikidata": "Q135059116"
+ },
+ {
+  "ids": {
    "igdb": "ninja-numpties",
    "steam": "3210840"
   },
@@ -1011,11 +1052,35 @@
  },
  {
   "ids": {
+   "igdb": "the-tower-of-eden",
+   "steam": "3369700"
+  },
+  "label_en": "The Tower of Eden",
+  "wikidata": "Q135071116"
+ },
+ {
+  "ids": {
+   "igdb": "match-the-12-cz-wars",
+   "steam": "3400030"
+  },
+  "label_en": "CZ Wars",
+  "wikidata": "Q135072116"
+ },
+ {
+  "ids": {
    "igdb": "stompyboy",
    "steam": "3433880"
   },
   "label_en": "StompyBoy",
   "wikidata": "Q135073116"
+ },
+ {
+  "ids": {
+   "igdb": "100-berlin-cats",
+   "steam": "3466430"
+  },
+  "label_en": "100 Berlin Cats",
+  "wikidata": "Q135074116"
  },
  {
   "ids": {
@@ -1119,5 +1184,13 @@
  {
   "label_en": "Cybermind",
   "wikidata": "Q141964116"
+ },
+ {
+  "ids": {
+   "igdb": "patch-me-if-you-can",
+   "steam": "3827840"
+  },
+  "label_en": "Patch Me if You Can",
+  "wikidata": "Q142314116"
  }
 ]

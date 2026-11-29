@@ -936,8 +936,25 @@
   "wikidata": "Q126697557"
  },
  {
+  "ids": {
+   "igdb": "dungeon-deck",
+   "steam": "2895110"
+  },
+  "label_en": "Dungeon Deck",
+  "wikidata": "Q130723557"
+ },
+ {
   "label_en": "Golden Gash Bell",
   "wikidata": "Q133730557"
+ },
+ {
+  "ids": {
+   "epic": "blocklords-2a2ccd",
+   "igdb": "blocklords--2",
+   "steam": "1278420"
+  },
+  "label_en": "BLOCKLORDS",
+  "wikidata": "Q134964557"
  },
  {
   "ids": {
@@ -993,6 +1010,14 @@
   },
   "label_en": "Emblem of Valor",
   "wikidata": "Q135020557"
+ },
+ {
+  "ids": {
+   "igdb": "demon-source",
+   "steam": "1669180"
+  },
+  "label_en": "Demon Source",
+  "wikidata": "Q135022557"
  },
  {
   "ids": {
@@ -1114,6 +1139,14 @@
  },
  {
   "ids": {
+   "igdb": "el-conquista",
+   "steam": "3106150"
+  },
+  "label_en": "El Conquista",
+  "wikidata": "Q135058557"
+ },
+ {
+  "ids": {
    "igdb": "canfield-solitaire-classic-card-game",
    "mobygames": "230227",
    "steam": "3136300"
@@ -1155,6 +1188,14 @@
  },
  {
   "ids": {
+   "igdb": "frankie-freako",
+   "steam": "3383900"
+  },
+  "label_en": "Frankie Freako",
+  "wikidata": "Q135071557"
+ },
+ {
+  "ids": {
    "igdb": "anime-girls-mirror-quest",
    "steam": "3416350"
   },
@@ -1178,12 +1219,28 @@
  },
  {
   "ids": {
+   "igdb": "usb-bot",
+   "steam": "3604130"
+  },
+  "label_en": "USB-BOT",
+  "wikidata": "Q135077557"
+ },
+ {
+  "ids": {
    "howlongtobeat": "168265",
    "igdb": "unknown-host",
    "steam": "3647480"
   },
   "label_en": "Unknown Host",
   "wikidata": "Q135078557"
+ },
+ {
+  "ids": {
+   "igdb": "path-of-the-tank",
+   "steam": "2845940"
+  },
+  "label_en": "Path of the Tank",
+  "wikidata": "Q135081557"
  },
  {
   "ids": {
@@ -1239,5 +1296,30 @@
  {
   "label_en": "BLOOCK",
   "wikidata": "Q141865557"
+ },
+ {
+  "ids": {
+   "igdb": "korea-il-2-series",
+   "steam": "247970"
+  },
+  "label_en": "Korea. IL-2 Series",
+  "wikidata": "Q142313557"
+ },
+ {
+  "ids": {
+   "gog": "game/hunters_moon_a_sovereign_syndicate_adventure",
+   "igdb": "hunters-moon-a-sovereign-syndicate-adventure",
+   "steam": "3877790"
+  },
+  "label_en": "Hunter's Moon: A Sovereign Syndicate Adventure",
+  "wikidata": "Q142314557"
+ },
+ {
+  "ids": {
+   "igdb": "wheelborne",
+   "steam": "3862760"
+  },
+  "label_en": "Wheelborne",
+  "wikidata": "Q142317557"
  }
 ]

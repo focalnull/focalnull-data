@@ -1022,6 +1022,14 @@
  },
  {
   "ids": {
+   "igdb": "the-office-killer",
+   "steam": "2813900"
+  },
+  "label_en": "The Office Killer",
+  "wikidata": "Q135049171"
+ },
+ {
+  "ids": {
    "igdb": "hexagon-ultra-vr",
    "steam": "2846850"
   },
@@ -1053,6 +1061,14 @@
   },
   "label_en": "The Depths of Avalon",
   "wikidata": "Q135054171"
+ },
+ {
+  "ids": {
+   "igdb": "hyperfight-2",
+   "steam": "3032970"
+  },
+  "label_en": "HYPERFIGHT 2",
+  "wikidata": "Q135056171"
  },
  {
   "ids": {
@@ -1096,6 +1112,14 @@
  },
  {
   "ids": {
+   "igdb": "the-tavern-tales-medieval-simulator",
+   "steam": "3363530"
+  },
+  "label_en": "The Tavern Tales: Medieval Simulator",
+  "wikidata": "Q135067171"
+ },
+ {
+  "ids": {
    "igdb": "menticide--1",
    "steam": "3401900"
   },
@@ -1124,6 +1148,14 @@
   },
   "label_en": "Finding Pots & Pets",
   "wikidata": "Q135076171"
+ },
+ {
+  "ids": {
+   "igdb": "pure-shooter",
+   "steam": "3631130"
+  },
+  "label_en": "Pure Shooter",
+  "wikidata": "Q135078171"
  },
  {
   "ids": {
@@ -1186,5 +1218,14 @@
   },
   "label_en": "Sugar Orbit",
   "wikidata": "Q141481171"
+ },
+ {
+  "ids": {
+   "gog": "game/dwarf_eats_mountain",
+   "igdb": "dwarf-eats-mountain",
+   "steam": "4078200"
+  },
+  "label_en": "Dwarf Eats Mountain",
+  "wikidata": "Q142313171"
  }
 ]

@@ -1057,10 +1057,42 @@
  },
  {
   "ids": {
+   "igdb": "anime-scary-teacher-3d",
+   "steam": "3307110"
+  },
+  "label_en": "Anime Scary Teacher 3D",
+  "wikidata": "Q135065408"
+ },
+ {
+  "ids": {
+   "igdb": "nonsolar",
+   "steam": "3338860"
+  },
+  "label_en": "Nonsolar",
+  "wikidata": "Q135066408"
+ },
+ {
+  "ids": {
+   "igdb": "i-found-myself-in-a-strange-house-and-im-scared",
+   "steam": "3379590"
+  },
+  "label_en": "I found myself in a strange house and I'm scared",
+  "wikidata": "Q135071408"
+ },
+ {
+  "ids": {
    "steam": "3411600"
   },
   "label_en": "Tropical Clicker",
   "wikidata": "Q135072408"
+ },
+ {
+  "ids": {
+   "igdb": "photographers-life-simulator",
+   "steam": "3442470"
+  },
+  "label_en": "Photographer's Life Simulator",
+  "wikidata": "Q135073408"
  },
  {
   "ids": {
@@ -1077,6 +1109,14 @@
   },
   "label_en": "Shark's Treasures Adventure",
   "wikidata": "Q135075408"
+ },
+ {
+  "ids": {
+   "igdb": "atlas-hands",
+   "steam": "3598550"
+  },
+  "label_en": "Atlas Hands",
+  "wikidata": "Q135077408"
  },
  {
   "ids": {
@@ -1139,5 +1179,13 @@
   },
   "label_en": "Untold Memories: Potter's Field",
   "wikidata": "Q141481408"
+ },
+ {
+  "ids": {
+   "igdb": "coconut-simulator-2",
+   "steam": "3880190"
+  },
+  "label_en": "Coconut Simulator 2",
+  "wikidata": "Q142313408"
  }
 ]

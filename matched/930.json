@@ -998,6 +998,14 @@
  },
  {
   "ids": {
+   "igdb": "card-coder",
+   "steam": "3355940"
+  },
+  "label_en": "Card Coder",
+  "wikidata": "Q135066930"
+ },
+ {
+  "ids": {
    "igdb": "sweet-racing-girl",
    "mobygames": "238072",
    "steam": "3428550"
@@ -1103,5 +1111,21 @@
   },
   "label_en": "Legacy of the Ark: The Long Awakening",
   "wikidata": "Q141481930"
+ },
+ {
+  "ids": {
+   "igdb": "stack-to-ascension",
+   "steam": "3612130"
+  },
+  "label_en": "Stack to Ascension",
+  "wikidata": "Q142313930"
+ },
+ {
+  "ids": {
+   "igdb": "krai-digital-poetry-vol-1",
+   "steam": "1833960"
+  },
+  "label_en": "Krai. Digital-Poetry Vol. 1",
+  "wikidata": "Q142315930"
  }
 ]

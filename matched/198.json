@@ -227,7 +227,7 @@
    "igdb": "free-fire",
    "metacritic": "garena-free-fire-rampage"
   },
-  "label_en": "Garena Free Fire",
+  "label_en": "Free Fire",
   "wikidata": "Q51883198"
  },
  {
@@ -911,6 +911,14 @@
  },
  {
   "ids": {
+   "igdb": "autumn-with-the-shiba-inu",
+   "steam": "2182990"
+  },
+  "label_en": "Autumn with the Shiba Inu",
+  "wikidata": "Q135015198"
+ },
+ {
+  "ids": {
    "igdb": "we-are-the-universe",
    "steam": "2231580"
   },
@@ -1098,11 +1106,27 @@
  },
  {
   "ids": {
+   "igdb": "bajka",
+   "steam": "3033560"
+  },
+  "label_en": "Bajka",
+  "wikidata": "Q135056198"
+ },
+ {
+  "ids": {
    "igdb": "black-myth-heaven",
    "steam": "3065920"
   },
   "label_en": "Black Myth: Heaven",
   "wikidata": "Q135057198"
+ },
+ {
+  "ids": {
+   "igdb": "spherebuddie-64",
+   "steam": "3096350"
+  },
+  "label_en": "Spherebuddie 64",
+  "wikidata": "Q135058198"
  },
  {
   "ids": {
@@ -1155,6 +1179,22 @@
  },
  {
   "ids": {
+   "igdb": "theres-always-a-madman-the-macguffin",
+   "steam": "3372850"
+  },
+  "label_en": "There's Always a Madman: The MacGuffin",
+  "wikidata": "Q135071198"
+ },
+ {
+  "ids": {
+   "igdb": "glimvale-my-mini-overworld",
+   "steam": "3403590"
+  },
+  "label_en": "Glimvale : My Mini Overworld",
+  "wikidata": "Q135072198"
+ },
+ {
+  "ids": {
    "steam": "3436490"
   },
   "label_en": "Stella Can't Hear",
@@ -1162,10 +1202,34 @@
  },
  {
   "ids": {
+   "igdb": "roguecraft--1",
+   "steam": "3470340"
+  },
+  "label_en": "RogueCraft",
+  "wikidata": "Q135074198"
+ },
+ {
+  "ids": {
+   "igdb": "jackie-hart-headhunter",
+   "steam": "3509730"
+  },
+  "label_en": "Jackie Hart: Headhunter",
+  "wikidata": "Q135075198"
+ },
+ {
+  "ids": {
    "steam": "3590510"
   },
   "label_en": "The Awakening of the Bleak Dimension",
   "wikidata": "Q135077198"
+ },
+ {
+  "ids": {
+   "igdb": "i-commissioned-some-pigeons-2",
+   "steam": "3728050"
+  },
+  "label_en": "I commissioned some pigeons 2",
+  "wikidata": "Q135080198"
  },
  {
   "ids": {
@@ -1209,6 +1273,16 @@
   },
   "label_en": "Meteos Astro Blocks",
   "wikidata": "Q137393198"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "38790",
+   "igdb": "nvidia-vr-funhouse",
+   "pcgamingwiki": "Nvidia_VR_Funhouse",
+   "steam": "468700"
+  },
+  "label_en": "NVIDIA VR Funhouse",
+  "wikidata": "Q140391198"
  },
  {
   "ids": {

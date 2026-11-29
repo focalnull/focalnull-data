@@ -186,7 +186,10 @@
  },
  {
   "enwiki": "Taisen Puzzle-dama (video game)",
-  "label_en": "Taisen Puzzle Dama",
+  "ids": {
+   "mobygames": "251264"
+  },
+  "label_en": "Taisen Puzzle-dama",
   "wikidata": "Q13386403"
  },
  {
@@ -1067,6 +1070,14 @@
  },
  {
   "ids": {
+   "igdb": "goblins-die",
+   "steam": "2602430"
+  },
+  "label_en": "Goblin's Die",
+  "wikidata": "Q135043403"
+ },
+ {
+  "ids": {
    "igdb": "fighting-for-singleship-i-am-chased-by-a-bunch-of-women-but-i-just-want-to-play-video-games",
    "steam": "2644130"
   },
@@ -1098,6 +1109,14 @@
   },
   "label_en": "Gugong",
   "wikidata": "Q135048403"
+ },
+ {
+  "ids": {
+   "igdb": "take-off-mask",
+   "steam": "2853870"
+  },
+  "label_en": "Take off mask",
+  "wikidata": "Q135050403"
  },
  {
   "ids": {
@@ -1158,11 +1177,27 @@
  },
  {
   "ids": {
+   "igdb": "hobby-horse",
+   "steam": "3219140"
+  },
+  "label_en": "Hobby Horse",
+  "wikidata": "Q135062403"
+ },
+ {
+  "ids": {
    "igdb": "theres-always-a-madman-bring-the-thunder",
    "steam": "3282050"
   },
   "label_en": "There's Always a Madman: Bring the Thunder",
   "wikidata": "Q135064403"
+ },
+ {
+  "ids": {
+   "igdb": "corner-shop-nightshift",
+   "steam": "3306990"
+  },
+  "label_en": "Corner Shop: NightShift",
+  "wikidata": "Q135065403"
  },
  {
   "ids": {
@@ -1187,6 +1222,14 @@
   },
   "label_en": "Cultural Exchange",
   "wikidata": "Q135072403"
+ },
+ {
+  "ids": {
+   "igdb": "armory-simulator",
+   "steam": "3442290"
+  },
+  "label_en": "ARMORY SIMULATOR",
+  "wikidata": "Q135073403"
  },
  {
   "ids": {
@@ -1285,5 +1328,14 @@
   },
   "label_en": "Nuice Industries",
   "wikidata": "Q141480403"
+ },
+ {
+  "ids": {
+   "gog": "game/a_planet_full_of_cats",
+   "igdb": "a-planet-full-of-cats",
+   "steam": "3355100"
+  },
+  "label_en": "A Planet Full of Cats",
+  "wikidata": "Q142313403"
  }
 ]

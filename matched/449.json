@@ -947,6 +947,15 @@
  },
  {
   "ids": {
+   "igdb": "undying-fortress",
+   "mobygames": "251920",
+   "steam": "2296000"
+  },
+  "label_en": "Undying Fortress",
+  "wikidata": "Q135026449"
+ },
+ {
+  "ids": {
    "igdb": "sea-of-chaos",
    "steam": "2430860"
   },
@@ -1053,6 +1062,22 @@
  },
  {
   "ids": {
+   "igdb": "mosaica-arboreal",
+   "steam": "3192050"
+  },
+  "label_en": "Mosaica: Arboreal",
+  "wikidata": "Q135061449"
+ },
+ {
+  "ids": {
+   "igdb": "soul-injector-commando",
+   "steam": "3220370"
+  },
+  "label_en": "Soul Injector Commando",
+  "wikidata": "Q135062449"
+ },
+ {
+  "ids": {
    "igdb": "liminal-shift--1",
    "steam": "3282700"
   },
@@ -1122,6 +1147,14 @@
   },
   "label_en": "Casual Fishing",
   "wikidata": "Q135077449"
+ },
+ {
+  "ids": {
+   "igdb": "abyss-eschaton-survivors",
+   "steam": "3688150"
+  },
+  "label_en": "Abyss Eschaton Survivors",
+  "wikidata": "Q135079449"
  },
  {
   "ids": {
@@ -1203,5 +1236,29 @@
   },
   "label_en": "Province Simulator",
   "wikidata": "Q141481449"
+ },
+ {
+  "ids": {
+   "igdb": "knights-college-2",
+   "steam": "3850870"
+  },
+  "label_en": "Knights College 2",
+  "wikidata": "Q142313449"
+ },
+ {
+  "ids": {
+   "igdb": "aura-farming",
+   "steam": "4754800"
+  },
+  "label_en": "Aura Farming",
+  "wikidata": "Q142316449"
+ },
+ {
+  "ids": {
+   "igdb": "monster-alchemy",
+   "steam": "4013510"
+  },
+  "label_en": "Monster Alchemy",
+  "wikidata": "Q142317449"
  }
 ]

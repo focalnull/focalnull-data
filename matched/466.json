@@ -848,6 +848,14 @@
  },
  {
   "ids": {
+   "igdb": "dynasthir",
+   "steam": "2145210"
+  },
+  "label_en": "Dynasthir",
+  "wikidata": "Q135014466"
+ },
+ {
+  "ids": {
    "igdb": "ninety-six",
    "steam": "2242810"
   },
@@ -909,6 +917,14 @@
   },
   "label_en": "Project Arcade",
   "wikidata": "Q135034466"
+ },
+ {
+  "ids": {
+   "igdb": "maid-sisters-service",
+   "steam": "2564050"
+  },
+  "label_en": "Service of Love",
+  "wikidata": "Q135042466"
  },
  {
   "ids": {
@@ -1044,6 +1060,38 @@
  },
  {
   "ids": {
+   "igdb": "100-cats-italy",
+   "steam": "3561760"
+  },
+  "label_en": "100 Cats Italy",
+  "wikidata": "Q135076466"
+ },
+ {
+  "ids": {
+   "igdb": "sinker-sound",
+   "steam": "3600990"
+  },
+  "label_en": "Sinker sound",
+  "wikidata": "Q135077466"
+ },
+ {
+  "ids": {
+   "igdb": "core-of-magic",
+   "steam": "3644210"
+  },
+  "label_en": "Core Of Magic",
+  "wikidata": "Q135078466"
+ },
+ {
+  "ids": {
+   "igdb": "game-saloon-simulator",
+   "steam": "3753880"
+  },
+  "label_en": "Game Saloon Simulator",
+  "wikidata": "Q135080466"
+ },
+ {
+  "ids": {
    "igdb": "arengard-invasion",
    "steam": "2217590"
   },
@@ -1081,5 +1129,13 @@
   },
   "label_en": "Roll Together",
   "wikidata": "Q141481466"
+ },
+ {
+  "ids": {
+   "igdb": "woim",
+   "steam": "4272020"
+  },
+  "label_en": "Woim",
+  "wikidata": "Q142317466"
  }
 ]

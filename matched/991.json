@@ -1200,6 +1200,38 @@
  },
  {
   "ids": {
+   "igdb": "on-the-train",
+   "steam": "3177710"
+  },
+  "label_en": "On The Train",
+  "wikidata": "Q135060991"
+ },
+ {
+  "ids": {
+   "igdb": "rogue-snake",
+   "steam": "3207150"
+  },
+  "label_en": "Rogue Snake",
+  "wikidata": "Q135061991"
+ },
+ {
+  "ids": {
+   "igdb": "mech-havoc",
+   "steam": "3237920"
+  },
+  "label_en": "Mech Havoc",
+  "wikidata": "Q135062991"
+ },
+ {
+  "ids": {
+   "igdb": "todo-list",
+   "steam": "3357930"
+  },
+  "label_en": "ToDo LisT",
+  "wikidata": "Q135066991"
+ },
+ {
+  "ids": {
    "igdb": "ice-eyes",
    "steam": "3396950"
   },
@@ -1208,11 +1240,27 @@
  },
  {
   "ids": {
+   "igdb": "square-brothers",
+   "steam": "3542400"
+  },
+  "label_en": "Square Brothers",
+  "wikidata": "Q135075991"
+ },
+ {
+  "ids": {
    "igdb": "argonauts-agency-gorgon-medusa",
    "steam": "3623190"
   },
   "label_en": "Argonauts Agency: Gorgon Medusa",
   "wikidata": "Q135077991"
+ },
+ {
+  "ids": {
+   "igdb": "upstairs",
+   "steam": "3716360"
+  },
+  "label_en": "Upstairs",
+  "wikidata": "Q135079991"
  },
  {
   "ids": {
@@ -1270,5 +1318,21 @@
   },
   "label_en": "Hentai Marina",
   "wikidata": "Q141481991"
+ },
+ {
+  "ids": {
+   "igdb": "one-mans-trash",
+   "steam": "3692070"
+  },
+  "label_en": "One Man's Trash",
+  "wikidata": "Q142313991"
+ },
+ {
+  "ids": {
+   "igdb": "i-woke-up-in-the-house-of-a-fat-man-hes-over-30-years-old-and-loves-beer-and-games",
+   "steam": "4003220"
+  },
+  "label_en": "I woke up in the house of a fat man: he's over 30 years old and loves beer and games",
+  "wikidata": "Q142316991"
  }
 ]

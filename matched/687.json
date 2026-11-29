@@ -1072,6 +1072,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "168268",
+   "igdb": "confidential-killings",
+   "steam": "2797960"
+  },
+  "label_en": "Confidential Killings",
+  "wikidata": "Q135048687"
+ },
+ {
+  "ids": {
    "igdb": "pinch-50-renpatsu",
    "mobygames": "100420",
    "steam": "2831540"
@@ -1095,6 +1104,14 @@
   },
   "label_en": "Cohabitation Life",
   "wikidata": "Q135051687"
+ },
+ {
+  "ids": {
+   "igdb": "rova",
+   "steam": "2930130"
+  },
+  "label_en": "ROVA",
+  "wikidata": "Q135052687"
  },
  {
   "ids": {
@@ -1122,6 +1139,14 @@
  },
  {
   "ids": {
+   "igdb": "the-fathers-story",
+   "steam": "3049110"
+  },
+  "label_en": "The Father's Story",
+  "wikidata": "Q135056687"
+ },
+ {
+  "ids": {
    "igdb": "pimon",
    "steam": "3140340"
   },
@@ -1144,6 +1169,14 @@
   },
   "label_en": "Mining",
   "wikidata": "Q135066687"
+ },
+ {
+  "ids": {
+   "igdb": "tale-of-android-after-the-apocalypse",
+   "steam": "3387320"
+  },
+  "label_en": "Tale of android after the Apocalypse",
+  "wikidata": "Q135071687"
  },
  {
   "ids": {
@@ -1238,5 +1271,13 @@
   },
   "label_en": "Nimble Numbers Ned!",
   "wikidata": "Q140026687"
+ },
+ {
+  "ids": {
+   "igdb": "planet-killer",
+   "steam": "4454430"
+  },
+  "label_en": "Planet Killer",
+  "wikidata": "Q142316687"
  }
 ]

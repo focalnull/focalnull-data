@@ -1065,6 +1065,15 @@
  },
  {
   "ids": {
+   "igdb": "outbreak-zombie-plague",
+   "mobygames": "244977",
+   "steam": "2703920"
+  },
+  "label_en": "Outbreak Zombie Plague",
+  "wikidata": "Q135046216"
+ },
+ {
+  "ids": {
    "epic": "zidouqianwen-865244",
    "igdb": "zidouqianwen",
    "steam": "2742530"
@@ -1087,6 +1096,14 @@
   },
   "label_en": "Nine Lives Ninja: Explore!",
   "wikidata": "Q135050216"
+ },
+ {
+  "ids": {
+   "igdb": "egg-chef",
+   "steam": "2880640"
+  },
+  "label_en": "Egg Chef",
+  "wikidata": "Q135051216"
  },
  {
   "ids": {
@@ -1160,6 +1177,14 @@
  },
  {
   "ids": {
+   "igdb": "cosmic-dream--1",
+   "steam": "3436940"
+  },
+  "label_en": "Cosmic Dream",
+  "wikidata": "Q135073216"
+ },
+ {
+  "ids": {
    "mobygames": "236743",
    "steam": "3470970"
   },
@@ -1176,12 +1201,28 @@
  },
  {
   "ids": {
+   "igdb": "nano-neighbors",
+   "steam": "3590780"
+  },
+  "label_en": "Nano Neighbors",
+  "wikidata": "Q135077216"
+ },
+ {
+  "ids": {
    "howlongtobeat": "167997",
    "igdb": "shards-reunited-kintsugi",
    "steam": "3632780"
   },
   "label_en": "Shards Reunited: Kintsugi",
   "wikidata": "Q135078216"
+ },
+ {
+  "ids": {
+   "igdb": "blockys-short-quest",
+   "steam": "3677650"
+  },
+  "label_en": "Blocky's Short Quest",
+  "wikidata": "Q135079216"
  },
  {
   "ids": {
@@ -1235,5 +1276,13 @@
   },
   "label_en": "How Many Dudes?",
   "wikidata": "Q141887216"
+ },
+ {
+  "ids": {
+   "igdb": "murders-and-mistresses",
+   "steam": "3740030"
+  },
+  "label_en": "Murders & Mistresses",
+  "wikidata": "Q142317216"
  }
 ]

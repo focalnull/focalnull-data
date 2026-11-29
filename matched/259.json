@@ -1112,6 +1112,14 @@
  },
  {
   "ids": {
+   "igdb": "favela-defender",
+   "steam": "3679920"
+  },
+  "label_en": "Favela Defender",
+  "wikidata": "Q135079259"
+ },
+ {
+  "ids": {
    "igdb": "obgoose",
    "steam": "3733230"
   },
@@ -1184,5 +1192,21 @@
   },
   "label_en": "Mine Mine",
   "wikidata": "Q141481259"
+ },
+ {
+  "ids": {
+   "igdb": "is-the-vat-utopia-or-dystopia",
+   "steam": "3872710"
+  },
+  "label_en": "Is the Vat Utopia or Dystopia?",
+  "wikidata": "Q142313259"
+ },
+ {
+  "ids": {
+   "igdb": "bakahazard",
+   "steam": "2857730"
+  },
+  "label_en": "Bakahazard",
+  "wikidata": "Q142314259"
  }
 ]

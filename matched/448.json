@@ -1064,6 +1064,15 @@
  },
  {
   "ids": {
+   "gog": "game/one_fenix_down",
+   "igdb": "one-fenix-down",
+   "steam": "2822740"
+  },
+  "label_en": "ONE FENIX DOWN",
+  "wikidata": "Q135049448"
+ },
+ {
+  "ids": {
    "igdb": "hidden-arcade",
    "steam": "2888450"
   },
@@ -1267,5 +1276,28 @@
   },
   "label_en": "Snack Invaders",
   "wikidata": "Q141481448"
+ },
+ {
+  "ids": {
+   "mobygames": "231506"
+  },
+  "label_en": "Monkey Go Happy: Elevators",
+  "wikidata": "Q142272448"
+ },
+ {
+  "ids": {
+   "igdb": "burden-of-command",
+   "steam": "887490"
+  },
+  "label_en": "Burden of Command",
+  "wikidata": "Q142313448"
+ },
+ {
+  "ids": {
+   "igdb": "floss",
+   "steam": "4003010"
+  },
+  "label_en": "Floss",
+  "wikidata": "Q142317448"
  }
 ]

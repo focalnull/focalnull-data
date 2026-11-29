@@ -1037,6 +1037,14 @@
  },
  {
   "ids": {
+   "igdb": "slimeslider",
+   "steam": "1735170"
+  },
+  "label_en": "SlimeSlider",
+  "wikidata": "Q134964774"
+ },
+ {
+  "ids": {
    "igdb": "war-platform",
    "pcgamingwiki": "War_Platform",
    "steam": "955890"
@@ -1339,6 +1347,14 @@
  },
  {
   "ids": {
+   "igdb": "prism-of-you",
+   "steam": "3613920"
+  },
+  "label_en": "Prism of You",
+  "wikidata": "Q135077774"
+ },
+ {
+  "ids": {
    "igdb": "quiver-and-die",
    "steam": "3655330"
   },
@@ -1387,5 +1403,21 @@
   },
   "label_en": "A Game About Getting Bigger",
   "wikidata": "Q141481774"
+ },
+ {
+  "ids": {
+   "igdb": "cosmic-ultramarine",
+   "steam": "3296760"
+  },
+  "label_en": "Cosmic Ultramarine",
+  "wikidata": "Q142313774"
+ },
+ {
+  "ids": {
+   "igdb": "neko-station",
+   "steam": "4141710"
+  },
+  "label_en": "Neko Station",
+  "wikidata": "Q142316774"
  }
 ]

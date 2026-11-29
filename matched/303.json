@@ -1081,6 +1081,17 @@
   "wikidata": "Q135018303"
  },
  {
+  "enwiki": "Foolish Mortals",
+  "ids": {
+   "gog": "game/foolish_mortals",
+   "igdb": "foolish-mortals",
+   "pcgamingwiki": "Foolish_Mortals",
+   "steam": "1848440"
+  },
+  "label_en": "Foolish Mortals",
+  "wikidata": "Q135020303"
+ },
+ {
   "ids": {
    "igdb": "hungry-zombies",
    "steam": "1908560"
@@ -1153,6 +1164,14 @@
   },
   "label_en": "The Ghosts of Terinor",
   "wikidata": "Q135043303"
+ },
+ {
+  "ids": {
+   "igdb": "holomancer",
+   "steam": "2706440"
+  },
+  "label_en": "obu",
+  "wikidata": "Q135046303"
  },
  {
   "ids": {
@@ -1286,11 +1305,27 @@
  },
  {
   "ids": {
+   "igdb": "hunted-within-the-walls",
+   "steam": "3439440"
+  },
+  "label_en": "Hunted Within: The Walls",
+  "wikidata": "Q135073303"
+ },
+ {
+  "ids": {
    "mobygames": "237719",
    "steam": "3474340"
   },
   "label_en": "Incest Tales: Hot Sister",
   "wikidata": "Q135074303"
+ },
+ {
+  "ids": {
+   "igdb": "knights-in-a-different-spacetime",
+   "steam": "3513100"
+  },
+  "label_en": "Knights In A Different SpaceTime",
+  "wikidata": "Q135075303"
  },
  {
   "ids": {
@@ -1366,5 +1401,21 @@
   },
   "label_en": "Ancient Style Girl Dynamic Jigsaw Puzzle",
   "wikidata": "Q141481303"
+ },
+ {
+  "ids": {
+   "igdb": "ticy-adventure-club-queen-of-the-spring",
+   "steam": "2448980"
+  },
+  "label_en": "Ticy Adventure Club: Queen of the Spring",
+  "wikidata": "Q142313303"
+ },
+ {
+  "ids": {
+   "igdb": "secrets-of-the-heart",
+   "steam": "4291500"
+  },
+  "label_en": "Secrets of the Heart",
+  "wikidata": "Q142316303"
  }
 ]

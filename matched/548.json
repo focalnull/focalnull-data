@@ -1003,6 +1003,14 @@
  },
  {
   "ids": {
+   "igdb": "gun-shop-3",
+   "steam": "1792350"
+  },
+  "label_en": "Gun Shop 3",
+  "wikidata": "Q135024548"
+ },
+ {
+  "ids": {
    "steam": "2257630"
   },
   "label_en": "Panda's Village",
@@ -1140,6 +1148,14 @@
  },
  {
   "ids": {
+   "igdb": "burn-the-witch-toll-of-the-bell-bearer",
+   "steam": "3312330"
+  },
+  "label_en": "Burn The Witch: Toll of the Bell Bearer",
+  "wikidata": "Q135065548"
+ },
+ {
+  "ids": {
    "steam": "3383750"
   },
   "label_en": "Anti-Invasion Warfare",
@@ -1151,6 +1167,14 @@
   },
   "label_en": "VINCERE",
   "wikidata": "Q135072548"
+ },
+ {
+  "ids": {
+   "igdb": "raccateer",
+   "steam": "3603870"
+  },
+  "label_en": "Raccateer",
+  "wikidata": "Q135077548"
  },
  {
   "ids": {
@@ -1192,5 +1216,29 @@
   },
   "label_en": "Quick Mafs Advanced",
   "wikidata": "Q141479548"
+ },
+ {
+  "ids": {
+   "igdb": "patriotmemoirs",
+   "steam": "4108460"
+  },
+  "label_en": "PatriotMemoirs",
+  "wikidata": "Q142313548"
+ },
+ {
+  "ids": {
+   "igdb": "thousand-floors",
+   "steam": "4794380"
+  },
+  "label_en": "Thousand Floors",
+  "wikidata": "Q142314548"
+ },
+ {
+  "ids": {
+   "igdb": "hyperboard-extreme",
+   "steam": "4892910"
+  },
+  "label_en": "Hyperboard Extreme",
+  "wikidata": "Q142317548"
  }
 ]

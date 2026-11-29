@@ -858,6 +858,14 @@
  },
  {
   "ids": {
+   "igdb": "run-tavernquest",
+   "steam": "808610"
+  },
+  "label_en": "Run TavernQuest",
+  "wikidata": "Q134965716"
+ },
+ {
+  "ids": {
    "howlongtobeat": "73131",
    "igdb": "disney-classic-games-aladdin-and-the-lion-king",
    "metacritic": "disney-classic-games-aladdin-and-the-lion-king",
@@ -886,6 +894,14 @@
  },
  {
   "ids": {
+   "igdb": "magissy",
+   "steam": "1636460"
+  },
+  "label_en": "Magissy",
+  "wikidata": "Q134994716"
+ },
+ {
+  "ids": {
    "igdb": "lustful-pussies",
    "mobygames": "219485",
    "steam": "2004880"
@@ -903,11 +919,35 @@
  },
  {
   "ids": {
+   "igdb": "kingslayers",
+   "steam": "1742040"
+  },
+  "label_en": "Kingslayers",
+  "wikidata": "Q135023716"
+ },
+ {
+  "ids": {
    "igdb": "sandbox-skyline",
    "steam": "2307840"
   },
   "label_en": "Sandbox Skyline",
   "wikidata": "Q135026716"
+ },
+ {
+  "ids": {
+   "igdb": "ghoul-fright",
+   "steam": "2343580"
+  },
+  "label_en": "Ghoul Fright",
+  "wikidata": "Q135027716"
+ },
+ {
+  "ids": {
+   "igdb": "dimraeth",
+   "steam": "2402680"
+  },
+  "label_en": "Dimraeth",
+  "wikidata": "Q135030716"
  },
  {
   "ids": {
@@ -977,6 +1017,14 @@
  },
  {
   "ids": {
+   "igdb": "peacequarium",
+   "steam": "3109830"
+  },
+  "label_en": "Peacequarium",
+  "wikidata": "Q135058716"
+ },
+ {
+  "ids": {
    "howlongtobeat": "159640",
    "igdb": "legends-of-boom",
    "steam": "3199930"
@@ -1003,6 +1051,14 @@
   },
   "label_en": "Couple-Cultivation Saves the World",
   "wikidata": "Q135063716"
+ },
+ {
+  "ids": {
+   "igdb": "runback",
+   "steam": "3286570"
+  },
+  "label_en": "Runback",
+  "wikidata": "Q135064716"
  },
  {
   "ids": {
@@ -1036,6 +1092,14 @@
   },
   "label_en": "Below Benni's",
   "wikidata": "Q135076716"
+ },
+ {
+  "ids": {
+   "igdb": "nox--2",
+   "steam": "3653590"
+  },
+  "label_en": "N.O.X.",
+  "wikidata": "Q135078716"
  },
  {
   "ids": {
@@ -1107,5 +1171,29 @@
   },
   "label_en": "Super Brawl 4",
   "wikidata": "Q141545716"
+ },
+ {
+  "ids": {
+   "igdb": "dead-town-tales",
+   "steam": "2198680"
+  },
+  "label_en": "Dead Town Tales",
+  "wikidata": "Q142313716"
+ },
+ {
+  "ids": {
+   "igdb": "cd-rom",
+   "steam": "3968100"
+  },
+  "label_en": "CD-ROM",
+  "wikidata": "Q142316716"
+ },
+ {
+  "ids": {
+   "igdb": "arena-gods",
+   "steam": "410830"
+  },
+  "label_en": "Arena Gods",
+  "wikidata": "Q142317716"
  }
 ]

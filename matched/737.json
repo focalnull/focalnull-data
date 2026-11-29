@@ -1247,6 +1247,14 @@
  },
  {
   "ids": {
+   "igdb": "im-no-demonlord",
+   "steam": "3258560"
+  },
+  "label_en": "I'm No Demonlord",
+  "wikidata": "Q135063737"
+ },
+ {
+  "ids": {
    "igdb": "softie",
    "mobygames": "234913",
    "steam": "3286710"
@@ -1270,6 +1278,30 @@
   },
   "label_en": "Jennifer's Lustful Journey",
   "wikidata": "Q135072737"
+ },
+ {
+  "ids": {
+   "igdb": "raining-cats-and-dogs--1",
+   "steam": "3572060"
+  },
+  "label_en": "Raining Cats and Dogs",
+  "wikidata": "Q135076737"
+ },
+ {
+  "ids": {
+   "igdb": "destined-notes-the-written-fate",
+   "steam": "3612730"
+  },
+  "label_en": "Destined Notes : The Written Fate",
+  "wikidata": "Q135077737"
+ },
+ {
+  "ids": {
+   "igdb": "nourish--1",
+   "steam": "3703030"
+  },
+  "label_en": "Nourish",
+  "wikidata": "Q135079737"
  },
  {
   "ids": {
@@ -1332,5 +1364,13 @@
   },
   "label_en": "Playful Pursuit",
   "wikidata": "Q141481737"
+ },
+ {
+  "ids": {
+   "igdb": "clean-break",
+   "steam": "3828850"
+  },
+  "label_en": "Clean Break",
+  "wikidata": "Q142316737"
  }
 ]

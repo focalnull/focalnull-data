@@ -879,6 +879,14 @@
  },
  {
   "ids": {
+   "igdb": "legends-of-the-round-table",
+   "steam": "2387040"
+  },
+  "label_en": "Legends of the Round Table",
+  "wikidata": "Q135030147"
+ },
+ {
+  "ids": {
    "igdb": "the-last-train--1",
    "mobygames": "241940",
    "steam": "2456860"
@@ -973,6 +981,14 @@
   },
   "label_en": "Tensor",
   "wikidata": "Q135065147"
+ },
+ {
+  "ids": {
+   "igdb": "olapu",
+   "steam": "3331590"
+  },
+  "label_en": "OLAPU",
+  "wikidata": "Q135066147"
  },
  {
   "ids": {
@@ -1113,5 +1129,13 @@
   },
   "label_en": "Dressmaker",
   "wikidata": "Q141532147"
+ },
+ {
+  "ids": {
+   "igdb": "mold--2",
+   "steam": "3785750"
+  },
+  "label_en": "Mold",
+  "wikidata": "Q142317147"
  }
 ]

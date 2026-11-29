@@ -911,6 +911,14 @@
  },
  {
   "ids": {
+   "igdb": "changed",
+   "steam": "814540"
+  },
+  "label_en": "Changed : New Horizons",
+  "wikidata": "Q130731846"
+ },
+ {
+  "ids": {
    "howlongtobeat": "153075",
    "igdb": "screw-drivers",
    "steam": "1279510"
@@ -1142,6 +1150,14 @@
   },
   "label_en": "Novi Blaster",
   "wikidata": "Q135062846"
+ },
+ {
+  "ids": {
+   "igdb": "ordinary-heroes",
+   "steam": "3291040"
+  },
+  "label_en": "Ordinary Heroes",
+  "wikidata": "Q135064846"
  },
  {
   "ids": {

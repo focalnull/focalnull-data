@@ -957,6 +957,17 @@
  },
  {
   "ids": {
+   "gog": "game/spindle",
+   "howlongtobeat": "96586",
+   "igdb": "spindle",
+   "pcgamingwiki": "Spindle",
+   "steam": "1386750"
+  },
+  "label_en": "Spindle",
+  "wikidata": "Q134981392"
+ },
+ {
+  "ids": {
    "igdb": "yachu-dice",
    "steam": "1435540"
   },
@@ -1108,11 +1119,27 @@
  },
  {
   "ids": {
+   "igdb": "missing--7",
+   "steam": "3072310"
+  },
+  "label_en": "Missing",
+  "wikidata": "Q135057392"
+ },
+ {
+  "ids": {
    "igdb": "dynasty-legends-2",
    "steam": "3101800"
   },
   "label_en": "Dynasty Legends 2",
   "wikidata": "Q135058392"
+ },
+ {
+  "ids": {
+   "igdb": "a-simple-ball-game",
+   "steam": "3281330"
+  },
+  "label_en": "A Simple Ball Game",
+  "wikidata": "Q135064392"
  },
  {
   "ids": {
@@ -1143,6 +1170,14 @@
  },
  {
   "ids": {
+   "igdb": "glowkeeper",
+   "steam": "3410660"
+  },
+  "label_en": "Glowkeeper",
+  "wikidata": "Q135072392"
+ },
+ {
+  "ids": {
    "igdb": "euphionia-the-tree-spirits-curse",
    "steam": "3442010"
   },
@@ -1155,6 +1190,14 @@
   },
   "label_en": "scratched!",
   "wikidata": "Q135074392"
+ },
+ {
+  "ids": {
+   "igdb": "dungeons-of-uhr",
+   "steam": "3685280"
+  },
+  "label_en": "Dungeons of Uhr",
+  "wikidata": "Q135079392"
  },
  {
   "ids": {
@@ -1194,17 +1237,25 @@
  },
  {
   "ids": {
-   "igdb": "tied-to-the-beat--1",
-   "steam": "4316340"
-  },
-  "label_en": "Tied to the Beat",
-  "wikidata": "Q141481392"
- },
- {
-  "ids": {
    "igdb": "poly-plaza-ultimate"
   },
   "label_en": "Poly Plaza Ultimate",
   "wikidata": "Q141484392"
+ },
+ {
+  "ids": {
+   "igdb": "mr-right-simulator",
+   "steam": "3332830"
+  },
+  "label_en": "Mr Right Simulator",
+  "wikidata": "Q142313392"
+ },
+ {
+  "ids": {
+   "igdb": "the-grade-5b-case-files",
+   "steam": "4278010"
+  },
+  "label_en": "The Grade 5B Case Files",
+  "wikidata": "Q142316392"
  }
 ]

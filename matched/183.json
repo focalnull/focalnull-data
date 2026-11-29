@@ -1161,11 +1161,36 @@
  },
  {
   "ids": {
+   "igdb": "lootmage",
+   "steam": "3300760"
+  },
+  "label_en": "LootMage",
+  "wikidata": "Q135065183"
+ },
+ {
+  "ids": {
    "igdb": "enemy-territory-terrorists-takedown",
    "steam": "3332680"
   },
   "label_en": "Enemy Territory Terrorists Takedown",
   "wikidata": "Q135066183"
+ },
+ {
+  "ids": {
+   "igdb": "clean-up-earth",
+   "pcgamingwiki": "Clean_Up_Earth",
+   "steam": "3402720"
+  },
+  "label_en": "Clean Up Earth",
+  "wikidata": "Q135072183"
+ },
+ {
+  "ids": {
+   "igdb": "exark",
+   "steam": "3435610"
+  },
+  "label_en": "Exark",
+  "wikidata": "Q135073183"
  },
  {
   "ids": {
@@ -1181,6 +1206,14 @@
   },
   "label_en": "Night Club Simulator: Prolouge",
   "wikidata": "Q135076183"
+ },
+ {
+  "ids": {
+   "igdb": "vibe-city-islands-architect",
+   "steam": "3589770"
+  },
+  "label_en": "Vibe City Islands Architect",
+  "wikidata": "Q135077183"
  },
  {
   "ids": {
@@ -1227,5 +1260,21 @@
   },
   "label_en": "Something Is Wrong with the Library",
   "wikidata": "Q141624183"
+ },
+ {
+  "ids": {
+   "igdb": "harem-of-lust",
+   "steam": "3650160"
+  },
+  "label_en": "Harem of Lust",
+  "wikidata": "Q142313183"
+ },
+ {
+  "ids": {
+   "igdb": "towers-of-babble",
+   "steam": "4984400"
+  },
+  "label_en": "Towers of Babble",
+  "wikidata": "Q142314183"
  }
 ]

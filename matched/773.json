@@ -1001,6 +1001,14 @@
  },
  {
   "ids": {
+   "igdb": "archwizard",
+   "steam": "955010"
+  },
+  "label_en": "ARCHWIZARD",
+  "wikidata": "Q134965773"
+ },
+ {
+  "ids": {
    "igdb": "snowdome",
    "mobygames": "198657",
    "pcgamingwiki": "Snowdome",
@@ -1168,6 +1176,14 @@
  },
  {
   "ids": {
+   "igdb": "abra-cooking-dabra",
+   "steam": "3021530"
+  },
+  "label_en": "Abra-Cooking-Dabra",
+  "wikidata": "Q135055773"
+ },
+ {
+  "ids": {
    "igdb": "furry-senpai-bear-in-the-woods",
    "mobygames": "227635",
    "steam": "3052190"
@@ -1183,6 +1199,24 @@
   },
   "label_en": "Mira's Mirage Mirror",
   "wikidata": "Q135057773"
+ },
+ {
+  "ids": {
+   "igdb": "push-and-plunder",
+   "steam": "3111550"
+  },
+  "label_en": "ACP: Action Coin Pusher",
+  "wikidata": "Q135058773"
+ },
+ {
+  "ids": {
+   "gog": "game/valkyrie_destruction",
+   "igdb": "valkyrie-destruction",
+   "mobygames": "257368",
+   "steam": "3260080"
+  },
+  "label_en": "Valkyrie Destruction",
+  "wikidata": "Q135063773"
  },
  {
   "ids": {
@@ -1231,6 +1265,14 @@
   },
   "label_en": "Accursed Isle: Survival",
   "wikidata": "Q135075773"
+ },
+ {
+  "ids": {
+   "igdb": "pancitomerge",
+   "steam": "3655610"
+  },
+  "label_en": "PancitoMerge",
+  "wikidata": "Q135078773"
  },
  {
   "ids": {
@@ -1298,7 +1340,31 @@
   "wikidata": "Q138331773"
  },
  {
+  "ids": {
+   "igdb": "farm-factory-simulator",
+   "steam": "4668220"
+  },
+  "label_en": "Farm Factory Simulator",
+  "wikidata": "Q140248773"
+ },
+ {
   "label_en": "Tokimeki no Hōkago: Ne, Quiz Shiyo",
   "wikidata": "Q142088773"
+ },
+ {
+  "ids": {
+   "igdb": "idle-startup",
+   "steam": "4779560"
+  },
+  "label_en": "Idle Startup",
+  "wikidata": "Q142313773"
+ },
+ {
+  "ids": {
+   "igdb": "meet-my-stepmoms",
+   "steam": "3833130"
+  },
+  "label_en": "Meet My Stepmoms",
+  "wikidata": "Q142316773"
  }
 ]

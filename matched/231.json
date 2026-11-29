@@ -1030,6 +1030,14 @@
  },
  {
   "ids": {
+   "igdb": "there-is-no-escape",
+   "steam": "3125370"
+  },
+  "label_en": "There Is No Escape",
+  "wikidata": "Q135059231"
+ },
+ {
+  "ids": {
    "steam": "3155710"
   },
   "label_en": "THE REDSTONE JOB",
@@ -1058,6 +1066,14 @@
   },
   "label_en": "Green Heights",
   "wikidata": "Q135064231"
+ },
+ {
+  "ids": {
+   "igdb": "heroes-and-dice",
+   "steam": "3365630"
+  },
+  "label_en": "Heroes & Dice",
+  "wikidata": "Q135067231"
  },
  {
   "ids": {
@@ -1092,6 +1108,14 @@
   },
   "label_en": "hololive GoroGoro Mountain",
   "wikidata": "Q135075231"
+ },
+ {
+  "ids": {
+   "igdb": "helping-hand--1",
+   "steam": "3591770"
+  },
+  "label_en": "Helping Hand",
+  "wikidata": "Q135077231"
  },
  {
   "ids": {
@@ -1183,5 +1207,13 @@
   },
   "label_en": "Hentai Spacegirl",
   "wikidata": "Q141481231"
+ },
+ {
+  "ids": {
+   "igdb": "breakout-garage",
+   "steam": "3445190"
+  },
+  "label_en": "Breakout Garage",
+  "wikidata": "Q142314231"
  }
 ]

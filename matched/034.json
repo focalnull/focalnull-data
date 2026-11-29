@@ -894,6 +894,15 @@
  },
  {
   "ids": {
+   "igdb": "hyper-primate--1",
+   "pcgamingwiki": "Hyper_Primate",
+   "steam": "2124360"
+  },
+  "label_en": "HYPER PRIMATE",
+  "wikidata": "Q135014034"
+ },
+ {
+  "ids": {
    "steam": "2084380"
   },
   "label_en": "VChat",
@@ -941,6 +950,14 @@
   },
   "label_en": "Red Glare",
   "wikidata": "Q135026034"
+ },
+ {
+  "ids": {
+   "igdb": "wyred",
+   "steam": "2414310"
+  },
+  "label_en": "Wyred",
+  "wikidata": "Q135031034"
  },
  {
   "ids": {
@@ -1066,6 +1083,14 @@
  },
  {
   "ids": {
+   "igdb": "mercator",
+   "steam": "3268870"
+  },
+  "label_en": "Mercator",
+  "wikidata": "Q135064034"
+ },
+ {
+  "ids": {
    "steam": "3296600"
   },
   "label_en": "Hentaimon Prologue",
@@ -1098,11 +1123,35 @@
  },
  {
   "ids": {
+   "igdb": "analog-skin-off",
+   "steam": "3544080"
+  },
+  "label_en": "Analog - Skin off",
+  "wikidata": "Q135076034"
+ },
+ {
+  "ids": {
    "igdb": "space-fighter-code-1999",
    "steam": "3583710"
   },
   "label_en": "SPACE FIGHTER:CODE 1999",
   "wikidata": "Q135077034"
+ },
+ {
+  "ids": {
+   "igdb": "buckshot-battlemage",
+   "steam": "3625340"
+  },
+  "label_en": "Mage Tower Massacre",
+  "wikidata": "Q135078034"
+ },
+ {
+  "ids": {
+   "igdb": "pantheion",
+   "steam": "3669450"
+  },
+  "label_en": "Pantheion",
+  "wikidata": "Q135079034"
  },
  {
   "ids": {
@@ -1174,5 +1223,21 @@
   },
   "label_en": "Waveling Island",
   "wikidata": "Q142059034"
+ },
+ {
+  "ids": {
+   "igdb": "play-with-kizami",
+   "steam": "892650"
+  },
+  "label_en": "Play With Kizami",
+  "wikidata": "Q142314034"
+ },
+ {
+  "ids": {
+   "igdb": "horror",
+   "steam": "4204360"
+  },
+  "label_en": "Horror",
+  "wikidata": "Q142317034"
  }
 ]

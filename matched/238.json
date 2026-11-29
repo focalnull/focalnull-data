@@ -705,6 +705,15 @@
   "wikidata": "Q130723238"
  },
  {
+  "ids": {
+   "igdb": "stacks-space",
+   "mobygames": "208371",
+   "steam": "2302160"
+  },
+  "label_en": "Stacks:Village!",
+  "wikidata": "Q130732238"
+ },
+ {
   "enwiki": "Beyond Shadowgate (2024 video game)",
   "ids": {
    "howlongtobeat": "157085",
@@ -742,12 +751,37 @@
  },
  {
   "ids": {
+   "igdb": "solar-expanse",
+   "mobygames": "259165",
+   "steam": "1369700"
+  },
+  "label_en": "Solar Expanse",
+  "wikidata": "Q134981238"
+ },
+ {
+  "ids": {
+   "igdb": "space-drilling-station",
+   "steam": "2134850"
+  },
+  "label_en": "Space Drilling Station",
+  "wikidata": "Q135014238"
+ },
+ {
+  "ids": {
    "igdb": "the-widows-boutique",
    "mobygames": "200260",
    "steam": "2184880"
   },
   "label_en": "The Widow's Boutique",
   "wikidata": "Q135015238"
+ },
+ {
+  "ids": {
+   "igdb": "re-activated",
+   "steam": "2233170"
+  },
+  "label_en": "Re-Activated",
+  "wikidata": "Q135016238"
  },
  {
   "ids": {
@@ -848,6 +882,14 @@
  },
  {
   "ids": {
+   "igdb": "cyber-volley",
+   "steam": "2881670"
+  },
+  "label_en": "Cyber Volley",
+  "wikidata": "Q135051238"
+ },
+ {
+  "ids": {
    "gog": "game/spin_hero",
    "howlongtobeat": "159208",
    "igdb": "spin-hero",
@@ -859,11 +901,27 @@
  },
  {
   "ids": {
+   "igdb": "choppy-cuts",
+   "steam": "2947650"
+  },
+  "label_en": "Choppy Cuts",
+  "wikidata": "Q135053238"
+ },
+ {
+  "ids": {
    "igdb": "ruiga-pirates-cursed-seas",
    "steam": "2979650"
   },
   "label_en": "Ruiga Pirates: Cursed Seas",
   "wikidata": "Q135054238"
+ },
+ {
+  "ids": {
+   "igdb": "remote-position",
+   "steam": "3007310"
+  },
+  "label_en": "Remote Position",
+  "wikidata": "Q135055238"
  },
  {
   "ids": {
@@ -924,6 +982,14 @@
  },
  {
   "ids": {
+   "igdb": "vanguard-galaxy",
+   "steam": "3471800"
+  },
+  "label_en": "Vanguard Galaxy",
+  "wikidata": "Q135074238"
+ },
+ {
+  "ids": {
    "igdb": "bomb-bowling-x",
    "steam": "3552920"
   },
@@ -937,6 +1003,22 @@
   },
   "label_en": "Space Rocks in Space",
   "wikidata": "Q135077238"
+ },
+ {
+  "ids": {
+   "igdb": "idle-awakening-mages-path",
+   "steam": "3678950"
+  },
+  "label_en": "Idle Awakening: Mages Path",
+  "wikidata": "Q135079238"
+ },
+ {
+  "ids": {
+   "igdb": "blop",
+   "steam": "3731450"
+  },
+  "label_en": "Blop",
+  "wikidata": "Q135080238"
  },
  {
   "ids": {
@@ -1015,5 +1097,21 @@
  {
   "label_en": "After Hours at the Museum",
   "wikidata": "Q141877238"
+ },
+ {
+  "ids": {
+   "igdb": "black-friday-janitor-clean-the-whole-mall",
+   "steam": "3396010"
+  },
+  "label_en": "Black Friday Janitor: Clean the Whole Mall",
+  "wikidata": "Q142313238"
+ },
+ {
+  "ids": {
+   "igdb": "shadow-album",
+   "steam": "2696120"
+  },
+  "label_en": "Shadow Album",
+  "wikidata": "Q142317238"
  }
 ]

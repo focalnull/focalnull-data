@@ -381,6 +381,19 @@
   "wikidata": "Q111726384"
  },
  {
+  "enwiki": "Peripeteia (video game)",
+  "ids": {
+   "epic": "peripeteia-76372d",
+   "howlongtobeat": "92887",
+   "igdb": "peripeteia",
+   "mobygames": "237515",
+   "pcgamingwiki": "Peripeteia",
+   "steam": "1437760"
+  },
+  "label_en": "Peripeteia",
+  "wikidata": "Q112264384"
+ },
+ {
   "ids": {
    "igdb": "1001-jigsaw-legends-of-mystery-2",
    "mobygames": "167331",
@@ -883,6 +896,22 @@
  },
  {
   "ids": {
+   "igdb": "beneath-the-six",
+   "steam": "3126880"
+  },
+  "label_en": "Beneath The Six",
+  "wikidata": "Q134965384"
+ },
+ {
+  "ids": {
+   "igdb": "tinker-pilot",
+   "steam": "1257710"
+  },
+  "label_en": "Tinker Pilot",
+  "wikidata": "Q134968384"
+ },
+ {
+  "ids": {
    "igdb": "model-sisters",
    "steam": "1385620"
   },
@@ -1060,6 +1089,14 @@
  },
  {
   "ids": {
+   "igdb": "star-scum",
+   "steam": "2886700"
+  },
+  "label_en": "Star Scum",
+  "wikidata": "Q135051384"
+ },
+ {
+  "ids": {
    "igdb": "cedric-and-odious",
    "steam": "2921550"
   },
@@ -1132,11 +1169,27 @@
  },
  {
   "ids": {
+   "igdb": "sled-together",
+   "steam": "3477230"
+  },
+  "label_en": "Sled Together",
+  "wikidata": "Q135074384"
+ },
+ {
+  "ids": {
    "igdb": "hello-loaf",
    "steam": "3558180"
   },
   "label_en": "Hello Loaf",
   "wikidata": "Q135076384"
+ },
+ {
+  "ids": {
+   "igdb": "quack-and-hatch",
+   "steam": "3597900"
+  },
+  "label_en": "Quack & Hatch",
+  "wikidata": "Q135077384"
  },
  {
   "ids": {
@@ -1203,5 +1256,13 @@
   },
   "label_en": "HavenCraft",
   "wikidata": "Q141580384"
+ },
+ {
+  "ids": {
+   "igdb": "the-salesman",
+   "steam": "4059360"
+  },
+  "label_en": "The Salesman",
+  "wikidata": "Q142313384"
  }
 ]

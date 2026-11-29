@@ -178,6 +178,7 @@
   "wikidata": "Q11351808"
  },
  {
+  "enwiki": "Jubeat ripples",
   "label_en": "Jubeat Ripples",
   "wikidata": "Q12609808"
  },
@@ -1125,6 +1126,14 @@
  },
  {
   "ids": {
+   "igdb": "granser",
+   "steam": "2725350"
+  },
+  "label_en": "Granser",
+  "wikidata": "Q135046808"
+ },
+ {
+  "ids": {
    "igdb": "word2",
    "steam": "2764720"
   },
@@ -1138,6 +1147,14 @@
   },
   "label_en": "Carrot Paradise",
   "wikidata": "Q135048808"
+ },
+ {
+  "ids": {
+   "igdb": "atomic-bot-survivor-of-planets",
+   "steam": "2835920"
+  },
+  "label_en": "ATOMIC BOT: SURVIVOR ON PLANETS",
+  "wikidata": "Q135049808"
  },
  {
   "ids": {
@@ -1202,6 +1219,14 @@
  },
  {
   "ids": {
+   "igdb": "deep-in-the-mine",
+   "steam": "3112420"
+  },
+  "label_en": "Deep in The Mine",
+  "wikidata": "Q135058808"
+ },
+ {
+  "ids": {
    "howlongtobeat": "160817",
    "igdb": "protostar-twilight",
    "mobygames": "232033",
@@ -1209,6 +1234,14 @@
   },
   "label_en": "Protostar Twilight",
   "wikidata": "Q135059808"
+ },
+ {
+  "ids": {
+   "igdb": "magic-pussy-chapter-3",
+   "steam": "3172300"
+  },
+  "label_en": "Magic Pussy: Chapter 3",
+  "wikidata": "Q135060808"
  },
  {
   "ids": {
@@ -1345,5 +1378,29 @@
   },
   "label_en": "World Jockey",
   "wikidata": "Q141760808"
+ },
+ {
+  "ids": {
+   "igdb": "flee-my-elven-ninja-3d",
+   "steam": "3830690"
+  },
+  "label_en": "Flee, My Elven Ninja! 3D",
+  "wikidata": "Q142313808"
+ },
+ {
+  "ids": {
+   "igdb": "something-to-drink",
+   "steam": "4121610"
+  },
+  "label_en": "Something to Drink?",
+  "wikidata": "Q142316808"
+ },
+ {
+  "ids": {
+   "igdb": "chant-wizard",
+   "steam": "3955960"
+  },
+  "label_en": "Chant Wizard",
+  "wikidata": "Q142317808"
  }
 ]

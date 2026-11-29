@@ -874,6 +874,17 @@
  },
  {
   "ids": {
+   "epic": "rogue-labyrinth-e7b74b",
+   "gog": "game/rogue_labyrinth",
+   "howlongtobeat": "151762",
+   "igdb": "rogue-labyrinth",
+   "steam": "2412110"
+  },
+  "label_en": "Rogue Labyrinth",
+  "wikidata": "Q135030977"
+ },
+ {
+  "ids": {
    "igdb": "click-click-click",
    "steam": "2587190"
   },
@@ -1034,6 +1045,14 @@
  },
  {
   "ids": {
+   "igdb": "devil-of-the-plague",
+   "steam": "3429890"
+  },
+  "label_en": "Devil of the Plague",
+  "wikidata": "Q135072977"
+ },
+ {
+  "ids": {
    "steam": "3461280"
   },
   "label_en": "Poly Up",
@@ -1046,6 +1065,14 @@
   },
   "label_en": "MIRROR MIRROR",
   "wikidata": "Q135075977"
+ },
+ {
+  "ids": {
+   "igdb": "unsent",
+   "steam": "3621930"
+  },
+  "label_en": "Unsent",
+  "wikidata": "Q135077977"
  },
  {
   "ids": {
@@ -1128,5 +1155,21 @@
  {
   "label_en": "Lixo",
   "wikidata": "Q141981977"
+ },
+ {
+  "ids": {
+   "igdb": "scribble-hunt",
+   "steam": "4864560"
+  },
+  "label_en": "Scribble Hunt",
+  "wikidata": "Q142313977"
+ },
+ {
+  "ids": {
+   "igdb": "tidy-mart",
+   "steam": "4967500"
+  },
+  "label_en": "Tidy Mart",
+  "wikidata": "Q142316977"
  }
 ]

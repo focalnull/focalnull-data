@@ -956,6 +956,14 @@
  },
  {
   "ids": {
+   "igdb": "microscopic",
+   "steam": "2105430"
+  },
+  "label_en": "MICROSCOPIC",
+  "wikidata": "Q135019507"
+ },
+ {
+  "ids": {
    "igdb": "samurai-challenge",
    "steam": "1861760"
   },
@@ -1064,6 +1072,14 @@
  },
  {
   "ids": {
+   "igdb": "shrimp-game-overkrill",
+   "steam": "2824880"
+  },
+  "label_en": "SHRIMP GAME",
+  "wikidata": "Q135049507"
+ },
+ {
+  "ids": {
    "igdb": "cube-snake",
    "steam": "2890500"
   },
@@ -1104,6 +1120,14 @@
  },
  {
   "ids": {
+   "igdb": "project-chameleon",
+   "steam": "3163560"
+  },
+  "label_en": "Project Chameleon",
+  "wikidata": "Q135060507"
+ },
+ {
+  "ids": {
    "igdb": "the-exit-8-vr",
    "mobygames": "230864",
    "pcgamingwiki": "The_Exit_8_VR",
@@ -1111,6 +1135,14 @@
   },
   "label_en": "The Exit 8 VR",
   "wikidata": "Q135061507"
+ },
+ {
+  "ids": {
+   "igdb": "who-do-voodoo",
+   "steam": "3222130"
+  },
+  "label_en": "Who Do Voodoo",
+  "wikidata": "Q135062507"
  },
  {
   "ids": {
@@ -1122,10 +1154,26 @@
  },
  {
   "ids": {
+   "igdb": "fairground-online",
+   "steam": "3310530"
+  },
+  "label_en": "Fairground Online",
+  "wikidata": "Q135065507"
+ },
+ {
+  "ids": {
    "steam": "3342240"
   },
   "label_en": "Feast Valley",
   "wikidata": "Q135066507"
+ },
+ {
+  "ids": {
+   "igdb": "polterparty",
+   "steam": "3382670"
+  },
+  "label_en": "Polterparty",
+  "wikidata": "Q135071507"
  },
  {
   "ids": {
@@ -1134,6 +1182,14 @@
   },
   "label_en": "Monster Ops 9",
   "wikidata": "Q135072507"
+ },
+ {
+  "ids": {
+   "igdb": "sherlocat-nonogram-rio",
+   "steam": "3445540"
+  },
+  "label_en": "SherloCAT Nonogram Rio",
+  "wikidata": "Q135073507"
  },
  {
   "ids": {
@@ -1150,6 +1206,14 @@
   },
   "label_en": "Warning",
   "wikidata": "Q135077507"
+ },
+ {
+  "ids": {
+   "igdb": "what-happened-to-lily",
+   "steam": "3645700"
+  },
+  "label_en": "What Happened to Lily?",
+  "wikidata": "Q135078507"
  },
  {
   "ids": {
@@ -1228,5 +1292,13 @@
   },
   "label_en": "Adventure of Chris",
   "wikidata": "Q141634507"
+ },
+ {
+  "ids": {
+   "igdb": "automate-death",
+   "steam": "5304530"
+  },
+  "label_en": "Automate Death",
+  "wikidata": "Q142317507"
  }
 ]

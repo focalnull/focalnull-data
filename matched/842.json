@@ -1177,6 +1177,14 @@
  },
  {
   "ids": {
+   "igdb": "ghost-villa",
+   "steam": "2902780"
+  },
+  "label_en": "Ghost Villa",
+  "wikidata": "Q135051842"
+ },
+ {
+  "ids": {
    "igdb": "boxmania",
    "steam": "2935610"
   },
@@ -1359,5 +1367,29 @@
   },
   "label_en": "The Melty Way",
   "wikidata": "Q141480842"
+ },
+ {
+  "ids": {
+   "igdb": "tape-man",
+   "steam": "4051290"
+  },
+  "label_en": "Tape Man",
+  "wikidata": "Q141481842"
+ },
+ {
+  "ids": {
+   "igdb": "pigment",
+   "steam": "4160320"
+  },
+  "label_en": "Pigment",
+  "wikidata": "Q142316842"
+ },
+ {
+  "ids": {
+   "igdb": "mobile-murder-mystery",
+   "steam": "4036110"
+  },
+  "label_en": "Mobile Murder Mystery",
+  "wikidata": "Q142317842"
  }
 ]

@@ -1097,6 +1097,14 @@
  },
  {
   "ids": {
+   "igdb": "zukurace",
+   "steam": "3012260"
+  },
+  "label_en": "ZukuRace",
+  "wikidata": "Q135055490"
+ },
+ {
+  "ids": {
    "igdb": "over-clock",
    "steam": "3042360"
   },
@@ -1175,6 +1183,14 @@
  },
  {
   "ids": {
+   "igdb": "scientific-project-optic",
+   "steam": "752290"
+  },
+  "label_en": "Scientific project: Optic",
+  "wikidata": "Q135081490"
+ },
+ {
+  "ids": {
    "igdb": "307-racing",
    "steam": "2240780"
   },
@@ -1210,5 +1226,13 @@
   },
   "label_en": "Fuu",
   "wikidata": "Q141481490"
+ },
+ {
+  "ids": {
+   "igdb": "house-of-empty-names",
+   "steam": "3834600"
+  },
+  "label_en": "House of Empty Names",
+  "wikidata": "Q142317490"
  }
 ]

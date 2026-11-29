@@ -1031,6 +1031,17 @@
  },
  {
   "ids": {
+   "howlongtobeat": "160948",
+   "igdb": "the-lacerator",
+   "mobygames": "248905",
+   "pcgamingwiki": "The_Lacerator",
+   "steam": "2339330"
+  },
+  "label_en": "The Lacerator",
+  "wikidata": "Q135027600"
+ },
+ {
+  "ids": {
    "igdb": "medieval-idle-quest",
    "steam": "2359800"
   },
@@ -1205,6 +1216,14 @@
  },
  {
   "ids": {
+   "igdb": "others--2",
+   "steam": "3694710"
+  },
+  "label_en": "OTHERS",
+  "wikidata": "Q135079600"
+ },
+ {
+  "ids": {
    "igdb": "silver-moonlight",
    "mobygames": "211381",
    "steam": "2496770"
@@ -1285,5 +1304,21 @@
   },
   "label_en": "Hentai Succubus Aura",
   "wikidata": "Q141481600"
+ },
+ {
+  "ids": {
+   "igdb": "orbitmine",
+   "steam": "4489770"
+  },
+  "label_en": "Orbitmine",
+  "wikidata": "Q142313600"
+ },
+ {
+  "ids": {
+   "igdb": "limp-mode",
+   "steam": "5024540"
+  },
+  "label_en": "Limp Mode",
+  "wikidata": "Q142317600"
  }
 ]

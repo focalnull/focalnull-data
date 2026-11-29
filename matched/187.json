@@ -914,6 +914,14 @@
  },
  {
   "ids": {
+   "igdb": "150-floors",
+   "steam": "2231070"
+  },
+  "label_en": "150 Floors",
+  "wikidata": "Q135016187"
+ },
+ {
+  "ids": {
    "igdb": "humdle",
    "steam": "1978110"
   },
@@ -935,6 +943,14 @@
   },
   "label_en": "Minschima",
   "wikidata": "Q135019187"
+ },
+ {
+  "ids": {
+   "igdb": "queens-loyalty",
+   "steam": "1841360"
+  },
+  "label_en": "Queen's Loyalty",
+  "wikidata": "Q135020187"
  },
  {
   "ids": {
@@ -1099,6 +1115,14 @@
  },
  {
   "ids": {
+   "igdb": "deep-snake",
+   "steam": "3184250"
+  },
+  "label_en": "Deep Snake",
+  "wikidata": "Q135061187"
+ },
+ {
+  "ids": {
    "igdb": "starship-fighters-galactic-warfare",
    "steam": "3213000"
   },
@@ -1139,10 +1163,34 @@
  },
  {
   "ids": {
+   "igdb": "shape-warzone",
+   "steam": "3402850"
+  },
+  "label_en": "Shape Warzone",
+  "wikidata": "Q135072187"
+ },
+ {
+  "ids": {
+   "igdb": "the-world-ends-in-ohio",
+   "steam": "3436000"
+  },
+  "label_en": "The World Ends in Ohio",
+  "wikidata": "Q135073187"
+ },
+ {
+  "ids": {
    "steam": "3509280"
   },
   "label_en": "THE DOJO OF MOCHIKO",
   "wikidata": "Q135075187"
+ },
+ {
+  "ids": {
+   "igdb": "they-see-us",
+   "steam": "3551100"
+  },
+  "label_en": "They See Us",
+  "wikidata": "Q135076187"
  },
  {
   "ids": {
@@ -1151,6 +1199,15 @@
   },
   "label_en": "Invention 8",
   "wikidata": "Q135078187"
+ },
+ {
+  "ids": {
+   "gog": "game/hordelord",
+   "igdb": "hordelord",
+   "steam": "3676260"
+  },
+  "label_en": "Hordelord",
+  "wikidata": "Q135079187"
  },
  {
   "ids": {
@@ -1191,6 +1248,14 @@
  },
  {
   "ids": {
+   "igdb": "stella-supernova-the-astral-vale",
+   "steam": "4897270"
+  },
+  "label_en": "Stella Supernova: The Astral Vale",
+  "wikidata": "Q141482187"
+ },
+ {
+  "ids": {
    "steam": "4059620"
   },
   "label_en": "PixelHeroScramble Plus",
@@ -1202,5 +1267,29 @@
   },
   "label_en": "Faraday Corridors",
   "wikidata": "Q141733187"
+ },
+ {
+  "ids": {
+   "igdb": "screen-stocks",
+   "steam": "4356780"
+  },
+  "label_en": "Screen Stocks",
+  "wikidata": "Q142314187"
+ },
+ {
+  "ids": {
+   "igdb": "stream-train--1",
+   "steam": "4071650"
+  },
+  "label_en": "Stream Train",
+  "wikidata": "Q142316187"
+ },
+ {
+  "ids": {
+   "igdb": "dice-of-kalma",
+   "steam": "3885520"
+  },
+  "label_en": "Dice of Kalma",
+  "wikidata": "Q142317187"
  }
 ]

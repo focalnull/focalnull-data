@@ -1225,6 +1225,23 @@
  },
  {
   "ids": {
+   "igdb": "mega-pirate-pandemonium",
+   "steam": "3346860"
+  },
+  "label_en": "Mega Pirate Pandemonium",
+  "wikidata": "Q135066658"
+ },
+ {
+  "ids": {
+   "igdb": "light-up-the-town",
+   "mobygames": "251399",
+   "steam": "3419910"
+  },
+  "label_en": "Light Up The Town",
+  "wikidata": "Q135072658"
+ },
+ {
+  "ids": {
    "igdb": "sheep-dog",
    "steam": "3450180"
   },
@@ -1249,11 +1266,27 @@
  },
  {
   "ids": {
+   "igdb": "laserade-sugar-rush",
+   "steam": "3608250"
+  },
+  "label_en": "Laserade",
+  "wikidata": "Q135077658"
+ },
+ {
+  "ids": {
    "igdb": "easy-bubbles",
    "steam": "3651560"
   },
   "label_en": "Easy Bubbles",
   "wikidata": "Q135078658"
+ },
+ {
+  "ids": {
+   "igdb": "remembering-emily",
+   "steam": "3698050"
+  },
+  "label_en": "Remembering Emily",
+  "wikidata": "Q135079658"
  },
  {
   "ids": {
@@ -1322,5 +1355,21 @@
   },
   "label_en": "Business Empire",
   "wikidata": "Q141481658"
+ },
+ {
+  "ids": {
+   "igdb": "dreamcore-rabbit-hole",
+   "steam": "4149700"
+  },
+  "label_en": "Dreamcore: Rabbit Hole",
+  "wikidata": "Q142313658"
+ },
+ {
+  "ids": {
+   "igdb": "violet-re-the-final-reexistence",
+   "steam": "1086680"
+  },
+  "label_en": "Violet rE:-The Final reExistence-",
+  "wikidata": "Q142316658"
  }
 ]

@@ -1089,6 +1089,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "154279",
+   "igdb": "the-art-of-reflection",
+   "pcgamingwiki": "The_Art_of_Reflection",
+   "steam": "2290770"
+  },
+  "label_en": "The Art of Reflection",
+  "wikidata": "Q135026331"
+ },
+ {
+  "ids": {
    "epic": "otok-6c2478",
    "igdb": "otok",
    "steam": "2331880"
@@ -1126,6 +1136,14 @@
   },
   "label_en": "Noble's Life: Kingdom Reborn - Prologue",
   "wikidata": "Q135034331"
+ },
+ {
+  "ids": {
+   "igdb": "towerbolt",
+   "steam": "2559220"
+  },
+  "label_en": "Towerbolt",
+  "wikidata": "Q135042331"
  },
  {
   "ids": {
@@ -1217,6 +1235,22 @@
  },
  {
   "ids": {
+   "igdb": "moon-carrier",
+   "steam": "3279170"
+  },
+  "label_en": "Moon Carrier",
+  "wikidata": "Q135064331"
+ },
+ {
+  "ids": {
+   "igdb": "ethereal-sunder",
+   "steam": "3304760"
+  },
+  "label_en": "Ethereal Sunder",
+  "wikidata": "Q135065331"
+ },
+ {
+  "ids": {
    "igdb": "prop-hunt-rumble",
    "steam": "3377170"
   },
@@ -1231,6 +1265,14 @@
   },
   "label_en": "Girl Card Battle",
   "wikidata": "Q135072331"
+ },
+ {
+  "ids": {
+   "igdb": "roach-post",
+   "steam": "3514630"
+  },
+  "label_en": "Roach Post",
+  "wikidata": "Q135075331"
  },
  {
   "ids": {
@@ -1297,5 +1339,13 @@
  {
   "label_en": "Terraria+",
   "wikidata": "Q141914331"
+ },
+ {
+  "ids": {
+   "igdb": "a-week",
+   "steam": "2153880"
+  },
+  "label_en": "A Week",
+  "wikidata": "Q142317331"
  }
 ]

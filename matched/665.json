@@ -962,6 +962,14 @@
  },
  {
   "ids": {
+   "igdb": "caddywack",
+   "steam": "2002420"
+  },
+  "label_en": "Caddywack",
+  "wikidata": "Q135017665"
+ },
+ {
+  "ids": {
    "igdb": "space-adventure-escape-from-siphilus-1b",
    "steam": "2112530"
   },
@@ -1117,6 +1125,22 @@
  },
  {
   "ids": {
+   "igdb": "dual-eclipse",
+   "steam": "3048300"
+  },
+  "label_en": "Dual Eclipse",
+  "wikidata": "Q135056665"
+ },
+ {
+  "ids": {
+   "igdb": "streetsync",
+   "steam": "3108670"
+  },
+  "label_en": "StreetSync",
+  "wikidata": "Q135058665"
+ },
+ {
+  "ids": {
    "igdb": "meow-mission",
    "steam": "3139640"
   },
@@ -1268,5 +1292,30 @@
   },
   "label_en": "The Killing Stone",
   "wikidata": "Q141762665"
+ },
+ {
+  "ids": {
+   "igdb": "karakara-3",
+   "mobygames": "273783",
+   "steam": "4906740"
+  },
+  "label_en": "KARAKARA3",
+  "wikidata": "Q142293665"
+ },
+ {
+  "ids": {
+   "igdb": "lugh-world--1",
+   "steam": "3234720"
+  },
+  "label_en": "Lugh World",
+  "wikidata": "Q142313665"
+ },
+ {
+  "ids": {
+   "igdb": "ghosts-of-tabor-legacy",
+   "steam": "4836070"
+  },
+  "label_en": "Ghosts of Tabor: Legacy",
+  "wikidata": "Q142316665"
  }
 ]

@@ -803,6 +803,14 @@
  },
  {
   "ids": {
+   "igdb": "after-school-afterlife",
+   "steam": "1602550"
+  },
+  "label_en": "After School Afterlife",
+  "wikidata": "Q134994247"
+ },
+ {
+  "ids": {
    "igdb": "starlite-defender-of-justice-ultimate-hd-edition",
    "steam": "2185240"
   },
@@ -1014,6 +1022,14 @@
  },
  {
   "ids": {
+   "igdb": "my-monsters",
+   "steam": "3247910"
+  },
+  "label_en": "My Monsters",
+  "wikidata": "Q135063247"
+ },
+ {
+  "ids": {
    "steam": "3276440"
   },
   "label_en": "JumpKin",
@@ -1046,11 +1062,27 @@
  },
  {
   "ids": {
+   "igdb": "the-cascadier",
+   "steam": "3553150"
+  },
+  "label_en": "The Cascadier",
+  "wikidata": "Q135076247"
+ },
+ {
+  "ids": {
    "igdb": "the-great-axe",
    "steam": "3592340"
   },
   "label_en": "The Great Axe",
   "wikidata": "Q135077247"
+ },
+ {
+  "ids": {
+   "igdb": "the-dark-legacy",
+   "steam": "3679470"
+  },
+  "label_en": "The Dark Legacy",
+  "wikidata": "Q135079247"
  },
  {
   "ids": {
@@ -1108,5 +1140,38 @@
   },
   "label_en": "Hentai World Tour",
   "wikidata": "Q141481247"
+ },
+ {
+  "ids": {
+   "igdb": "brazilian-drug-dealer-before-4-demons-from-the-portal-to-hell-i-opened-are-still-in-the-favela-and-now-i-have-to-save-mamadas-from-ronaldo",
+   "steam": "4241920"
+  },
+  "label_en": "Brazilian Drug Dealer Before 4: Demons From the Portal to Hell I Opened Are Still in the Favela and Now I Have to Save Mamadas From Ronaldo",
+  "wikidata": "Q142313247"
+ },
+ {
+  "ids": {
+   "igdb": "dead-reckoning-the-long-drift",
+   "steam": "4557340"
+  },
+  "label_en": "Dead Reckoning: The Long Drift",
+  "wikidata": "Q142314247"
+ },
+ {
+  "ids": {
+   "epic": "pro-cycling-manager-26-82a91d",
+   "igdb": "pro-cycling-manager-26",
+   "steam": "3936530"
+  },
+  "label_en": "Pro Cycling Manager 26",
+  "wikidata": "Q142316247"
+ },
+ {
+  "ids": {
+   "igdb": "gods-blessing-on-that-desire-world",
+   "steam": "3633120"
+  },
+  "label_en": "God’s Blessing on That Desire World!",
+  "wikidata": "Q142317247"
  }
 ]

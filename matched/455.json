@@ -1051,6 +1051,14 @@
  },
  {
   "ids": {
+   "igdb": "phantomrider",
+   "steam": "3413090"
+  },
+  "label_en": "PhantomRider",
+  "wikidata": "Q135072455"
+ },
+ {
+  "ids": {
    "igdb": "workhorse",
    "steam": "3480580"
   },
@@ -1119,5 +1127,13 @@
   },
   "label_en": "Bouncy Weapons",
   "wikidata": "Q141481455"
+ },
+ {
+  "ids": {
+   "igdb": "the-kuon-island-nursery-rhyme-murders-case-notes",
+   "steam": "4729160"
+  },
+  "label_en": "The Kuon Island Nursery Rhyme Murders: Case Notes",
+  "wikidata": "Q142317455"
  }
 ]

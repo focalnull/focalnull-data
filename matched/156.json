@@ -845,6 +845,15 @@
  },
  {
   "ids": {
+   "gog": "game/dont_die_collect_loot",
+   "igdb": "dont-die-collect-loot",
+   "steam": "2052160"
+  },
+  "label_en": "Don't Die, Collect Loot",
+  "wikidata": "Q135018156"
+ },
+ {
+  "ids": {
    "igdb": "bomb-viking",
    "steam": "2090460"
   },
@@ -1056,6 +1065,14 @@
  },
  {
   "ids": {
+   "igdb": "the-bench",
+   "steam": "3183410"
+  },
+  "label_en": "The Bench",
+  "wikidata": "Q135061156"
+ },
+ {
+  "ids": {
    "igdb": "waifu-simulator",
    "mobygames": "230875",
    "steam": "3211930"
@@ -1078,6 +1095,14 @@
   },
   "label_en": "Mutant Legion",
   "wikidata": "Q135065156"
+ },
+ {
+  "ids": {
+   "igdb": "seed-adventure",
+   "steam": "3401530"
+  },
+  "label_en": "Seed Adventure",
+  "wikidata": "Q135072156"
  },
  {
   "ids": {
@@ -1148,5 +1173,29 @@
   "enwiki": "Karate Blazers",
   "label_en": "Karate Blazers",
   "wikidata": "Q141148156"
+ },
+ {
+  "ids": {
+   "igdb": "idle-monkey-theorem",
+   "steam": "4298380"
+  },
+  "label_en": "Idle Monkey Theorem",
+  "wikidata": "Q141481156"
+ },
+ {
+  "ids": {
+   "igdb": "bekkouame",
+   "steam": "809250"
+  },
+  "label_en": "Bekkouame",
+  "wikidata": "Q142314156"
+ },
+ {
+  "ids": {
+   "igdb": "cactus-clicker",
+   "steam": "4088900"
+  },
+  "label_en": "Cactus Clicker",
+  "wikidata": "Q142317156"
  }
 ]

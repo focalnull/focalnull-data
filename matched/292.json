@@ -709,6 +709,15 @@
   "wikidata": "Q124074292"
  },
  {
+  "ids": {
+   "igdb": "the-dreamwalkers",
+   "pcgamingwiki": "The_Dreamwalkers",
+   "steam": "1175400"
+  },
+  "label_en": "The Dreamwalkers",
+  "wikidata": "Q124248292"
+ },
+ {
   "label_en": "Juanita, the Orange Fish",
   "wikidata": "Q124412292"
  },
@@ -1144,5 +1153,21 @@
   },
   "label_en": "Ells Tales: Chairbound",
   "wikidata": "Q141480292"
+ },
+ {
+  "ids": {
+   "igdb": "insert-game-here",
+   "steam": "3725090"
+  },
+  "label_en": "Insert Game Here",
+  "wikidata": "Q142313292"
+ },
+ {
+  "ids": {
+   "igdb": "pikabuu-stop",
+   "steam": "3837390"
+  },
+  "label_en": "Pikabuu: Stop!",
+  "wikidata": "Q142314292"
  }
 ]

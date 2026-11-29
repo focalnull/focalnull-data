@@ -974,6 +974,14 @@
  },
  {
   "ids": {
+   "igdb": "box-dungeons",
+   "steam": "2434290"
+  },
+  "label_en": "Box Dungeons",
+  "wikidata": "Q135031539"
+ },
+ {
+  "ids": {
    "mobygames": "206555",
    "steam": "2473050"
   },
@@ -1038,6 +1046,14 @@
  },
  {
   "ids": {
+   "igdb": "kindvixens",
+   "steam": "2926220"
+  },
+  "label_en": "Kindvixens",
+  "wikidata": "Q135052539"
+ },
+ {
+  "ids": {
    "igdb": "pyradice",
    "steam": "2957200"
   },
@@ -1076,6 +1092,14 @@
   },
   "label_en": "Fantasy Kommander: Fascination of Evil",
   "wikidata": "Q135063539"
+ },
+ {
+  "ids": {
+   "igdb": "beast-survivor",
+   "steam": "3312060"
+  },
+  "label_en": "Beast Survivor",
+  "wikidata": "Q135065539"
  },
  {
   "ids": {
@@ -1126,6 +1150,14 @@
   },
   "label_en": "Hidden Heir",
   "wikidata": "Q135076539"
+ },
+ {
+  "ids": {
+   "igdb": "whisker-wanderlust-the-wondrous-journey",
+   "steam": "3603580"
+  },
+  "label_en": "Whisker Wanderlust",
+  "wikidata": "Q135077539"
  },
  {
   "ids": {
@@ -1224,5 +1256,29 @@
   },
   "label_en": "BrokenLore: MIKI-CHAN",
   "wikidata": "Q141629539"
+ },
+ {
+  "ids": {
+   "igdb": "glass-masquerade-4-constellations",
+   "steam": "3845830"
+  },
+  "label_en": "Glass Masquerade 4: Constellations",
+  "wikidata": "Q142313539"
+ },
+ {
+  "ids": {
+   "igdb": "meddl-dash",
+   "steam": "3147900"
+  },
+  "label_en": "Meddl Dash",
+  "wikidata": "Q142314539"
+ },
+ {
+  "ids": {
+   "igdb": "totally-safe-moon-project",
+   "steam": "4339680"
+  },
+  "label_en": "Totally Safe Moon Project",
+  "wikidata": "Q142317539"
  }
 ]

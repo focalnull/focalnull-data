@@ -935,6 +935,14 @@
  },
  {
   "ids": {
+   "igdb": "hero-mania",
+   "steam": "1933520"
+  },
+  "label_en": "Hero Mania",
+  "wikidata": "Q135021785"
+ },
+ {
+  "ids": {
    "igdb": "wooden-battles-spec-ops",
    "steam": "2311150"
   },
@@ -1012,6 +1020,14 @@
   },
   "label_en": "Grim",
   "wikidata": "Q135048785"
+ },
+ {
+  "ids": {
+   "igdb": "mod-shooter",
+   "steam": "2835300"
+  },
+  "label_en": "Mod Shooter",
+  "wikidata": "Q135049785"
  },
  {
   "ids": {
@@ -1108,6 +1124,23 @@
   },
   "label_en": "Secrets of Antares",
   "wikidata": "Q135071785"
+ },
+ {
+  "ids": {
+   "epic": "frozen-ship-d4d185",
+   "igdb": "frozen-ship",
+   "steam": "3423990"
+  },
+  "label_en": "Frozen Ship",
+  "wikidata": "Q135072785"
+ },
+ {
+  "ids": {
+   "igdb": "the-four-money-bears-berryville",
+   "steam": "3454190"
+  },
+  "label_en": "The Four Money Bears: Berryville",
+  "wikidata": "Q135073785"
  },
  {
   "ids": {
@@ -1217,5 +1250,13 @@
   },
   "label_en": "Atomicrops: Feline Good",
   "wikidata": "Q141482785"
+ },
+ {
+  "ids": {
+   "igdb": "el-39",
+   "steam": "3900380"
+  },
+  "label_en": "El 39",
+  "wikidata": "Q142313785"
  }
 ]

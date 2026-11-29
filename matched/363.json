@@ -939,6 +939,14 @@
  },
  {
   "ids": {
+   "igdb": "appearances",
+   "steam": "2356640"
+  },
+  "label_en": "Appearances",
+  "wikidata": "Q135028363"
+ },
+ {
+  "ids": {
    "igdb": "heavens-dream--1",
    "mobygames": "206587",
    "steam": "2502830"
@@ -990,6 +998,14 @@
   },
   "label_en": "BioDive",
   "wikidata": "Q135049363"
+ },
+ {
+  "ids": {
+   "igdb": "flowerfield",
+   "steam": "2852120"
+  },
+  "label_en": "FlowerField",
+  "wikidata": "Q135050363"
  },
  {
   "ids": {
@@ -1064,6 +1080,14 @@
  },
  {
   "ids": {
+   "igdb": "hack-and-climb",
+   "steam": "3597060"
+  },
+  "label_en": "Hack And Climb",
+  "wikidata": "Q135077363"
+ },
+ {
+  "ids": {
    "igdb": "one-last-toast",
    "steam": "3639210"
   },
@@ -1135,5 +1159,13 @@
  {
   "label_en": "PinesQuest",
   "wikidata": "Q142230363"
+ },
+ {
+  "ids": {
+   "igdb": "sinner-maker",
+   "steam": "4610100"
+  },
+  "label_en": "Sinner Maker",
+  "wikidata": "Q142313363"
  }
 ]

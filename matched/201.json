@@ -952,6 +952,14 @@
  },
  {
   "ids": {
+   "igdb": "deaths-web",
+   "steam": "2553360"
+  },
+  "label_en": "Death's Web",
+  "wikidata": "Q135042201"
+ },
+ {
+  "ids": {
    "igdb": "cell-0-cyber-entertainment-leisure-lounge",
    "mobygames": "235182",
    "steam": "2636560"
@@ -1015,6 +1023,14 @@
   },
   "label_en": "GAME (not) OVER",
   "wikidata": "Q135059201"
+ },
+ {
+  "ids": {
+   "igdb": "dating-maze",
+   "steam": "3184700"
+  },
+  "label_en": "Dating Maze",
+  "wikidata": "Q135061201"
  },
  {
   "ids": {
@@ -1086,6 +1102,14 @@
   },
   "label_en": "Tomb of the Golden Relic",
   "wikidata": "Q135076201"
+ },
+ {
+  "ids": {
+   "igdb": "village-defenders",
+   "steam": "3590540"
+  },
+  "label_en": "Village Defenders",
+  "wikidata": "Q135077201"
  },
  {
   "ids": {
@@ -1191,5 +1215,29 @@
   },
   "label_en": "El Shaddai: Zero Nine Reversi",
   "wikidata": "Q142153201"
+ },
+ {
+  "ids": {
+   "igdb": "dice-legends",
+   "steam": "3112170"
+  },
+  "label_en": "Dice Legends",
+  "wikidata": "Q142314201"
+ },
+ {
+  "ids": {
+   "igdb": "lam-lam",
+   "steam": "2169800"
+  },
+  "label_en": "Lam Lam",
+  "wikidata": "Q142316201"
+ },
+ {
+  "ids": {
+   "igdb": "tiny-flock",
+   "steam": "3133010"
+  },
+  "label_en": "Tiny Flock",
+  "wikidata": "Q142317201"
  }
 ]

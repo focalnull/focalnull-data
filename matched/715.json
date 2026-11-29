@@ -974,6 +974,14 @@
  },
  {
   "ids": {
+   "igdb": "rewire",
+   "steam": "2114100"
+  },
+  "label_en": "ReWire",
+  "wikidata": "Q135019715"
+ },
+ {
+  "ids": {
    "igdb": "island-assault",
    "mobygames": "186833",
    "steam": "1929650"
@@ -1108,6 +1116,14 @@
  },
  {
   "ids": {
+   "igdb": "100-sea-cats",
+   "steam": "3141140"
+  },
+  "label_en": "100 Sea Cats",
+  "wikidata": "Q135059715"
+ },
+ {
+  "ids": {
    "steam": "3169390"
   },
   "label_en": "Multiplayer Pirates",
@@ -1179,6 +1195,15 @@
   },
   "label_en": "SwordSpire",
   "wikidata": "Q135081715"
+ },
+ {
+  "ids": {
+   "igdb": "brno-transit",
+   "pcgamingwiki": "Brno_Transit",
+   "steam": "3476880"
+  },
+  "label_en": "Brno Transit",
+  "wikidata": "Q135218715"
  },
  {
   "ids": {
@@ -1255,5 +1280,21 @@
  {
   "label_en": "XenoFeels",
   "wikidata": "Q142144715"
+ },
+ {
+  "ids": {
+   "igdb": "horrortolerancetest",
+   "steam": "3906770"
+  },
+  "label_en": "HorrorToleranceTest",
+  "wikidata": "Q142316715"
+ },
+ {
+  "ids": {
+   "igdb": "shardwatch-dominion",
+   "steam": "5041750"
+  },
+  "label_en": "Shardwatch Dominion",
+  "wikidata": "Q142317715"
  }
 ]

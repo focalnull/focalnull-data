@@ -751,6 +751,14 @@
  },
  {
   "ids": {
+   "igdb": "only-the-rich-may-die",
+   "steam": "1197240"
+  },
+  "label_en": "R:\\Block",
+  "wikidata": "Q134968058"
+ },
+ {
+  "ids": {
    "igdb": "frag--1",
    "steam": "1327370"
   },
@@ -841,11 +849,27 @@
  },
  {
   "ids": {
+   "igdb": "crying-booth",
+   "steam": "2351740"
+  },
+  "label_en": "CRYING BOOTH",
+  "wikidata": "Q135028058"
+ },
+ {
+  "ids": {
    "igdb": "fight-for-your-resurrection-vr",
    "steam": "2415450"
   },
   "label_en": "FIGHT FOR YOUR RESURRECTION VR",
   "wikidata": "Q135031058"
+ },
+ {
+  "ids": {
+   "igdb": "dark-quest-4",
+   "steam": "2453840"
+  },
+  "label_en": "Dark Quest 4",
+  "wikidata": "Q135032058"
  },
  {
   "ids": {
@@ -916,6 +940,14 @@
  },
  {
   "ids": {
+   "igdb": "i-am-etheric",
+   "steam": "2910310"
+  },
+  "label_en": "I AM ETHERIC",
+  "wikidata": "Q135052058"
+ },
+ {
+  "ids": {
    "mobygames": "226313",
    "steam": "2942010"
   },
@@ -946,6 +978,30 @@
   },
   "label_en": "3D PUZZLE - Pizza Shop 2",
   "wikidata": "Q135059058"
+ },
+ {
+  "ids": {
+   "igdb": "mall-simulator",
+   "steam": "3180150"
+  },
+  "label_en": "Mall Simulator 2025",
+  "wikidata": "Q135061058"
+ },
+ {
+  "ids": {
+   "igdb": "autoblobber",
+   "steam": "3240250"
+  },
+  "label_en": "AutoBlobber",
+  "wikidata": "Q135063058"
+ },
+ {
+  "ids": {
+   "igdb": "flowers-and-favours-florist-simulator",
+   "steam": "3269600"
+  },
+  "label_en": "Flowers And Favours: Florist Simulator",
+  "wikidata": "Q135064058"
  },
  {
   "ids": {
@@ -992,6 +1048,14 @@
   },
   "label_en": "Blitzkrieg Express",
   "wikidata": "Q135078058"
+ },
+ {
+  "ids": {
+   "igdb": "block-bounce",
+   "steam": "3670040"
+  },
+  "label_en": "Block Bounce",
+  "wikidata": "Q135079058"
  },
  {
   "ids": {
@@ -1081,5 +1145,8 @@
   },
   "label_en": "Flipper Critters",
   "wikidata": "Q142160058"
+ },
+ {
+  "wikidata": "Q142307058"
  }
 ]

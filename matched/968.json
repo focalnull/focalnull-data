@@ -958,6 +958,22 @@
  },
  {
   "ids": {
+   "igdb": "house-2",
+   "steam": "2586440"
+  },
+  "label_en": "House 2",
+  "wikidata": "Q135042968"
+ },
+ {
+  "ids": {
+   "igdb": "potter-about",
+   "steam": "2627200"
+  },
+  "label_en": "Potter About",
+  "wikidata": "Q135043968"
+ },
+ {
+  "ids": {
    "igdb": "start-with-50-gold-coins",
    "steam": "2664850"
   },
@@ -990,6 +1006,14 @@
   },
   "label_en": "Maxwell's puzzling demon",
   "wikidata": "Q135047968"
+ },
+ {
+  "ids": {
+   "igdb": "no-signal--1",
+   "steam": "2840590"
+  },
+  "label_en": "no signal",
+  "wikidata": "Q135049968"
  },
  {
   "ids": {
@@ -1092,11 +1116,27 @@
  },
  {
   "ids": {
+   "igdb": "your-crown-is-mine",
+   "steam": "3541340"
+  },
+  "label_en": "Your Crown Is Mine",
+  "wikidata": "Q135075968"
+ },
+ {
+  "ids": {
    "igdb": "desktop-cat",
    "steam": "3581810"
   },
   "label_en": "Desktop Cat",
   "wikidata": "Q135076968"
+ },
+ {
+  "ids": {
+   "igdb": "the-final-flame",
+   "steam": "3715620"
+  },
+  "label_en": "The Final Flame",
+  "wikidata": "Q135079968"
  },
  {
   "ids": {
@@ -1124,7 +1164,32 @@
   "wikidata": "Q135452968"
  },
  {
+  "ids": {
+   "igdb": "dragonsword-awakening",
+   "pcgamingwiki": "DragonSword_:_Awakening",
+   "steam": "4570720"
+  },
+  "label_en": "DragonSword : Awakening",
+  "wikidata": "Q140180968"
+ },
+ {
   "label_en": "Base Lunar",
   "wikidata": "Q141981968"
+ },
+ {
+  "ids": {
+   "igdb": "phucker-in-the-woods-volume-0",
+   "steam": "1132490"
+  },
+  "label_en": "Phucker in the Woods: Volume 0",
+  "wikidata": "Q142315968"
+ },
+ {
+  "ids": {
+   "igdb": "a-few-days-with-zoey--1",
+   "steam": "3625660"
+  },
+  "label_en": "A Few Days With: Zoey",
+  "wikidata": "Q142316968"
  }
 ]

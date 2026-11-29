@@ -1083,6 +1083,14 @@
  },
  {
   "ids": {
+   "igdb": "a-simple-expurriment",
+   "steam": "2443900"
+  },
+  "label_en": "A Simple Expurriment",
+  "wikidata": "Q135031812"
+ },
+ {
+  "ids": {
    "igdb": "gun-shop-simulator",
    "steam": "2482780"
   },
@@ -1169,6 +1177,14 @@
  },
  {
   "ids": {
+   "igdb": "radiosol",
+   "steam": "2934330"
+  },
+  "label_en": "RADIOSOL",
+  "wikidata": "Q135052812"
+ },
+ {
+  "ids": {
    "howlongtobeat": "162274",
    "igdb": "satan--1",
    "mobygames": "235973",
@@ -1214,11 +1230,59 @@
  },
  {
   "ids": {
+   "igdb": "the-house-of-toys",
+   "steam": "3321000"
+  },
+  "label_en": "The House of Toys",
+  "wikidata": "Q135065812"
+ },
+ {
+  "ids": {
    "igdb": "id-kill-you-as-a-worm",
    "steam": "3351470"
   },
   "label_en": "I'd KILL YOU as a Worm",
   "wikidata": "Q135066812"
+ },
+ {
+  "ids": {
+   "igdb": "oreblaze",
+   "steam": "3391190"
+  },
+  "label_en": "OREBLAZE",
+  "wikidata": "Q135071812"
+ },
+ {
+  "ids": {
+   "igdb": "100-los-angeles-cats",
+   "steam": "3495000"
+  },
+  "label_en": "100 Los Angeles Cats",
+  "wikidata": "Q135074812"
+ },
+ {
+  "ids": {
+   "igdb": "peek",
+   "steam": "3575190"
+  },
+  "label_en": "Peek",
+  "wikidata": "Q135076812"
+ },
+ {
+  "ids": {
+   "igdb": "blighted-deep",
+   "steam": "3615850"
+  },
+  "label_en": "Blighted Deep",
+  "wikidata": "Q135077812"
+ },
+ {
+  "ids": {
+   "igdb": "good-luck",
+   "steam": "3657240"
+  },
+  "label_en": "Good Luck",
+  "wikidata": "Q135078812"
  },
  {
   "ids": {
@@ -1283,9 +1347,41 @@
  },
  {
   "ids": {
+   "igdb": "a-maze-in-labyrinth",
+   "steam": "4524010"
+  },
+  "label_en": "A Maze in Labyrinth",
+  "wikidata": "Q141481812"
+ },
+ {
+  "ids": {
    "steam": "5348620"
   },
   "label_en": "Tidy Up the Wonderlands of Mirad",
   "wikidata": "Q141961812"
+ },
+ {
+  "ids": {
+   "igdb": "slayblade",
+   "steam": "4117730"
+  },
+  "label_en": "Slayblade",
+  "wikidata": "Q142313812"
+ },
+ {
+  "ids": {
+   "igdb": "painting-pc",
+   "steam": "4521680"
+  },
+  "label_en": "Painting PC",
+  "wikidata": "Q142316812"
+ },
+ {
+  "ids": {
+   "igdb": "reason-and-rhyme",
+   "steam": "4461870"
+  },
+  "label_en": "Reason & Rhyme",
+  "wikidata": "Q142317812"
  }
 ]

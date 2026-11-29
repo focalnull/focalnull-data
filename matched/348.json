@@ -1130,6 +1130,17 @@
  },
  {
   "ids": {
+   "epic": "dwarf-delve-ff90e1",
+   "gog": "game/dwarf_delve",
+   "howlongtobeat": "129741",
+   "igdb": "dwarf-delve",
+   "steam": "2237320"
+  },
+  "label_en": "Dwarf Delve",
+  "wikidata": "Q135016348"
+ },
+ {
+  "ids": {
    "igdb": "eigen-space",
    "steam": "1910200"
   },
@@ -1153,6 +1164,14 @@
   },
   "label_en": "S.T.A.L.K.E.R.: Call of Prypiat - Enhanced Edition",
   "wikidata": "Q135031348"
+ },
+ {
+  "ids": {
+   "igdb": "cards-and-towers",
+   "steam": "2464750"
+  },
+  "label_en": "Cards and Towers",
+  "wikidata": "Q135032348"
  },
  {
   "ids": {
@@ -1253,6 +1272,23 @@
  },
  {
   "ids": {
+   "igdb": "aspis",
+   "pcgamingwiki": "ASPIS",
+   "steam": "3129420"
+  },
+  "label_en": "ASPIS",
+  "wikidata": "Q135059348"
+ },
+ {
+  "ids": {
+   "igdb": "dead-exhale",
+   "steam": "3305120"
+  },
+  "label_en": "Dead Exhale",
+  "wikidata": "Q135065348"
+ },
+ {
+  "ids": {
    "igdb": "typo--2",
    "steam": "3337100"
   },
@@ -1294,6 +1330,22 @@
  },
  {
   "ids": {
+   "igdb": "inspiral-echoes-of-gravity",
+   "steam": "3638420"
+  },
+  "label_en": "Universal Gravitation",
+  "wikidata": "Q135078348"
+ },
+ {
+  "ids": {
+   "igdb": "topzerah",
+   "steam": "3683700"
+  },
+  "label_en": "Topzerah",
+  "wikidata": "Q135079348"
+ },
+ {
+  "ids": {
    "igdb": "the-great-escape--2",
    "steam": "2957690"
   },
@@ -1329,5 +1381,21 @@
   },
   "label_en": "Pinsky Protocol",
   "wikidata": "Q141480348"
+ },
+ {
+  "ids": {
+   "igdb": "stitchlings",
+   "steam": "4200560"
+  },
+  "label_en": "Stitchlings",
+  "wikidata": "Q142313348"
+ },
+ {
+  "ids": {
+   "igdb": "ultra0",
+   "steam": "4019180"
+  },
+  "label_en": "Ultra0",
+  "wikidata": "Q142317348"
  }
 ]

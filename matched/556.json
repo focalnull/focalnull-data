@@ -946,6 +946,14 @@
  },
  {
   "ids": {
+   "igdb": "village-of-origins",
+   "steam": "1864800"
+  },
+  "label_en": "Village of Origins",
+  "wikidata": "Q135020556"
+ },
+ {
+  "ids": {
    "igdb": "roaming-the-stars",
    "steam": "1921610"
   },
@@ -1254,5 +1262,13 @@
   },
   "label_en": "Next Run",
   "wikidata": "Q141899556"
+ },
+ {
+  "ids": {
+   "igdb": "eldritch-bulwark",
+   "steam": "3759410"
+  },
+  "label_en": "Eldritch Bulwark",
+  "wikidata": "Q142317556"
  }
 ]

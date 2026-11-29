@@ -1019,6 +1019,30 @@
  },
  {
   "ids": {
+   "igdb": "dungeons-and-drivers",
+   "steam": "1573560"
+  },
+  "label_en": "Dungeons & Drivers",
+  "wikidata": "Q134991855"
+ },
+ {
+  "ids": {
+   "igdb": "luminary",
+   "steam": "1648360"
+  },
+  "label_en": "Luminary",
+  "wikidata": "Q134994855"
+ },
+ {
+  "ids": {
+   "igdb": "devil-peach-soda",
+   "steam": "2116210"
+  },
+  "label_en": "Devil Peach Soda",
+  "wikidata": "Q135013855"
+ },
+ {
+  "ids": {
    "igdb": "goolems",
    "steam": "2166950"
   },
@@ -1204,12 +1228,28 @@
  },
  {
   "ids": {
+   "igdb": "frost-survival-vr",
+   "steam": "3054950"
+  },
+  "label_en": "Frost Survival VR",
+  "wikidata": "Q135056855"
+ },
+ {
+  "ids": {
    "igdb": "hockey-legacy-manager-25",
    "mobygames": "236689",
    "steam": "3113870"
   },
   "label_en": "Hockey Legacy Manager 25",
   "wikidata": "Q135058855"
+ },
+ {
+  "ids": {
+   "igdb": "never-stop-rolling",
+   "steam": "3145060"
+  },
+  "label_en": "Never Stop Rolling",
+  "wikidata": "Q135059855"
  },
  {
   "ids": {
@@ -1237,10 +1277,26 @@
  },
  {
   "ids": {
+   "igdb": "weeks-till-winter",
+   "steam": "3262560"
+  },
+  "label_en": "Weeks Till Winter",
+  "wikidata": "Q135063855"
+ },
+ {
+  "ids": {
    "steam": "3323050"
   },
   "label_en": "Little Resort Simulator",
   "wikidata": "Q135065855"
+ },
+ {
+  "ids": {
+   "igdb": "potatogeddon",
+   "steam": "3353000"
+  },
+  "label_en": "Potatogeddon",
+  "wikidata": "Q135066855"
  },
  {
   "ids": {
@@ -1270,11 +1326,27 @@
  },
  {
   "ids": {
+   "igdb": "accidentally",
+   "steam": "3709690"
+  },
+  "label_en": "ACCIDENTALLY",
+  "wikidata": "Q135079855"
+ },
+ {
+  "ids": {
    "pcgamingwiki": "Supreme_Casino_City",
    "steam": "982480"
   },
   "label_en": "Supreme Casino City",
   "wikidata": "Q135080855"
+ },
+ {
+  "ids": {
+   "igdb": "wildcard",
+   "steam": "497120"
+  },
+  "label_en": "Wildcard",
+  "wikidata": "Q135081855"
  },
  {
   "ids": {
@@ -1351,5 +1423,9 @@
   },
   "label_en": "Late Ming Dynasty",
   "wikidata": "Q141480855"
+ },
+ {
+  "label_en": "Sheeping Around",
+  "wikidata": "Q142320855"
  }
 ]

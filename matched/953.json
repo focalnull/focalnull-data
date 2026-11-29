@@ -1188,6 +1188,14 @@
  },
  {
   "ids": {
+   "igdb": "idosra-the-electric-renaissance",
+   "steam": "2808350"
+  },
+  "label_en": "Idosra: The Electric Renaissance",
+  "wikidata": "Q135048953"
+ },
+ {
+  "ids": {
    "steam": "2840330"
   },
   "label_en": "Dodgeman",
@@ -1207,6 +1215,14 @@
   },
   "label_en": "Shepherds",
   "wikidata": "Q135053953"
+ },
+ {
+  "ids": {
+   "igdb": "the-bucketlist-tourist",
+   "steam": "3001640"
+  },
+  "label_en": "The Bucketlist Tourist",
+  "wikidata": "Q135054953"
  },
  {
   "ids": {
@@ -1256,6 +1272,14 @@
  },
  {
   "ids": {
+   "igdb": "cardtographer",
+   "steam": "3460540"
+  },
+  "label_en": "Cardtographer",
+  "wikidata": "Q135073953"
+ },
+ {
+  "ids": {
    "igdb": "novice-in-the-world",
    "steam": "3540830"
   },
@@ -1271,11 +1295,27 @@
  },
  {
   "ids": {
+   "igdb": "oreflux",
+   "steam": "3621320"
+  },
+  "label_en": "Oreflux",
+  "wikidata": "Q135077953"
+ },
+ {
+  "ids": {
    "igdb": "dependency-psychological-test",
    "steam": "3665930"
   },
   "label_en": "Dependency Psychological Test",
   "wikidata": "Q135078953"
+ },
+ {
+  "ids": {
+   "igdb": "mantle--3",
+   "steam": "3714810"
+  },
+  "label_en": "Mantle",
+  "wikidata": "Q135079953"
  },
  {
   "ids": {
@@ -1344,5 +1384,20 @@
  {
   "label_en": "Memories Off Festa",
   "wikidata": "Q142107953"
+ },
+ {
+  "ids": {
+   "steam": "4156500"
+  },
+  "label_en": "Rekindled: Cozy Tavern Life",
+  "wikidata": "Q142310953"
+ },
+ {
+  "ids": {
+   "igdb": "risky-business",
+   "steam": "4147190"
+  },
+  "label_en": "Risky Business",
+  "wikidata": "Q142315953"
  }
 ]

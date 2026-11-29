@@ -1142,6 +1142,22 @@
  },
  {
   "ids": {
+   "igdb": "the-last-winter-knight",
+   "steam": "2768420"
+  },
+  "label_en": "The Last Winter Knight",
+  "wikidata": "Q135047919"
+ },
+ {
+  "ids": {
+   "igdb": "kitchen-delights",
+   "steam": "2806800"
+  },
+  "label_en": "Kitchen Delights",
+  "wikidata": "Q135048919"
+ },
+ {
+  "ids": {
    "igdb": "snowy-flag",
    "steam": "2871580"
   },
@@ -1264,10 +1280,26 @@
  },
  {
   "ids": {
+   "igdb": "you-are-the-bomb-a-game-about-rolling-bombs",
+   "steam": "3459520"
+  },
+  "label_en": "Rolling Bombs",
+  "wikidata": "Q135073919"
+ },
+ {
+  "ids": {
    "steam": "3499170"
   },
   "label_en": "Alien Shooters",
   "wikidata": "Q135074919"
+ },
+ {
+  "ids": {
+   "igdb": "caveman-jump-jump",
+   "steam": "3579360"
+  },
+  "label_en": "Caveman Jump Jump",
+  "wikidata": "Q135076919"
  },
  {
   "ids": {
@@ -1334,5 +1366,25 @@
   },
   "label_en": "Animal Chameleon",
   "wikidata": "Q141481919"
+ },
+ {
+  "label_en": "Okto-Drop",
+  "wikidata": "Q142274919"
+ },
+ {
+  "ids": {
+   "igdb": "my-car-my-life",
+   "steam": "3933710"
+  },
+  "label_en": "My Car My Life",
+  "wikidata": "Q142315919"
+ },
+ {
+  "ids": {
+   "igdb": "breath-of-life",
+   "steam": "3981950"
+  },
+  "label_en": "Breath of Life",
+  "wikidata": "Q142316919"
  }
 ]

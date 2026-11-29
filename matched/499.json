@@ -21,6 +21,7 @@
   "enwiki": "Mortal Kombat Trilogy",
   "ids": {
    "gog": "game/mortal_kombat_trilogy",
+   "howlongtobeat": "6209",
    "igdb": "mortal-kombat-trilogy",
    "mobygames": "2036",
    "pcgamingwiki": "Mortal_Kombat_Trilogy"
@@ -1107,6 +1108,14 @@
  },
  {
   "ids": {
+   "igdb": "yes-comrade",
+   "steam": "2198400"
+  },
+  "label_en": "Yes Comrade",
+  "wikidata": "Q135015499"
+ },
+ {
+  "ids": {
    "igdb": "seasons--1",
    "steam": "1993520"
   },
@@ -1233,6 +1242,14 @@
  },
  {
   "ids": {
+   "igdb": "word-sylla",
+   "steam": "2857760"
+  },
+  "label_en": "Word Sylla",
+  "wikidata": "Q135050499"
+ },
+ {
+  "ids": {
    "igdb": "brain-tester-mind-trick-quiz-2",
    "steam": "2956200"
   },
@@ -1299,6 +1316,14 @@
  },
  {
   "ids": {
+   "igdb": "10min-heroes",
+   "steam": "3342150"
+  },
+  "label_en": "10MIN HEROES",
+  "wikidata": "Q135066499"
+ },
+ {
+  "ids": {
    "igdb": "my-dear-cant-speak",
    "mobygames": "243768",
    "steam": "3382360"
@@ -1316,11 +1341,27 @@
  },
  {
   "ids": {
+   "igdb": "my-sleeping-girlfriend",
+   "steam": "3481710"
+  },
+  "label_en": "My Sleeping Girlfriend",
+  "wikidata": "Q135074499"
+ },
+ {
+  "ids": {
    "igdb": "smile-youre-being-filmed-together",
    "steam": "3521330"
   },
   "label_en": "Smile, you're being filmed together",
   "wikidata": "Q135075499"
+ },
+ {
+  "ids": {
+   "igdb": "cycle-of-struggle-ardengrad",
+   "steam": "3562830"
+  },
+  "label_en": "Cycle of Struggle: Ardengrad",
+  "wikidata": "Q135076499"
  },
  {
   "ids": {
@@ -1389,5 +1430,21 @@
   },
   "label_en": "100 Archeology Cats",
   "wikidata": "Q141481499"
+ },
+ {
+  "ids": {
+   "igdb": "puff-love-story",
+   "steam": "3389860"
+  },
+  "label_en": "Puff Love Story",
+  "wikidata": "Q142313499"
+ },
+ {
+  "ids": {
+   "igdb": "how-to-kill-a-fly",
+   "steam": "4566700"
+  },
+  "label_en": "How to Kill a Fly",
+  "wikidata": "Q142317499"
  }
 ]

@@ -315,6 +315,15 @@
   "wikidata": "Q96748263"
  },
  {
+  "enwiki": "Demon Seed (video game)",
+  "ids": {
+   "igdb": "demon-seed--1",
+   "steam": "1869130"
+  },
+  "label_en": "Demon Seed",
+  "wikidata": "Q97275263"
+ },
+ {
   "ids": {
    "gog": "game/positronx",
    "howlongtobeat": "87975",
@@ -1001,11 +1010,27 @@
  },
  {
   "ids": {
+   "igdb": "king-crab",
+   "steam": "2523690"
+  },
+  "label_en": "King Crab",
+  "wikidata": "Q135034263"
+ },
+ {
+  "ids": {
    "igdb": "protocool",
    "steam": "2598290"
   },
   "label_en": "P.R.O.T.O.C.O.O.L.",
   "wikidata": "Q135043263"
+ },
+ {
+  "ids": {
+   "igdb": "dawn-of-defense",
+   "steam": "2781660"
+  },
+  "label_en": "Dawn Of Defense",
+  "wikidata": "Q135048263"
  },
  {
   "ids": {
@@ -1034,6 +1059,14 @@
  },
  {
   "ids": {
+   "igdb": "deep-fringe",
+   "steam": "3067920"
+  },
+  "label_en": "Deep Fringe",
+  "wikidata": "Q135057263"
+ },
+ {
+  "ids": {
    "igdb": "a-few-days-with-samantha",
    "mobygames": "229470",
    "steam": "3098020"
@@ -1051,6 +1084,23 @@
  },
  {
   "ids": {
+   "igdb": "project-structure-01",
+   "steam": "3156820"
+  },
+  "label_en": "project_Structure_01",
+  "wikidata": "Q135060263"
+ },
+ {
+  "ids": {
+   "igdb": "dinocop",
+   "pcgamingwiki": "Dinocop",
+   "steam": "3187010"
+  },
+  "label_en": "Dinocop",
+  "wikidata": "Q135061263"
+ },
+ {
+  "ids": {
    "steam": "3215240"
   },
   "label_en": "Probability Dungeon",
@@ -1063,6 +1113,14 @@
   },
   "label_en": "The Story Of",
   "wikidata": "Q135064263"
+ },
+ {
+  "ids": {
+   "igdb": "sweet-slaughter",
+   "steam": "3303180"
+  },
+  "label_en": "Sweet Slaughter",
+  "wikidata": "Q135065263"
  },
  {
   "ids": {
@@ -1180,5 +1238,21 @@
   },
   "label_en": "Pixel Puzzles Fantasy Jigsaws",
   "wikidata": "Q141481263"
+ },
+ {
+  "ids": {
+   "igdb": "no-asteroids",
+   "steam": "5527800"
+  },
+  "label_en": "No Asteroids",
+  "wikidata": "Q142313263"
+ },
+ {
+  "ids": {
+   "igdb": "pojangmacha-korean-street-food-management-simulator",
+   "steam": "3785710"
+  },
+  "label_en": "Pojangmacha: Korean Street Food Management Simulator",
+  "wikidata": "Q142314263"
  }
 ]

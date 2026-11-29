@@ -987,6 +987,14 @@
  },
  {
   "ids": {
+   "igdb": "another-day-with-you",
+   "steam": "1991110"
+  },
+  "label_en": "Another Day with You",
+  "wikidata": "Q135017447"
+ },
+ {
+  "ids": {
    "gog": "game/tales_from_the_unending_void_season_1",
    "howlongtobeat": "139149",
    "mobygames": "189173",
@@ -1157,11 +1165,35 @@
  },
  {
   "ids": {
+   "igdb": "her-love-like-poison",
+   "steam": "3412620"
+  },
+  "label_en": "Her Love, Like Poison",
+  "wikidata": "Q135072447"
+ },
+ {
+  "ids": {
    "igdb": "death-trial",
    "steam": "3519370"
   },
   "label_en": "DEATH TRIAL",
   "wikidata": "Q135075447"
+ },
+ {
+  "ids": {
+   "igdb": "bad-midwife",
+   "steam": "3561190"
+  },
+  "label_en": "Bad Midwife",
+  "wikidata": "Q135076447"
+ },
+ {
+  "ids": {
+   "igdb": "co-ape-rise-of-the-monke",
+   "steam": "3600150"
+  },
+  "label_en": "Co-Ape : Rise Of The Monke",
+  "wikidata": "Q135077447"
  },
  {
   "ids": {
@@ -1205,5 +1237,29 @@
   },
   "label_en": "Dacha",
   "wikidata": "Q141480447"
+ },
+ {
+  "ids": {
+   "igdb": "waaaaaa-a-prehistoric-adventure-with-aliens",
+   "steam": "2555000"
+  },
+  "label_en": "Waaaaaa: A Prehistoric Adventure With Aliens",
+  "wikidata": "Q141481447"
+ },
+ {
+  "ids": {
+   "igdb": "wolf-mate",
+   "steam": "3604030"
+  },
+  "label_en": "Wolf Mate",
+  "wikidata": "Q142313447"
+ },
+ {
+  "ids": {
+   "igdb": "black-cat-book-club",
+   "steam": "3972410"
+  },
+  "label_en": "Black Cat Book Club",
+  "wikidata": "Q142317447"
  }
 ]

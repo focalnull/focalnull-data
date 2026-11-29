@@ -1172,6 +1172,22 @@
  },
  {
   "ids": {
+   "igdb": "hex-blast",
+   "steam": "3463290"
+  },
+  "label_en": "Hex Blast",
+  "wikidata": "Q135074026"
+ },
+ {
+  "ids": {
+   "igdb": "medieval-horse-dealer-simulator",
+   "steam": "3503710"
+  },
+  "label_en": "Medieval Horse Dealer Simulator",
+  "wikidata": "Q135075026"
+ },
+ {
+  "ids": {
    "steam": "3583570"
   },
   "label_en": "The Legend of Bubble Boy",
@@ -1184,6 +1200,14 @@
   },
   "label_en": "Hazmob FPS: Online Shooter",
   "wikidata": "Q135078026"
+ },
+ {
+  "ids": {
+   "igdb": "void-resurgence",
+   "steam": "3669050"
+  },
+  "label_en": "Void Resurgence",
+  "wikidata": "Q135079026"
  },
  {
   "ids": {
@@ -1247,5 +1271,29 @@
  {
   "label_en": "solitaire(ish)",
   "wikidata": "Q142111026"
+ },
+ {
+  "ids": {
+   "igdb": "booster-pack-heroes",
+   "steam": "4618570"
+  },
+  "label_en": "Booster Pack Heroes",
+  "wikidata": "Q142313026"
+ },
+ {
+  "ids": {
+   "igdb": "lethal-dungeon",
+   "steam": "3344320"
+  },
+  "label_en": "Lethal Dungeon",
+  "wikidata": "Q142314026"
+ },
+ {
+  "ids": {
+   "igdb": "loser-named-hana",
+   "steam": "4055570"
+  },
+  "label_en": "Loser Named Hana",
+  "wikidata": "Q142316026"
  }
 ]

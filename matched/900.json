@@ -1198,6 +1198,15 @@
  },
  {
   "ids": {
+   "igdb": "restaurats",
+   "pcgamingwiki": "Restaurats",
+   "steam": "2870920"
+  },
+  "label_en": "Restaurats",
+  "wikidata": "Q135050900"
+ },
+ {
+  "ids": {
    "igdb": "custom-party",
    "steam": "2904730"
   },
@@ -1213,6 +1222,14 @@
   },
   "label_en": "WYRMHALL: Brush and Banter",
   "wikidata": "Q135052900"
+ },
+ {
+  "ids": {
+   "igdb": "cupiclaw",
+   "steam": "2967670"
+  },
+  "label_en": "Cupiclaw",
+  "wikidata": "Q135053900"
  },
  {
   "ids": {
@@ -1311,6 +1328,14 @@
  },
  {
   "ids": {
+   "igdb": "finding-ivy",
+   "steam": "3578530"
+  },
+  "label_en": "Finding Ivy",
+  "wikidata": "Q135076900"
+ },
+ {
+  "ids": {
    "igdb": "cats-visiting-historical-times",
    "steam": "3618700"
   },
@@ -1404,5 +1429,21 @@
  {
   "label_en": "The Magic School Bus Explores the Solar System",
   "wikidata": "Q142153900"
+ },
+ {
+  "ids": {
+   "igdb": "powersimulator",
+   "steam": "1745980"
+  },
+  "label_en": "PowerSimulator",
+  "wikidata": "Q142315900"
+ },
+ {
+  "ids": {
+   "igdb": "maldhalla",
+   "steam": "4385780"
+  },
+  "label_en": "Maldhalla",
+  "wikidata": "Q142316900"
  }
 ]

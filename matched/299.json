@@ -943,6 +943,14 @@
  },
  {
   "ids": {
+   "igdb": "cheerleaders-choice-new-york-spirit",
+   "steam": "2500720"
+  },
+  "label_en": "Cheerleader's Choice: New York Spirit",
+  "wikidata": "Q135033299"
+ },
+ {
+  "ids": {
    "igdb": "lost-balloons-airy-mates",
    "steam": "2525690"
   },
@@ -1055,6 +1063,15 @@
  },
  {
   "ids": {
+   "gog": "game/yokai_busters",
+   "igdb": "yokai-busters",
+   "steam": "3216190"
+  },
+  "label_en": "Yokai Busters",
+  "wikidata": "Q135062299"
+ },
+ {
+  "ids": {
    "igdb": "yakiniku-party-survival",
    "steam": "3249580"
   },
@@ -1092,6 +1109,14 @@
   },
   "label_en": "Caprice: Domina Noctis",
   "wikidata": "Q135074299"
+ },
+ {
+  "ids": {
+   "igdb": "ninja-cats-tactics",
+   "steam": "3554660"
+  },
+  "label_en": "NINJA CATS",
+  "wikidata": "Q135076299"
  },
  {
   "ids": {
@@ -1187,5 +1212,25 @@
  {
   "label_en": "Spice Voyage: Jar Sort Puzzle",
   "wikidata": "Q142092299"
+ },
+ {
+  "label_en": "Sotsugyō Cross World",
+  "wikidata": "Q142269299"
+ },
+ {
+  "ids": {
+   "igdb": "esports-godfather-origin",
+   "steam": "2739460"
+  },
+  "label_en": "Esports Godfather Origin",
+  "wikidata": "Q142313299"
+ },
+ {
+  "ids": {
+   "igdb": "galumb",
+   "steam": "4945850"
+  },
+  "label_en": "Galumb",
+  "wikidata": "Q142314299"
  }
 ]

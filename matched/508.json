@@ -940,6 +940,14 @@
  },
  {
   "ids": {
+   "igdb": "elemental-brawl",
+   "steam": "1075880"
+  },
+  "label_en": "Elemental Brawl",
+  "wikidata": "Q134967508"
+ },
+ {
+  "ids": {
    "howlongtobeat": "113499",
    "igdb": "lair-land-story-remake-edition",
    "mobygames": "163093",
@@ -981,6 +989,14 @@
  },
  {
   "ids": {
+   "igdb": "hoop-fighters",
+   "steam": "2244520"
+  },
+  "label_en": "Hoop Fighters: Party Basketball",
+  "wikidata": "Q135016508"
+ },
+ {
+  "ids": {
    "igdb": "crash-course--1",
    "steam": "2069010"
   },
@@ -989,11 +1005,27 @@
  },
  {
   "ids": {
+   "igdb": "fall-of-bali",
+   "steam": "2105440"
+  },
+  "label_en": "Fall of Bali",
+  "wikidata": "Q135019508"
+ },
+ {
+  "ids": {
    "igdb": "moonwool",
    "steam": "1861830"
   },
   "label_en": "MoonWool",
   "wikidata": "Q135020508"
+ },
+ {
+  "ids": {
+   "igdb": "no-brake-no-gain",
+   "steam": "2256300"
+  },
+  "label_en": "no brake no gain",
+  "wikidata": "Q135025508"
  },
  {
   "ids": {
@@ -1158,12 +1190,28 @@
  },
  {
   "ids": {
+   "igdb": "dark-of-the-depths",
+   "steam": "3382750"
+  },
+  "label_en": "Dark of the Depths",
+  "wikidata": "Q135071508"
+ },
+ {
+  "ids": {
    "igdb": "monster-ops-8",
    "mobygames": "244444",
    "steam": "3414760"
   },
   "label_en": "Monster Ops 8",
   "wikidata": "Q135072508"
+ },
+ {
+  "ids": {
+   "igdb": "anarchy-road",
+   "steam": "3445510"
+  },
+  "label_en": "Anarchy Road",
+  "wikidata": "Q135073508"
  },
  {
   "ids": {
@@ -1229,5 +1277,21 @@
   },
   "label_en": "Hentai Shiri",
   "wikidata": "Q141480508"
+ },
+ {
+  "ids": {
+   "igdb": "bit-buddy",
+   "steam": "3874950"
+  },
+  "label_en": "Bit Buddy",
+  "wikidata": "Q142313508"
+ },
+ {
+  "ids": {
+   "igdb": "angel-essence",
+   "steam": "4597380"
+  },
+  "label_en": "Angel Essence",
+  "wikidata": "Q142314508"
  }
 ]

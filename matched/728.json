@@ -1076,6 +1076,14 @@
  },
  {
   "ids": {
+   "igdb": "greek-tragedy",
+   "steam": "1742730"
+  },
+  "label_en": "Greek Tragedy",
+  "wikidata": "Q135023728"
+ },
+ {
+  "ids": {
    "igdb": "gem-rifts",
    "steam": "1801670"
   },
@@ -1089,6 +1097,14 @@
   },
   "label_en": "STIVENELVRO LEGENDS",
   "wikidata": "Q135026728"
+ },
+ {
+  "ids": {
+   "igdb": "herosquare",
+   "steam": "2440500"
+  },
+  "label_en": "HeroSquare",
+  "wikidata": "Q135031728"
  },
  {
   "ids": {
@@ -1169,6 +1185,14 @@
  },
  {
   "ids": {
+   "igdb": "core-awaken-rurumus-will",
+   "steam": "2963320"
+  },
+  "label_en": "Core Awaken Rurumu's will",
+  "wikidata": "Q135053728"
+ },
+ {
+  "ids": {
    "howlongtobeat": "159421",
    "igdb": "sarahs-adventure-time-travel",
    "steam": "2994430"
@@ -1194,6 +1218,15 @@
  },
  {
   "ids": {
+   "igdb": "trapped-forced-to-kill",
+   "mobygames": "255664",
+   "steam": "3082980"
+  },
+  "label_en": "Trapped: Forced To Kill",
+  "wikidata": "Q135057728"
+ },
+ {
+  "ids": {
    "igdb": "lust-sisters--1",
    "mobygames": "234538",
    "steam": "3169800"
@@ -1211,6 +1244,23 @@
  },
  {
   "ids": {
+   "igdb": "eternal-siege",
+   "steam": "3491520"
+  },
+  "label_en": "Eternal Siege",
+  "wikidata": "Q135074728"
+ },
+ {
+  "ids": {
+   "igdb": "driving-life",
+   "pcgamingwiki": "Driving_Life",
+   "steam": "3531470"
+  },
+  "label_en": "Driving Life",
+  "wikidata": "Q135075728"
+ },
+ {
+  "ids": {
    "steam": "3571780"
   },
   "label_en": "Mosh Pit Mayhem",
@@ -1218,10 +1268,26 @@
  },
  {
   "ids": {
+   "igdb": "arcana-academy",
+   "steam": "3612250"
+  },
+  "label_en": "Arcana Academy",
+  "wikidata": "Q135077728"
+ },
+ {
+  "ids": {
    "steam": "3654050"
   },
   "label_en": "Veles Scary",
   "wikidata": "Q135078728"
+ },
+ {
+  "ids": {
+   "igdb": "chemistower",
+   "steam": "3702450"
+  },
+  "label_en": "Chemistower",
+  "wikidata": "Q135079728"
  },
  {
   "ids": {
@@ -1281,9 +1347,33 @@
  },
  {
   "ids": {
+   "igdb": "hands-over",
+   "steam": "4661070"
+  },
+  "label_en": "Hands Over",
+  "wikidata": "Q141481728"
+ },
+ {
+  "ids": {
    "igdb": "atomicrops-invasive-species"
   },
   "label_en": "Atomicrops: Invasive Species",
   "wikidata": "Q141482728"
+ },
+ {
+  "ids": {
+   "igdb": "super-shout-showdown",
+   "steam": "4011300"
+  },
+  "label_en": "Super Shout Showdown",
+  "wikidata": "Q142316728"
+ },
+ {
+  "ids": {
+   "igdb": "outpost-legends",
+   "steam": "3861600"
+  },
+  "label_en": "Outpost Legends",
+  "wikidata": "Q142317728"
  }
 ]

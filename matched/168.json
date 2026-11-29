@@ -947,6 +947,16 @@
  },
  {
   "ids": {
+   "igdb": "striden",
+   "mobygames": "258837",
+   "pcgamingwiki": "STRIDEN",
+   "steam": "2052970"
+  },
+  "label_en": "Striden",
+  "wikidata": "Q135018168"
+ },
+ {
+  "ids": {
    "igdb": "true-idle-simulator--1",
    "steam": "2091130"
   },
@@ -1053,6 +1063,14 @@
  },
  {
   "ids": {
+   "igdb": "underwater--3",
+   "steam": "2814010"
+  },
+  "label_en": "Underwater",
+  "wikidata": "Q135049168"
+ },
+ {
+  "ids": {
    "steam": "2846860"
   },
   "label_en": "Smash and Bash Monsters: Prologue",
@@ -1122,6 +1140,14 @@
   },
   "label_en": "Nightwatch: Closer",
   "wikidata": "Q135059168"
+ },
+ {
+  "ids": {
+   "igdb": "days-with-my-lonely-teacher",
+   "steam": "3153770"
+  },
+  "label_en": "Days with My Lonely Teacher",
+  "wikidata": "Q135060168"
  },
  {
   "ids": {
@@ -1201,6 +1227,22 @@
  },
  {
   "ids": {
+   "igdb": "standoff",
+   "steam": "3589030"
+  },
+  "label_en": "StandOff",
+  "wikidata": "Q135077168"
+ },
+ {
+  "ids": {
+   "igdb": "donut-riders--1",
+   "steam": "3675150"
+  },
+  "label_en": "Donut Riders",
+  "wikidata": "Q135079168"
+ },
+ {
+  "ids": {
    "igdb": "cube-jump-game",
    "steam": "3726480"
   },
@@ -1263,5 +1305,13 @@
   },
   "label_en": "Bubble's Travel",
   "wikidata": "Q141481168"
+ },
+ {
+  "ids": {
+   "igdb": "cellar-keeper",
+   "steam": "4935510"
+  },
+  "label_en": "Cellar Keeper",
+  "wikidata": "Q142313168"
  }
 ]

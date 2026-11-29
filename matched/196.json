@@ -391,6 +391,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "114736",
+   "igdb": "pool-party--2",
+   "mobygames": "225518",
+   "steam": "1777790"
+  },
+  "label_en": "Pool Party",
+  "wikidata": "Q117748196"
+ },
+ {
+  "ids": {
    "mobygames": "168309"
   },
   "label_en": "Space War",
@@ -789,6 +799,14 @@
  },
  {
   "ids": {
+   "igdb": "kijutsu-rider",
+   "steam": "3474960"
+  },
+  "label_en": "Kijutsu Rider",
+  "wikidata": "Q134967196"
+ },
+ {
+  "ids": {
    "igdb": "hentai-babes-servants",
    "mobygames": "153217",
    "steam": "1226080"
@@ -1021,6 +1039,14 @@
  },
  {
   "ids": {
+   "igdb": "queens-casino",
+   "steam": "3470170"
+  },
+  "label_en": "Queens Casino",
+  "wikidata": "Q135074196"
+ },
+ {
+  "ids": {
    "igdb": "through-the-edges",
    "steam": "3509460"
   },
@@ -1092,5 +1118,13 @@
   },
   "label_en": "All Me Action Game",
   "wikidata": "Q141481196"
+ },
+ {
+  "ids": {
+   "igdb": "budgies-bug-shop",
+   "steam": "4279120"
+  },
+  "label_en": "Budgie's Bug Shop",
+  "wikidata": "Q142313196"
  }
 ]

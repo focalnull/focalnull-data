@@ -986,6 +986,14 @@
  },
  {
   "ids": {
+   "igdb": "light-of-atlantis",
+   "steam": "2387740"
+  },
+  "label_en": "Light of Atlantis",
+  "wikidata": "Q135030182"
+ },
+ {
+  "ids": {
    "igdb": "hex-racer",
    "steam": "2458410"
   },
@@ -1040,6 +1048,14 @@
   },
   "label_en": "Valince Genesis: VR",
   "wikidata": "Q135050182"
+ },
+ {
+  "ids": {
+   "igdb": "ways-of-alchemy",
+   "steam": "2915380"
+  },
+  "label_en": "Ways of Alchemy",
+  "wikidata": "Q135052182"
  },
  {
   "ids": {
@@ -1128,11 +1144,27 @@
  },
  {
   "ids": {
+   "igdb": "screaming-head",
+   "steam": "3372460"
+  },
+  "label_en": "Screaming Head",
+  "wikidata": "Q135071182"
+ },
+ {
+  "ids": {
    "igdb": "norma",
    "steam": "3402700"
   },
   "label_en": "noRma",
   "wikidata": "Q135072182"
+ },
+ {
+  "ids": {
+   "igdb": "echoes-of-forgotten-dreams",
+   "steam": "3435920"
+  },
+  "label_en": "Echoes of Forgotten Dreams",
+  "wikidata": "Q135073182"
  },
  {
   "ids": {
@@ -1157,6 +1189,14 @@
   },
   "label_en": "Sinja UnityStory",
   "wikidata": "Q135076182"
+ },
+ {
+  "ids": {
+   "igdb": "madhouse--1",
+   "steam": "3727130"
+  },
+  "label_en": "MADHOUSE",
+  "wikidata": "Q135080182"
  },
  {
   "ids": {
@@ -1249,5 +1289,21 @@
   },
   "label_en": "Bad House",
   "wikidata": "Q142208182"
+ },
+ {
+  "ids": {
+   "igdb": "quiet-dan",
+   "steam": "3543420"
+  },
+  "label_en": "Quiet Dan",
+  "wikidata": "Q142313182"
+ },
+ {
+  "ids": {
+   "igdb": "the-dandelion-endures",
+   "steam": "4368560"
+  },
+  "label_en": "The Dandelion Endures.",
+  "wikidata": "Q142314182"
  }
 ]

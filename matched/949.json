@@ -1225,6 +1225,14 @@
  },
  {
   "ids": {
+   "igdb": "star-mountain",
+   "steam": "2938920"
+  },
+  "label_en": "Star Mountain",
+  "wikidata": "Q135052949"
+ },
+ {
+  "ids": {
    "igdb": "mylittlepool",
    "steam": "2969020"
   },
@@ -1246,6 +1254,14 @@
   },
   "label_en": "Road To Wealth",
   "wikidata": "Q135056949"
+ },
+ {
+  "ids": {
+   "igdb": "bat-blitz",
+   "steam": "3089640"
+  },
+  "label_en": "Bat Blitz",
+  "wikidata": "Q135057949"
  },
  {
   "ids": {
@@ -1302,6 +1318,14 @@
   },
   "label_en": "GET 0UT",
   "wikidata": "Q135074949"
+ },
+ {
+  "ids": {
+   "igdb": "balloon-hater",
+   "steam": "3540880"
+  },
+  "label_en": "Balloon Hater",
+  "wikidata": "Q135075949"
  },
  {
   "ids": {
@@ -1385,5 +1409,21 @@
   },
   "label_en": "Reawait",
   "wikidata": "Q141481949"
+ },
+ {
+  "ids": {
+   "igdb": "dverghold",
+   "steam": "4216280"
+  },
+  "label_en": "Dverghold",
+  "wikidata": "Q142315949"
+ },
+ {
+  "ids": {
+   "igdb": "military-base-tidy-up",
+   "steam": "5484400"
+  },
+  "label_en": "Military Base Tidy Up",
+  "wikidata": "Q142316949"
  }
 ]

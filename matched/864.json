@@ -1052,6 +1052,14 @@
  },
  {
   "ids": {
+   "igdb": "frontier-paladin",
+   "steam": "2804970"
+  },
+  "label_en": "Frontier Paladin",
+  "wikidata": "Q135048864"
+ },
+ {
+  "ids": {
    "steam": "2837360"
   },
   "label_en": "Block Tower TD 2: Prologue",
@@ -1125,6 +1133,14 @@
  },
  {
   "ids": {
+   "igdb": "islanode-rescue-signal",
+   "steam": "3233250"
+  },
+  "label_en": "IslaNode Rescue Signal",
+  "wikidata": "Q135062864"
+ },
+ {
+  "ids": {
    "igdb": "nirih",
    "steam": "3291700"
   },
@@ -1153,6 +1169,22 @@
   },
   "label_en": "Jumping kitten",
   "wikidata": "Q135073864"
+ },
+ {
+  "ids": {
+   "igdb": "slot-or-not",
+   "steam": "3496890"
+  },
+  "label_en": "Slot or Not",
+  "wikidata": "Q135074864"
+ },
+ {
+  "ids": {
+   "igdb": "friday-night",
+   "steam": "3537620"
+  },
+  "label_en": "Friday Night",
+  "wikidata": "Q135075864"
  },
  {
   "ids": {
@@ -1219,5 +1251,21 @@
   },
   "label_en": "Supermarket Simulator: Idle Tycoon Clicker",
   "wikidata": "Q141481864"
+ },
+ {
+  "ids": {
+   "igdb": "wise-guys",
+   "steam": "3725630"
+  },
+  "label_en": "Wise Guys",
+  "wikidata": "Q142315864"
+ },
+ {
+  "ids": {
+   "igdb": "potion-knight",
+   "steam": "4250290"
+  },
+  "label_en": "Potion Knight",
+  "wikidata": "Q142317864"
  }
 ]

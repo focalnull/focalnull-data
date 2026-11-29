@@ -1001,6 +1001,14 @@
  },
  {
   "ids": {
+   "igdb": "pieces-of-the-past",
+   "steam": "2786650"
+  },
+  "label_en": "Pieces of the Past",
+  "wikidata": "Q135048399"
+ },
+ {
+  "ids": {
    "igdb": "tap-drift-car",
    "steam": "2821810"
   },
@@ -1022,6 +1030,14 @@
   },
   "label_en": "ISO-CORE",
   "wikidata": "Q135054399"
+ },
+ {
+  "ids": {
+   "igdb": "judgment-day-pacific-assault",
+   "steam": "3009980"
+  },
+  "label_en": "Judgment Day: Pacific Assault",
+  "wikidata": "Q135055399"
  },
  {
   "ids": {
@@ -1115,6 +1131,22 @@
  },
  {
   "ids": {
+   "igdb": "3d-puzzle-mountain-life",
+   "steam": "3746510"
+  },
+  "label_en": "3D PUZZLE - Mountain Life",
+  "wikidata": "Q135080399"
+ },
+ {
+  "ids": {
+   "igdb": "rank-warmaster-bunker-buster",
+   "steam": "2284080"
+  },
+  "label_en": "Rank: Warmaster Bunker Buster",
+  "wikidata": "Q135081399"
+ },
+ {
+  "ids": {
    "igdb": "x-racing",
    "steam": "2160430"
   },
@@ -1152,5 +1184,21 @@
   },
   "label_en": "Prospice: Anomalous Logistics",
   "wikidata": "Q141695399"
+ },
+ {
+  "ids": {
+   "igdb": "desktop-raid",
+   "steam": "3122460"
+  },
+  "label_en": "Desktop Raid",
+  "wikidata": "Q142313399"
+ },
+ {
+  "ids": {
+   "igdb": "growing-my-manhole",
+   "steam": "4415120"
+  },
+  "label_en": "Growing My Manhole",
+  "wikidata": "Q142316399"
  }
 ]

@@ -495,6 +495,16 @@
  },
  {
   "ids": {
+   "igdb": "motor-town-behind-the-wheel",
+   "mobygames": "206593",
+   "pcgamingwiki": "Motor_Town:_Behind_The_Wheel",
+   "steam": "1369670"
+  },
+  "label_en": "Motor Town: Behind the Wheel",
+  "wikidata": "Q121008552"
+ },
+ {
+  "ids": {
    "igdb": "avanti-the-joy-of-driving",
    "steam": "1376360"
   },
@@ -1409,5 +1419,21 @@
   },
   "label_en": "Witch Dance",
   "wikidata": "Q141481552"
+ },
+ {
+  "ids": {
+   "igdb": "idle-legions",
+   "steam": "5238690"
+  },
+  "label_en": "Idle Legions",
+  "wikidata": "Q142313552"
+ },
+ {
+  "ids": {
+   "igdb": "seiken-manifestia",
+   "steam": "1482490"
+  },
+  "label_en": "Seiken-Manifestia",
+  "wikidata": "Q142317552"
  }
 ]

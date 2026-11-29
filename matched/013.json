@@ -730,6 +730,14 @@
  },
  {
   "ids": {
+   "igdb": "drova-forsaken-kin",
+   "steam": "1585180"
+  },
+  "label_en": "Drova - Teaser",
+  "wikidata": "Q130732013"
+ },
+ {
+  "ids": {
    "igdb": "my-time",
    "steam": "2289460"
   },
@@ -803,6 +811,14 @@
  },
  {
   "ids": {
+   "igdb": "cycle--1",
+   "steam": "1947160"
+  },
+  "label_en": "CYCLE",
+  "wikidata": "Q135022013"
+ },
+ {
+  "ids": {
    "howlongtobeat": "124571",
    "igdb": "awakened-evil",
    "mobygames": "204648",
@@ -845,6 +861,15 @@
  },
  {
   "ids": {
+   "epic": "folly-of-the-wizards-5b9756",
+   "igdb": "folly-of-the-wizards",
+   "steam": "2452320"
+  },
+  "label_en": "Folly Of The Wizards",
+  "wikidata": "Q135032013"
+ },
+ {
+  "ids": {
    "igdb": "last-hopeless",
    "steam": "2490080"
   },
@@ -865,6 +890,14 @@
   },
   "label_en": "Thunder Jumper",
   "wikidata": "Q135043013"
+ },
+ {
+  "ids": {
+   "igdb": "the-adventures-of-sir-kicksalot",
+   "steam": "2629230"
+  },
+  "label_en": "The Adventures of Sir Kicksalot",
+  "wikidata": "Q135044013"
  },
  {
   "ids": {
@@ -981,11 +1014,35 @@
  },
  {
   "ids": {
+   "igdb": "embers-of-the-night",
+   "steam": "3543120"
+  },
+  "label_en": "Embers of the Night",
+  "wikidata": "Q135076013"
+ },
+ {
+  "ids": {
    "igdb": "lag-simulator",
    "steam": "3583140"
   },
   "label_en": "Lag Simulator",
   "wikidata": "Q135077013"
+ },
+ {
+  "ids": {
+   "igdb": "i-see-me",
+   "steam": "3623670"
+  },
+  "label_en": "I See Me",
+  "wikidata": "Q135078013"
+ },
+ {
+  "ids": {
+   "igdb": "kegan",
+   "steam": "3717150"
+  },
+  "label_en": "Kegan",
+  "wikidata": "Q135080013"
  },
  {
   "ids": {
@@ -1075,5 +1132,21 @@
   },
   "label_en": "Cleaning Up The Puzzle Gallery",
   "wikidata": "Q141801013"
+ },
+ {
+  "ids": {
+   "igdb": "pc-cafe-simulator",
+   "steam": "3375990"
+  },
+  "label_en": "PC Cafe Simulator",
+  "wikidata": "Q142314013"
+ },
+ {
+  "ids": {
+   "igdb": "youxing-continent",
+   "steam": "3362120"
+  },
+  "label_en": "Youxing Continent",
+  "wikidata": "Q142317013"
  }
 ]

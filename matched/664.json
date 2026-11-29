@@ -1014,6 +1014,14 @@
  },
  {
   "ids": {
+   "igdb": "apollo-cosmic",
+   "steam": "2653250"
+  },
+  "label_en": "Apollo Cosmic",
+  "wikidata": "Q135044664"
+ },
+ {
+  "ids": {
    "igdb": "watermelon-challenge",
    "mobygames": "240715",
    "steam": "2683210"
@@ -1055,6 +1063,15 @@
   },
   "label_en": "Brutal Bible Bloodbaths",
   "wikidata": "Q135053664"
+ },
+ {
+  "ids": {
+   "igdb": "unbox-the-room",
+   "pcgamingwiki": "Unbox_the_Room",
+   "steam": "3017730"
+  },
+  "label_en": "Unbox the Room",
+  "wikidata": "Q135055664"
  },
  {
   "ids": {
@@ -1113,6 +1130,14 @@
  },
  {
   "ids": {
+   "igdb": "cats-are-money",
+   "steam": "3488840"
+  },
+  "label_en": "Cats Are Money",
+  "wikidata": "Q135074664"
+ },
+ {
+  "ids": {
    "igdb": "unpoc-vessel-of-opportunity",
    "steam": "3528590"
   },
@@ -1142,6 +1167,14 @@
   },
   "label_en": "3D PUZZLE - Dark Fantasy",
   "wikidata": "Q135078664"
+ },
+ {
+  "ids": {
+   "igdb": "master-of-cigkofte",
+   "steam": "3698250"
+  },
+  "label_en": "Master of Cigkofte",
+  "wikidata": "Q135079664"
  },
  {
   "ids": {
@@ -1183,5 +1216,21 @@
  {
   "label_en": "Night Wizard The VIDEO GAME: Denial of the World",
   "wikidata": "Q141745664"
+ },
+ {
+  "ids": {
+   "igdb": "chushpan-simulator-2",
+   "steam": "3024830"
+  },
+  "label_en": "Chushpan Simulator 2",
+  "wikidata": "Q142313664"
+ },
+ {
+  "ids": {
+   "igdb": "marbles-marbles",
+   "steam": "4137920"
+  },
+  "label_en": "Marble's Marbles",
+  "wikidata": "Q142316664"
  }
 ]

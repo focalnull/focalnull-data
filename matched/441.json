@@ -973,6 +973,15 @@
  },
  {
   "ids": {
+   "igdb": "the-bazaar",
+   "mobygames": "240402",
+   "steam": "1617400"
+  },
+  "label_en": "The Bazaar",
+  "wikidata": "Q130394441"
+ },
+ {
+  "ids": {
    "igdb": "aground-zero",
    "mobygames": "216032",
    "steam": "1795570"
@@ -1022,6 +1031,17 @@
   },
   "label_en": "STRAIGHT ON 8",
   "wikidata": "Q134968441"
+ },
+ {
+  "ids": {
+   "epic": "outbreak-island-13e71f",
+   "howlongtobeat": "100050",
+   "igdb": "outbreak-island",
+   "pcgamingwiki": "Outbreak_Island",
+   "steam": "1442530"
+  },
+  "label_en": "Outbreak Island",
+  "wikidata": "Q134990441"
  },
  {
   "ids": {
@@ -1084,6 +1104,14 @@
   },
   "label_en": "o7",
   "wikidata": "Q135029441"
+ },
+ {
+  "ids": {
+   "igdb": "radix-chronicle--1",
+   "steam": "2430540"
+  },
+  "label_en": "Radix Chronicle",
+  "wikidata": "Q135031441"
  },
  {
   "ids": {
@@ -1184,6 +1212,14 @@
  },
  {
   "ids": {
+   "igdb": "arcane-path",
+   "steam": "3073480"
+  },
+  "label_en": "Arcane Path",
+  "wikidata": "Q135057441"
+ },
+ {
+  "ids": {
    "igdb": "profiteer",
    "steam": "3133380"
   },
@@ -1274,6 +1310,17 @@
   "wikidata": "Q135452441"
  },
  {
+  "enwiki": "TR-49",
+  "ids": {
+   "howlongtobeat": "180795",
+   "igdb": "tr-49",
+   "mobygames": "253578",
+   "steam": "3838370"
+  },
+  "label_en": "TR-49",
+  "wikidata": "Q137883441"
+ },
+ {
   "ids": {
    "igdb": "burglin-gnomes",
    "steam": "3844970"
@@ -1294,5 +1341,13 @@
   },
   "label_en": "Zahmahrel",
   "wikidata": "Q141480441"
+ },
+ {
+  "ids": {
+   "igdb": "master-of-4-swords",
+   "steam": "3850520"
+  },
+  "label_en": "Master of 4 Swords",
+  "wikidata": "Q142317441"
  }
 ]

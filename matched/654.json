@@ -868,6 +868,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "49976",
+   "igdb": "pixel-shooter",
+   "pcgamingwiki": "Pixel_Shooter",
+   "steam": "647280"
+  },
+  "label_en": "Pixel Shooter",
+  "wikidata": "Q131923654"
+ },
+ {
+  "ids": {
    "mobygames": "164772"
   },
   "label_en": "Firefleet",
@@ -949,6 +959,14 @@
  },
  {
   "ids": {
+   "igdb": "crabs-chefs-story",
+   "steam": "1926880"
+  },
+  "label_en": "Crabs: Chef's Story",
+  "wikidata": "Q135021654"
+ },
+ {
+  "ids": {
    "igdb": "bad-animals-rabbit",
    "steam": "1737280"
   },
@@ -980,6 +998,14 @@
   },
   "label_en": "Skystead Ranch",
   "wikidata": "Q135030654"
+ },
+ {
+  "ids": {
+   "igdb": "pale-coins",
+   "steam": "2438330"
+  },
+  "label_en": "Pale Coins",
+  "wikidata": "Q135031654"
  },
  {
   "ids": {
@@ -1040,6 +1066,22 @@
   },
   "label_en": "War Sniper",
   "wikidata": "Q135053654"
+ },
+ {
+  "ids": {
+   "igdb": "ghetto-zombies-graffiti-squad",
+   "steam": "3047820"
+  },
+  "label_en": "Ghetto Zombies: Graffiti Squad",
+  "wikidata": "Q135056654"
+ },
+ {
+  "ids": {
+   "igdb": "zenomatrix",
+   "steam": "3080910"
+  },
+  "label_en": "ZENOMATRIX",
+  "wikidata": "Q135057654"
  },
  {
   "ids": {
@@ -1134,6 +1176,14 @@
  },
  {
   "ids": {
+   "igdb": "ballad-as-the-music-goes",
+   "steam": "3528200"
+  },
+  "label_en": "Ballad : As the Music Goes (alpha)",
+  "wikidata": "Q135075654"
+ },
+ {
+  "ids": {
    "igdb": "earls-minecart-adventures",
    "steam": "776270"
   },
@@ -1188,5 +1238,13 @@
   },
   "label_en": "Charm Studies",
   "wikidata": "Q141484654"
+ },
+ {
+  "ids": {
+   "igdb": "lucid-cats",
+   "steam": "4778540"
+  },
+  "label_en": "Lucid Cats",
+  "wikidata": "Q142313654"
  }
 ]

@@ -1020,6 +1020,14 @@
  },
  {
   "ids": {
+   "igdb": "the-witch-in-the-woods",
+   "steam": "2425680"
+  },
+  "label_en": "The Witch In The Woods",
+  "wikidata": "Q135031301"
+ },
+ {
+  "ids": {
    "igdb": "no-vacancy-tonight",
    "steam": "2525410"
   },
@@ -1187,6 +1195,22 @@
  },
  {
   "ids": {
+   "igdb": "dream-abyss-survivors",
+   "steam": "3636470"
+  },
+  "label_en": "Dream Abyss: Survivors",
+  "wikidata": "Q135078301"
+ },
+ {
+  "ids": {
+   "igdb": "unextinction",
+   "steam": "3736540"
+  },
+  "label_en": "UNEXTINCTION",
+  "wikidata": "Q135080301"
+ },
+ {
+  "ids": {
    "igdb": "village-guardians-break",
    "steam": "1979300"
   },
@@ -1240,5 +1264,13 @@
   },
   "label_en": "Girls",
   "wikidata": "Q141481301"
+ },
+ {
+  "ids": {
+   "igdb": "turlock-holmes",
+   "steam": "2142160"
+  },
+  "label_en": "Turlock Holmes",
+  "wikidata": "Q142313301"
  }
 ]

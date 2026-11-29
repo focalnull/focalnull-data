@@ -1093,6 +1093,14 @@
  },
  {
   "ids": {
+   "igdb": "fracture-point",
+   "steam": "3560110"
+  },
+  "label_en": "Fracture Point",
+  "wikidata": "Q135076410"
+ },
+ {
+  "ids": {
    "steam": "3598410"
   },
   "label_en": "LuonTile",
@@ -1104,6 +1112,14 @@
   },
   "label_en": "Color Breaker",
   "wikidata": "Q135078410"
+ },
+ {
+  "ids": {
+   "igdb": "fourmiworld",
+   "steam": "3747140"
+  },
+  "label_en": "Fourmiworld",
+  "wikidata": "Q135080410"
  },
  {
   "ids": {
@@ -1138,5 +1154,21 @@
   },
   "label_en": "Mining Merchant",
   "wikidata": "Q141480410"
+ },
+ {
+  "ids": {
+   "igdb": "welcome-to-the-game-iii",
+   "steam": "3869850"
+  },
+  "label_en": "Welcome to the Game III",
+  "wikidata": "Q142313410"
+ },
+ {
+  "ids": {
+   "igdb": "space-imperia-4x",
+   "steam": "3815550"
+  },
+  "label_en": "Space Imperia 4X",
+  "wikidata": "Q142317410"
  }
 ]

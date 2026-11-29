@@ -868,6 +868,14 @@
  },
  {
   "ids": {
+   "igdb": "bobos-big-tower",
+   "steam": "3729890"
+  },
+  "label_en": "Bobo's Big Tower",
+  "wikidata": "Q134965590"
+ },
+ {
+  "ids": {
    "howlongtobeat": "73518",
    "pcgamingwiki": "Hello_Neighbor_Alpha_1",
    "steam": "1092710"
@@ -1058,6 +1066,14 @@
  },
  {
   "ids": {
+   "igdb": "park-it",
+   "steam": "2989830"
+  },
+  "label_en": "Park It!",
+  "wikidata": "Q135054590"
+ },
+ {
+  "ids": {
    "igdb": "flashlight-sim",
    "steam": "3015230"
   },
@@ -1136,6 +1152,14 @@
   },
   "label_en": "Melt Abyss",
   "wikidata": "Q135072590"
+ },
+ {
+  "ids": {
+   "igdb": "christmas-story",
+   "steam": "3447620"
+  },
+  "label_en": "Christmas Story",
+  "wikidata": "Q135073590"
  },
  {
   "ids": {

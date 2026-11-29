@@ -1127,6 +1127,15 @@
  },
  {
   "ids": {
+   "igdb": "stranger-maidens-please-protect-me",
+   "pcgamingwiki": "Stranger_Maidens_Please_Protect_Me!",
+   "steam": "3028830"
+  },
+  "label_en": "Stranger Maidens Please Protect Me!",
+  "wikidata": "Q135056020"
+ },
+ {
+  "ids": {
    "igdb": "super-dapper-man-vs-furries",
    "mobygames": "230794",
    "steam": "3092040"
@@ -1181,6 +1190,14 @@
   },
   "label_en": "Strawberry",
   "wikidata": "Q135067020"
+ },
+ {
+  "ids": {
+   "igdb": "phantom-house",
+   "steam": "3463020"
+  },
+  "label_en": "Phantom House",
+  "wikidata": "Q135074020"
  },
  {
   "ids": {
@@ -1276,5 +1293,17 @@
   },
   "label_en": "Baff A",
   "wikidata": "Q141482020"
+ },
+ {
+  "label_en": "Rabbitfoot Gakuen: Tokimeki no Oto",
+  "wikidata": "Q142307020"
+ },
+ {
+  "ids": {
+   "igdb": "skyshard",
+   "steam": "3892910"
+  },
+  "label_en": "SkyShard",
+  "wikidata": "Q142317020"
  }
 ]

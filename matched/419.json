@@ -1041,6 +1041,14 @@
  },
  {
   "ids": {
+   "igdb": "odyssey-times-a-quest-for-adventure",
+   "steam": "2923000"
+  },
+  "label_en": "Odyssey Times - A Quest for Adventure",
+  "wikidata": "Q135052419"
+ },
+ {
+  "ids": {
    "howlongtobeat": "158746",
    "igdb": "i-commissioned-some-butterflies-2",
    "mobygames": "225944",
@@ -1102,6 +1110,14 @@
  },
  {
   "ids": {
+   "igdb": "dont-move--1",
+   "steam": "3191470"
+  },
+  "label_en": "DON'T MOVE",
+  "wikidata": "Q135061419"
+ },
+ {
+  "ids": {
    "igdb": "feedback--1",
    "steam": "3307560"
   },
@@ -1125,11 +1141,27 @@
  },
  {
   "ids": {
+   "igdb": "basketboys-adventure",
+   "steam": "3478660"
+  },
+  "label_en": "Basketboy's Adventure",
+  "wikidata": "Q135074419"
+ },
+ {
+  "ids": {
    "igdb": "jk-girl-samurai-aoi-no-mon",
    "steam": "3642110"
   },
   "label_en": "JK Girl Samurai - AOI no mon",
   "wikidata": "Q135078419"
+ },
+ {
+  "ids": {
+   "igdb": "cursed-shorts",
+   "steam": "3686920"
+  },
+  "label_en": "Cursed Shorts",
+  "wikidata": "Q135079419"
  },
  {
   "ids": {
@@ -1176,5 +1208,29 @@
   },
   "label_en": "Briefcase",
   "wikidata": "Q141481419"
+ },
+ {
+  "ids": {
+   "igdb": "offbeat",
+   "steam": "4468030"
+  },
+  "label_en": "Offbeat",
+  "wikidata": "Q142313419"
+ },
+ {
+  "ids": {
+   "igdb": "motogp-15-compact",
+   "steam": "403880"
+  },
+  "label_en": "MotoGP 15 Compact",
+  "wikidata": "Q142316419"
+ },
+ {
+  "ids": {
+   "igdb": "draw-steel",
+   "steam": "2902740"
+  },
+  "label_en": "Draw Steel",
+  "wikidata": "Q142317419"
  }
 ]

@@ -882,6 +882,14 @@
  },
  {
   "ids": {
+   "igdb": "kaisa-resurrection",
+   "steam": "2025870"
+  },
+  "label_en": "Kaisa: Resurrection",
+  "wikidata": "Q135018071"
+ },
+ {
+  "ids": {
    "igdb": "alchemist-triss-desire",
    "mobygames": "204580",
    "steam": "2086540"
@@ -991,6 +999,14 @@
  },
  {
   "ids": {
+   "igdb": "vesperia-bononia",
+   "steam": "2843680"
+  },
+  "label_en": "Vespera Bononia",
+  "wikidata": "Q135050071"
+ },
+ {
+  "ids": {
    "igdb": "last-day-to-die",
    "steam": "2876080"
   },
@@ -1004,6 +1020,14 @@
   },
   "label_en": "Super Hangman",
   "wikidata": "Q135052071"
+ },
+ {
+  "ids": {
+   "igdb": "box-bakery",
+   "steam": "2942950"
+  },
+  "label_en": "Box Bakery",
+  "wikidata": "Q135053071"
  },
  {
   "ids": {
@@ -1061,6 +1085,14 @@
   },
   "label_en": "Sin and Love",
   "wikidata": "Q135073071"
+ },
+ {
+  "ids": {
+   "igdb": "real-estate-tycoon--2",
+   "steam": "3505680"
+  },
+  "label_en": "Real Estate Tycoon!",
+  "wikidata": "Q135075071"
  },
  {
   "ids": {
@@ -1126,5 +1158,24 @@
   },
   "label_en": "Savage Horizons",
   "wikidata": "Q141482071"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "176630",
+   "igdb": "hellmart",
+   "mobygames": "254128",
+   "pcgamingwiki": "Hellmart",
+   "steam": "3762550"
+  },
+  "label_en": "Hellmart",
+  "wikidata": "Q141899071"
+ },
+ {
+  "ids": {
+   "igdb": "the-one-fish",
+   "steam": "4883580"
+  },
+  "label_en": "The One Fish",
+  "wikidata": "Q142316071"
  }
 ]

@@ -1009,6 +1009,14 @@
  },
  {
   "ids": {
+   "igdb": "starlit-stories",
+   "steam": "2846930"
+  },
+  "label_en": "Starlit Stories",
+  "wikidata": "Q135050172"
+ },
+ {
+  "ids": {
    "igdb": "pacc-and-bomber-maze-blast",
    "steam": "2945970"
   },
@@ -1022,6 +1030,14 @@
   },
   "label_en": "Rusts Of Corruption",
   "wikidata": "Q135054172"
+ },
+ {
+  "ids": {
+   "igdb": "dolls-the-hunt",
+   "steam": "3065180"
+  },
+  "label_en": "Dolls: The Hunt",
+  "wikidata": "Q135057172"
  },
  {
   "ids": {
@@ -1046,6 +1062,22 @@
   },
   "label_en": "The Library",
   "wikidata": "Q135062172"
+ },
+ {
+  "ids": {
+   "igdb": "formula-evolution-2025",
+   "steam": "3273660"
+  },
+  "label_en": "Formula Evolution 2025",
+  "wikidata": "Q135064172"
+ },
+ {
+  "ids": {
+   "igdb": "shard-squad",
+   "steam": "3363560"
+  },
+  "label_en": "Shard Squad",
+  "wikidata": "Q135067172"
  },
  {
   "ids": {
@@ -1156,5 +1188,29 @@
   },
   "label_en": "Night Shift: Something Is Wrong",
   "wikidata": "Q141482172"
+ },
+ {
+  "ids": {
+   "igdb": "project-pitt",
+   "steam": "4026250"
+  },
+  "label_en": "Project P.I.T.T.",
+  "wikidata": "Q142313172"
+ },
+ {
+  "ids": {
+   "igdb": "the-ethereal-dream",
+   "steam": "3209620"
+  },
+  "label_en": "The Ethereal Dream",
+  "wikidata": "Q142314172"
+ },
+ {
+  "ids": {
+   "igdb": "welcome-sharehouse",
+   "steam": "3496340"
+  },
+  "label_en": "Welcome, Sharehouse!",
+  "wikidata": "Q142317172"
  }
 ]

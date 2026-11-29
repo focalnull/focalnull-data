@@ -275,7 +275,8 @@
    "gog": "game/close_combat_4_the_battle_of_the_bulge",
    "igdb": "close-combat-4-battle-of-the-bulge",
    "mobygames": "1392",
-   "pcgamingwiki": "Close_Combat:_The_Battle_of_the_Bulge"
+   "pcgamingwiki": "Close_Combat:_The_Battle_of_the_Bulge",
+   "steam": "2916190"
   },
   "label_en": "Close Combat: Battle of the Bulge",
   "wikidata": "Q39045337"
@@ -1286,6 +1287,14 @@
  },
  {
   "ids": {
+   "igdb": "shit-slam-ii",
+   "steam": "3738960"
+  },
+  "label_en": "ShitSlam2",
+  "wikidata": "Q135080337"
+ },
+ {
+  "ids": {
    "mobygames": "156675"
   },
   "label_en": "Anime Memes",
@@ -1313,5 +1322,21 @@
   },
   "label_en": "Regnum Idle",
   "wikidata": "Q141481337"
+ },
+ {
+  "ids": {
+   "igdb": "cradle-of-nightmare-flowers-to-you",
+   "steam": "3469850"
+  },
+  "label_en": "Cradle of Nightmare : Flowers to you",
+  "wikidata": "Q142313337"
+ },
+ {
+  "ids": {
+   "igdb": "abyssal-blade",
+   "steam": "3681370"
+  },
+  "label_en": "Abyssal Blade",
+  "wikidata": "Q142317337"
  }
 ]

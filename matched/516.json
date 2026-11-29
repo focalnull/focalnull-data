@@ -1119,11 +1119,27 @@
  },
  {
   "ids": {
+   "igdb": "alveron-withering-roots",
+   "steam": "2358540"
+  },
+  "label_en": "Alveron - Withering Roots",
+  "wikidata": "Q135028516"
+ },
+ {
+  "ids": {
    "igdb": "supracore",
    "steam": "2433820"
   },
   "label_en": "SUPRACORE",
   "wikidata": "Q135031516"
+ },
+ {
+  "ids": {
+   "igdb": "something-something-spaceship",
+   "steam": "2471800"
+  },
+  "label_en": "Something Something Spaceship",
+  "wikidata": "Q135032516"
  },
  {
   "ids": {
@@ -1248,6 +1264,14 @@
  },
  {
   "ids": {
+   "igdb": "blind-touch",
+   "steam": "3521660"
+  },
+  "label_en": "Blind Touch",
+  "wikidata": "Q135075516"
+ },
+ {
+  "ids": {
    "igdb": "mysteries-of-the-forbidden-forest",
    "steam": "3563490"
   },
@@ -1318,5 +1342,21 @@
   },
   "label_en": "Pizza at Resort 64",
   "wikidata": "Q141481516"
+ },
+ {
+  "ids": {
+   "igdb": "jermaslots",
+   "steam": "1032520"
+  },
+  "label_en": "JermaSlots",
+  "wikidata": "Q142313516"
+ },
+ {
+  "ids": {
+   "igdb": "toy-keeper",
+   "steam": "4867330"
+  },
+  "label_en": "Toy Keeper",
+  "wikidata": "Q142314516"
  }
 ]

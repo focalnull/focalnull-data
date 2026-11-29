@@ -905,6 +905,14 @@
  },
  {
   "ids": {
+   "igdb": "goose-vs-zombies",
+   "steam": "1824090"
+  },
+  "label_en": "Goose vs Zombies",
+  "wikidata": "Q135019848"
+ },
+ {
+  "ids": {
    "mobygames": "212061",
    "steam": "1881140"
   },
@@ -921,6 +929,14 @@
  },
  {
   "ids": {
+   "igdb": "aniwars",
+   "steam": "2269540"
+  },
+  "label_en": "ANIWARS",
+  "wikidata": "Q135025848"
+ },
+ {
+  "ids": {
    "igdb": "heroic",
    "steam": "2314340"
   },
@@ -934,6 +950,22 @@
   },
   "label_en": "Liminal Lands",
   "wikidata": "Q135030848"
+ },
+ {
+  "ids": {
+   "igdb": "castillon",
+   "steam": "2483570"
+  },
+  "label_en": "Castillon",
+  "wikidata": "Q135032848"
+ },
+ {
+  "ids": {
+   "igdb": "false-hero",
+   "steam": "2538870"
+  },
+  "label_en": "False Hero",
+  "wikidata": "Q135041848"
  },
  {
   "ids": {
@@ -1078,10 +1110,26 @@
  },
  {
   "ids": {
+   "igdb": "rustys-adventure",
+   "steam": "3537310"
+  },
+  "label_en": "Rusty's Adventure",
+  "wikidata": "Q135075848"
+ },
+ {
+  "ids": {
    "steam": "3576460"
   },
   "label_en": "Stellar Infestation",
   "wikidata": "Q135076848"
+ },
+ {
+  "ids": {
+   "igdb": "ogantto",
+   "steam": "3617270"
+  },
+  "label_en": "oGANTTo",
+  "wikidata": "Q135077848"
  },
  {
   "ids": {
@@ -1141,5 +1189,21 @@
   },
   "label_en": "Gambler Jikochushinha",
   "wikidata": "Q141635848"
+ },
+ {
+  "ids": {
+   "igdb": "husbandry",
+   "steam": "1318560"
+  },
+  "label_en": "Husbandry",
+  "wikidata": "Q142316848"
+ },
+ {
+  "ids": {
+   "igdb": "the-castle-of-dr-hoot",
+   "steam": "4723300"
+  },
+  "label_en": "The Castle of Dr. Hoot",
+  "wikidata": "Q142317848"
  }
 ]

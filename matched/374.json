@@ -1114,6 +1114,14 @@
  },
  {
   "ids": {
+   "igdb": "niknaks",
+   "steam": "3038530"
+  },
+  "label_en": "NikNaks",
+  "wikidata": "Q135056374"
+ },
+ {
+  "ids": {
    "igdb": "montezumas-revenge-the-40th-anniversary-edition",
    "mobygames": "237230",
    "pcgamingwiki": "Montezuma's_Revenge_-_The_40th_Anniversary_Edition",
@@ -1190,6 +1198,14 @@
  },
  {
   "ids": {
+   "igdb": "deadly-delivery--2",
+   "steam": "3743090"
+  },
+  "label_en": "Deadly Delivery",
+  "wikidata": "Q135080374"
+ },
+ {
+  "ids": {
    "igdb": "train-simulator-west-somerset-railway-route-add-on",
    "mobygames": "88971",
    "steam": "222615"
@@ -1245,5 +1261,21 @@
   },
   "label_en": "Quiet in the Library",
   "wikidata": "Q141481374"
+ },
+ {
+  "ids": {
+   "igdb": "diggin--1",
+   "steam": "4157430"
+  },
+  "label_en": "Diggin",
+  "wikidata": "Q142313374"
+ },
+ {
+  "ids": {
+   "igdb": "pool-loop",
+   "steam": "4287460"
+  },
+  "label_en": "Pool Loop",
+  "wikidata": "Q142317374"
  }
 ]

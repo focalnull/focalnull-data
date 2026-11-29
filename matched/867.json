@@ -985,6 +985,14 @@
  },
  {
   "ids": {
+   "igdb": "seclusa",
+   "steam": "2116610"
+  },
+  "label_en": "Seclusa",
+  "wikidata": "Q135013867"
+ },
+ {
+  "ids": {
    "epic": "anime-city-832be5",
    "igdb": "anime-city",
    "steam": "2215410"
@@ -1008,6 +1016,24 @@
   },
   "label_en": "The Backrooms",
   "wikidata": "Q135019867"
+ },
+ {
+  "ids": {
+   "epic": "hank-drowning-on-dry-land-c30402",
+   "igdb": "hank-drowning-on-dry-land",
+   "metacritic": "hank-drowning-on-dry-land",
+   "steam": "1937880"
+  },
+  "label_en": "Hank: Drowning On Dry Land",
+  "wikidata": "Q135021867"
+ },
+ {
+  "ids": {
+   "igdb": "the-great-smog",
+   "steam": "2315100"
+  },
+  "label_en": "The Great Smog",
+  "wikidata": "Q135026867"
  },
  {
   "ids": {
@@ -1044,6 +1070,15 @@
   },
   "label_en": "Aviassembly",
   "wikidata": "Q135044867"
+ },
+ {
+  "ids": {
+   "igdb": "glitchspankr",
+   "pcgamingwiki": "Glitchspankr",
+   "steam": "2727660"
+  },
+  "label_en": "GlitchSPANKR",
+  "wikidata": "Q135046867"
  },
  {
   "ids": {
@@ -1116,6 +1151,14 @@
   },
   "label_en": "Wanderness",
   "wikidata": "Q135065867"
+ },
+ {
+  "ids": {
+   "igdb": "lightqb",
+   "steam": "3392840"
+  },
+  "label_en": "LightQb",
+  "wikidata": "Q135071867"
  },
  {
   "ids": {
@@ -1234,5 +1277,29 @@
   },
   "label_en": "101 Dogs Hidden in Bangkok",
   "wikidata": "Q141481867"
+ },
+ {
+  "ids": {
+   "igdb": "flipping-is-hard",
+   "steam": "3826670"
+  },
+  "label_en": "Flipping is Hard",
+  "wikidata": "Q142313867"
+ },
+ {
+  "ids": {
+   "igdb": "wyldernook",
+   "steam": "1622400"
+  },
+  "label_en": "Wyldernook",
+  "wikidata": "Q142316867"
+ },
+ {
+  "ids": {
+   "igdb": "big-golden-rock",
+   "steam": "4832030"
+  },
+  "label_en": "Big Golden Rock",
+  "wikidata": "Q142317867"
  }
 ]

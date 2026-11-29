@@ -1122,6 +1122,14 @@
  },
  {
   "ids": {
+   "igdb": "nazizombies-slayer",
+   "steam": "2536870"
+  },
+  "label_en": "Nazizombie's Slayer",
+  "wikidata": "Q135041800"
+ },
+ {
+  "ids": {
    "igdb": "descended",
    "steam": "2578760"
   },
@@ -1151,6 +1159,14 @@
   },
   "label_en": "Token Town",
   "wikidata": "Q135045800"
+ },
+ {
+  "ids": {
+   "igdb": "monster-titans-playground",
+   "steam": "2764590"
+  },
+  "label_en": "Monster: Titan's Playground",
+  "wikidata": "Q135047800"
  },
  {
   "ids": {
@@ -1253,6 +1269,22 @@
  },
  {
   "ids": {
+   "igdb": "doctor-gallaghers-residence",
+   "steam": "3534760"
+  },
+  "label_en": "La Residencia del Doctor Gallagher",
+  "wikidata": "Q135075800"
+ },
+ {
+  "ids": {
+   "igdb": "sales-science-and-spirits",
+   "steam": "3614300"
+  },
+  "label_en": "ARPG Collection - Sales, Science & Spirits",
+  "wikidata": "Q135077800"
+ },
+ {
+  "ids": {
    "igdb": "knight-jump",
    "steam": "3705570"
   },
@@ -1324,5 +1356,29 @@
   },
   "label_en": "Room Craft",
   "wikidata": "Q141481800"
+ },
+ {
+  "ids": {
+   "igdb": "earth-simulator",
+   "steam": "4932460"
+  },
+  "label_en": "Earth Simulator",
+  "wikidata": "Q142313800"
+ },
+ {
+  "ids": {
+   "igdb": "kungfu-card",
+   "steam": "3340780"
+  },
+  "label_en": "Kungfu Card",
+  "wikidata": "Q142316800"
+ },
+ {
+  "ids": {
+   "igdb": "enfynyty",
+   "steam": "2562380"
+  },
+  "label_en": "Enfynyty",
+  "wikidata": "Q142317800"
  }
 ]

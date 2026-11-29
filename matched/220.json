@@ -808,11 +808,28 @@
  },
  {
   "ids": {
+   "igdb": "broken-reality-2000",
+   "pcgamingwiki": "Broken_Reality_2000",
+   "steam": "2133850"
+  },
+  "label_en": "Broken Reality 2000",
+  "wikidata": "Q135014220"
+ },
+ {
+  "ids": {
    "igdb": "shatter--2",
    "steam": "2232350"
   },
   "label_en": "SHATTER",
   "wikidata": "Q135016220"
+ },
+ {
+  "ids": {
+   "igdb": "what-has-come-before",
+   "steam": "2056430"
+  },
+  "label_en": "What Has Come Before",
+  "wikidata": "Q135018220"
  },
  {
   "ids": {
@@ -846,6 +863,15 @@
   },
   "label_en": "Tales of Sintra: The Dark Vortex",
   "wikidata": "Q135026220"
+ },
+ {
+  "ids": {
+   "igdb": "city-car-driving-2-dot-0",
+   "pcgamingwiki": "City_Car_Driving_2.0",
+   "steam": "2327720"
+  },
+  "label_en": "City Car Driving 2.0",
+  "wikidata": "Q135027220"
  },
  {
   "ids": {
@@ -1010,6 +1036,22 @@
  },
  {
   "ids": {
+   "igdb": "dawn-break",
+   "steam": "3470610"
+  },
+  "label_en": "Dawn Break",
+  "wikidata": "Q135074220"
+ },
+ {
+  "ids": {
+   "igdb": "girl-dot-exe-dot-exe",
+   "steam": "3590890"
+  },
+  "label_en": "GIRL.EXE.EXE",
+  "wikidata": "Q135077220"
+ },
+ {
+  "ids": {
    "steam": "3633180"
   },
   "label_en": "Undead Horde: Dark Conqueror",
@@ -1093,5 +1135,29 @@
   },
   "label_en": "Fugitive Free Rider",
   "wikidata": "Q141481220"
+ },
+ {
+  "ids": {
+   "igdb": "alien-brothers-2",
+   "steam": "3951430"
+  },
+  "label_en": "Alien Brothers 2",
+  "wikidata": "Q142314220"
+ },
+ {
+  "ids": {
+   "igdb": "for-the-fish-in-the-bottle",
+   "steam": "4034190"
+  },
+  "label_en": "For the Fish in the Bottle",
+  "wikidata": "Q142316220"
+ },
+ {
+  "ids": {
+   "igdb": "buenos-aires-mirror-line",
+   "steam": "3987420"
+  },
+  "label_en": "Buenos Aires Mirror Line",
+  "wikidata": "Q142317220"
  }
 ]

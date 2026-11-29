@@ -981,6 +981,14 @@
  },
  {
   "ids": {
+   "igdb": "ace-overheat",
+   "steam": "1590390"
+  },
+  "label_en": "ACE Overheat",
+  "wikidata": "Q134992217"
+ },
+ {
+  "ids": {
    "igdb": "sex-and-morning",
    "mobygames": "181790",
    "steam": "1601170"
@@ -1192,6 +1200,14 @@
  },
  {
   "ids": {
+   "igdb": "blackstar-ranger",
+   "steam": "3275060"
+  },
+  "label_en": "Blackstar Ranger",
+  "wikidata": "Q135064217"
+ },
+ {
+  "ids": {
    "steam": "3301500"
   },
   "label_en": "Surplus",
@@ -1229,6 +1245,14 @@
   },
   "label_en": "RadioWave",
   "wikidata": "Q135073217"
+ },
+ {
+  "ids": {
+   "igdb": "save-mom",
+   "steam": "3470800"
+  },
+  "label_en": "Save Mom",
+  "wikidata": "Q135074217"
  },
  {
   "ids": {
@@ -1312,5 +1336,13 @@
   },
   "label_en": "100 Cats Lost in Japan Find & Color",
   "wikidata": "Q141480217"
+ },
+ {
+  "ids": {
+   "igdb": "the-spiriting-away-of-saooni-village",
+   "steam": "3779890"
+  },
+  "label_en": "The Spiriting Away of Saooni Village",
+  "wikidata": "Q142317217"
  }
 ]

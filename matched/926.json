@@ -1135,6 +1135,14 @@
  },
  {
   "ids": {
+   "igdb": "away-from-life",
+   "steam": "1755080"
+  },
+  "label_en": "Away From Life",
+  "wikidata": "Q135023926"
+ },
+ {
+  "ids": {
    "howlongtobeat": "152918",
    "igdb": "seal-what-the-fun",
    "pcgamingwiki": "Seal:_What_The_Fun",
@@ -1177,6 +1185,23 @@
  },
  {
   "ids": {
+   "igdb": "valkyrie-saga",
+   "pcgamingwiki": "Valkyrie_Saga",
+   "steam": "2663150"
+  },
+  "label_en": "Valkyrie Saga",
+  "wikidata": "Q135044926"
+ },
+ {
+  "ids": {
+   "igdb": "aliosso",
+   "steam": "2730820"
+  },
+  "label_en": "Aliosso",
+  "wikidata": "Q135046926"
+ },
+ {
+  "ids": {
    "igdb": "panda--1",
    "steam": "2768730"
   },
@@ -1206,6 +1231,15 @@
   },
   "label_en": "Lade's Sandbox",
   "wikidata": "Q135050926"
+ },
+ {
+  "ids": {
+   "igdb": "blood-reaver",
+   "mobygames": "259349",
+   "steam": "2906070"
+  },
+  "label_en": "Blood Reaver",
+  "wikidata": "Q135051926"
  },
  {
   "ids": {
@@ -1301,6 +1335,14 @@
  },
  {
   "ids": {
+   "igdb": "expedition-shadow-world",
+   "steam": "3428480"
+  },
+  "label_en": "Expedition: Shadow World",
+  "wikidata": "Q135072926"
+ },
+ {
+  "ids": {
    "igdb": "hemera",
    "steam": "3499160"
   },
@@ -1375,5 +1417,21 @@
  {
   "label_en": "El Hermano de POU",
   "wikidata": "Q141805926"
+ },
+ {
+  "ids": {
+   "igdb": "archmage-idle",
+   "steam": "4557350"
+  },
+  "label_en": "Archmage Idle",
+  "wikidata": "Q142315926"
+ },
+ {
+  "ids": {
+   "igdb": "minsgon-simulator",
+   "steam": "3935270"
+  },
+  "label_en": "Minsgon Simulator",
+  "wikidata": "Q142316926"
  }
 ]

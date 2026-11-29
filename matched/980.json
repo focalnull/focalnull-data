@@ -1056,6 +1056,14 @@
  },
  {
   "ids": {
+   "igdb": "geronimo",
+   "steam": "2019620"
+  },
+  "label_en": "GERONIMO",
+  "wikidata": "Q135017980"
+ },
+ {
+  "ids": {
    "igdb": "the-forked-road",
    "steam": "1889120"
   },
@@ -1107,6 +1115,15 @@
  },
  {
   "ids": {
+   "gog": "game/valiant_tactics",
+   "igdb": "valiant-tactics",
+   "steam": "2412280"
+  },
+  "label_en": "Valiant Tactics",
+  "wikidata": "Q135030980"
+ },
+ {
+  "ids": {
    "mobygames": "210046",
    "steam": "2450660"
   },
@@ -1120,6 +1137,14 @@
   },
   "label_en": "Chill Seekers",
   "wikidata": "Q135042980"
+ },
+ {
+  "ids": {
+   "igdb": "crypt-crawler",
+   "steam": "2627640"
+  },
+  "label_en": "Crypt Crawler",
+  "wikidata": "Q135043980"
  },
  {
   "ids": {
@@ -1245,6 +1270,14 @@
  },
  {
   "ids": {
+   "igdb": "poumosa",
+   "steam": "3396630"
+  },
+  "label_en": "POUMOSA",
+  "wikidata": "Q135071980"
+ },
+ {
+  "ids": {
    "igdb": "beasts-of-mystery",
    "steam": "3502060"
   },
@@ -1341,6 +1374,14 @@
  },
  {
   "ids": {
+   "igdb": "starlight-cove",
+   "steam": "5167670"
+  },
+  "label_en": "Starlight Cove",
+  "wikidata": "Q141439980"
+ },
+ {
+  "ids": {
    "igdb": "color-splash-mushrooms",
    "steam": "4115890"
   },
@@ -1358,5 +1399,22 @@
  {
   "label_en": "Meteoritos",
   "wikidata": "Q141981980"
+ },
+ {
+  "ids": {
+   "igdb": "my-wife-wants-to-be-a-professional-cosplayer",
+   "steam": "3571750"
+  },
+  "label_en": "My Wife Wants to Be a Professional Cosplayer?!",
+  "wikidata": "Q142313980"
+ },
+ {
+  "ids": {
+   "gog": "game/scars_of_summer_after",
+   "igdb": "scars-of-summer-after",
+   "steam": "4041630"
+  },
+  "label_en": "Scars of Summer: After",
+  "wikidata": "Q142316980"
  }
 ]

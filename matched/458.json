@@ -341,7 +341,7 @@
   "wikidata": "Q109324458"
  },
  {
-  "enwiki": "Plants vs. Zombies 3: Evolved",
+  "enwiki": "Plants vs. Zombies 3",
   "ids": {
    "howlongtobeat": "87352",
    "igdb": "plants-vs-zombies-3-welcome-to-zomburbia"
@@ -839,6 +839,14 @@
  },
  {
   "ids": {
+   "igdb": "necrowhisper",
+   "steam": "3340890"
+  },
+  "label_en": "Necrowhisper",
+  "wikidata": "Q134965458"
+ },
+ {
+  "ids": {
    "howlongtobeat": "101520",
    "igdb": "great-toilet-simulator",
    "pcgamingwiki": "Great_Toilet_Simulator",
@@ -949,6 +957,14 @@
  },
  {
   "ids": {
+   "igdb": "backgaminion",
+   "steam": "2335510"
+  },
+  "label_en": "Backgaminion",
+  "wikidata": "Q135027458"
+ },
+ {
+  "ids": {
    "igdb": "shh-this-is-a-mystery-game-but-watch-out-for-spoilers",
    "steam": "2373000"
   },
@@ -1024,11 +1040,27 @@
  },
  {
   "ids": {
+   "igdb": "no-spikes-please",
+   "steam": "2954790"
+  },
+  "label_en": "No spikes, please!",
+  "wikidata": "Q135053458"
+ },
+ {
+  "ids": {
    "mobygames": "236876",
    "steam": "3041500"
   },
   "label_en": "A Whore New Ball Game",
   "wikidata": "Q135056458"
+ },
+ {
+  "ids": {
+   "igdb": "champions-of-chaxia",
+   "steam": "3074210"
+  },
+  "label_en": "Champions of Chaxia",
+  "wikidata": "Q135057458"
  },
  {
   "ids": {
@@ -1118,6 +1150,15 @@
   "wikidata": "Q135453458"
  },
  {
+  "ids": {
+   "igdb": "vholume",
+   "pcgamingwiki": "Vholume",
+   "steam": "4131730"
+  },
+  "label_en": "VHOLUME",
+  "wikidata": "Q140167458"
+ },
+ {
   "enwiki": "Metroid Ravenous",
   "ids": {
    "igdb": "metroid-ravenous"
@@ -1132,5 +1173,29 @@
   },
   "label_en": "Grand Tits Adventure",
   "wikidata": "Q141480458"
+ },
+ {
+  "ids": {
+   "igdb": "cuboy-adventure",
+   "steam": "4386400"
+  },
+  "label_en": "Cuboy Adventure",
+  "wikidata": "Q141481458"
+ },
+ {
+  "ids": {
+   "igdb": "a-house-inside-me",
+   "steam": "4344480"
+  },
+  "label_en": "A House Inside Me",
+  "wikidata": "Q142316458"
+ },
+ {
+  "ids": {
+   "igdb": "fall-into-decay",
+   "steam": "2406110"
+  },
+  "label_en": "Fall into Decay",
+  "wikidata": "Q142317458"
  }
 ]

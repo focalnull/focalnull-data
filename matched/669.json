@@ -1060,6 +1060,15 @@
  },
  {
   "ids": {
+   "igdb": "thule",
+   "mobygames": "251764",
+   "steam": "2896350"
+  },
+  "label_en": "Thule",
+  "wikidata": "Q135051669"
+ },
+ {
+  "ids": {
    "igdb": "all-fridges-are-psychotic",
    "steam": "2929590"
   },
@@ -1073,6 +1082,14 @@
   },
   "label_en": "Survive the Squids",
   "wikidata": "Q135054669"
+ },
+ {
+  "ids": {
+   "igdb": "relic-abyss",
+   "steam": "3017760"
+  },
+  "label_en": "Relic Abyss",
+  "wikidata": "Q135055669"
  },
  {
   "ids": {
@@ -1135,11 +1152,27 @@
  },
  {
   "ids": {
+   "igdb": "cozy-littlequarium",
+   "steam": "3420070"
+  },
+  "label_en": "Cozy Littlequarium",
+  "wikidata": "Q135072669"
+ },
+ {
+  "ids": {
    "igdb": "kkokko-industry",
    "steam": "3489220"
   },
   "label_en": "Kkokko Industry",
   "wikidata": "Q135074669"
+ },
+ {
+  "ids": {
+   "igdb": "secret-seeker",
+   "steam": "3528320"
+  },
+  "label_en": "Secret Seeker",
+  "wikidata": "Q135075669"
  },
  {
   "ids": {
@@ -1258,5 +1291,21 @@
   },
   "label_en": "Maimai DX Circle Plus",
   "wikidata": "Q141598669"
+ },
+ {
+  "ids": {
+   "igdb": "tiny-biomes-cozy-idle",
+   "steam": "4276980"
+  },
+  "label_en": "Tiny Biomes: Cozy Idle",
+  "wikidata": "Q142313669"
+ },
+ {
+  "ids": {
+   "igdb": "sobas-gunpaw",
+   "steam": "3899010"
+  },
+  "label_en": "Soba's Gunpaw",
+  "wikidata": "Q142316669"
  }
 ]

@@ -932,6 +932,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "128269",
+   "igdb": "celestial-crowns",
+   "steam": "2338180"
+  },
+  "label_en": "Celestial Crowns",
+  "wikidata": "Q135027570"
+ },
+ {
+  "ids": {
    "steam": "2395230"
   },
   "label_en": "ForRace GT2D",
@@ -996,10 +1005,26 @@
  },
  {
   "ids": {
+   "igdb": "hyperfantasy-mimesis",
+   "steam": "2827080"
+  },
+  "label_en": "HYPERxFANTASY",
+  "wikidata": "Q135049570"
+ },
+ {
+  "ids": {
    "steam": "2859820"
   },
   "label_en": "Nora: In Search of Hidden Ingredients",
   "wikidata": "Q135050570"
+ },
+ {
+  "ids": {
+   "igdb": "ai-dot-vi",
+   "steam": "2892380"
+  },
+  "label_en": "AI.VI",
+  "wikidata": "Q135051570"
  },
  {
   "ids": {
@@ -1043,11 +1068,27 @@
  },
  {
   "ids": {
+   "igdb": "chicken-craft",
+   "steam": "3343910"
+  },
+  "label_en": "Chicken Craft",
+  "wikidata": "Q135066570"
+ },
+ {
+  "ids": {
    "igdb": "hanzi-match",
    "steam": "3384240"
   },
   "label_en": "Hanzi Match",
   "wikidata": "Q135071570"
+ },
+ {
+  "ids": {
+   "igdb": "the-mare-show",
+   "steam": "3604520"
+  },
+  "label_en": "The Mare Show",
+  "wikidata": "Q135077570"
  },
  {
   "ids": {
@@ -1105,5 +1146,21 @@
   },
   "label_en": "Floppaland",
   "wikidata": "Q141964570"
+ },
+ {
+  "ids": {
+   "igdb": "donuts-for-deer-teeth",
+   "steam": "3638180"
+  },
+  "label_en": "Donuts for Deer Teeth",
+  "wikidata": "Q142314570"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-hearth-defense",
+   "steam": "3765800"
+  },
+  "label_en": "The Last Hearth Defense",
+  "wikidata": "Q142317570"
  }
 ]

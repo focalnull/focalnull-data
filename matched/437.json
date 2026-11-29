@@ -1007,6 +1007,15 @@
  },
  {
   "ids": {
+   "igdb": "darkenstein-3d",
+   "pcgamingwiki": "Darkenstein_3D",
+   "steam": "2195910"
+  },
+  "label_en": "Darkenstein 3D",
+  "wikidata": "Q135015437"
+ },
+ {
+  "ids": {
    "igdb": "motorcubs-rc",
    "steam": "2241760"
   },
@@ -1085,6 +1094,14 @@
  },
  {
   "ids": {
+   "igdb": "dysplaced",
+   "steam": "2430390"
+  },
+  "label_en": "DYSPLACED",
+  "wikidata": "Q135031437"
+ },
+ {
+  "ids": {
    "igdb": "idle-ultimate",
    "steam": "2468990"
   },
@@ -1114,6 +1131,14 @@
   },
   "label_en": "Mobocratic Union",
   "wikidata": "Q135043437"
+ },
+ {
+  "ids": {
+   "igdb": "hyperspace-deck-command",
+   "steam": "2711190"
+  },
+  "label_en": "Hyperspace Deck Command",
+  "wikidata": "Q135046437"
  },
  {
   "ids": {
@@ -1167,10 +1192,34 @@
  },
  {
   "ids": {
+   "igdb": "07gorillas",
+   "steam": "3040880"
+  },
+  "label_en": "07GORILLAS",
+  "wikidata": "Q135056437"
+ },
+ {
+  "ids": {
    "steam": "3073720"
   },
   "label_en": "Digital TableTops Player",
   "wikidata": "Q135057437"
+ },
+ {
+  "ids": {
+   "igdb": "sub-optimal-co",
+   "steam": "3103040"
+  },
+  "label_en": "Sub Optimal Co.",
+  "wikidata": "Q135058437"
+ },
+ {
+  "ids": {
+   "igdb": "the-grove",
+   "steam": "3161690"
+  },
+  "label_en": "The Grove",
+  "wikidata": "Q135060437"
  },
  {
   "ids": {
@@ -1200,6 +1249,14 @@
  },
  {
   "ids": {
+   "igdb": "obstacle-overdrive",
+   "steam": "3412490"
+  },
+  "label_en": "Obstacle Overdrive",
+  "wikidata": "Q135072437"
+ },
+ {
+  "ids": {
    "steam": "3443560"
   },
   "label_en": "Places To Go",
@@ -1212,6 +1269,14 @@
   },
   "label_en": "Tanks online",
   "wikidata": "Q135075437"
+ },
+ {
+  "ids": {
+   "igdb": "big-dig-energy",
+   "steam": "3560910"
+  },
+  "label_en": "Big Dig Energy",
+  "wikidata": "Q135076437"
  },
  {
   "ids": {
@@ -1274,5 +1339,13 @@
   },
   "label_en": "World War Legion",
   "wikidata": "Q141480437"
+ },
+ {
+  "ids": {
+   "igdb": "docaay",
+   "steam": "3182450"
+  },
+  "label_en": "Docaay",
+  "wikidata": "Q142317437"
  }
 ]

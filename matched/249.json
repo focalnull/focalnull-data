@@ -961,6 +961,14 @@
  },
  {
   "ids": {
+   "igdb": "lords-and-legions--1",
+   "steam": "589050"
+  },
+  "label_en": "Knighthood : Dawn of Heroes",
+  "wikidata": "Q134967249"
+ },
+ {
+  "ids": {
    "igdb": "catlateral-damage-remeowstered",
    "mobygames": "172308",
    "pcgamingwiki": "Catlateral_Damage:_Remeowstered",
@@ -1060,6 +1068,17 @@
  },
  {
   "ids": {
+   "gog": "game/fur_squadron_phoenix",
+   "igdb": "fur-squadron-phoenix",
+   "metacritic": "fur-squadron-phoenix",
+   "mobygames": "255407",
+   "steam": "2674650"
+  },
+  "label_en": "FUR Squadron Phoenix",
+  "wikidata": "Q135045249"
+ },
+ {
+  "ids": {
    "igdb": "convento",
    "mobygames": "226601",
    "steam": "2816590"
@@ -1145,6 +1164,14 @@
   },
   "label_en": "Hirai Nya",
   "wikidata": "Q135064249"
+ },
+ {
+  "ids": {
+   "igdb": "steam-revolution-the-age-of-rail",
+   "steam": "3334580"
+  },
+  "label_en": "Steam Revolution: The Age of Rail",
+  "wikidata": "Q135066249"
  },
  {
   "ids": {
@@ -1252,5 +1279,29 @@
   },
   "label_en": "Hentai Barmaid",
   "wikidata": "Q141481249"
+ },
+ {
+  "ids": {
+   "igdb": "human-host",
+   "steam": "2393970"
+  },
+  "label_en": "Human Host",
+  "wikidata": "Q142313249"
+ },
+ {
+  "ids": {
+   "igdb": "huntsman",
+   "steam": "3814680"
+  },
+  "label_en": "Huntsman",
+  "wikidata": "Q142314249"
+ },
+ {
+  "ids": {
+   "igdb": "buried-tapes-the-parking",
+   "steam": "3949750"
+  },
+  "label_en": "Buried Tapes: The Parking",
+  "wikidata": "Q142317249"
  }
 ]

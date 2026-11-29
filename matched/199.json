@@ -209,7 +209,7 @@
  {
   "enwiki": "The Dukes of Hazzard: Racing for Home",
   "ids": {
-   "igdb": "the-dukes-of-hazzard-racing-for-home",
+   "igdb": "the-dukes-of-hazzard-racing-for-home--1",
    "mobygames": "3188",
    "pcgamingwiki": "The_Dukes_of_Hazzard:_Racing_for_Home"
   },
@@ -1135,6 +1135,14 @@
  },
  {
   "ids": {
+   "igdb": "death-machine",
+   "steam": "2741830"
+  },
+  "label_en": "Death Machine",
+  "wikidata": "Q135047199"
+ },
+ {
+  "ids": {
    "igdb": "kittys-last-adventure",
    "steam": "2778500"
   },
@@ -1184,12 +1192,28 @@
  },
  {
   "ids": {
+   "igdb": "nia-jewel-hunter",
+   "steam": "3033710"
+  },
+  "label_en": "Nia: Jewel Hunter",
+  "wikidata": "Q135056199"
+ },
+ {
+  "ids": {
    "igdb": "hyper-empire",
    "mobygames": "244348",
    "steam": "3096370"
   },
   "label_en": "Hyper Empire",
   "wikidata": "Q135058199"
+ },
+ {
+  "ids": {
+   "igdb": "game-about-jetpack-fly",
+   "steam": "3154610"
+  },
+  "label_en": "Game about jetpack fly",
+  "wikidata": "Q135060199"
  },
  {
   "ids": {
@@ -1222,6 +1246,14 @@
   },
   "label_en": "MINE",
   "wikidata": "Q135066199"
+ },
+ {
+  "ids": {
+   "igdb": "space-grunts-chrono-shard",
+   "steam": "3403540"
+  },
+  "label_en": "Space Grunts 3",
+  "wikidata": "Q135072199"
  },
  {
   "ids": {
@@ -1261,6 +1293,14 @@
   },
   "label_en": "The Long Tale",
   "wikidata": "Q135078199"
+ },
+ {
+  "ids": {
+   "igdb": "dino-ducks-mayhem",
+   "steam": "3676840"
+  },
+  "label_en": "Dino-Ducks Mayhem",
+  "wikidata": "Q135079199"
  },
  {
   "ids": {

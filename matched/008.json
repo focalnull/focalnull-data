@@ -953,6 +953,14 @@
  },
  {
   "ids": {
+   "igdb": "portal-guardians",
+   "steam": "2276500"
+  },
+  "label_en": "Portal Guardians",
+  "wikidata": "Q134965008"
+ },
+ {
+  "ids": {
    "igdb": "fullchoke",
    "steam": "1187790"
   },
@@ -1200,6 +1208,22 @@
  },
  {
   "ids": {
+   "igdb": "the-confinement",
+   "steam": "3327590"
+  },
+  "label_en": "The Confinement",
+  "wikidata": "Q135066008"
+ },
+ {
+  "ids": {
+   "igdb": "frick-it",
+   "steam": "3397400"
+  },
+  "label_en": "Frick It",
+  "wikidata": "Q135072008"
+ },
+ {
+  "ids": {
    "igdb": "third-shift",
    "steam": "3430720"
   },
@@ -1291,5 +1315,29 @@
  {
   "label_en": "Lagos Life",
   "wikidata": "Q141805008"
+ },
+ {
+  "ids": {
+   "igdb": "survival-log",
+   "steam": "4164790"
+  },
+  "label_en": "Survival Log",
+  "wikidata": "Q142313008"
+ },
+ {
+  "ids": {
+   "igdb": "soulforge-lost-path",
+   "steam": "3839250"
+  },
+  "label_en": "Soulforge: Lost Path",
+  "wikidata": "Q142314008"
+ },
+ {
+  "ids": {
+   "igdb": "who-wants-to-strip-this-babe-streamer-girl",
+   "steam": "1076210"
+  },
+  "label_en": "Who Wants to Strip this Babe? Streamer Girl",
+  "wikidata": "Q142316008"
  }
 ]

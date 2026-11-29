@@ -938,6 +938,14 @@
  },
  {
   "ids": {
+   "igdb": "fire-the-first-dreamer",
+   "steam": "2136420"
+  },
+  "label_en": "FIRE The First Dreamer",
+  "wikidata": "Q135014272"
+ },
+ {
+  "ids": {
    "igdb": "qabara-the-artist",
    "steam": "1846680"
   },
@@ -960,6 +968,14 @@
   },
   "label_en": "Buccaneers Shipshape",
   "wikidata": "Q135022272"
+ },
+ {
+  "ids": {
+   "igdb": "knight-of-the-lions",
+   "steam": "1711790"
+  },
+  "label_en": "Knight of the Lions",
+  "wikidata": "Q135023272"
  },
  {
   "ids": {
@@ -994,6 +1010,14 @@
   },
   "label_en": "The Wind's Path",
   "wikidata": "Q135031272"
+ },
+ {
+  "ids": {
+   "igdb": "crimson-loop",
+   "steam": "2461810"
+  },
+  "label_en": "Crimson Loop",
+  "wikidata": "Q135032272"
  },
  {
   "ids": {
@@ -1110,6 +1134,14 @@
  },
  {
   "ids": {
+   "igdb": "dicey-bugs--1",
+   "steam": "3438640"
+  },
+  "label_en": "Dicey Bugs",
+  "wikidata": "Q135073272"
+ },
+ {
+  "ids": {
    "igdb": "id-lowkey-simp-for-that-bussin-femboy-at-work",
    "steam": "3473020"
   },
@@ -1190,5 +1222,21 @@
   },
   "label_en": "Girls und Panzer: All-Star Tank Carnival",
   "wikidata": "Q141695272"
+ },
+ {
+  "ids": {
+   "igdb": "touhou-blooming-soul",
+   "steam": "1970030"
+  },
+  "label_en": "Touhou Blooming Soul",
+  "wikidata": "Q142313272"
+ },
+ {
+  "ids": {
+   "igdb": "disturbing-fears-workplace",
+   "steam": "4540090"
+  },
+  "label_en": "Disturbing Fears: Workplace",
+  "wikidata": "Q142314272"
  }
 ]

@@ -915,6 +915,14 @@
  },
  {
   "ids": {
+   "igdb": "neither-cross-nor-crown",
+   "steam": "2153320"
+  },
+  "label_en": "Neither Cross Nor Crown",
+  "wikidata": "Q135014631"
+ },
+ {
+  "ids": {
    "steam": "2204540"
   },
   "label_en": "GrandStrategy",
@@ -1095,6 +1103,24 @@
  },
  {
   "ids": {
+   "igdb": "to-clean-the-mountain",
+   "steam": "3138520"
+  },
+  "label_en": "To Clean The Mountain",
+  "wikidata": "Q135059631"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "169763",
+   "igdb": "insider-trading--1",
+   "mobygames": "255401",
+   "steam": "3166810"
+  },
+  "label_en": "Insider Trading",
+  "wikidata": "Q135060631"
+ },
+ {
+  "ids": {
    "igdb": "mariana",
    "steam": "3197400"
   },
@@ -1152,6 +1178,14 @@
  },
  {
   "ids": {
+   "igdb": "barfbot",
+   "steam": "3449070"
+  },
+  "label_en": "Barfbot",
+  "wikidata": "Q135073631"
+ },
+ {
+  "ids": {
    "igdb": "hit-it-back--1",
    "steam": "3487620"
   },
@@ -1181,6 +1215,22 @@
   },
   "label_en": "The Last Oath",
   "wikidata": "Q135077631"
+ },
+ {
+  "ids": {
+   "igdb": "oikizo",
+   "steam": "3650490"
+  },
+  "label_en": "Oikizo",
+  "wikidata": "Q135078631"
+ },
+ {
+  "ids": {
+   "igdb": "breaching-harkon",
+   "steam": "3103290"
+  },
+  "label_en": "Breaching Harkon",
+  "wikidata": "Q135081631"
  },
  {
   "ids": {
@@ -1226,7 +1276,32 @@
   "wikidata": "Q141480631"
  },
  {
+  "ids": {
+   "gog": "game/it_never_ends",
+   "igdb": "it-never-ends",
+   "steam": "4225400"
+  },
+  "label_en": "I.T. Never Ends",
+  "wikidata": "Q141488631"
+ },
+ {
   "label_en": "Vinland Tales: Viking Survival",
   "wikidata": "Q141608631"
+ },
+ {
+  "ids": {
+   "igdb": "deadline-escape",
+   "steam": "3872000"
+  },
+  "label_en": "Deadline Escape",
+  "wikidata": "Q142313631"
+ },
+ {
+  "ids": {
+   "igdb": "incident-archives-flight-882",
+   "steam": "4625290"
+  },
+  "label_en": "Incident Archives: Flight 882",
+  "wikidata": "Q142316631"
  }
 ]

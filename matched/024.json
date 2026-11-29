@@ -950,6 +950,14 @@
  },
  {
   "ids": {
+   "igdb": "scottside",
+   "steam": "1696950"
+  },
+  "label_en": "Scottside",
+  "wikidata": "Q135023024"
+ },
+ {
+  "ids": {
    "igdb": "furydough",
    "steam": "2350880"
   },
@@ -1028,11 +1036,27 @@
  },
  {
   "ids": {
+   "igdb": "charoite-into-the-deep",
+   "steam": "2941230"
+  },
+  "label_en": "Charoite into the Deep",
+  "wikidata": "Q135053024"
+ },
+ {
+  "ids": {
    "igdb": "flame-protector-sliding-kill",
    "steam": "2972830"
   },
   "label_en": "FlameProtector-SlidingKill",
   "wikidata": "Q135054024"
+ },
+ {
+  "ids": {
+   "igdb": "freakshow--1",
+   "steam": "3028930"
+  },
+  "label_en": "FreakShow",
+  "wikidata": "Q135056024"
  },
  {
   "ids": {
@@ -1101,6 +1125,14 @@
  },
  {
   "ids": {
+   "igdb": "aeschylus-death",
+   "steam": "3397590"
+  },
+  "label_en": "Aeschylus: Death",
+  "wikidata": "Q135072024"
+ },
+ {
+  "ids": {
    "steam": "3431380"
   },
   "label_en": "Dark Genesis",
@@ -1114,6 +1146,14 @@
   },
   "label_en": "FIND ALL: Bunker",
   "wikidata": "Q135076024"
+ },
+ {
+  "ids": {
+   "igdb": "dark-erosion-endless-siege",
+   "steam": "3624520"
+  },
+  "label_en": "Dark Erosion: Endless Siege",
+  "wikidata": "Q135078024"
  },
  {
   "ids": {
@@ -1165,6 +1205,14 @@
   "wikidata": "Q139969024"
  },
  {
+  "ids": {
+   "igdb": "dinghai-the-ocean-pillar",
+   "steam": "4542740"
+  },
+  "label_en": "Dinghai: The Ocean Pillar",
+  "wikidata": "Q140130024"
+ },
+ {
   "label_en": "Magic Tiles 3",
   "wikidata": "Q140363024"
  },
@@ -1194,5 +1242,21 @@
   },
   "label_en": "Hook Party Arena",
   "wikidata": "Q141482024"
+ },
+ {
+  "ids": {
+   "igdb": "funnel-runners",
+   "steam": "3712080"
+  },
+  "label_en": "Funnel Runners",
+  "wikidata": "Q142313024"
+ },
+ {
+  "ids": {
+   "igdb": "sms-returns",
+   "steam": "4670920"
+  },
+  "label_en": "SMS Returns",
+  "wikidata": "Q142317024"
  }
 ]

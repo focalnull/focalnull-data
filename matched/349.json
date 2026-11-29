@@ -876,6 +876,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "167323",
+   "igdb": "hyper-team-recon",
+   "mobygames": "248313",
+   "steam": "1380990"
+  },
+  "label_en": "Hyper Team Recon",
+  "wikidata": "Q134981349"
+ },
+ {
+  "ids": {
    "igdb": "angry-emoji-the-game",
    "steam": "1430280"
   },
@@ -1036,6 +1046,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "150100",
+   "igdb": "stonemachia",
+   "pcgamingwiki": "Stonemachia",
+   "steam": "2982610"
+  },
+  "label_en": "Stonemachia",
+  "wikidata": "Q135054349"
+ },
+ {
+  "ids": {
    "igdb": "grove-grown-guardians",
    "steam": "3037550"
   },
@@ -1053,11 +1073,27 @@
  },
  {
   "ids": {
+   "igdb": "real-life-flappy-bird",
+   "steam": "3305070"
+  },
+  "label_en": "Real Life Flappy Bird",
+  "wikidata": "Q135065349"
+ },
+ {
+  "ids": {
    "igdb": "templar--1",
    "steam": "3337340"
   },
   "label_en": "Templar",
   "wikidata": "Q135066349"
+ },
+ {
+  "ids": {
+   "igdb": "few-shall-return",
+   "steam": "3377400"
+  },
+  "label_en": "Few Shall Return",
+  "wikidata": "Q135071349"
  },
  {
   "ids": {
@@ -1082,6 +1118,22 @@
   },
   "label_en": "Cyber Revolution",
   "wikidata": "Q135075349"
+ },
+ {
+  "ids": {
+   "igdb": "rock-and-scroll",
+   "steam": "3596410"
+  },
+  "label_en": "Rock and Scroll",
+  "wikidata": "Q135077349"
+ },
+ {
+  "ids": {
+   "igdb": "skull-hotel",
+   "steam": "3739730"
+  },
+  "label_en": "Skull Hotel",
+  "wikidata": "Q135080349"
  },
  {
   "ids": {
@@ -1139,5 +1191,21 @@
  {
   "label_en": "Asthma Heroes",
   "wikidata": "Q141889349"
+ },
+ {
+  "ids": {
+   "igdb": "mold-on-pizza",
+   "steam": "387870"
+  },
+  "label_en": "Mold on Pizza",
+  "wikidata": "Q142316349"
+ },
+ {
+  "ids": {
+   "igdb": "the-name-i-wear",
+   "steam": "4196120"
+  },
+  "label_en": "The Name I Wear",
+  "wikidata": "Q142317349"
  }
 ]

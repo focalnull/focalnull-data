@@ -1082,6 +1082,14 @@
  },
  {
   "ids": {
+   "igdb": "abrasion",
+   "steam": "3034670"
+  },
+  "label_en": "Abrasion",
+  "wikidata": "Q135056230"
+ },
+ {
+  "ids": {
    "igdb": "capers-vs-pirates",
    "steam": "3067370"
   },
@@ -1122,11 +1130,27 @@
  },
  {
   "ids": {
+   "igdb": "the-panopticon",
+   "steam": "3301930"
+  },
+  "label_en": "The Panopticon",
+  "wikidata": "Q135065230"
+ },
+ {
+  "ids": {
    "igdb": "the-dream--2",
    "steam": "3333840"
   },
   "label_en": "The Dream",
   "wikidata": "Q135066230"
+ },
+ {
+  "ids": {
+   "igdb": "fireside-fables",
+   "steam": "3365560"
+  },
+  "label_en": "Fireside Fables: Cozy Narrative Adventure!",
+  "wikidata": "Q135067230"
  },
  {
   "ids": {
@@ -1244,5 +1268,21 @@
   "enwiki": "Senxin Aleste",
   "label_en": "Senxin Aleste",
   "wikidata": "Q141696230"
+ },
+ {
+  "ids": {
+   "igdb": "sudoku-mansion",
+   "steam": "5005590"
+  },
+  "label_en": "Sudoku Mansion",
+  "wikidata": "Q142316230"
+ },
+ {
+  "ids": {
+   "igdb": "hidden-objects-items-find",
+   "steam": "4663660"
+  },
+  "label_en": "Hidden Objects: Items Find",
+  "wikidata": "Q142317230"
  }
 ]

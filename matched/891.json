@@ -195,6 +195,7 @@
   "ids": {
    "howlongtobeat": "8915",
    "igdb": "spellcasting-101-sorcerers-get-all-the-girls",
+   "metacritic": "spellcasting-101-sorcerers-get-all-the-girls",
    "mobygames": "1027",
    "pcgamingwiki": "Spellcasting_101:_Sorcerers_Get_All_the_Girls"
   },
@@ -1232,6 +1233,14 @@
  },
  {
   "ids": {
+   "igdb": "quest-of-dungeloria",
+   "steam": "2623580"
+  },
+  "label_en": "Quest of Dungeloria",
+  "wikidata": "Q135043891"
+ },
+ {
+  "ids": {
    "igdb": "whale-game-online--1",
    "steam": "2661210"
   },
@@ -1466,5 +1475,28 @@
   },
   "label_en": "Exit Path",
   "wikidata": "Q142209891"
+ },
+ {
+  "ids": {
+   "mobygames": "14583"
+  },
+  "label_en": "Vegas Tycoon",
+  "wikidata": "Q142306891"
+ },
+ {
+  "ids": {
+   "igdb": "my-beautiful-faraway-please-dont-be-cruel-to-me",
+   "steam": "4516190"
+  },
+  "label_en": "My Beautiful Faraway, Please Don't Be Cruel to Me",
+  "wikidata": "Q142315891"
+ },
+ {
+  "ids": {
+   "igdb": "func-key",
+   "steam": "4268590"
+  },
+  "label_en": "Func Key",
+  "wikidata": "Q142316891"
  }
 ]

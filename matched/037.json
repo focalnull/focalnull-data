@@ -348,6 +348,17 @@
  },
  {
   "ids": {
+   "gog": "game/brassheart",
+   "howlongtobeat": "127939",
+   "igdb": "brassheart",
+   "pcgamingwiki": "Brassheart",
+   "steam": "1072550"
+  },
+  "label_en": "Brassheart",
+  "wikidata": "Q106564037"
+ },
+ {
+  "ids": {
    "igdb": "i-damiano-the-wizard-of-partestrada",
    "mobygames": "21461"
   },
@@ -908,6 +919,17 @@
   "wikidata": "Q134969037"
  },
  {
+  "enwiki": "Radiolight",
+  "ids": {
+   "gog": "game/radiolight",
+   "igdb": "radiolight",
+   "mobygames": "252657",
+   "steam": "1342690"
+  },
+  "label_en": "Radiolight",
+  "wikidata": "Q134981037"
+ },
+ {
   "ids": {
    "steam": "1394090"
   },
@@ -946,6 +968,15 @@
   },
   "label_en": "DIRECT CONTACT",
   "wikidata": "Q135019037"
+ },
+ {
+  "ids": {
+   "gog": "game/heart_abyss",
+   "igdb": "heart-abyss",
+   "steam": "1892100"
+  },
+  "label_en": "HEART ABYSS",
+  "wikidata": "Q135021037"
  },
  {
   "ids": {
@@ -1037,6 +1068,14 @@
   },
   "label_en": "I am immortal here",
   "wikidata": "Q135057037"
+ },
+ {
+  "ids": {
+   "igdb": "dragon-spot",
+   "steam": "3092560"
+  },
+  "label_en": "Dragon Spot: Cozy Puzzle Builder",
+  "wikidata": "Q135058037"
  },
  {
   "ids": {
@@ -1214,5 +1253,21 @@
   },
   "label_en": "Hentai Haruko",
   "wikidata": "Q141481037"
+ },
+ {
+  "ids": {
+   "igdb": "20-more-somehow-even-smaller-mazes",
+   "steam": "4428890"
+  },
+  "label_en": "20 More, Somehow Even Smaller, Mazes",
+  "wikidata": "Q142313037"
+ },
+ {
+  "ids": {
+   "igdb": "crystal-breaker-inc",
+   "steam": "4646020"
+  },
+  "label_en": "Crystal Breaker Inc.",
+  "wikidata": "Q142317037"
  }
 ]

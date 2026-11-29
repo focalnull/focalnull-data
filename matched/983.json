@@ -1068,6 +1068,22 @@
  },
  {
   "ids": {
+   "igdb": "folk-emerging",
+   "steam": "2275300"
+  },
+  "label_en": "Folk Emerging",
+  "wikidata": "Q135025983"
+ },
+ {
+  "ids": {
+   "igdb": "super-10-pin",
+   "steam": "2383820"
+  },
+  "label_en": "Super 10 Pin",
+  "wikidata": "Q135029983"
+ },
+ {
+  "ids": {
    "howlongtobeat": "143995",
    "steam": "2412410"
   },
@@ -1089,6 +1105,22 @@
   },
   "label_en": "Cuckies & Cream: Maids for Milking",
   "wikidata": "Q135042983"
+ },
+ {
+  "ids": {
+   "igdb": "temple-of-the-green-moon",
+   "steam": "2628060"
+  },
+  "label_en": "Temple of the Green Moon",
+  "wikidata": "Q135043983"
+ },
+ {
+  "ids": {
+   "igdb": "rancher-a-new-life",
+   "steam": "2665250"
+  },
+  "label_en": "Rancher: A new life",
+  "wikidata": "Q135044983"
  },
  {
   "ids": {
@@ -1114,6 +1146,15 @@
   },
   "label_en": "HOLE",
   "wikidata": "Q135053983"
+ },
+ {
+  "ids": {
+   "igdb": "project-solaris",
+   "pcgamingwiki": "Project_Solaris",
+   "steam": "3002740"
+  },
+  "label_en": "Project Solaris",
+  "wikidata": "Q135054983"
  },
  {
   "ids": {
@@ -1186,6 +1227,14 @@
  },
  {
   "ids": {
+   "igdb": "sometimes-toast-is-ok",
+   "steam": "3502020"
+  },
+  "label_en": "Sometimes Toast is O.K.",
+  "wikidata": "Q135074983"
+ },
+ {
+  "ids": {
    "epic": "labyban-5a596d",
    "igdb": "labyban",
    "mobygames": "243380",
@@ -1193,6 +1242,14 @@
   },
   "label_en": "LABYBAN",
   "wikidata": "Q135075983"
+ },
+ {
+  "ids": {
+   "igdb": "snowfalls-mystery",
+   "steam": "3582360"
+  },
+  "label_en": "Snowfall's Mystery",
+  "wikidata": "Q135076983"
  },
  {
   "ids": {
@@ -1257,5 +1314,21 @@
  {
   "label_en": "Abismo",
   "wikidata": "Q141981983"
+ },
+ {
+  "ids": {
+   "igdb": "cinderwake",
+   "steam": "5404010"
+  },
+  "label_en": "Cinderwake",
+  "wikidata": "Q142313983"
+ },
+ {
+  "ids": {
+   "igdb": "camp-whittlewood",
+   "steam": "4813190"
+  },
+  "label_en": "Camp Whittlewood",
+  "wikidata": "Q142316983"
  }
 ]

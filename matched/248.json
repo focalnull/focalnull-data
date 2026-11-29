@@ -855,6 +855,14 @@
  },
  {
   "ids": {
+   "igdb": "tiny-vikings",
+   "steam": "1591560"
+  },
+  "label_en": "Tiny Vikings",
+  "wikidata": "Q134992248"
+ },
+ {
+  "ids": {
    "igdb": "life-as-designed",
    "steam": "1602570"
   },
@@ -945,6 +953,14 @@
  },
  {
   "ids": {
+   "igdb": "pirates-rogues-fortune",
+   "steam": "2423280"
+  },
+  "label_en": "Pirates - Rogue's Fortune",
+  "wikidata": "Q135031248"
+ },
+ {
+  "ids": {
    "igdb": "spacetron",
    "steam": "2461080"
   },
@@ -965,6 +981,14 @@
   },
   "label_en": "Laruaville 3",
   "wikidata": "Q135034248"
+ },
+ {
+  "ids": {
+   "igdb": "afallon",
+   "steam": "2597810"
+  },
+  "label_en": "Afallon",
+  "wikidata": "Q135043248"
  },
  {
   "ids": {
@@ -1021,6 +1045,14 @@
   },
   "label_en": "SGS Imjin War",
   "wikidata": "Q135056248"
+ },
+ {
+  "ids": {
+   "igdb": "forbidden-offering",
+   "steam": "3067680"
+  },
+  "label_en": "Forbidden Offering",
+  "wikidata": "Q135057248"
  },
  {
   "ids": {
@@ -1187,5 +1219,21 @@
   },
   "label_en": "Encryption",
   "wikidata": "Q141955248"
+ },
+ {
+  "ids": {
+   "igdb": "seek-girl-vi",
+   "steam": "1419730"
+  },
+  "label_en": "Seek Girl Ⅵ",
+  "wikidata": "Q142313248"
+ },
+ {
+  "ids": {
+   "igdb": "cry-of-monster",
+   "steam": "3766920"
+  },
+  "label_en": "Cry of Monster",
+  "wikidata": "Q142317248"
  }
 ]

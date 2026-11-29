@@ -703,6 +703,14 @@
  },
  {
   "ids": {
+   "igdb": "grimdark-survivors",
+   "steam": "2192780"
+  },
+  "label_en": "Grimdark Survivors",
+  "wikidata": "Q135015371"
+ },
+ {
+  "ids": {
    "steam": "2238230"
   },
   "label_en": "Akrivos VIP",
@@ -732,6 +740,14 @@
   },
   "label_en": "The Ball 2",
   "wikidata": "Q135021371"
+ },
+ {
+  "ids": {
+   "igdb": "bulb-boy-2-jar-of-despair",
+   "steam": "1717400"
+  },
+  "label_en": "Bulb Boy 2: Jar of Despair",
+  "wikidata": "Q135023371"
  },
  {
   "ids": {
@@ -781,6 +797,14 @@
   },
   "label_en": "The World's Hardest Game - On Steam",
   "wikidata": "Q135042371"
+ },
+ {
+  "ids": {
+   "igdb": "humans-are-not-that-against-lizardwomen-2--1",
+   "steam": "2642840"
+  },
+  "label_en": "Humans are not that against Lizardwomen 2",
+  "wikidata": "Q135044371"
  },
  {
   "ids": {
@@ -897,6 +921,14 @@
  },
  {
   "ids": {
+   "igdb": "cubeycollect",
+   "steam": "3305920"
+  },
+  "label_en": "CubeyCollect",
+  "wikidata": "Q135065371"
+ },
+ {
+  "ids": {
    "igdb": "suddenly-meow-christmas",
    "steam": "3337870"
   },
@@ -960,6 +992,14 @@
  },
  {
   "ids": {
+   "igdb": "sectoris-sky",
+   "steam": "3684120"
+  },
+  "label_en": "Sectoris Sky",
+  "wikidata": "Q135079371"
+ },
+ {
+  "ids": {
    "igdb": "lost-in-the-backrooms--1",
    "steam": "2127590"
   },
@@ -990,5 +1030,21 @@
   },
   "label_en": "SCP: The Beginning",
   "wikidata": "Q141481371"
+ },
+ {
+  "ids": {
+   "igdb": "woman-simulator",
+   "steam": "4072240"
+  },
+  "label_en": "Woman Simulator",
+  "wikidata": "Q142313371"
+ },
+ {
+  "ids": {
+   "igdb": "blueblood-arena--1",
+   "steam": "3689030"
+  },
+  "label_en": "Blueblood Arena",
+  "wikidata": "Q142317371"
  }
 ]

@@ -1040,6 +1040,23 @@
  },
  {
   "ids": {
+   "igdb": "nature--3",
+   "steam": "1926610"
+  },
+  "label_en": "Nature",
+  "wikidata": "Q135021649"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "112970",
+   "igdb": "among-the-trolls",
+   "steam": "1675260"
+  },
+  "label_en": "Among the Trolls",
+  "wikidata": "Q135022649"
+ },
+ {
+  "ids": {
    "igdb": "hentai-beach--1",
    "steam": "2262190"
   },
@@ -1145,6 +1162,14 @@
  },
  {
   "ids": {
+   "igdb": "project-x-light-years",
+   "steam": "3080530"
+  },
+  "label_en": "Project X: Light Years",
+  "wikidata": "Q135057649"
+ },
+ {
+  "ids": {
    "steam": "3139250"
   },
   "label_en": "Time of War - Airstrike",
@@ -1175,6 +1200,14 @@
  },
  {
   "ids": {
+   "igdb": "aralunis",
+   "steam": "3346420"
+  },
+  "label_en": "Aralunis",
+  "wikidata": "Q135066649"
+ },
+ {
+  "ids": {
    "steam": "3386240"
   },
   "label_en": "Chinese overtime",
@@ -1187,6 +1220,14 @@
   },
   "label_en": "Fisher Idle",
   "wikidata": "Q135073649"
+ },
+ {
+  "ids": {
+   "igdb": "tainted-pools",
+   "steam": "3568550"
+  },
+  "label_en": "Tainted Pools",
+  "wikidata": "Q135076649"
  },
  {
   "ids": {

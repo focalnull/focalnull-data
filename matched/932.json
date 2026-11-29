@@ -890,6 +890,14 @@
  },
  {
   "ids": {
+   "igdb": "choppa-rescue-rivals",
+   "steam": "1173100"
+  },
+  "label_en": "Choppa: Rescue Rivals",
+  "wikidata": "Q134967932"
+ },
+ {
+  "ids": {
    "howlongtobeat": "78232",
    "steam": "1308870"
   },
@@ -1057,6 +1065,14 @@
  },
  {
   "ids": {
+   "igdb": "drft",
+   "steam": "2968670"
+  },
+  "label_en": "DRFT",
+  "wikidata": "Q135053932"
+ },
+ {
+  "ids": {
    "igdb": "bustafellows-season-2",
    "steam": "3026310"
   },
@@ -1097,6 +1113,14 @@
  },
  {
   "ids": {
+   "igdb": "water-maid",
+   "steam": "3175580"
+  },
+  "label_en": "Water Maid",
+  "wikidata": "Q135060932"
+ },
+ {
+  "ids": {
    "steam": "3235580"
   },
   "label_en": "Local Opera",
@@ -1121,10 +1145,44 @@
  },
  {
   "ids": {
+   "gog": "game/worldwide_rush",
+   "igdb": "worldwide-rush",
+   "steam": "3325500"
+  },
+  "label_en": "Worldwide Rush",
+  "wikidata": "Q135065932"
+ },
+ {
+  "ids": {
    "steam": "3355990"
   },
   "label_en": "Lunar Miner",
   "wikidata": "Q135066932"
+ },
+ {
+  "ids": {
+   "epic": "tellers-duty-ce2c9c",
+   "igdb": "tellers-duty",
+   "steam": "3428570"
+  },
+  "label_en": "Teller's Duty",
+  "wikidata": "Q135072932"
+ },
+ {
+  "ids": {
+   "igdb": "basketball-simulator--1",
+   "steam": "3499820"
+  },
+  "label_en": "Basketball Simulator",
+  "wikidata": "Q135074932"
+ },
+ {
+  "ids": {
+   "igdb": "tales-of-klodan",
+   "steam": "3539600"
+  },
+  "label_en": "Tales of Klodan",
+  "wikidata": "Q135075932"
  },
  {
   "ids": {
@@ -1214,5 +1272,29 @@
   },
   "label_en": "Wriggle Apple 2",
   "wikidata": "Q141481932"
+ },
+ {
+  "ids": {
+   "igdb": "the-haunted-building--1",
+   "steam": "2376540"
+  },
+  "label_en": "The Haunted Building",
+  "wikidata": "Q142313932"
+ },
+ {
+  "ids": {
+   "igdb": "scopecreep",
+   "steam": "3595710"
+  },
+  "label_en": "Scopecreep",
+  "wikidata": "Q142315932"
+ },
+ {
+  "ids": {
+   "igdb": "king-of-light",
+   "steam": "2259740"
+  },
+  "label_en": "King of Light",
+  "wikidata": "Q142316932"
  }
 ]

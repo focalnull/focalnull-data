@@ -1066,6 +1066,15 @@
  },
  {
   "ids": {
+   "igdb": "carnival-massacre--1",
+   "pcgamingwiki": "Carnival_Massacre",
+   "steam": "2304730"
+  },
+  "label_en": "Carnival Massacre",
+  "wikidata": "Q135026655"
+ },
+ {
+  "ids": {
    "howlongtobeat": "128383",
    "igdb": "night-of-horror",
    "steam": "2399770"
@@ -1246,6 +1255,14 @@
  },
  {
   "ids": {
+   "igdb": "zombie-liminal-fishing",
+   "steam": "3419660"
+  },
+  "label_en": "Zombie Liminal Fishing",
+  "wikidata": "Q135072655"
+ },
+ {
+  "ids": {
    "steam": "3449950"
   },
   "label_en": "A Tale Of Petty Wizard",
@@ -1274,6 +1291,14 @@
   },
   "label_en": "The Last Bloom",
   "wikidata": "Q135076655"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-fireman",
+   "steam": "3608290"
+  },
+  "label_en": "The Last Fireman",
+  "wikidata": "Q135077655"
  },
  {
   "ids": {
@@ -1342,5 +1367,13 @@
   },
   "label_en": "Sky Up",
   "wikidata": "Q141481655"
+ },
+ {
+  "ids": {
+   "igdb": "eternal-afternoon",
+   "steam": "3924170"
+  },
+  "label_en": "Eternal Afternoon",
+  "wikidata": "Q142313655"
  }
 ]

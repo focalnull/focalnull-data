@@ -1166,6 +1166,14 @@
  },
  {
   "ids": {
+   "igdb": "gloopalaxy",
+   "steam": "3496970"
+  },
+  "label_en": "GLOOPALAXY",
+  "wikidata": "Q135074869"
+ },
+ {
+  "ids": {
    "steam": "3537830"
   },
   "label_en": "Echoes of the Architects: Prologue",
@@ -1270,5 +1278,13 @@
  {
   "label_en": "Nurse Witch Komugi-chan: Magikarte",
   "wikidata": "Q141575869"
+ },
+ {
+  "ids": {
+   "igdb": "no-murders-in-grimwick",
+   "steam": "5198670"
+  },
+  "label_en": "No Murders in Grimwick",
+  "wikidata": "Q142317869"
  }
 ]

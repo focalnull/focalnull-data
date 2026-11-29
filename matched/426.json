@@ -1088,6 +1088,14 @@
  },
  {
   "ids": {
+   "igdb": "bennys-backrooms",
+   "steam": "2562390"
+  },
+  "label_en": "Bennys Backrooms",
+  "wikidata": "Q135042426"
+ },
+ {
+  "ids": {
    "igdb": "adult-puzzle-my-pretty-neighbor-chloe",
    "mobygames": "220036",
    "steam": "2603440"
@@ -1256,5 +1264,13 @@
   },
   "label_en": "The Cats of Monte Cristo",
   "wikidata": "Q141481426"
+ },
+ {
+  "ids": {
+   "igdb": "serra-de-deus",
+   "steam": "3868630"
+  },
+  "label_en": "Serra de Deus",
+  "wikidata": "Q142317426"
  }
 ]

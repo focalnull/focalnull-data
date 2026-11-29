@@ -1055,6 +1055,14 @@
  },
  {
   "ids": {
+   "igdb": "combat-kart",
+   "steam": "2399430"
+  },
+  "label_en": "Combat Kart",
+  "wikidata": "Q135030653"
+ },
+ {
+  "ids": {
    "mobygames": "220218",
    "steam": "2438540"
   },
@@ -1102,6 +1110,23 @@
   },
   "label_en": "Animal Race Run VR",
   "wikidata": "Q135047653"
+ },
+ {
+  "ids": {
+   "igdb": "the-magus-circle",
+   "pcgamingwiki": "The_Magus_Circle",
+   "steam": "2796640"
+  },
+  "label_en": "The Magus Circle",
+  "wikidata": "Q135048653"
+ },
+ {
+  "ids": {
+   "igdb": "sixth-force",
+   "steam": "2830090"
+  },
+  "label_en": "Sixth Force",
+  "wikidata": "Q135049653"
  },
  {
   "ids": {
@@ -1198,6 +1223,22 @@
  },
  {
   "ids": {
+   "igdb": "trackastrophe",
+   "steam": "3419850"
+  },
+  "label_en": "Trackastrophe!",
+  "wikidata": "Q135072653"
+ },
+ {
+  "ids": {
+   "igdb": "craftae",
+   "steam": "3488580"
+  },
+  "label_en": "CrafTAE",
+  "wikidata": "Q135074653"
+ },
+ {
+  "ids": {
    "igdb": "dragon-attack-mythologies-a-night-wolf-revenge",
    "steam": "3527910"
   },
@@ -1211,6 +1252,14 @@
   },
   "label_en": "Welcome to the Chop House",
   "wikidata": "Q135076653"
+ },
+ {
+  "ids": {
+   "igdb": "yandere-maid-love-crazed-maid",
+   "steam": "3607850"
+  },
+  "label_en": "Yandere Maid~Love-Crazed Maid~",
+  "wikidata": "Q135077653"
  },
  {
   "ids": {
@@ -1278,5 +1327,13 @@
   },
   "label_en": "Deck Beasts",
   "wikidata": "Q141573653"
+ },
+ {
+  "ids": {
+   "igdb": "wasteland-bites",
+   "steam": "3748640"
+  },
+  "label_en": "Wasteland Bites",
+  "wikidata": "Q142313653"
  }
 ]

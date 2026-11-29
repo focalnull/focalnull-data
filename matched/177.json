@@ -1024,6 +1024,14 @@
  },
  {
   "ids": {
+   "igdb": "dollhouse-of-dead",
+   "steam": "2977810"
+  },
+  "label_en": "Dollhouse of Dead",
+  "wikidata": "Q135054177"
+ },
+ {
+  "ids": {
    "igdb": "sheepherds--1",
    "steam": "3006280"
   },
@@ -1069,6 +1077,14 @@
  },
  {
   "ids": {
+   "igdb": "sidecar-evolution-2025",
+   "steam": "3273670"
+  },
+  "label_en": "Sidecar Evolution 2025",
+  "wikidata": "Q135064177"
+ },
+ {
+  "ids": {
    "howlongtobeat": "165235",
    "igdb": "bricks-over-blocks--1",
    "steam": "3300510"
@@ -1107,6 +1123,22 @@
   },
   "label_en": "Screen Cat",
   "wikidata": "Q135072177"
+ },
+ {
+  "ids": {
+   "igdb": "hayo-and-the-emporium",
+   "steam": "3589350"
+  },
+  "label_en": "Hayo and the Emporium",
+  "wikidata": "Q135077177"
+ },
+ {
+  "ids": {
+   "igdb": "nightlings",
+   "steam": "3631250"
+  },
+  "label_en": "Nightlings",
+  "wikidata": "Q135078177"
  },
  {
   "ids": {
@@ -1195,5 +1227,30 @@
   },
   "label_en": "Bill & Ted's Excellent Adventure: Arcade",
   "wikidata": "Q142145177"
+ },
+ {
+  "ids": {
+   "epic": "mandateorder-fee242",
+   "igdb": "mandate-order",
+   "steam": "1733690"
+  },
+  "label_en": "Mandate Order",
+  "wikidata": "Q142313177"
+ },
+ {
+  "ids": {
+   "igdb": "goblin-goopmaxxing",
+   "steam": "4107470"
+  },
+  "label_en": "Goblin Goopmaxxing",
+  "wikidata": "Q142314177"
+ },
+ {
+  "ids": {
+   "igdb": "changgwi",
+   "steam": "3669940"
+  },
+  "label_en": "Changgwi",
+  "wikidata": "Q142317177"
  }
 ]

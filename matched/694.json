@@ -910,6 +910,14 @@
  },
  {
   "ids": {
+   "igdb": "lord-o-pirates",
+   "steam": "2377620"
+  },
+  "label_en": "Lord O' Pirates",
+  "wikidata": "Q135029694"
+ },
+ {
+  "ids": {
    "igdb": "pyrami-head",
    "steam": "2401450"
   },
@@ -932,6 +940,14 @@
   },
   "label_en": "Mow VR: Challenge Your Limits",
   "wikidata": "Q135042694"
+ },
+ {
+  "ids": {
+   "igdb": "2007",
+   "steam": "2761160"
+  },
+  "label_en": "2007",
+  "wikidata": "Q135047694"
  },
  {
   "ids": {
@@ -984,6 +1000,14 @@
   },
   "label_en": "Chained Runes",
   "wikidata": "Q135053694"
+ },
+ {
+  "ids": {
+   "igdb": "the-heavens",
+   "steam": "2992980"
+  },
+  "label_en": "The Heavens",
+  "wikidata": "Q135054694"
  },
  {
   "ids": {
@@ -1060,6 +1084,22 @@
  },
  {
   "ids": {
+   "igdb": "papercut-art-gallery-nature-ii",
+   "steam": "3652960"
+  },
+  "label_en": "Papercut Art Gallery-Nature II",
+  "wikidata": "Q135078694"
+ },
+ {
+  "ids": {
+   "igdb": "mythscroll",
+   "steam": "3700080"
+  },
+  "label_en": "Mythscroll",
+  "wikidata": "Q135079694"
+ },
+ {
+  "ids": {
    "igdb": "oldtail",
    "pcgamingwiki": "OldTail",
    "steam": "813920"
@@ -1110,10 +1150,26 @@
  },
  {
   "ids": {
+   "igdb": "fechtbucher",
+   "steam": "3887120"
+  },
+  "label_en": "Fechtbucher",
+  "wikidata": "Q141480694"
+ },
+ {
+  "ids": {
    "igdb": "x-ray-2d",
    "steam": "4712950"
   },
   "label_en": "X-Ray 2D",
   "wikidata": "Q141481694"
+ },
+ {
+  "ids": {
+   "igdb": "mushroom-simulator-co-op",
+   "steam": "4565430"
+  },
+  "label_en": "Mushroom Simulator Co-op",
+  "wikidata": "Q142316694"
  }
 ]

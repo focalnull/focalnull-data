@@ -900,6 +900,14 @@
  },
  {
   "ids": {
+   "igdb": "heistfest",
+   "steam": "1451220"
+  },
+  "label_en": "Heistfest",
+  "wikidata": "Q134990511"
+ },
+ {
+  "ids": {
    "igdb": "replay-a-puzzle-game",
    "steam": "1560730"
   },
@@ -961,6 +969,14 @@
   },
   "label_en": "Do Not Press The Button (Or You'll Delete The Multiverse)",
   "wikidata": "Q135027511"
+ },
+ {
+  "ids": {
+   "igdb": "the-left-behind",
+   "steam": "2433630"
+  },
+  "label_en": "The Left Behind",
+  "wikidata": "Q135031511"
  },
  {
   "ids": {
@@ -1213,5 +1229,13 @@
   },
   "label_en": "Noroi Ayashi: The ∞th Oddity",
   "wikidata": "Q141497511"
+ },
+ {
+  "ids": {
+   "igdb": "mr-rightaway",
+   "steam": "3048500"
+  },
+  "label_en": "Mr. Rightaway",
+  "wikidata": "Q142313511"
  }
 ]

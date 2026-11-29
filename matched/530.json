@@ -912,6 +912,30 @@
  },
  {
   "ids": {
+   "igdb": "a-chamber-of-stars",
+   "steam": "1624190"
+  },
+  "label_en": "A Chamber of Stars",
+  "wikidata": "Q134994530"
+ },
+ {
+  "ids": {
+   "igdb": "evard-the-hermit-through-fears",
+   "steam": "2148120"
+  },
+  "label_en": "Evard The Hermit: Through Fears",
+  "wikidata": "Q135014530"
+ },
+ {
+  "ids": {
+   "igdb": "leaf-blowing-simulator",
+   "steam": "2245210"
+  },
+  "label_en": "Leaf Blowing Simulator",
+  "wikidata": "Q135016530"
+ },
+ {
+  "ids": {
    "howlongtobeat": "131254",
    "igdb": "beneath-the-deep",
    "steam": "1863530"
@@ -926,6 +950,14 @@
   },
   "label_en": "THORN DEMON HUNTER",
   "wikidata": "Q135023530"
+ },
+ {
+  "ids": {
+   "igdb": "the-lilliput-workshop",
+   "steam": "1791580"
+  },
+  "label_en": "The Lilliput Workshop",
+  "wikidata": "Q135024530"
  },
  {
   "ids": {
@@ -960,6 +992,14 @@
   },
   "label_en": "100 Steps",
   "wikidata": "Q135029530"
+ },
+ {
+  "ids": {
+   "igdb": "welcome-to-mars-9",
+   "steam": "2434330"
+  },
+  "label_en": "Welcome To Mars 9",
+  "wikidata": "Q135031530"
  },
  {
   "ids": {
@@ -1068,6 +1108,22 @@
  },
  {
   "ids": {
+   "igdb": "necronegate",
+   "steam": "3044210"
+  },
+  "label_en": "Necro Negate",
+  "wikidata": "Q135056530"
+ },
+ {
+  "ids": {
+   "igdb": "escape-from-hadrians-wall",
+   "steam": "3105560"
+  },
+  "label_en": "Escape from Hadrian's Wall",
+  "wikidata": "Q135058530"
+ },
+ {
+  "ids": {
    "igdb": "market-empire-simulator",
    "steam": "3163840"
   },
@@ -1081,6 +1137,17 @@
   },
   "label_en": "SIGNAL: Uncharted Lands",
   "wikidata": "Q135061530"
+ },
+ {
+  "ids": {
+   "epic": "wild-west-pioneers-a9a09c",
+   "gog": "game/wild_west_pioneers",
+   "igdb": "wild-west-pioneers",
+   "pcgamingwiki": "Wild_West_Pioneers",
+   "steam": "3222640"
+  },
+  "label_en": "Wild West Pioneers",
+  "wikidata": "Q135062530"
  },
  {
   "ids": {
@@ -1150,6 +1217,24 @@
  },
  {
   "ids": {
+   "igdb": "modulus-factory-automation",
+   "steam": "2779120"
+  },
+  "label_en": "Modulus",
+  "wikidata": "Q135081530"
+ },
+ {
+  "enwiki": "Bus Simulator 27",
+  "ids": {
+   "epic": "meerkat-b34229",
+   "igdb": "bus-simulator-27",
+   "steam": "2397320"
+  },
+  "label_en": "Bus Simulator 27",
+  "wikidata": "Q135419530"
+ },
+ {
+  "ids": {
    "igdb": "castle-kingdom-wars",
    "steam": "2284390"
   },
@@ -1196,5 +1281,21 @@
   },
   "label_en": "Overwords: Infinity",
   "wikidata": "Q141481530"
+ },
+ {
+  "ids": {
+   "igdb": "zombie-assault-resurgence",
+   "steam": "2747660"
+  },
+  "label_en": "Zombie Assault: Resurgence",
+  "wikidata": "Q142313530"
+ },
+ {
+  "ids": {
+   "igdb": "monstro-maestro",
+   "steam": "2969590"
+  },
+  "label_en": "Monstro Maestro",
+  "wikidata": "Q142317530"
  }
 ]

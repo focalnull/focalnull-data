@@ -1140,6 +1140,14 @@
  },
  {
   "ids": {
+   "igdb": "dont-lose-aggro",
+   "steam": "3079160"
+  },
+  "label_en": "Don't Lose Aggro",
+  "wikidata": "Q135057606"
+ },
+ {
+  "ids": {
    "igdb": "holy-heroes",
    "steam": "3107270"
   },
@@ -1182,12 +1190,28 @@
  },
  {
   "ids": {
+   "igdb": "faithfall",
+   "steam": "3418100"
+  },
+  "label_en": "Faithfall",
+  "wikidata": "Q135072606"
+ },
+ {
+  "ids": {
    "epic": "dball-46cd65",
    "igdb": "dball",
    "steam": "3486250"
   },
   "label_en": "DBall",
   "wikidata": "Q135074606"
+ },
+ {
+  "ids": {
+   "igdb": "galactic-pawns",
+   "steam": "3566940"
+  },
+  "label_en": "Galactic Pawns",
+  "wikidata": "Q135076606"
  },
  {
   "ids": {
@@ -1223,6 +1247,14 @@
  },
  {
   "ids": {
+   "igdb": "board-game-society",
+   "steam": "3037040"
+  },
+  "label_en": "Board Game Society",
+  "wikidata": "Q135081606"
+ },
+ {
+  "ids": {
    "igdb": "giant-bear-rampage",
    "steam": "1065850"
   },
@@ -1249,5 +1281,13 @@
   "enwiki": "Princess Maker: Legend of Another World",
   "label_en": "Princess Maker: Legend of Another World",
   "wikidata": "Q142107606"
+ },
+ {
+  "ids": {
+   "igdb": "unclean-water",
+   "steam": "4328400"
+  },
+  "label_en": "Unclean Water",
+  "wikidata": "Q142314606"
  }
 ]

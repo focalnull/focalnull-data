@@ -908,6 +908,14 @@
  },
  {
   "ids": {
+   "igdb": "bony-bones-adventures",
+   "steam": "2559520"
+  },
+  "label_en": "Bony Bones Adventures",
+  "wikidata": "Q135042336"
+ },
+ {
+  "ids": {
    "igdb": "blockjump",
    "steam": "2642040"
   },
@@ -1027,6 +1035,14 @@
  },
  {
   "ids": {
+   "igdb": "rhythm-storm",
+   "steam": "2135960"
+  },
+  "label_en": "Rhythm Storm",
+  "wikidata": "Q135081336"
+ },
+ {
+  "ids": {
    "igdb": "happy-saint-sheol",
    "steam": "2093610"
   },
@@ -1081,5 +1097,13 @@
   },
   "label_en": "Deleted Wiki: Clean Up the Lost Files",
   "wikidata": "Q141671336"
+ },
+ {
+  "ids": {
+   "igdb": "league-manager-2022",
+   "steam": "1745400"
+  },
+  "label_en": "League Manager 2022",
+  "wikidata": "Q142313336"
  }
 ]

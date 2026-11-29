@@ -931,6 +931,17 @@
  },
  {
   "ids": {
+   "epic": "ascent-of-ashes-b0df4c",
+   "gog": "game/ascent_of_ashes",
+   "howlongtobeat": "138286",
+   "igdb": "ascent-of-ashes",
+   "steam": "2209140"
+  },
+  "label_en": "Ascent of Ashes",
+  "wikidata": "Q135015748"
+ },
+ {
+  "ids": {
    "steam": "2006120"
   },
   "label_en": "GameZero",
@@ -1068,6 +1079,14 @@
  },
  {
   "ids": {
+   "igdb": "bermuda-survivor",
+   "steam": "2800280"
+  },
+  "label_en": "Bermuda Survivor",
+  "wikidata": "Q135048748"
+ },
+ {
+  "ids": {
    "igdb": "macau-midnight-madness",
    "mobygames": "220047",
    "steam": "2865850"
@@ -1106,6 +1125,22 @@
   },
   "label_en": "Fenced In",
   "wikidata": "Q135058748"
+ },
+ {
+  "ids": {
+   "igdb": "cat-me-if-you-can",
+   "steam": "3170490"
+  },
+  "label_en": "Cat Me If You Can",
+  "wikidata": "Q135060748"
+ },
+ {
+  "ids": {
+   "igdb": "dark-age-asunder",
+   "steam": "3200770"
+  },
+  "label_en": "Dark Age Asunder",
+  "wikidata": "Q135061748"
  },
  {
   "ids": {
@@ -1168,6 +1203,15 @@
   },
   "label_en": "Kollectomaniac",
   "wikidata": "Q135074748"
+ },
+ {
+  "ids": {
+   "epic": "lhea-and-the-word-spirit-c143f5",
+   "igdb": "lhea-and-the-word-spirit",
+   "steam": "3572530"
+  },
+  "label_en": "LHEA and the Word Spirit",
+  "wikidata": "Q135076748"
  },
  {
   "ids": {
@@ -1249,5 +1293,13 @@
   "enwiki": "Dark Planet (1983 video game)",
   "label_en": "Dark Planet",
   "wikidata": "Q141498748"
+ },
+ {
+  "ids": {
+   "igdb": "within-of-static-ashburg-rental",
+   "steam": "4092670"
+  },
+  "label_en": "Within of Static: Ashburg Rental",
+  "wikidata": "Q142316748"
  }
 ]

@@ -936,11 +936,29 @@
  },
  {
   "ids": {
+   "howlongtobeat": "151095",
+   "igdb": "moses-and-plato-last-train-to-clawville",
+   "steam": "2230450"
+  },
+  "label_en": "Moses & Plato - Last Train to Clawville",
+  "wikidata": "Q135016176"
+ },
+ {
+  "ids": {
    "igdb": "super-stereotypical-the-rise-of-indiemania",
    "steam": "1977270"
   },
   "label_en": "Super Indiemania",
   "wikidata": "Q135017176"
+ },
+ {
+  "ids": {
+   "igdb": "isopod-a-webbed-spin-off",
+   "mobygames": "243314",
+   "steam": "2053910"
+  },
+  "label_en": "Isopod: A Webbed Spin-off",
+  "wikidata": "Q135018176"
  },
  {
   "ids": {
@@ -1061,6 +1079,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "169154",
+   "igdb": "katanaut",
+   "pcgamingwiki": "Katanaut",
+   "steam": "3032830"
+  },
+  "label_en": "Katanaut",
+  "wikidata": "Q135056176"
+ },
+ {
+  "ids": {
    "igdb": "roll--2",
    "steam": "3065260"
   },
@@ -1074,6 +1102,14 @@
   },
   "label_en": "Zhouyi Six Lines Divination Game",
   "wikidata": "Q135058176"
+ },
+ {
+  "ids": {
+   "igdb": "koibito-no-nazo-lovers-enigma",
+   "steam": "3123540"
+  },
+  "label_en": "Lover's Enigma",
+  "wikidata": "Q135059176"
  },
  {
   "ids": {
@@ -1109,6 +1145,14 @@
  },
  {
   "ids": {
+   "igdb": "hypercar-evolution-2025",
+   "steam": "3273690"
+  },
+  "label_en": "Hypercar Evolution 2025",
+  "wikidata": "Q135064176"
+ },
+ {
+  "ids": {
    "igdb": "hidden-cats-of-atlantis",
    "mobygames": "234197",
    "steam": "3363630"
@@ -1133,10 +1177,26 @@
  },
  {
   "ids": {
+   "igdb": "abyss-kitchen",
+   "steam": "3508910"
+  },
+  "label_en": "Abyss Kitchen",
+  "wikidata": "Q135075176"
+ },
+ {
+  "ids": {
    "steam": "3550300"
   },
   "label_en": "Through the Trees",
   "wikidata": "Q135076176"
+ },
+ {
+  "ids": {
+   "igdb": "honorless",
+   "steam": "3631200"
+  },
+  "label_en": "HONORLESS!",
+  "wikidata": "Q135078176"
  },
  {
   "ids": {
@@ -1147,6 +1207,16 @@
   },
   "label_en": "Creatures Docking Station",
   "wikidata": "Q135081176"
+ },
+ {
+  "ids": {
+   "gog": "game/world_championship_boxing_manager_2",
+   "igdb": "world-championship-boxing-manager-2",
+   "pcgamingwiki": "World_Championship_Boxing_Manager_2",
+   "steam": "1903970"
+  },
+  "label_en": "World Championship Boxing Manager™ 2",
+  "wikidata": "Q135452176"
  },
  {
   "ids": {
@@ -1210,5 +1280,21 @@
   },
   "label_en": "Milki Delivery",
   "wikidata": "Q142220176"
+ },
+ {
+  "ids": {
+   "igdb": "drifter-star-evolution",
+   "steam": "4067130"
+  },
+  "label_en": "Drifter Star: Evolution",
+  "wikidata": "Q142313176"
+ },
+ {
+  "ids": {
+   "igdb": "wish-upon-a-cat",
+   "steam": "3857590"
+  },
+  "label_en": "Wish Upon a Cat",
+  "wikidata": "Q142314176"
  }
 ]

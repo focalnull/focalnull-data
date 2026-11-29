@@ -1029,6 +1029,14 @@
  },
  {
   "ids": {
+   "igdb": "suffocate",
+   "steam": "1965270"
+  },
+  "label_en": "SUFFOCATE",
+  "wikidata": "Q135016925"
+ },
+ {
+  "ids": {
    "igdb": "microbrewery-tycoon",
    "steam": "1827700"
   },
@@ -1212,6 +1220,14 @@
  },
  {
   "ids": {
+   "igdb": "magic-regrowth",
+   "steam": "3428310"
+  },
+  "label_en": "Magic Regrowth",
+  "wikidata": "Q135072925"
+ },
+ {
+  "ids": {
    "igdb": "18th-floor",
    "steam": "3459760"
   },
@@ -1227,11 +1243,27 @@
  },
  {
   "ids": {
+   "igdb": "zombie-epoch-deck-apocalypse",
+   "steam": "3579890"
+  },
+  "label_en": "Zombie Epoch:Deck Apocalypse",
+  "wikidata": "Q135076925"
+ },
+ {
+  "ids": {
    "igdb": "drone-simulator-smash-zombies",
    "steam": "3664710"
   },
   "label_en": "Drone Simulator: SMASH ZOMBIES",
   "wikidata": "Q135078925"
+ },
+ {
+  "ids": {
+   "igdb": "clash-of-rock-paper-scissors",
+   "steam": "3713160"
+  },
+  "label_en": "Clash of Rock Paper Scissors",
+  "wikidata": "Q135079925"
  },
  {
   "ids": {
@@ -1301,5 +1333,21 @@
   },
   "label_en": "Harvester vs. Zombies",
   "wikidata": "Q141481925"
+ },
+ {
+  "ids": {
+   "igdb": "idle-quest-simulator",
+   "steam": "4243380"
+  },
+  "label_en": "Idle Quest Simulator",
+  "wikidata": "Q142315925"
+ },
+ {
+  "ids": {
+   "igdb": "relief",
+   "steam": "3929330"
+  },
+  "label_en": "Relief",
+  "wikidata": "Q142316925"
  }
 ]

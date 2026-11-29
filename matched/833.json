@@ -1093,12 +1093,31 @@
  },
  {
   "ids": {
+   "igdb": "project-aurora",
+   "steam": "1646290"
+  },
+  "label_en": "Project: Aurora",
+  "wikidata": "Q134994833"
+ },
+ {
+  "ids": {
    "igdb": "ropu-barastu-no-x",
    "mobygames": "206789",
    "steam": "2165840"
   },
   "label_en": "Ropu Barastu No X",
   "wikidata": "Q135014833"
+ },
+ {
+  "ids": {
+   "epic": "sintopia-d3ac8c",
+   "gog": "game/sintopia",
+   "igdb": "sintopia",
+   "mobygames": "259383",
+   "steam": "2213700"
+  },
+  "label_en": "Sintopia",
+  "wikidata": "Q135015833"
  },
  {
   "ids": {
@@ -1156,6 +1175,14 @@
   },
   "label_en": "Please Be Kind To The Chickens",
   "wikidata": "Q135030833"
+ },
+ {
+  "ids": {
+   "igdb": "the-event",
+   "steam": "2444700"
+  },
+  "label_en": "The Event",
+  "wikidata": "Q135031833"
  },
  {
   "ids": {
@@ -1229,6 +1256,22 @@
  },
  {
   "ids": {
+   "igdb": "hogtie",
+   "steam": "3054330"
+  },
+  "label_en": "Hogtie",
+  "wikidata": "Q135056833"
+ },
+ {
+  "ids": {
+   "igdb": "feastopia",
+   "steam": "3085910"
+  },
+  "label_en": "Feastopia",
+  "wikidata": "Q135057833"
+ },
+ {
+  "ids": {
    "igdb": "princess-trouble",
    "steam": "3144500"
   },
@@ -1265,6 +1308,15 @@
   },
   "label_en": "Hyperborea",
   "wikidata": "Q135064833"
+ },
+ {
+  "ids": {
+   "gog": "game/the_adventures_of_tango_rio",
+   "igdb": "the-adventures-of-tango-rio",
+   "steam": "3321550"
+  },
+  "label_en": "The Adventures of Tango Rio",
+  "wikidata": "Q135065833"
  },
  {
   "ids": {
@@ -1313,11 +1365,28 @@
  },
  {
   "ids": {
+   "gog": "game/dark_adelita",
+   "igdb": "dark-adelita",
+   "steam": "3575650"
+  },
+  "label_en": "Dark Adelita",
+  "wikidata": "Q135076833"
+ },
+ {
+  "ids": {
    "igdb": "soulpactum",
    "steam": "3659050"
   },
   "label_en": "SoulPactum",
   "wikidata": "Q135078833"
+ },
+ {
+  "ids": {
+   "igdb": "copperfell",
+   "steam": "3708630"
+  },
+  "label_en": "Copperfell",
+  "wikidata": "Q135079833"
  },
  {
   "ids": {
@@ -1392,6 +1461,17 @@
  },
  {
   "ids": {
+   "gog": "game/tormentor",
+   "igdb": "tormentor",
+   "mobygames": "251551",
+   "pcgamingwiki": "Tormentor",
+   "steam": "1493440"
+  },
+  "label_en": "TORMENTOR",
+  "wikidata": "Q137362833"
+ },
+ {
+  "ids": {
    "igdb": "full-stride",
    "steam": "4181970"
   },
@@ -1422,5 +1502,13 @@
   },
   "label_en": "Death's Life 2",
   "wikidata": "Q141481833"
+ },
+ {
+  "ids": {
+   "igdb": "night-record-thin-walls",
+   "steam": "4652040"
+  },
+  "label_en": "Night Record: Thin Walls",
+  "wikidata": "Q142316833"
  }
 ]

@@ -874,6 +874,15 @@
  },
  {
   "ids": {
+   "igdb": "schrott",
+   "pcgamingwiki": "Schrott",
+   "steam": "2427070"
+  },
+  "label_en": "SCHROTT",
+  "wikidata": "Q135031338"
+ },
+ {
+  "ids": {
    "steam": "2464480"
   },
   "label_en": "Against Great Darkness Prologue",
@@ -989,6 +998,14 @@
  },
  {
   "ids": {
+   "igdb": "rune-ark",
+   "steam": "3128940"
+  },
+  "label_en": "Rune Ark",
+  "wikidata": "Q135059338"
+ },
+ {
+  "ids": {
    "igdb": "alpha-runner-2",
    "steam": "3217590"
   },
@@ -1034,6 +1051,15 @@
   },
   "label_en": "Hexcavator",
   "wikidata": "Q135073338"
+ },
+ {
+  "ids": {
+   "epic": "fortune-dcb815",
+   "igdb": "fortune",
+   "steam": "3595980"
+  },
+  "label_en": "Fortune",
+  "wikidata": "Q135077338"
  },
  {
   "ids": {

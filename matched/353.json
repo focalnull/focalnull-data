@@ -839,6 +839,14 @@
  },
  {
   "ids": {
+   "igdb": "nom-nom-cozy-forest-cafe--1",
+   "steam": "2428800"
+  },
+  "label_en": "NOM NOM - Great Autumn Jam",
+  "wikidata": "Q130723353"
+ },
+ {
+  "ids": {
    "howlongtobeat": "159066",
    "igdb": "utopia-must-fall",
    "pcgamingwiki": "Utopia_Must_Fall",
@@ -1065,6 +1073,14 @@
  },
  {
   "ids": {
+   "igdb": "malware-tycoon",
+   "steam": "3280080"
+  },
+  "label_en": "Malware Tycoon",
+  "wikidata": "Q135064353"
+ },
+ {
+  "ids": {
    "igdb": "night-at-the-office--1",
    "steam": "3305350"
   },
@@ -1169,5 +1185,29 @@
   "enwiki": "Earth Defense Force 6.2: Invaders from Another World",
   "label_en": "Earth Defense Force 6.2: Invaders from Another World",
   "wikidata": "Q141499353"
+ },
+ {
+  "ids": {
+   "igdb": "dragon-kisser",
+   "steam": "4681880"
+  },
+  "label_en": "Dragon Kisser",
+  "wikidata": "Q142313353"
+ },
+ {
+  "ids": {
+   "igdb": "soul-slasher",
+   "steam": "3601700"
+  },
+  "label_en": "Soul Slasher",
+  "wikidata": "Q142316353"
+ },
+ {
+  "ids": {
+   "igdb": "lost-vessel",
+   "steam": "4652730"
+  },
+  "label_en": "Lost Vessel",
+  "wikidata": "Q142317353"
  }
 ]

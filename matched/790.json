@@ -935,6 +935,22 @@
  },
  {
   "ids": {
+   "igdb": "venice-after-dark",
+   "steam": "1933960"
+  },
+  "label_en": "Venice After Dark",
+  "wikidata": "Q135021790"
+ },
+ {
+  "ids": {
+   "igdb": "whimsical-heroes",
+   "steam": "1683750"
+  },
+  "label_en": "Whimsical Heroes",
+  "wikidata": "Q135022790"
+ },
+ {
+  "ids": {
    "igdb": "circuit-breaker",
    "steam": "1745960"
   },
@@ -1002,6 +1018,14 @@
  },
  {
   "ids": {
+   "igdb": "kami-parade-of-senses",
+   "steam": "2764320"
+  },
+  "label_en": "Kami: Parade of Senses",
+  "wikidata": "Q135047790"
+ },
+ {
+  "ids": {
    "igdb": "chloe-the-cat",
    "steam": "2801920"
   },
@@ -1051,6 +1075,14 @@
  },
  {
   "ids": {
+   "igdb": "the-hidden-scrolls",
+   "steam": "3201830"
+  },
+  "label_en": "The Hidden Scrolls",
+  "wikidata": "Q135061790"
+ },
+ {
+  "ids": {
    "igdb": "blightfog",
    "mobygames": "232176",
    "steam": "3230290"
@@ -1077,6 +1109,14 @@
  },
  {
   "ids": {
+   "igdb": "once-glorious-artahk--1",
+   "steam": "3390310"
+  },
+  "label_en": "Once Glorious Artahk",
+  "wikidata": "Q135071790"
+ },
+ {
+  "ids": {
    "igdb": "the-little-puzzle-house",
    "steam": "3424030"
   },
@@ -1094,11 +1134,46 @@
  },
  {
   "ids": {
+   "igdb": "glitchers",
+   "steam": "3534130"
+  },
+  "label_en": "Glitchers",
+  "wikidata": "Q135075790"
+ },
+ {
+  "ids": {
    "igdb": "pocket-thief",
    "steam": "3574280"
   },
   "label_en": "Pocket Thief",
   "wikidata": "Q135076790"
+ },
+ {
+  "ids": {
+   "igdb": "lunhowl-co-op-horror",
+   "steam": "3614690"
+  },
+  "label_en": "Lunhowl: Co-op Horror",
+  "wikidata": "Q135077790"
+ },
+ {
+  "ids": {
+   "gog": "game/tormentum_ii",
+   "igdb": "tormentum-ii",
+   "pcgamingwiki": "Tormentum_II",
+   "steam": "931060"
+  },
+  "label_en": "Tormentum II",
+  "wikidata": "Q135080790"
+ },
+ {
+  "ids": {
+   "igdb": "evergrow-shards-of-tomorrow",
+   "mobygames": "258298",
+   "steam": "3623600"
+  },
+  "label_en": "Evergrow: Shards of Tomorrow",
+  "wikidata": "Q135081790"
  },
  {
   "ids": {
@@ -1148,5 +1223,21 @@
   },
   "label_en": "Engine of Chaos",
   "wikidata": "Q141481790"
+ },
+ {
+  "ids": {
+   "igdb": "s-dot-a-n-dot-d-y-dot-beach-cleaner",
+   "steam": "3954990"
+  },
+  "label_en": "S.A.N.D.Y.: Beach Cleaner",
+  "wikidata": "Q142313790"
+ },
+ {
+  "ids": {
+   "igdb": "fd-27-direct-your-football-club",
+   "steam": "4529440"
+  },
+  "label_en": "FD 27: Direct Your Football Club",
+  "wikidata": "Q142316790"
  }
 ]

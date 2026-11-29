@@ -1114,6 +1114,14 @@
  },
  {
   "ids": {
+   "igdb": "meowmunitions",
+   "steam": "2685370"
+  },
+  "label_en": "Meowmunitions",
+  "wikidata": "Q135045733"
+ },
+ {
+  "ids": {
    "igdb": "celv-run",
    "steam": "2762270"
   },
@@ -1135,6 +1143,14 @@
   },
   "label_en": "Tokyo Desire : Deck Builders",
   "wikidata": "Q135050733"
+ },
+ {
+  "ids": {
+   "igdb": "card-cultivation",
+   "steam": "2963600"
+  },
+  "label_en": "Card Cultivation",
+  "wikidata": "Q135053733"
  },
  {
   "ids": {
@@ -1178,6 +1194,14 @@
  },
  {
   "ids": {
+   "igdb": "sister-ray",
+   "steam": "3200290"
+  },
+  "label_en": "Sister Ray",
+  "wikidata": "Q135061733"
+ },
+ {
+  "ids": {
    "howlongtobeat": "168324",
    "igdb": "luke-the-hybrid",
    "steam": "3228680"
@@ -1195,6 +1219,14 @@
  },
  {
   "ids": {
+   "igdb": "watcher-from-the-void",
+   "steam": "3349440"
+  },
+  "label_en": "Watcher from the Void",
+  "wikidata": "Q135066733"
+ },
+ {
+  "ids": {
    "igdb": "frankies-funclub",
    "mobygames": "238015",
    "pcgamingwiki": "Frankie's_FunClub",
@@ -1202,6 +1234,14 @@
   },
   "label_en": "Frankie's FunClub",
   "wikidata": "Q135072733"
+ },
+ {
+  "ids": {
+   "igdb": "souls-remnant",
+   "steam": "3451980"
+  },
+  "label_en": "Soul's Remnant",
+  "wikidata": "Q135073733"
  },
  {
   "ids": {
@@ -1236,6 +1276,15 @@
  },
  {
   "ids": {
+   "epic": "good-morning-human-6d0b45",
+   "igdb": "gmh-good-morning-human",
+   "steam": "878900"
+  },
+  "label_en": "GMH - Good Morning Human !",
+  "wikidata": "Q135080733"
+ },
+ {
+  "ids": {
    "igdb": "insanity-locked",
    "steam": "3434940"
   },
@@ -1266,5 +1315,21 @@
   },
   "label_en": "Pibcremental",
   "wikidata": "Q141481733"
+ },
+ {
+  "ids": {
+   "igdb": "hentai-pussy",
+   "steam": "1045350"
+  },
+  "label_en": "Hentai Pussy",
+  "wikidata": "Q142316733"
+ },
+ {
+  "ids": {
+   "igdb": "giant-snake-girl-wants-the-burger",
+   "steam": "4212730"
+  },
+  "label_en": "Giant Snake Girl Wants the Burger!",
+  "wikidata": "Q142317733"
  }
 ]

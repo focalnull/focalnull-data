@@ -1086,6 +1086,22 @@
  },
  {
   "ids": {
+   "igdb": "spoopcore-3d",
+   "steam": "3069430"
+  },
+  "label_en": "Spoopcore 3D",
+  "wikidata": "Q135057295"
+ },
+ {
+  "ids": {
+   "igdb": "rune-legacy-idle",
+   "steam": "3098820"
+  },
+  "label_en": "Rune Legacy Idle",
+  "wikidata": "Q135058295"
+ },
+ {
+  "ids": {
    "igdb": "math-dash--1",
    "steam": "3249360"
   },
@@ -1146,6 +1162,14 @@
   },
   "label_en": "Poly-Vinyl Pests!",
   "wikidata": "Q135076295"
+ },
+ {
+  "ids": {
+   "igdb": "brush-burial-gutter-world--1",
+   "steam": "3594120"
+  },
+  "label_en": "Brush Burial 2",
+  "wikidata": "Q135077295"
  },
  {
   "ids": {
@@ -1224,5 +1248,21 @@
   },
   "label_en": "Steel Heaven",
   "wikidata": "Q141481295"
+ },
+ {
+  "ids": {
+   "igdb": "antivirus-girl",
+   "steam": "4156370"
+  },
+  "label_en": "Antivirus Girl",
+  "wikidata": "Q142314295"
+ },
+ {
+  "ids": {
+   "igdb": "ru-lin-wai-shi-fan-jin",
+   "steam": "2453400"
+  },
+  "label_en": "Ru Lin Wai Shi Fan Jin",
+  "wikidata": "Q142317295"
  }
 ]

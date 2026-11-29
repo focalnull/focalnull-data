@@ -960,6 +960,16 @@
  },
  {
   "ids": {
+   "epic": "lord-ambermaze-b23c86",
+   "gog": "game/lord_ambermaze",
+   "igdb": "lord-ambermaze",
+   "steam": "1811330"
+  },
+  "label_en": "Lord Ambermaze",
+  "wikidata": "Q135024907"
+ },
+ {
+  "ids": {
    "igdb": "assault-on-proxima",
    "mobygames": "203065",
    "steam": "2271200"
@@ -1017,6 +1027,15 @@
   },
   "label_en": "Vaporware Odyssey",
   "wikidata": "Q135046907"
+ },
+ {
+  "ids": {
+   "igdb": "bio-goddess-doomsday-begins",
+   "pcgamingwiki": "Bio_Goddess_:_Doomsday_Begins",
+   "steam": "2806120"
+  },
+  "label_en": "Bio Goddess : Doomsday Begins",
+  "wikidata": "Q135048907"
  },
  {
   "ids": {
@@ -1090,6 +1109,14 @@
   },
   "label_en": "Sword Snap",
   "wikidata": "Q135064907"
+ },
+ {
+  "ids": {
+   "igdb": "joshgeoff-weiner-simulator--1",
+   "steam": "3394540"
+  },
+  "label_en": "JoshGeoff Weiner Simulator",
+  "wikidata": "Q135071907"
  },
  {
   "ids": {
@@ -1175,5 +1202,21 @@
   },
   "label_en": "Find Differences",
   "wikidata": "Q141480907"
+ },
+ {
+  "ids": {
+   "igdb": "profit-sea-incremental",
+   "steam": "4461640"
+  },
+  "label_en": "Profit Sea Incremental",
+  "wikidata": "Q142313907"
+ },
+ {
+  "ids": {
+   "igdb": "stretcher-together",
+   "steam": "3883760"
+  },
+  "label_en": "Stretcher Together",
+  "wikidata": "Q142316907"
  }
 ]

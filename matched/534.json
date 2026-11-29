@@ -891,6 +891,14 @@
  },
  {
   "ids": {
+   "igdb": "starweave",
+   "steam": "2200060"
+  },
+  "label_en": "STARWEAVE",
+  "wikidata": "Q135015534"
+ },
+ {
+  "ids": {
    "steam": "2245330"
   },
   "label_en": "Tin Edge",
@@ -951,6 +959,26 @@
   },
   "label_en": "Chinese Chess Party (Xiangqi)",
   "wikidata": "Q135027534"
+ },
+ {
+  "ids": {
+   "igdb": "tall-trails",
+   "mobygames": "251537",
+   "steam": "2393760"
+  },
+  "label_en": "Tall Trails",
+  "wikidata": "Q135030534"
+ },
+ {
+  "ids": {
+   "gog": "game/shantytown",
+   "igdb": "shantytown",
+   "mobygames": "259392",
+   "pcgamingwiki": "ShantyTown",
+   "steam": "2434600"
+  },
+  "label_en": "ShantyTown",
+  "wikidata": "Q135031534"
  },
  {
   "ids": {
@@ -1150,5 +1178,21 @@
  {
   "label_en": "Battle Lane Vol. 5",
   "wikidata": "Q141611534"
+ },
+ {
+  "ids": {
+   "igdb": "fish-hunters-the-most-ridiculous-fishing-simulator",
+   "steam": "3468330"
+  },
+  "label_en": "Fish Hunters: The Most Ridiculous Fishing Simulator",
+  "wikidata": "Q142313534"
+ },
+ {
+  "ids": {
+   "igdb": "step-away",
+   "steam": "3932880"
+  },
+  "label_en": "Step Away",
+  "wikidata": "Q142317534"
  }
 ]

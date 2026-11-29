@@ -960,12 +960,28 @@
  },
  {
   "ids": {
+   "igdb": "dewdrop-dynasty",
+   "steam": "1444080"
+  },
+  "label_en": "Dewdrop Dynasty",
+  "wikidata": "Q134990451"
+ },
+ {
+  "ids": {
    "igdb": "shank-the-cop",
    "mobygames": "213202",
    "steam": "1619550"
   },
   "label_en": "Shank the Cop",
   "wikidata": "Q134994451"
+ },
+ {
+  "ids": {
+   "igdb": "plague-alchemist",
+   "steam": "2196350"
+  },
+  "label_en": "Plague Alchemist",
+  "wikidata": "Q135015451"
  },
  {
   "ids": {
@@ -1189,6 +1205,14 @@
  },
  {
   "ids": {
+   "igdb": "leaks-in-space",
+   "steam": "3561170"
+  },
+  "label_en": "Leaks In Space",
+  "wikidata": "Q135076451"
+ },
+ {
+  "ids": {
    "igdb": "mine-spiders",
    "steam": "3688140"
   },
@@ -1272,5 +1296,21 @@
   },
   "label_en": "Slot Machine Defence",
   "wikidata": "Q141481451"
+ },
+ {
+  "ids": {
+   "igdb": "mazebound-hunt-gather-run",
+   "steam": "3616260"
+  },
+  "label_en": "Mazebound: Hunt, Gather, Run!",
+  "wikidata": "Q142313451"
+ },
+ {
+  "ids": {
+   "igdb": "manga-club-advisor-wants-to-support-saeki-sasara",
+   "steam": "4295960"
+  },
+  "label_en": "Manga Club Advisor wants to support Saeki Sasara",
+  "wikidata": "Q142317451"
  }
 ]

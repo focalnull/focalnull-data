@@ -1105,6 +1105,14 @@
  },
  {
   "ids": {
+   "igdb": "videohole-episode-ii",
+   "steam": "2269060"
+  },
+  "label_en": "VideoHole: Episode II",
+  "wikidata": "Q135025832"
+ },
+ {
+  "ids": {
    "igdb": "eol-end-of-line",
    "steam": "2346150"
   },
@@ -1148,6 +1156,14 @@
  },
  {
   "ids": {
+   "igdb": "necro-siege",
+   "steam": "2803570"
+  },
+  "label_en": "Necro Siege",
+  "wikidata": "Q135048832"
+ },
+ {
+  "ids": {
    "igdb": "refrega",
    "steam": "2836310"
   },
@@ -1173,6 +1189,14 @@
  },
  {
   "ids": {
+   "igdb": "butts-in-space-porcelain-peril",
+   "steam": "3113430"
+  },
+  "label_en": "Butts in Space: Porcelain Peril",
+  "wikidata": "Q135058832"
+ },
+ {
+  "ids": {
    "igdb": "heart-of-squid",
    "steam": "3144240"
   },
@@ -1193,6 +1217,23 @@
  },
  {
   "ids": {
+   "igdb": "fresh-tracks",
+   "mobygames": "252439",
+   "steam": "3202950"
+  },
+  "label_en": "Fresh Tracks",
+  "wikidata": "Q135061832"
+ },
+ {
+  "ids": {
+   "igdb": "fishing-for-numbers",
+   "steam": "3290480"
+  },
+  "label_en": "Fishing for Numbers",
+  "wikidata": "Q135064832"
+ },
+ {
+  "ids": {
    "steam": "3391910"
   },
   "label_en": "'Golden Castle'",
@@ -1205,6 +1246,14 @@
   },
   "label_en": "Death and Ladders",
   "wikidata": "Q135072832"
+ },
+ {
+  "ids": {
+   "igdb": "techguardian-territory-defense",
+   "steam": "3456220"
+  },
+  "label_en": "TechGuardian: Territory Defense",
+  "wikidata": "Q135073832"
  },
  {
   "ids": {
@@ -1221,6 +1270,15 @@
   },
   "label_en": "CYBERSLAYER: No Time to Regret",
   "wikidata": "Q135075832"
+ },
+ {
+  "ids": {
+   "igdb": "car-dealership-simulator-2",
+   "pcgamingwiki": "Car_Dealership_Simulator_2",
+   "steam": "3616550"
+  },
+  "label_en": "Car Dealership Simulator 2",
+  "wikidata": "Q135077832"
  },
  {
   "ids": {
@@ -1302,10 +1360,44 @@
  },
  {
   "ids": {
+   "gog": "game/headquarters_cold_war",
+   "igdb": "headquarters-cold-war",
+   "steam": "3826370"
+  },
+  "label_en": "Headquarters: Cold War",
+  "wikidata": "Q141309832"
+ },
+ {
+  "ids": {
    "igdb": "anime-dream-match-horses",
    "steam": "4063890"
   },
   "label_en": "Anime Dream Match: Horses",
   "wikidata": "Q141480832"
+ },
+ {
+  "ids": {
+   "gog": "game/summers_heartbeat",
+   "igdb": "summers-heartbeat",
+   "steam": "4179020"
+  },
+  "label_en": "Summer’s Heartbeat",
+  "wikidata": "Q142313832"
+ },
+ {
+  "ids": {
+   "igdb": "771",
+   "steam": "3916440"
+  },
+  "label_en": "771",
+  "wikidata": "Q142316832"
+ },
+ {
+  "ids": {
+   "igdb": "great-tough-bikini-6",
+   "steam": "3829570"
+  },
+  "label_en": "Great Tough Bikini 6",
+  "wikidata": "Q142317832"
  }
 ]

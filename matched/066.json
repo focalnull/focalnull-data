@@ -930,11 +930,28 @@
  },
  {
   "ids": {
+   "igdb": "enchain",
+   "mobygames": "255093",
+   "steam": "1396870"
+  },
+  "label_en": "ENCHAIN",
+  "wikidata": "Q134990066"
+ },
+ {
+  "ids": {
    "igdb": "zombie-dungeon",
    "steam": "1526580"
   },
   "label_en": "Zombie Dungeon",
   "wikidata": "Q134991066"
+ },
+ {
+  "ids": {
+   "igdb": "girl-dot-exe",
+   "steam": "1583090"
+  },
+  "label_en": "GIRL.EXE",
+  "wikidata": "Q134992066"
  },
  {
   "ids": {

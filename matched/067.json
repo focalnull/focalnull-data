@@ -1017,6 +1017,14 @@
  },
  {
   "ids": {
+   "igdb": "a-blocc-world",
+   "steam": "2876060"
+  },
+  "label_en": "A Blocc World",
+  "wikidata": "Q135051067"
+ },
+ {
+  "ids": {
    "igdb": "slime-farm",
    "steam": "2910590"
   },
@@ -1149,6 +1157,22 @@
  },
  {
   "ids": {
+   "igdb": "dragons-frolic",
+   "steam": "3670290"
+  },
+  "label_en": "Dragons Frolic!",
+  "wikidata": "Q135079067"
+ },
+ {
+  "ids": {
+   "igdb": "jump-verse",
+   "steam": "3720800"
+  },
+  "label_en": "Jump Verse",
+  "wikidata": "Q135080067"
+ },
+ {
+  "ids": {
    "igdb": "heatris",
    "steam": "1768100"
   },
@@ -1231,5 +1255,21 @@
   },
   "label_en": "IRON GUARD: Day Zero",
   "wikidata": "Q142091067"
+ },
+ {
+  "ids": {
+   "igdb": "the-cube-save-us",
+   "steam": "3810880"
+  },
+  "label_en": "The Cube, Save Us",
+  "wikidata": "Q142313067"
+ },
+ {
+  "ids": {
+   "igdb": "kyoufu-yawa",
+   "steam": "4494970"
+  },
+  "label_en": "Kyoufu Yawa",
+  "wikidata": "Q142316067"
  }
 ]

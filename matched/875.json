@@ -124,6 +124,7 @@
   "ids": {
    "howlongtobeat": "8916",
    "igdb": "spellcasting-201-the-sorcerers-appliance",
+   "metacritic": "spellcasting-201-the-sorcerers-appliance",
    "mobygames": "1083",
    "pcgamingwiki": "Spellcasting_201:_The_Sorcerer's_Appliance"
   },
@@ -966,6 +967,23 @@
  },
  {
   "ids": {
+   "igdb": "mak-survival",
+   "steam": "1509800"
+  },
+  "label_en": "MAK: Survival",
+  "wikidata": "Q134990875"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "139105",
+   "igdb": "choice-of-life-samosbor",
+   "steam": "1574570"
+  },
+  "label_en": "Choice of Life: New Centurion",
+  "wikidata": "Q134991875"
+ },
+ {
+  "ids": {
    "igdb": "path-to-warband",
    "steam": "2116780"
   },
@@ -996,6 +1014,14 @@
   },
   "label_en": "Little Sparks",
   "wikidata": "Q135019875"
+ },
+ {
+  "ids": {
+   "igdb": "notmads",
+   "steam": "1938100"
+  },
+  "label_en": "Notmads",
+  "wikidata": "Q135021875"
  },
  {
   "ids": {
@@ -1105,6 +1131,14 @@
  },
  {
   "ids": {
+   "igdb": "kings-subsidy",
+   "steam": "2999180"
+  },
+  "label_en": "King's Subsidy",
+  "wikidata": "Q135054875"
+ },
+ {
+  "ids": {
    "igdb": "the-museum-of-hauntology",
    "steam": "3087550"
   },
@@ -1137,10 +1171,26 @@
  },
  {
   "ids": {
+   "igdb": "planeturem",
+   "steam": "3323260"
+  },
+  "label_en": "Planeturem",
+  "wikidata": "Q135065875"
+ },
+ {
+  "ids": {
    "steam": "3393340"
   },
   "label_en": "Heroic",
   "wikidata": "Q135071875"
+ },
+ {
+  "ids": {
+   "igdb": "beihai-2010",
+   "steam": "3497310"
+  },
+  "label_en": "Beihai 2010",
+  "wikidata": "Q135074875"
  },
  {
   "ids": {
@@ -1150,6 +1200,14 @@
   },
   "label_en": "Hidden Cats - Easter",
   "wikidata": "Q135076875"
+ },
+ {
+  "ids": {
+   "igdb": "butler-guillotine",
+   "steam": "3617650"
+  },
+  "label_en": "BUTLER GUILLOTINE",
+  "wikidata": "Q135077875"
  },
  {
   "ids": {
@@ -1248,5 +1306,21 @@
   },
   "label_en": "101 Dogs Hidden in New York",
   "wikidata": "Q141481875"
+ },
+ {
+  "ids": {
+   "igdb": "iron-sol",
+   "steam": "5271880"
+  },
+  "label_en": "Iron Sol",
+  "wikidata": "Q142315875"
+ },
+ {
+  "ids": {
+   "igdb": "riftborne",
+   "steam": "4301130"
+  },
+  "label_en": "Riftborne",
+  "wikidata": "Q142316875"
  }
 ]

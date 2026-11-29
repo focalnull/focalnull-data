@@ -138,12 +138,7 @@
   "wikidata": "Q5015335"
  },
  {
-  "enwiki": "Chibi Maruko-chan: Waku Waku Shopping",
-  "ids": {
-   "igdb": "chibi-maruko-chan-waku-waku-shopping",
-   "mobygames": "44875"
-  },
-  "label_en": "Chibi Maruko-chan: Waku Waku Shopping",
+  "label_en": "Chibi Maruko-chan: Ukiuki Shopping",
   "wikidata": "Q5095335"
  },
  {
@@ -1003,6 +998,14 @@
  },
  {
   "ids": {
+   "igdb": "frog-island",
+   "steam": "2332150"
+  },
+  "label_en": "Frog Island",
+  "wikidata": "Q135027335"
+ },
+ {
+  "ids": {
    "igdb": "alchemists-fantasy-r-a-girls-alchemic-furnace",
    "mobygames": "206891",
    "steam": "2390000"
@@ -1081,6 +1084,14 @@
  },
  {
   "ids": {
+   "igdb": "crucible-of-the-forgotten",
+   "steam": "2851450"
+  },
+  "label_en": "Crucible of the Forgotten",
+  "wikidata": "Q135050335"
+ },
+ {
+  "ids": {
    "igdb": "stretcher-men",
    "steam": "2884650"
   },
@@ -1149,6 +1160,14 @@
   },
   "label_en": "Phantasia: The Sun Thief",
   "wikidata": "Q135063335"
+ },
+ {
+  "ids": {
+   "igdb": "crypt-keeper",
+   "steam": "3514820"
+  },
+  "label_en": "Crypt Keeper",
+  "wikidata": "Q135075335"
  },
  {
   "ids": {
@@ -1223,5 +1242,22 @@
  {
   "label_en": "Tower War - Tactical Conquest",
   "wikidata": "Q141698335"
+ },
+ {
+  "ids": {
+   "gog": "game/hentai_mosaique_vip_room",
+   "igdb": "hentai-mosaique-vip-room",
+   "steam": "1035610"
+  },
+  "label_en": "Hentai Mosaique Vip Room",
+  "wikidata": "Q142313335"
+ },
+ {
+  "ids": {
+   "igdb": "amatsuko",
+   "steam": "3816450"
+  },
+  "label_en": "Amatsuko",
+  "wikidata": "Q142316335"
  }
 ]

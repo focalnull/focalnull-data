@@ -812,6 +812,17 @@
  },
  {
   "ids": {
+   "howlongtobeat": "151648",
+   "igdb": "warcana",
+   "mobygames": "230006",
+   "pcgamingwiki": "WARCANA",
+   "steam": "2022930"
+  },
+  "label_en": "Warcana",
+  "wikidata": "Q124608462"
+ },
+ {
+  "ids": {
    "igdb": "check-and-slash",
    "mobygames": "224813",
    "steam": "2610710"
@@ -938,6 +949,14 @@
  },
  {
   "ids": {
+   "igdb": "campus-life",
+   "steam": "2103090"
+  },
+  "label_en": "Campus Life",
+  "wikidata": "Q135019462"
+ },
+ {
+  "ids": {
    "igdb": "dream-girlfriend-twitch-thot",
    "mobygames": "259534",
    "steam": "1859520"
@@ -985,6 +1004,14 @@
  },
  {
   "ids": {
+   "igdb": "days-of-haze",
+   "steam": "2605040"
+  },
+  "label_en": "Days Of Haze",
+  "wikidata": "Q135043462"
+ },
+ {
+  "ids": {
    "igdb": "spooky-dwellers-2-collectors-edition",
    "steam": "2646000"
   },
@@ -998,6 +1025,14 @@
   },
   "label_en": "DUNGEON SLASHER",
   "wikidata": "Q135046462"
+ },
+ {
+  "ids": {
+   "igdb": "fine-work-act-i",
+   "steam": "2752240"
+  },
+  "label_en": "Fine Work",
+  "wikidata": "Q135047462"
  },
  {
   "ids": {
@@ -1022,6 +1057,14 @@
   },
   "label_en": "Stickman Strikes: Conquer Fantasy World",
   "wikidata": "Q135052462"
+ },
+ {
+  "ids": {
+   "igdb": "lady-death-demonicron",
+   "steam": "2954890"
+  },
+  "label_en": "Lady Death Demonicron",
+  "wikidata": "Q135053462"
  },
  {
   "ids": {
@@ -1194,5 +1237,21 @@
  },
  {
   "wikidata": "Q142204462"
+ },
+ {
+  "ids": {
+   "igdb": "your-second-wife",
+   "steam": "3723680"
+  },
+  "label_en": "Your Second Wife",
+  "wikidata": "Q142316462"
+ },
+ {
+  "ids": {
+   "igdb": "hollowbrook-apartments",
+   "steam": "3983920"
+  },
+  "label_en": "Hollowbrook: Apartments",
+  "wikidata": "Q142317462"
  }
 ]

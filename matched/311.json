@@ -953,6 +953,14 @@
  },
  {
   "ids": {
+   "igdb": "squiggle-football",
+   "steam": "1543960"
+  },
+  "label_en": "Squiggle Football",
+  "wikidata": "Q134991311"
+ },
+ {
+  "ids": {
    "steam": "1550660"
   },
   "label_en": "Oakrot - it's literally a book",
@@ -1085,6 +1093,14 @@
  },
  {
   "ids": {
+   "igdb": "track-racing-the-holy-rosary",
+   "steam": "2641030"
+  },
+  "label_en": "Track Racing: The Holy Rosary",
+  "wikidata": "Q135044311"
+ },
+ {
+  "ids": {
    "igdb": "fishlets",
    "steam": "2706940"
   },
@@ -1159,6 +1175,14 @@
   },
   "label_en": "Frights",
   "wikidata": "Q135058311"
+ },
+ {
+  "ids": {
+   "igdb": "ace-strategy-mecha-nova",
+   "steam": "3127770"
+  },
+  "label_en": "ACE Strategy: Mecha Nova",
+  "wikidata": "Q135059311"
  },
  {
   "ids": {
@@ -1238,6 +1262,14 @@
  },
  {
   "ids": {
+   "igdb": "professional-ship-simulator",
+   "steam": "3636930"
+  },
+  "label_en": "Nautic XP",
+  "wikidata": "Q135078311"
+ },
+ {
+  "ids": {
    "igdb": "basalt-breaker",
    "steam": "2076630"
   },
@@ -1296,5 +1328,30 @@
   },
   "label_en": "Pharma Craft",
   "wikidata": "Q141481311"
+ },
+ {
+  "ids": {
+   "igdb": "wet-wealth",
+   "steam": "4293850"
+  },
+  "label_en": "Wet Wealth",
+  "wikidata": "Q142313311"
+ },
+ {
+  "ids": {
+   "epic": "boost-vector-ex-1bb8f0",
+   "igdb": "boost-vector-ex",
+   "steam": "3832030"
+  },
+  "label_en": "Boost Vector EX",
+  "wikidata": "Q142314311"
+ },
+ {
+  "ids": {
+   "igdb": "wormies",
+   "steam": "4058290"
+  },
+  "label_en": "Wormies",
+  "wikidata": "Q142317311"
  }
 ]

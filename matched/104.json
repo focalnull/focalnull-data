@@ -1118,6 +1118,14 @@
  },
  {
   "ids": {
+   "igdb": "danger-cliff-2",
+   "steam": "3433450"
+  },
+  "label_en": "Danger Cliff 2",
+  "wikidata": "Q135073104"
+ },
+ {
+  "ids": {
    "igdb": "manhunter--1",
    "steam": "3465850"
   },
@@ -1149,6 +1157,14 @@
  },
  {
   "ids": {
+   "igdb": "hibr",
+   "steam": "3722860"
+  },
+  "label_en": "HIBR",
+  "wikidata": "Q135080104"
+ },
+ {
+  "ids": {
    "igdb": "super-yodelland-legend-of-the-katzenbar",
    "steam": "1818270"
   },
@@ -1173,6 +1189,16 @@
  },
  {
   "ids": {
+   "igdb": "marrow-marrow",
+   "metacritic": "marrow-marrow",
+   "mobygames": "259390",
+   "steam": "4040710"
+  },
+  "label_en": "Marrow Marrow",
+  "wikidata": "Q139943104"
+ },
+ {
+  "ids": {
    "steam": "5105250"
   },
   "label_en": "Heima",
@@ -1186,5 +1212,21 @@
   },
   "label_en": "My Giant Sexy Sensei Bullies Me 3",
   "wikidata": "Q141481104"
+ },
+ {
+  "ids": {
+   "igdb": "lovelorn-sanatorium-i",
+   "steam": "2078780"
+  },
+  "label_en": "Lovelorn Sanatorium I",
+  "wikidata": "Q142313104"
+ },
+ {
+  "ids": {
+   "igdb": "peewee-purpdranks-foenem-clicker",
+   "steam": "4651030"
+  },
+  "label_en": "PeeWee Purpdrank's Foenem Clicker",
+  "wikidata": "Q142314104"
  }
 ]

@@ -975,6 +975,14 @@
  },
  {
   "ids": {
+   "igdb": "sockpuppet-noir",
+   "steam": "1552060"
+  },
+  "label_en": "Sockpuppet Noire",
+  "wikidata": "Q134995345"
+ },
+ {
+  "ids": {
    "howlongtobeat": "116762",
    "steam": "2140070"
   },
@@ -1069,6 +1077,14 @@
  },
  {
   "ids": {
+   "igdb": "liars-game",
+   "steam": "2559640"
+  },
+  "label_en": "Liar's Game",
+  "wikidata": "Q135042345"
+ },
+ {
+  "ids": {
    "igdb": "vanity",
    "steam": "2600670"
   },
@@ -1107,6 +1123,15 @@
   },
   "label_en": "Realm Of Gems",
   "wikidata": "Q135050345"
+ },
+ {
+  "ids": {
+   "igdb": "gosdooma",
+   "mobygames": "259148",
+   "steam": "2885060"
+  },
+  "label_en": "GOSDOOMA",
+  "wikidata": "Q135051345"
  },
  {
   "ids": {
@@ -1190,6 +1215,14 @@
  },
  {
   "ids": {
+   "igdb": "midnight-escape",
+   "steam": "3739620"
+  },
+  "label_en": "MIDNIGHT",
+  "wikidata": "Q135080345"
+ },
+ {
+  "ids": {
    "igdb": "e-girl-next-door",
    "mobygames": "219897",
    "steam": "2148230"
@@ -1256,5 +1289,29 @@
   },
   "label_en": "Fushigi no Yume no Alice",
   "wikidata": "Q141633345"
+ },
+ {
+  "ids": {
+   "igdb": "psi-warrior",
+   "mobygames": "63449"
+  },
+  "label_en": "Psi Warrior",
+  "wikidata": "Q142306345"
+ },
+ {
+  "ids": {
+   "igdb": "apocalypter",
+   "steam": "4146760"
+  },
+  "label_en": "Apocalypter",
+  "wikidata": "Q142313345"
+ },
+ {
+  "ids": {
+   "igdb": "la-streets-of-sorcery",
+   "steam": "3913950"
+  },
+  "label_en": "LA: Streets of Sorcery",
+  "wikidata": "Q142317345"
  }
 ]

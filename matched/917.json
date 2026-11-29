@@ -78,6 +78,7 @@
  },
  {
   "ids": {
+   "howlongtobeat": "70124",
    "igdb": "knight-rider-2-the-game",
    "mobygames": "25734",
    "pcgamingwiki": "Knight_Rider:_The_Game_2"
@@ -964,6 +965,14 @@
  },
  {
   "ids": {
+   "igdb": "cards-and-dungeons",
+   "steam": "2968290"
+  },
+  "label_en": "Cards and Dungeons",
+  "wikidata": "Q135053917"
+ },
+ {
+  "ids": {
    "igdb": "birdcage--3",
    "steam": "3025910"
   },
@@ -1003,6 +1012,14 @@
   },
   "label_en": "Sister Lumina and the Hypnosis Cult",
   "wikidata": "Q135059917"
+ },
+ {
+  "ids": {
+   "igdb": "city-lights-old-flames",
+   "steam": "3205360"
+  },
+  "label_en": "City Lights, Old Flames",
+  "wikidata": "Q135061917"
  },
  {
   "ids": {
@@ -1046,6 +1063,14 @@
   },
   "label_en": "Metal Garden",
   "wikidata": "Q135075917"
+ },
+ {
+  "ids": {
+   "igdb": "esa-shield",
+   "steam": "3664490"
+  },
+  "label_en": "ESA SHIELD",
+  "wikidata": "Q135078917"
  },
  {
   "ids": {
@@ -1133,5 +1158,13 @@
  {
   "label_en": "Infinity Cure.",
   "wikidata": "Q142107917"
+ },
+ {
+  "ids": {
+   "igdb": "office-dreaming",
+   "steam": "2995550"
+  },
+  "label_en": "Office Dreaming",
+  "wikidata": "Q142316917"
  }
 ]

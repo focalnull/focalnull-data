@@ -227,10 +227,6 @@
   "wikidata": "Q18668465"
  },
  {
-  "label_en": "Dofus: Battles 2",
-  "wikidata": "Q28494465"
- },
- {
   "wikidata": "Q48753465"
  },
  {
@@ -964,11 +960,35 @@
  },
  {
   "ids": {
+   "igdb": "windstop-strategy",
+   "steam": "2646320"
+  },
+  "label_en": "WindStop Strategy",
+  "wikidata": "Q135044465"
+ },
+ {
+  "ids": {
+   "igdb": "legends-of-dragaea-idle-dungeons",
+   "steam": "2712380"
+  },
+  "label_en": "Legends of Dragaea: Idle Dungeons",
+  "wikidata": "Q135046465"
+ },
+ {
+  "ids": {
    "mobygames": "228563",
    "steam": "2752370"
   },
   "label_en": "Unfaithful Wife: Ayano's \"Netorare Report\" - My gentle wife is fucking another man -",
   "wikidata": "Q135047465"
+ },
+ {
+  "ids": {
+   "igdb": "paddlenoid",
+   "steam": "2789390"
+  },
+  "label_en": "Paddlenoid",
+  "wikidata": "Q135048465"
  },
  {
   "ids": {
@@ -1071,6 +1091,14 @@
  },
  {
   "ids": {
+   "igdb": "feudal-craft",
+   "steam": "3480890"
+  },
+  "label_en": "Feudal Craft",
+  "wikidata": "Q135074465"
+ },
+ {
+  "ids": {
    "steam": "3520340"
   },
   "label_en": "Silent Pathways Playtest",
@@ -1083,6 +1111,22 @@
   },
   "label_en": "Desktop Standing Card Plates",
   "wikidata": "Q135077465"
+ },
+ {
+  "ids": {
+   "igdb": "shirohebi-and-the-tower-of-mercy",
+   "steam": "3644170"
+  },
+  "label_en": "Shirohebi and The Tower of Mercy",
+  "wikidata": "Q135078465"
+ },
+ {
+  "ids": {
+   "igdb": "false-alarm",
+   "steam": "3688650"
+  },
+  "label_en": "False Alarm",
+  "wikidata": "Q135079465"
  },
  {
   "ids": {
@@ -1128,5 +1172,13 @@
   },
   "label_en": "Ski-Doo X-Team Racing",
   "wikidata": "Q142083465"
+ },
+ {
+  "ids": {
+   "igdb": "the-cozy-board-game-shop-tidy-up",
+   "steam": "5404460"
+  },
+  "label_en": "The Cozy Board Game Shop: Tidy Up",
+  "wikidata": "Q142316465"
  }
 ]

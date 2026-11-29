@@ -1174,6 +1174,14 @@
  },
  {
   "ids": {
+   "igdb": "kick-and-hide",
+   "steam": "3698510"
+  },
+  "label_en": "Kick and Hide",
+  "wikidata": "Q135079667"
+ },
+ {
+  "ids": {
    "igdb": "shoppe-keep-2-character-creator-preview",
    "steam": "787640"
   },
@@ -1259,5 +1267,21 @@
  {
   "label_en": "RaivoBull",
   "wikidata": "Q142089667"
+ },
+ {
+  "ids": {
+   "igdb": "cinicross",
+   "steam": "3933120"
+  },
+  "label_en": "Cinicross",
+  "wikidata": "Q142313667"
+ },
+ {
+  "ids": {
+   "igdb": "slime-trader",
+   "steam": "5164660"
+  },
+  "label_en": "Slime Trader",
+  "wikidata": "Q142316667"
  }
 ]

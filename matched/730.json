@@ -98,6 +98,7 @@
   "wikidata": "Q3316730"
  },
  {
+  "enwiki": "Thomas the Tank Engine & Friends (SNES video game)",
   "label_en": "Thomas the Tank Engine & Friends",
   "wikidata": "Q3525730"
  },
@@ -1027,6 +1028,14 @@
  },
  {
   "ids": {
+   "igdb": "kitty-kitty-bounce-bounce",
+   "steam": "2833360"
+  },
+  "label_en": "Kitty Kitty Bounce Bounce",
+  "wikidata": "Q135049730"
+ },
+ {
+  "ids": {
    "igdb": "border-mountain",
    "steam": "2865330"
   },
@@ -1214,5 +1223,21 @@
   },
   "label_en": "Raid One: 1 vs 5 Online Boss Battle",
   "wikidata": "Q141481730"
+ },
+ {
+  "ids": {
+   "igdb": "sys-slash-slash-purge",
+   "steam": "4296670"
+  },
+  "label_en": "Sys//Purge",
+  "wikidata": "Q142316730"
+ },
+ {
+  "ids": {
+   "igdb": "looters",
+   "steam": "4140170"
+  },
+  "label_en": "Looters",
+  "wikidata": "Q142317730"
  }
 ]

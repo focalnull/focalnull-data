@@ -1141,6 +1141,15 @@
  },
  {
   "ids": {
+   "igdb": "codenames",
+   "mobygames": "231513",
+   "steam": "884670"
+  },
+  "label_en": "Codenames",
+  "wikidata": "Q134965749"
+ },
+ {
+  "ids": {
    "igdb": "gemini-binary-conflict",
    "mobygames": "204746",
    "steam": "1293660"
@@ -1213,6 +1222,14 @@
   },
   "label_en": "Axon Hero",
   "wikidata": "Q135023749"
+ },
+ {
+  "ids": {
+   "igdb": "x-mode--1",
+   "steam": "2265640"
+  },
+  "label_en": "X-MODE",
+  "wikidata": "Q135025749"
  },
  {
   "ids": {
@@ -1326,6 +1343,22 @@
  },
  {
   "ids": {
+   "igdb": "general-idler",
+   "steam": "3200810"
+  },
+  "label_en": "GENERAL IDLER",
+  "wikidata": "Q135061749"
+ },
+ {
+  "ids": {
+   "igdb": "the-fat-cat-fest",
+   "steam": "3259080"
+  },
+  "label_en": "The Fat Cat Fest",
+  "wikidata": "Q135063749"
+ },
+ {
+  "ids": {
    "howlongtobeat": "168865",
    "igdb": "bit-cremental-fishistry",
    "steam": "3287300"
@@ -1354,6 +1387,14 @@
   },
   "label_en": "Spaceship Killer",
   "wikidata": "Q135071749"
+ },
+ {
+  "ids": {
+   "igdb": "food-truck-monopoly",
+   "steam": "3491950"
+  },
+  "label_en": "Food Truck Monopoly",
+  "wikidata": "Q135074749"
  },
  {
   "ids": {
@@ -1446,5 +1487,13 @@
   },
   "label_en": "Hop Hop! Donut",
   "wikidata": "Q141481749"
+ },
+ {
+  "ids": {
+   "igdb": "football-agent--2",
+   "steam": "4860970"
+  },
+  "label_en": "Football Agent",
+  "wikidata": "Q142316749"
  }
 ]

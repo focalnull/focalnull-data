@@ -1018,6 +1018,14 @@
  },
  {
   "ids": {
+   "igdb": "enough-with-the-witch",
+   "steam": "2910340"
+  },
+  "label_en": "Enough with the Witch",
+  "wikidata": "Q135052060"
+ },
+ {
+  "ids": {
    "howlongtobeat": "151204",
    "igdb": "deafblind",
    "steam": "2973950"
@@ -1169,5 +1177,13 @@
   },
   "label_en": "The Forsaken Tomb",
   "wikidata": "Q141481060"
+ },
+ {
+  "ids": {
+   "igdb": "nigudin-really-fought-against-furong-wangyuan",
+   "steam": "3378000"
+  },
+  "label_en": "Nigudin Really Fought Against Furong Wangyuan",
+  "wikidata": "Q142313060"
  }
 ]

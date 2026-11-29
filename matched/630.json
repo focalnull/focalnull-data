@@ -920,6 +920,14 @@
  },
  {
   "ids": {
+   "igdb": "vlad-voievod-dracula-dungeons-of-edirne",
+   "steam": "2651830"
+  },
+  "label_en": "Vlad Voievod Dracula: Dungeons of Edirne",
+  "wikidata": "Q135044630"
+ },
+ {
+  "ids": {
    "igdb": "bwudaling-da-fight-for-da-bwudahood",
    "steam": "2681660"
   },
@@ -996,6 +1004,14 @@
  },
  {
   "ids": {
+   "igdb": "kokoro-kitchen",
+   "steam": "3079770"
+  },
+  "label_en": "Kokoro Kitchen",
+  "wikidata": "Q135057630"
+ },
+ {
+  "ids": {
    "igdb": "maniac-path-3",
    "steam": "3107940"
   },
@@ -1044,11 +1060,27 @@
  },
  {
   "ids": {
+   "igdb": "e9uations",
+   "steam": "3345810"
+  },
+  "label_en": "E9uations",
+  "wikidata": "Q135066630"
+ },
+ {
+  "ids": {
    "igdb": "archaeology-sand-japanese",
    "steam": "3385440"
   },
   "label_en": "Archaeology - Sand Japanese",
   "wikidata": "Q135071630"
+ },
+ {
+  "ids": {
+   "igdb": "grawe",
+   "steam": "3419010"
+  },
+  "label_en": "GraWe",
+  "wikidata": "Q135072630"
  },
  {
   "ids": {
@@ -1075,6 +1107,22 @@
   },
   "label_en": "Anime Dream Match: Girls",
   "wikidata": "Q135077630"
+ },
+ {
+  "ids": {
+   "igdb": "another-game-about-clicking",
+   "steam": "3650320"
+  },
+  "label_en": "Another Game About Clicking",
+  "wikidata": "Q135078630"
+ },
+ {
+  "ids": {
+   "igdb": "me-you-and-kaiju",
+   "steam": "3092200"
+  },
+  "label_en": "Me, You and Kaiju",
+  "wikidata": "Q135081630"
  },
  {
   "ids": {
@@ -1127,5 +1175,21 @@
   },
   "label_en": "Hope in the City",
   "wikidata": "Q141499630"
+ },
+ {
+  "ids": {
+   "igdb": "prisoner-of-the-ephemeral-kingdom",
+   "steam": "3880360"
+  },
+  "label_en": "Prisoner of the Ephemeral Kingdom",
+  "wikidata": "Q142313630"
+ },
+ {
+  "ids": {
+   "igdb": "dont-touch-the-snail--1",
+   "steam": "4149320"
+  },
+  "label_en": "Don't Touch the Snail",
+  "wikidata": "Q142316630"
  }
 ]

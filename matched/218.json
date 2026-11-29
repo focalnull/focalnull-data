@@ -755,6 +755,14 @@
  },
  {
   "ids": {
+   "igdb": "project-breakout",
+   "steam": "2665100"
+  },
+  "label_en": "Project Breakout",
+  "wikidata": "Q134965218"
+ },
+ {
+  "ids": {
    "igdb": "lonecastle",
    "steam": "1231570"
   },
@@ -840,6 +848,22 @@
  },
  {
   "ids": {
+   "igdb": "operation-noogy",
+   "steam": "2554740"
+  },
+  "label_en": "Operation Noogy",
+  "wikidata": "Q135042218"
+ },
+ {
+  "ids": {
+   "igdb": "morgan-metal-detective",
+   "steam": "2637220"
+  },
+  "label_en": "Morgan: Metal Detective",
+  "wikidata": "Q135044218"
+ },
+ {
+  "ids": {
    "igdb": "not-enough-space",
    "steam": "2703690"
   },
@@ -900,6 +924,14 @@
  },
  {
   "ids": {
+   "igdb": "necrosis-dawn-of-dread",
+   "steam": "3155010"
+  },
+  "label_en": "Necrosis: Dawn of Dread",
+  "wikidata": "Q135060218"
+ },
+ {
+  "ids": {
    "igdb": "deep-in-the-dungeon",
    "steam": "3185260"
   },
@@ -908,11 +940,36 @@
  },
  {
   "ids": {
+   "igdb": "knight-of-noshland",
+   "steam": "3275130"
+  },
+  "label_en": "Knight of Noshland",
+  "wikidata": "Q135064218"
+ },
+ {
+  "ids": {
    "igdb": "i-had-a-friend",
    "steam": "3301580"
   },
   "label_en": "I had a Friend",
   "wikidata": "Q135065218"
+ },
+ {
+  "ids": {
+   "igdb": "alisas-grimoire",
+   "metacritic": "alisas-grimoire",
+   "steam": "3364970"
+  },
+  "label_en": "Alisa's Grimoire",
+  "wikidata": "Q135067218"
+ },
+ {
+  "ids": {
+   "igdb": "xalos-conquest",
+   "steam": "3373520"
+  },
+  "label_en": "Xalos Conquest",
+  "wikidata": "Q135071218"
  },
  {
   "ids": {
@@ -928,6 +985,14 @@
   },
   "label_en": "Suika Idle",
   "wikidata": "Q135073218"
+ },
+ {
+  "ids": {
+   "igdb": "rezarus",
+   "steam": "3509940"
+  },
+  "label_en": "Rezarus",
+  "wikidata": "Q135075218"
  },
  {
   "ids": {
@@ -1008,5 +1073,21 @@
   },
   "label_en": "Uncredited",
   "wikidata": "Q142188218"
+ },
+ {
+  "ids": {
+   "igdb": "mixed-spirits",
+   "steam": "3891400"
+  },
+  "label_en": "Mixed Spirits",
+  "wikidata": "Q142314218"
+ },
+ {
+  "ids": {
+   "igdb": "stomach",
+   "steam": "3843830"
+  },
+  "label_en": "Stomach",
+  "wikidata": "Q142317218"
  }
 ]

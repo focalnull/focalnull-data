@@ -1225,6 +1225,14 @@
  },
  {
   "ids": {
+   "igdb": "behind-the-curtain",
+   "steam": "3576000"
+  },
+  "label_en": "Behind The Curtain",
+  "wikidata": "Q135076839"
+ },
+ {
+  "ids": {
    "steam": "3616840"
   },
   "label_en": "FEAR OF BUGS 2",
@@ -1306,5 +1314,29 @@
   },
   "label_en": "Patchkins Party",
   "wikidata": "Q141481839"
+ },
+ {
+  "ids": {
+   "igdb": "rosalie",
+   "steam": "4268470"
+  },
+  "label_en": "Rosalie",
+  "wikidata": "Q142313839"
+ },
+ {
+  "ids": {
+   "igdb": "ash-warden",
+   "steam": "3913310"
+  },
+  "label_en": "Ash Warden",
+  "wikidata": "Q142316839"
+ },
+ {
+  "ids": {
+   "igdb": "star-trek-infection",
+   "steam": "3954580"
+  },
+  "label_en": "Star Trek: Infection",
+  "wikidata": "Q142317839"
  }
 ]

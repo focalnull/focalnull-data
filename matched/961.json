@@ -904,6 +904,14 @@
  },
  {
   "ids": {
+   "igdb": "superstar-strategy",
+   "steam": "1756730"
+  },
+  "label_en": "Superstar Strategy",
+  "wikidata": "Q135023961"
+ },
+ {
+  "ids": {
    "igdb": "the-infecting-3",
    "steam": "1814560"
   },
@@ -976,6 +984,14 @@
   },
   "label_en": "Paintball Playground",
   "wikidata": "Q135048961"
+ },
+ {
+  "ids": {
+   "igdb": "simpleplanes-2",
+   "steam": "2840470"
+  },
+  "label_en": "SimplePlanes 2",
+  "wikidata": "Q135049961"
  },
  {
   "ids": {
@@ -1116,11 +1132,27 @@
  },
  {
   "ids": {
+   "igdb": "kingdom-loop",
+   "steam": "3541000"
+  },
+  "label_en": "Kingdom Loop",
+  "wikidata": "Q135075961"
+ },
+ {
+  "ids": {
    "igdb": "deal-with-the-devil-chapter-2-from-tuonela-to-hell",
    "steam": "3581510"
   },
   "label_en": "Deal With The Devil Chapter: 2 - From Tuonela to Hell",
   "wikidata": "Q135076961"
+ },
+ {
+  "ids": {
+   "igdb": "raccoon-cocoon",
+   "steam": "3666490"
+  },
+  "label_en": "Raccoon Cocoon: A Cozy Puzzle Game",
+  "wikidata": "Q135078961"
  },
  {
   "ids": {
@@ -1181,5 +1213,37 @@
  {
   "label_en": "Duelo",
   "wikidata": "Q141981961"
+ },
+ {
+  "ids": {
+   "igdb": "bid-king--1",
+   "steam": "4128580"
+  },
+  "label_en": "Bid King",
+  "wikidata": "Q142311961"
+ },
+ {
+  "ids": {
+   "igdb": "mogged-looksmaxx-or-die--1",
+   "steam": "4917440"
+  },
+  "label_en": "Mogged: Looksmaxx or Die",
+  "wikidata": "Q142313961"
+ },
+ {
+  "ids": {
+   "igdb": "snow-ash",
+   "steam": "3367030"
+  },
+  "label_en": "Snow Ash",
+  "wikidata": "Q142315961"
+ },
+ {
+  "ids": {
+   "igdb": "tasmon-taskbar-monsters",
+   "steam": "4985540"
+  },
+  "label_en": "Tasmon: Taskbar Monsters",
+  "wikidata": "Q142316961"
  }
 ]

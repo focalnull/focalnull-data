@@ -874,7 +874,8 @@
  },
  {
   "ids": {
-   "igdb": "kousai-toshi"
+   "igdb": "kousai-toshi",
+   "steam": "4838120"
   },
   "label_en": "Kousai Toshi",
   "wikidata": "Q130356954"
@@ -1059,6 +1060,14 @@
  },
  {
   "ids": {
+   "igdb": "cleanfall",
+   "steam": "2769780"
+  },
+  "label_en": "CleanFall",
+  "wikidata": "Q135047954"
+ },
+ {
+  "ids": {
    "igdb": "harsh--1",
    "steam": "2807540"
   },
@@ -1090,6 +1099,14 @@
   },
   "label_en": "2033 the order",
   "wikidata": "Q135056954"
+ },
+ {
+  "ids": {
+   "igdb": "deus-mantle",
+   "steam": "3116870"
+  },
+  "label_en": "Deus Mantle",
+  "wikidata": "Q135058954"
  },
  {
   "ids": {
@@ -1130,6 +1147,23 @@
   },
   "label_en": "Stick Tongue",
   "wikidata": "Q135066954"
+ },
+ {
+  "ids": {
+   "igdb": "with-me-aquatic-time",
+   "steam": "3395760"
+  },
+  "label_en": "With Me: Aquatic Time",
+  "wikidata": "Q135071954"
+ },
+ {
+  "ids": {
+   "igdb": "game-room--3",
+   "mobygames": "211234",
+   "steam": "3460520"
+  },
+  "label_en": "Game Room",
+  "wikidata": "Q135073954"
  },
  {
   "ids": {
@@ -1212,10 +1246,43 @@
  },
  {
   "ids": {
+   "igdb": "trees-hate-you",
+   "pcgamingwiki": "Trees_Hate_You",
+   "steam": "4171850"
+  },
+  "label_en": "Trees Hate You",
+  "wikidata": "Q141480954"
+ },
+ {
+  "ids": {
    "igdb": "landlord-simulator--2",
    "steam": "4168700"
   },
   "label_en": "Landlord Simulator",
   "wikidata": "Q141481954"
+ },
+ {
+  "ids": {
+   "igdb": "heroes-showdown",
+   "steam": "1236390"
+  },
+  "label_en": "Heroes Showdown",
+  "wikidata": "Q142313954"
+ },
+ {
+  "ids": {
+   "igdb": "pet-the-cat",
+   "steam": "4605210"
+  },
+  "label_en": "Pet the Cat",
+  "wikidata": "Q142315954"
+ },
+ {
+  "ids": {
+   "igdb": "ribbit-ranch",
+   "steam": "3754430"
+  },
+  "label_en": "Ribbit Ranch",
+  "wikidata": "Q142316954"
  }
 ]

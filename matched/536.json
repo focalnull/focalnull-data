@@ -841,6 +841,14 @@
  },
  {
   "ids": {
+   "igdb": "talents",
+   "steam": "2528800"
+  },
+  "label_en": "Talents",
+  "wikidata": "Q131619536"
+ },
+ {
+  "ids": {
    "howlongtobeat": "159045",
    "igdb": "acts-of-blood",
    "metacritic": "acts-of-blood",
@@ -1059,6 +1067,14 @@
  },
  {
   "ids": {
+   "igdb": "private-mining-company",
+   "steam": "2957160"
+  },
+  "label_en": "Private Mining Company",
+  "wikidata": "Q135053536"
+ },
+ {
+  "ids": {
    "igdb": "josplays-escape-gamejam-april-2024",
    "steam": "2987680"
   },
@@ -1158,11 +1174,27 @@
  },
  {
   "ids": {
+   "igdb": "death-kitchen",
+   "steam": "3603380"
+  },
+  "label_en": "Death Kitchen",
+  "wikidata": "Q135077536"
+ },
+ {
+  "ids": {
    "igdb": "wiener-coffee",
    "steam": "3646670"
   },
   "label_en": "WIENER COFFEE: Wake Up Action",
   "wikidata": "Q135078536"
+ },
+ {
+  "ids": {
+   "igdb": "fed-chairman",
+   "steam": "3691190"
+  },
+  "label_en": "FED Chairman",
+  "wikidata": "Q135079536"
  },
  {
   "ids": {
@@ -1234,5 +1266,21 @@
   },
   "label_en": "Rogue Drone",
   "wikidata": "Q141481536"
+ },
+ {
+  "ids": {
+   "igdb": "efflorescence-of-lust",
+   "steam": "1215260"
+  },
+  "label_en": "Efflorescence of Lust",
+  "wikidata": "Q142313536"
+ },
+ {
+  "ids": {
+   "igdb": "run-coffee-run",
+   "steam": "4137210"
+  },
+  "label_en": "Run Coffee Run",
+  "wikidata": "Q142317536"
  }
 ]

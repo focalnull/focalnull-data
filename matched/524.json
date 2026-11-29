@@ -644,6 +644,14 @@
  },
  {
   "ids": {
+   "igdb": "the-merlies",
+   "steam": "2521160"
+  },
+  "label_en": "The Merlies",
+  "wikidata": "Q123908524"
+ },
+ {
+  "ids": {
    "howlongtobeat": "146650",
    "igdb": "breaking-survivors",
    "steam": "2468060"
@@ -871,6 +879,15 @@
  },
  {
   "ids": {
+   "gog": "game/order_automatica",
+   "igdb": "order-automatica",
+   "steam": "2105840"
+  },
+  "label_en": "Order Automatica",
+  "wikidata": "Q135019524"
+ },
+ {
+  "ids": {
    "howlongtobeat": "107605",
    "igdb": "pickle-clicker",
    "mobygames": "233270",
@@ -1071,6 +1088,14 @@
  },
  {
   "ids": {
+   "igdb": "lost-luminosity",
+   "steam": "3603100"
+  },
+  "label_en": "Lost Luminosity",
+  "wikidata": "Q135077524"
+ },
+ {
+  "ids": {
    "igdb": "zombie-survivors-inventory-apocalypse",
    "steam": "3646550"
   },
@@ -1146,5 +1171,13 @@
   },
   "label_en": "Cats vs Trolls",
   "wikidata": "Q141481524"
+ },
+ {
+  "ids": {
+   "igdb": "game-keeper-somebody-messed-up-my-shop",
+   "steam": "5186690"
+  },
+  "label_en": "Game Keeper: Somebody Messed Up My Shop!",
+  "wikidata": "Q142313524"
  }
 ]

@@ -1160,6 +1160,14 @@
  },
  {
   "ids": {
+   "igdb": "the-rabbit-haul",
+   "steam": "2514330"
+  },
+  "label_en": "The Rabbit Haul",
+  "wikidata": "Q135033705"
+ },
+ {
+  "ids": {
    "igdb": "follow-the-leader",
    "mobygames": "236916",
    "steam": "2573960"
@@ -1174,6 +1182,14 @@
   },
   "label_en": "The Legend of Yan Loong 1+2",
   "wikidata": "Q135043705"
+ },
+ {
+  "ids": {
+   "igdb": "relic-arena",
+   "steam": "2654490"
+  },
+  "label_en": "Relic Arena",
+  "wikidata": "Q135044705"
  },
  {
   "ids": {
@@ -1279,6 +1295,14 @@
   },
   "label_en": "Sucker head: Bodycam",
   "wikidata": "Q135062705"
+ },
+ {
+  "ids": {
+   "igdb": "the-stare",
+   "steam": "3257160"
+  },
+  "label_en": "The Stare",
+  "wikidata": "Q135063705"
  },
  {
   "ids": {
@@ -1409,5 +1433,21 @@
   },
   "label_en": "Mary Jane",
   "wikidata": "Q141480705"
+ },
+ {
+  "ids": {
+   "igdb": "lets-tidy-up-treasure",
+   "steam": "5023770"
+  },
+  "label_en": "Let's Tidy Up!: Treasure",
+  "wikidata": "Q142313705"
+ },
+ {
+  "ids": {
+   "igdb": "dorothys-job",
+   "steam": "3926730"
+  },
+  "label_en": "Dorothy's Job",
+  "wikidata": "Q142317705"
  }
 ]

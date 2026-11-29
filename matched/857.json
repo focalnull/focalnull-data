@@ -1092,6 +1092,14 @@
  },
  {
   "ids": {
+   "igdb": "tensei-brave",
+   "steam": "2445430"
+  },
+  "label_en": "Tensei Brave",
+  "wikidata": "Q135031857"
+ },
+ {
+  "ids": {
    "mobygames": "211660",
    "steam": "2539120"
   },
@@ -1239,11 +1247,35 @@
  },
  {
   "ids": {
+   "igdb": "war-flavor",
+   "steam": "3496650"
+  },
+  "label_en": "War Flavor",
+  "wikidata": "Q135074857"
+ },
+ {
+  "ids": {
    "igdb": "last-laugh",
    "steam": "3576690"
   },
   "label_en": "Last Laugh",
   "wikidata": "Q135076857"
+ },
+ {
+  "ids": {
+   "igdb": "the-choices-of-priori",
+   "steam": "3617300"
+  },
+  "label_en": "The Choices Of Priori",
+  "wikidata": "Q135077857"
+ },
+ {
+  "ids": {
+   "igdb": "star-clicker-odyssey",
+   "steam": "3709490"
+  },
+  "label_en": "Star Clicker Odyssey",
+  "wikidata": "Q135079857"
  },
  {
   "ids": {
@@ -1338,5 +1370,41 @@
   },
   "label_en": "Real Life Simulator",
   "wikidata": "Q141481857"
+ },
+ {
+  "ids": {
+   "igdb": "hold-the-mine",
+   "steam": "3164960"
+  },
+  "label_en": "Hold the Mine",
+  "wikidata": "Q142313857"
+ },
+ {
+  "ids": {
+   "igdb": "lust-arcanum",
+   "steam": "3593520"
+  },
+  "label_en": "Lust Arcanum",
+  "wikidata": "Q142315857"
+ },
+ {
+  "ids": {
+   "igdb": "reverse-dream-of-the-menasphere",
+   "steam": "4398360"
+  },
+  "label_en": "Reverse Dream of the Menasphere",
+  "wikidata": "Q142316857"
+ },
+ {
+  "ids": {
+   "igdb": "dice-dice-baby",
+   "steam": "3820810"
+  },
+  "label_en": "Dice Dice Baby",
+  "wikidata": "Q142317857"
+ },
+ {
+  "label_en": "Zyl",
+  "wikidata": "Q142320857"
  }
 ]

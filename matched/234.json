@@ -1039,6 +1039,14 @@
  },
  {
   "ids": {
+   "igdb": "aphrodites-bathhouse",
+   "steam": "2388470"
+  },
+  "label_en": "Aphrodite's Bathhouse",
+  "wikidata": "Q135030234"
+ },
+ {
+  "ids": {
    "gog": "game/a_whisper_in_the_twilight_chapter_one",
    "howlongtobeat": "140214",
    "igdb": "a-whisper-in-the-twilight-chapter-one",
@@ -1124,6 +1132,16 @@
  },
  {
   "ids": {
+   "epic": "thank-you-for-your-application-bcd08c",
+   "howlongtobeat": "170257",
+   "igdb": "thank-you-for-your-application",
+   "steam": "2881370"
+  },
+  "label_en": "Thank You For Your Application",
+  "wikidata": "Q135051234"
+ },
+ {
+  "ids": {
    "igdb": "bored-wife",
    "mobygames": "235872",
    "steam": "2917140"
@@ -1182,6 +1200,14 @@
  },
  {
   "ids": {
+   "igdb": "wolfman--1",
+   "steam": "3185780"
+  },
+  "label_en": "WOLFMAN",
+  "wikidata": "Q135061234"
+ },
+ {
+  "ids": {
    "mobygames": "232971",
    "steam": "3214470"
   },
@@ -1211,6 +1237,14 @@
   },
   "label_en": "SpyFall",
   "wikidata": "Q135066234"
+ },
+ {
+  "ids": {
+   "igdb": "noneworld",
+   "steam": "3365680"
+  },
+  "label_en": "NONEWORLD",
+  "wikidata": "Q135067234"
  },
  {
   "ids": {
@@ -1259,6 +1293,15 @@
   },
   "label_en": "Jump Man",
   "wikidata": "Q135077234"
+ },
+ {
+  "ids": {
+   "epic": "iceburg-585436",
+   "igdb": "iceburg",
+   "steam": "3633830"
+  },
+  "label_en": "Iceburg",
+  "wikidata": "Q135078234"
  },
  {
   "ids": {
@@ -1319,5 +1362,21 @@
  {
   "label_en": "Kita e: Diamond Dust",
   "wikidata": "Q142211234"
+ },
+ {
+  "ids": {
+   "igdb": "memory-brew-tales-of-underworld",
+   "steam": "4489930"
+  },
+  "label_en": "Memory Brew: Tales of Underworld",
+  "wikidata": "Q142314234"
+ },
+ {
+  "ids": {
+   "igdb": "frog-collector",
+   "steam": "5395920"
+  },
+  "label_en": "Frog Collector",
+  "wikidata": "Q142317234"
  }
 ]

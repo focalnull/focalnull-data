@@ -957,6 +957,14 @@
  },
  {
   "ids": {
+   "igdb": "spellers",
+   "steam": "1933010"
+  },
+  "label_en": "Spellers",
+  "wikidata": "Q135021776"
+ },
+ {
+  "ids": {
    "igdb": "lethal-dose",
    "steam": "1683450"
   },
@@ -1074,6 +1082,15 @@
  },
  {
   "ids": {
+   "igdb": "imaginary-friend-institution",
+   "mobygames": "251884",
+   "steam": "3083990"
+  },
+  "label_en": "Imaginary Friend Institution",
+  "wikidata": "Q135057776"
+ },
+ {
+  "ids": {
    "igdb": "record-shop-simulator",
    "mobygames": "245534",
    "steam": "3111580"
@@ -1100,6 +1117,14 @@
  },
  {
   "ids": {
+   "igdb": "this-is-fine-maximum-cope",
+   "steam": "3229980"
+  },
+  "label_en": "This Is Fine: Maximum Cope",
+  "wikidata": "Q135062776"
+ },
+ {
+  "ids": {
    "steam": "3288560"
   },
   "label_en": "Forgotten Cave: Roguelite Dungeon Crawler",
@@ -1119,6 +1144,14 @@
   },
   "label_en": "Cain",
   "wikidata": "Q135066776"
+ },
+ {
+  "ids": {
+   "igdb": "need-for-scream",
+   "steam": "3390000"
+  },
+  "label_en": "Need For Scream",
+  "wikidata": "Q135071776"
  },
  {
   "ids": {
@@ -1176,6 +1209,14 @@
   },
   "label_en": "Running Man 3D Part2",
   "wikidata": "Q135080776"
+ },
+ {
+  "ids": {
+   "igdb": "backrooms-the-others",
+   "steam": "3585080"
+  },
+  "label_en": "Backrooms: The Others",
+  "wikidata": "Q135081776"
  },
  {
   "ids": {
@@ -1262,5 +1303,21 @@
   },
   "label_en": "Moto Roader II",
   "wikidata": "Q141752776"
+ },
+ {
+  "ids": {
+   "igdb": "my-best-friends-sister",
+   "steam": "4007700"
+  },
+  "label_en": "My Best Friend's Sister",
+  "wikidata": "Q142313776"
+ },
+ {
+  "ids": {
+   "igdb": "slot-grind",
+   "steam": "4619420"
+  },
+  "label_en": "Slot Grind",
+  "wikidata": "Q142316776"
  }
 ]

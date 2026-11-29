@@ -848,6 +848,14 @@
  },
  {
   "ids": {
+   "igdb": "girls-vs-zombies--1",
+   "steam": "2197690"
+  },
+  "label_en": "Beauty VS Zombie",
+  "wikidata": "Q135015483"
+ },
+ {
+  "ids": {
    "igdb": "maiden-kingdom",
    "mobygames": "200220",
    "steam": "2068130"
@@ -936,6 +944,14 @@
  },
  {
   "ids": {
+   "igdb": "statera-aurum",
+   "steam": "2676040"
+  },
+  "label_en": "Statera: Aurum",
+  "wikidata": "Q135045483"
+ },
+ {
+  "ids": {
    "igdb": "deep-in-the-snowy-night-2",
    "steam": "2713370"
   },
@@ -1003,6 +1019,14 @@
  },
  {
   "ids": {
+   "igdb": "chumini-tiny-army",
+   "steam": "3310000"
+  },
+  "label_en": "Chumini: Tiny Army",
+  "wikidata": "Q135065483"
+ },
+ {
+  "ids": {
    "igdb": "metathrone",
    "mobygames": "234082",
    "pcgamingwiki": "Metathrone",
@@ -1021,6 +1045,14 @@
  },
  {
   "ids": {
+   "igdb": "honey-trap-escape-family-of-villains-and-the-cage",
+   "steam": "3481240"
+  },
+  "label_en": "Honey Trap Escape ~ Family of Villains and the Cage ~",
+  "wikidata": "Q135074483"
+ },
+ {
+  "ids": {
    "steam": "3520770"
   },
   "label_en": "Deadman's Wonder: Chapter 1",
@@ -1033,6 +1065,14 @@
   },
   "label_en": "Friend of a Slime",
   "wikidata": "Q135076483"
+ },
+ {
+  "ids": {
+   "igdb": "blood-sword",
+   "steam": "3645170"
+  },
+  "label_en": "Blood Sword",
+  "wikidata": "Q135078483"
  },
  {
   "ids": {
@@ -1110,5 +1150,21 @@
   },
   "label_en": "Bussy Master: Ropeshooter Ranch",
   "wikidata": "Q141481483"
+ },
+ {
+  "ids": {
+   "igdb": "holo-vs-robo",
+   "steam": "4053520"
+  },
+  "label_en": "Holo vs. Robo",
+  "wikidata": "Q142313483"
+ },
+ {
+  "ids": {
+   "igdb": "vesnith-tapes",
+   "steam": "3284900"
+  },
+  "label_en": "Vesnith Tapes",
+  "wikidata": "Q142317483"
  }
 ]

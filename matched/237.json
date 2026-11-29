@@ -967,6 +967,14 @@
  },
  {
   "ids": {
+   "igdb": "pretty-dreadful-heritage",
+   "steam": "2460520"
+  },
+  "label_en": "Pretty Dreadful: Heritage",
+  "wikidata": "Q135032237"
+ },
+ {
+  "ids": {
    "igdb": "music-man-2-new-land",
    "steam": "2522760"
   },
@@ -991,11 +999,27 @@
  },
  {
   "ids": {
+   "igdb": "apex-rush",
+   "steam": "2638250"
+  },
+  "label_en": "Apex Rush",
+  "wikidata": "Q135044237"
+ },
+ {
+  "ids": {
    "igdb": "terra-avoider",
    "steam": "2674510"
   },
   "label_en": "Terra Avoider",
   "wikidata": "Q135045237"
+ },
+ {
+  "ids": {
+   "igdb": "discin",
+   "steam": "2816270"
+  },
+  "label_en": "DISCIN",
+  "wikidata": "Q135049237"
  },
  {
   "ids": {
@@ -1071,6 +1095,15 @@
  },
  {
   "ids": {
+   "gog": "game/slaughter_void",
+   "igdb": "slaughter-void",
+   "steam": "3333980"
+  },
+  "label_en": "Slaughter Void",
+  "wikidata": "Q135066237"
+ },
+ {
+  "ids": {
    "igdb": "synthwave-driver",
    "steam": "3365470"
   },
@@ -1085,6 +1118,14 @@
   },
   "label_en": "Star Dream Journey",
   "wikidata": "Q135071237"
+ },
+ {
+  "ids": {
+   "igdb": "dragon-fall",
+   "steam": "3437610"
+  },
+  "label_en": "Dragon Fall",
+  "wikidata": "Q135073237"
  },
  {
   "ids": {
@@ -1111,6 +1152,14 @@
  },
  {
   "ids": {
+   "igdb": "sleepless--2",
+   "steam": "1798570"
+  },
+  "label_en": "Sleepless",
+  "wikidata": "Q135081237"
+ },
+ {
+  "ids": {
    "steam": "1985320"
   },
   "label_en": "Kādomon: Hyper Auto Battlers Prologue",
@@ -1123,6 +1172,16 @@
   },
   "label_en": "Medieval Conquest",
   "wikidata": "Q135453237"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "136275",
+   "igdb": "balsa-model-flight-simulator",
+   "pcgamingwiki": "BALSA_Model_Flight_Simulator",
+   "steam": "977920"
+  },
+  "label_en": "Balsa Model Flight Simulator",
+  "wikidata": "Q140400237"
  },
  {
   "ids": {
@@ -1139,5 +1198,37 @@
   },
   "label_en": "Autobahn Raser – Das Spiel zum Film",
   "wikidata": "Q141988237"
+ },
+ {
+  "ids": {
+   "igdb": "questaway",
+   "steam": "5195600"
+  },
+  "label_en": "QuestAway",
+  "wikidata": "Q142313237"
+ },
+ {
+  "ids": {
+   "igdb": "kingdom-heroes-m",
+   "steam": "2321430"
+  },
+  "label_en": "Kingdom Heroes M",
+  "wikidata": "Q142314237"
+ },
+ {
+  "ids": {
+   "igdb": "sukur",
+   "steam": "2183240"
+  },
+  "label_en": "Şükür",
+  "wikidata": "Q142316237"
+ },
+ {
+  "ids": {
+   "igdb": "super-dungeon-maker-finks-awakening",
+   "steam": "1460800"
+  },
+  "label_en": "Super Dungeon Maker: Fink's Awakening",
+  "wikidata": "Q142317237"
  }
 ]

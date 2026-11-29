@@ -897,6 +897,14 @@
  },
  {
   "ids": {
+   "igdb": "demon-lord-clicker",
+   "steam": "1742110"
+  },
+  "label_en": "Demon Lord: Clicker",
+  "wikidata": "Q135023717"
+ },
+ {
+  "ids": {
    "igdb": "plunger-boyz",
    "steam": "1801200"
   },
@@ -999,6 +1007,14 @@
  },
  {
   "ids": {
+   "igdb": "space-show-edition-17",
+   "steam": "2799120"
+  },
+  "label_en": "Space Show edition 17",
+  "wikidata": "Q135048717"
+ },
+ {
+  "ids": {
    "igdb": "a-rite-from-the-stars-remaster-edition",
    "mobygames": "240423",
    "steam": "2832470"
@@ -1056,6 +1072,15 @@
   },
   "label_en": "Number Tower",
   "wikidata": "Q135058717"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "161299",
+   "igdb": "inkshade",
+   "steam": "3141310"
+  },
+  "label_en": "Inkshade",
+  "wikidata": "Q135059717"
  },
  {
   "ids": {
@@ -1196,5 +1221,29 @@
   },
   "label_en": "Perfect Date HD",
   "wikidata": "Q141800717"
+ },
+ {
+  "ids": {
+   "igdb": "ugoku-sushi-bar",
+   "steam": "3938640"
+  },
+  "label_en": "Ugoku Sushi Bar",
+  "wikidata": "Q142313717"
+ },
+ {
+  "ids": {
+   "igdb": "not-my-war",
+   "steam": "4034810"
+  },
+  "label_en": "Not My War",
+  "wikidata": "Q142316717"
+ },
+ {
+  "ids": {
+   "igdb": "fur-fun",
+   "steam": "589370"
+  },
+  "label_en": "Fur Fun",
+  "wikidata": "Q142317717"
  }
 ]

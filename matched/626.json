@@ -934,6 +934,22 @@
  },
  {
   "ids": {
+   "igdb": "school-of-magic",
+   "steam": "1106680"
+  },
+  "label_en": "School of Magic: Deck & Slash",
+  "wikidata": "Q134967626"
+ },
+ {
+  "ids": {
+   "igdb": "task-force-admiral-vol-dot-1-american-carrier-battles",
+   "steam": "1281220"
+  },
+  "label_en": "Task Force Admiral - Vol.1: American Carrier Battles",
+  "wikidata": "Q134968626"
+ },
+ {
+  "ids": {
    "igdb": "jetpack-city-action-vr",
    "steam": "1465450"
   },
@@ -1031,6 +1047,14 @@
   },
   "label_en": "The Wolf's Hunt",
   "wikidata": "Q135049626"
+ },
+ {
+  "ids": {
+   "igdb": "machine-mind",
+   "steam": "2861590"
+  },
+  "label_en": "Machine Mind",
+  "wikidata": "Q135050626"
  },
  {
   "ids": {
@@ -1150,6 +1174,14 @@
  },
  {
   "ids": {
+   "igdb": "mistaken",
+   "steam": "3487240"
+  },
+  "label_en": "Mistaken",
+  "wikidata": "Q135074626"
+ },
+ {
+  "ids": {
    "igdb": "beast-and-cleaver",
    "steam": "3568030"
   },
@@ -1164,6 +1196,14 @@
   },
   "label_en": "Fortune Paradox",
   "wikidata": "Q135078626"
+ },
+ {
+  "ids": {
+   "igdb": "rock-quest-a-rhythm-adventure",
+   "steam": "3695470"
+  },
+  "label_en": "Rock Quest: A Rhythm Adventure",
+  "wikidata": "Q135079626"
  },
  {
   "ids": {
@@ -1232,5 +1272,13 @@
   },
   "label_en": "Futa Zone: Lewd Control",
   "wikidata": "Q141481626"
+ },
+ {
+  "ids": {
+   "igdb": "brainrot-battle-royale",
+   "steam": "3448360"
+  },
+  "label_en": "Brainrot Battle Royale",
+  "wikidata": "Q142316626"
  }
 ]

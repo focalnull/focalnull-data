@@ -1384,6 +1384,14 @@
  },
  {
   "ids": {
+   "igdb": "ritualis-summoner-simulator",
+   "steam": "3576580"
+  },
+  "label_en": "Ritualis: Summoner Simulator",
+  "wikidata": "Q135076849"
+ },
+ {
+  "ids": {
    "igdb": "gold-and-bricks",
    "steam": "3709390"
   },
@@ -1471,5 +1479,21 @@
   },
   "label_en": "Tiny Cats vs Toys",
   "wikidata": "Q141481849"
+ },
+ {
+  "ids": {
+   "igdb": "rune-coliseum-chained-warrior",
+   "steam": "2360220"
+  },
+  "label_en": "Rune Coliseum: Chained Warrior",
+  "wikidata": "Q142316849"
+ },
+ {
+  "ids": {
+   "igdb": "grave-new-world",
+   "steam": "5041740"
+  },
+  "label_en": "Grave New World",
+  "wikidata": "Q142317849"
  }
 ]

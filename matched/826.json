@@ -894,6 +894,14 @@
  },
  {
   "ids": {
+   "igdb": "summer-beach",
+   "steam": "1936020"
+  },
+  "label_en": "Beach Simulator",
+  "wikidata": "Q135021826"
+ },
+ {
+  "ids": {
    "igdb": "finding-home",
    "steam": "1748340"
   },
@@ -1028,6 +1036,14 @@
   },
   "label_en": "Pixel Pixie",
   "wikidata": "Q135054826"
+ },
+ {
+  "ids": {
+   "igdb": "cats-in-wonderland",
+   "steam": "3023020"
+  },
+  "label_en": "Cats in Wonderland",
+  "wikidata": "Q135055826"
  },
  {
   "ids": {
@@ -1181,5 +1197,13 @@
   },
   "label_en": "Genji Tsūshin Agedama",
   "wikidata": "Q141635826"
+ },
+ {
+  "ids": {
+   "igdb": "rip-current",
+   "steam": "1557220"
+  },
+  "label_en": "Rip Current",
+  "wikidata": "Q142316826"
  }
 ]

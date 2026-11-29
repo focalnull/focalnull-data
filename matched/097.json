@@ -1114,6 +1114,14 @@
  },
  {
   "ids": {
+   "igdb": "poly-kingdom-siege",
+   "steam": "2631920"
+  },
+  "label_en": "Poly Kingdom: Siege",
+  "wikidata": "Q135044097"
+ },
+ {
+  "ids": {
    "igdb": "battle-rc",
    "steam": "2737260"
   },
@@ -1264,6 +1272,15 @@
  },
  {
   "ids": {
+   "igdb": "last-term",
+   "pcgamingwiki": "Last_Term",
+   "steam": "3722600"
+  },
+  "label_en": "Last Term",
+  "wikidata": "Q135080097"
+ },
+ {
+  "ids": {
    "steam": "1453870"
   },
   "label_en": "Flow",
@@ -1303,5 +1320,13 @@
   },
   "label_en": "Animula Nook",
   "wikidata": "Q136369097"
+ },
+ {
+  "ids": {
+   "igdb": "astral-lords",
+   "steam": "3324250"
+  },
+  "label_en": "Astral Lords",
+  "wikidata": "Q142317097"
  }
 ]

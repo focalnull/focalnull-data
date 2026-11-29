@@ -949,6 +949,14 @@
  },
  {
   "ids": {
+   "igdb": "weird-rpg-2",
+   "steam": "2516470"
+  },
+  "label_en": "Weird RPG 2",
+  "wikidata": "Q134965136"
+ },
+ {
+  "ids": {
    "igdb": "dna-farm",
    "steam": "1354970"
   },
@@ -1123,6 +1131,14 @@
  },
  {
   "ids": {
+   "igdb": "chowdown-kitty",
+   "steam": "2944590"
+  },
+  "label_en": "Chowdown Kitty",
+  "wikidata": "Q135053136"
+ },
+ {
+  "ids": {
    "howlongtobeat": "154469",
    "igdb": "fork-road",
    "steam": "2976400"
@@ -1155,6 +1171,14 @@
   },
   "label_en": "Hepatomancy",
   "wikidata": "Q135057136"
+ },
+ {
+  "ids": {
+   "igdb": "spires-of-morosith-gossamer-sundered",
+   "steam": "3094970"
+  },
+  "label_en": "Spires of Morosith: Gossamer Sundered",
+  "wikidata": "Q135058136"
  },
  {
   "ids": {
@@ -1227,6 +1251,22 @@
  },
  {
   "ids": {
+   "igdb": "wild-roots",
+   "steam": "3548790"
+  },
+  "label_en": "Wild Roots : Chef Vs Critters",
+  "wikidata": "Q135076136"
+ },
+ {
+  "ids": {
+   "igdb": "puzzled-cube",
+   "steam": "3587280"
+  },
+  "label_en": "Puzzled Cube",
+  "wikidata": "Q135077136"
+ },
+ {
+  "ids": {
    "igdb": "winslow",
    "steam": "3724570"
   },
@@ -1280,5 +1320,21 @@
   },
   "label_en": "Fut Rap Cartas",
   "wikidata": "Q138348136"
+ },
+ {
+  "ids": {
+   "igdb": "bunker-tidy-up",
+   "steam": "5212940"
+  },
+  "label_en": "Bunker Tidy Up",
+  "wikidata": "Q142313136"
+ },
+ {
+  "ids": {
+   "igdb": "island-of-rebirth-ntr-and-love",
+   "steam": "3725800"
+  },
+  "label_en": "Island of Rebirth: NTR and Love",
+  "wikidata": "Q142317136"
  }
 ]

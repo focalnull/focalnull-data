@@ -1229,6 +1229,14 @@
  },
  {
   "ids": {
+   "igdb": "puzzle-depot",
+   "steam": "3108190"
+  },
+  "label_en": "Puzzle Depot",
+  "wikidata": "Q135058645"
+ },
+ {
+  "ids": {
    "steam": "3139070"
   },
   "label_en": "Peter Pan: Hidden Objects",
@@ -1253,6 +1261,22 @@
  },
  {
   "ids": {
+   "igdb": "tower-of-jank",
+   "steam": "3225940"
+  },
+  "label_en": "Tower of Jank",
+  "wikidata": "Q135062645"
+ },
+ {
+  "ids": {
+   "igdb": "dream-doctor",
+   "steam": "3255170"
+  },
+  "label_en": "Dream Doctor",
+  "wikidata": "Q135063645"
+ },
+ {
+  "ids": {
    "steam": "3285320"
   },
   "label_en": "Clear Drops",
@@ -1265,6 +1289,14 @@
   },
   "label_en": "We Are Square",
   "wikidata": "Q135065645"
+ },
+ {
+  "ids": {
+   "igdb": "drift-survivor-2",
+   "steam": "3386100"
+  },
+  "label_en": "Drift Survivor 2",
+  "wikidata": "Q135071645"
  },
  {
   "ids": {
@@ -1358,5 +1390,13 @@
   },
   "label_en": "Echoes of Sin: Confusion",
   "wikidata": "Q141481645"
+ },
+ {
+  "ids": {
+   "igdb": "nuclear-design-bureau",
+   "steam": "4190240"
+  },
+  "label_en": "Nuclear Design Bureau",
+  "wikidata": "Q142313645"
  }
 ]

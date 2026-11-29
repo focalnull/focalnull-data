@@ -1084,6 +1084,14 @@
  },
  {
   "ids": {
+   "igdb": "king-static",
+   "steam": "2492070"
+  },
+  "label_en": "King Static",
+  "wikidata": "Q135033063"
+ },
+ {
+  "ids": {
    "igdb": "sleembo",
    "steam": "2547620"
   },
@@ -1124,6 +1132,14 @@
  },
  {
   "ids": {
+   "igdb": "feline-survivor",
+   "steam": "3029910"
+  },
+  "label_en": "Feline Survivor",
+  "wikidata": "Q135056063"
+ },
+ {
+  "ids": {
    "epic": "extreme-climbing-mirage-city-38de41",
    "igdb": "extreme-climbing-mirage-city",
    "steam": "3061880"
@@ -1157,6 +1173,14 @@
   },
   "label_en": "Gulping snake",
   "wikidata": "Q135060063"
+ },
+ {
+  "ids": {
+   "igdb": "rig-riot",
+   "steam": "3180340"
+  },
+  "label_en": "RIG Riot",
+  "wikidata": "Q135061063"
  },
  {
   "ids": {
@@ -1202,6 +1226,15 @@
  },
  {
   "ids": {
+   "igdb": "delicious-the-first-course",
+   "pcgamingwiki": "Delicious_-_The_First_Course",
+   "steam": "3368250"
+  },
+  "label_en": "Delicious: The First Course",
+  "wikidata": "Q135071063"
+ },
+ {
+  "ids": {
    "mobygames": "243647",
    "steam": "3398790"
   },
@@ -1214,6 +1247,14 @@
   },
   "label_en": "Deaded The Runner",
   "wikidata": "Q135075063"
+ },
+ {
+  "ids": {
+   "igdb": "protect-gloobi",
+   "steam": "3626860"
+  },
+  "label_en": "PROTECT GLOOBI",
+  "wikidata": "Q135078063"
  },
  {
   "ids": {
@@ -1274,5 +1315,13 @@
   },
   "label_en": "Carrier: Fortress at Sea",
   "wikidata": "Q142111063"
+ },
+ {
+  "ids": {
+   "igdb": "incredicer",
+   "steam": "3929760"
+  },
+  "label_en": "Incredicer",
+  "wikidata": "Q142313063"
  }
 ]

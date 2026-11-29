@@ -1198,6 +1198,22 @@
  },
  {
   "ids": {
+   "igdb": "alchemy-of-the-earth",
+   "steam": "2788430"
+  },
+  "label_en": "Alchemy of the Earth",
+  "wikidata": "Q135048450"
+ },
+ {
+  "ids": {
+   "igdb": "rayadillo",
+   "steam": "2923970"
+  },
+  "label_en": "Rayadillo",
+  "wikidata": "Q135052450"
+ },
+ {
+  "ids": {
    "igdb": "crowns-labyrinth",
    "steam": "2985470"
   },
@@ -1228,6 +1244,15 @@
   },
   "label_en": "Adventure Forest: Rabbit Story",
   "wikidata": "Q135057450"
+ },
+ {
+  "ids": {
+   "igdb": "attrax",
+   "pcgamingwiki": "Attrax",
+   "steam": "3103420"
+  },
+  "label_en": "Attrax",
+  "wikidata": "Q135058450"
  },
  {
   "ids": {
@@ -1275,6 +1300,22 @@
   },
   "label_en": "in Death we Love",
   "wikidata": "Q135073450"
+ },
+ {
+  "ids": {
+   "igdb": "medi-cooker",
+   "steam": "3480030"
+  },
+  "label_en": "Medi-Cooker",
+  "wikidata": "Q135074450"
+ },
+ {
+  "ids": {
+   "igdb": "project-cure-origins",
+   "steam": "3643690"
+  },
+  "label_en": "Project C.U.R.E. Origins",
+  "wikidata": "Q135078450"
  },
  {
   "ids": {
@@ -1352,5 +1393,21 @@
   },
   "label_en": "Pediluvium",
   "wikidata": "Q141481450"
+ },
+ {
+  "ids": {
+   "igdb": "my-sexy-fairies",
+   "steam": "4738000"
+  },
+  "label_en": "My Sexy Fairies",
+  "wikidata": "Q142313450"
+ },
+ {
+  "ids": {
+   "igdb": "afternoon-affairs-and-helpless-housewives",
+   "steam": "4237210"
+  },
+  "label_en": "Afternoon Affairs & Helpless Housewives",
+  "wikidata": "Q142317450"
  }
 ]

@@ -1065,6 +1065,23 @@
  },
  {
   "ids": {
+   "howlongtobeat": "154156",
+   "igdb": "divine-frequency--1",
+   "steam": "2548880"
+  },
+  "label_en": "Divine Frequency",
+  "wikidata": "Q135042100"
+ },
+ {
+  "ids": {
+   "igdb": "pure-badminton",
+   "steam": "2591310"
+  },
+  "label_en": "Pure Badminton",
+  "wikidata": "Q135043100"
+ },
+ {
+  "ids": {
    "igdb": "darkandlight",
    "mobygames": "214540",
    "steam": "2700060"
@@ -1143,11 +1160,27 @@
  },
  {
   "ids": {
+   "igdb": "nightwatch-at-the-hopkins-cliffside",
+   "steam": "3121630"
+  },
+  "label_en": "Nightwatch at the Hopkins' Cliffside",
+  "wikidata": "Q135059100"
+ },
+ {
+  "ids": {
    "mobygames": "230127",
    "steam": "3151500"
   },
   "label_en": "Sad Robot Lilly",
   "wikidata": "Q135060100"
+ },
+ {
+  "ids": {
+   "igdb": "souper-game",
+   "steam": "3181790"
+  },
+  "label_en": "Souper Game",
+  "wikidata": "Q135061100"
  },
  {
   "ids": {
@@ -1209,12 +1242,28 @@
  },
  {
   "ids": {
+   "igdb": "super-golden-odyssey-3d-platformer-world",
+   "steam": "3465780"
+  },
+  "label_en": "Super Golden Odyssey: 3D Platformer World",
+  "wikidata": "Q135074100"
+ },
+ {
+  "ids": {
    "howlongtobeat": "169924",
    "igdb": "desk-paws",
    "steam": "3586060"
   },
   "label_en": "Desk Paws",
   "wikidata": "Q135077100"
+ },
+ {
+  "ids": {
+   "igdb": "fields-of-mine",
+   "steam": "3722690"
+  },
+  "label_en": "Fields of mine",
+  "wikidata": "Q135080100"
  },
  {
   "ids": {
@@ -1296,5 +1345,28 @@
   },
   "label_en": "Pri Pri",
   "wikidata": "Q141982100"
+ },
+ {
+  "ids": {
+   "mobygames": "1417"
+  },
+  "label_en": "This Means War!",
+  "wikidata": "Q142307100"
+ },
+ {
+  "ids": {
+   "igdb": "conquer-the-world--1",
+   "steam": "3543040"
+  },
+  "label_en": "Conquer The World",
+  "wikidata": "Q142313100"
+ },
+ {
+  "ids": {
+   "igdb": "sujefa",
+   "steam": "3831990"
+  },
+  "label_en": "Sujefa",
+  "wikidata": "Q142317100"
  }
 ]

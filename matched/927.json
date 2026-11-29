@@ -959,6 +959,15 @@
  },
  {
   "ids": {
+   "igdb": "fata-deum",
+   "pcgamingwiki": "Fata_Deum:_The_God_Sim",
+   "steam": "1330360"
+  },
+  "label_en": "Fata Deum - The God Sim",
+  "wikidata": "Q134980927"
+ },
+ {
+  "ids": {
    "igdb": "freed-soft",
    "steam": "1514250"
   },
@@ -1094,6 +1103,14 @@
  },
  {
   "ids": {
+   "igdb": "paranormal-archives",
+   "steam": "2906130"
+  },
+  "label_en": "Paranormal Archives",
+  "wikidata": "Q135051927"
+ },
+ {
+  "ids": {
    "igdb": "escape-room-collection-c2-psychological-horror",
    "steam": "2938600"
   },
@@ -1144,6 +1161,14 @@
  },
  {
   "ids": {
+   "igdb": "line-clipper-tennis-tactics",
+   "steam": "3205410"
+  },
+  "label_en": "Line Clipper: Tennis Tactics",
+  "wikidata": "Q135061927"
+ },
+ {
+  "ids": {
    "igdb": "frog-box",
    "steam": "3235430"
   },
@@ -1157,6 +1182,14 @@
   },
   "label_en": "TANK ZERO",
   "wikidata": "Q135065927"
+ },
+ {
+  "ids": {
+   "igdb": "fireball--2",
+   "steam": "3355900"
+  },
+  "label_en": "FIREBALL",
+  "wikidata": "Q135066927"
  },
  {
   "ids": {
@@ -1189,6 +1222,14 @@
   },
   "label_en": "I Got Hired To Guard The Button That Destroys The Earth",
   "wikidata": "Q135075927"
+ },
+ {
+  "ids": {
+   "igdb": "nietzsches-shadow",
+   "steam": "3620180"
+  },
+  "label_en": "Nietzsche's Shadow",
+  "wikidata": "Q135077927"
  },
  {
   "ids": {
@@ -1242,5 +1283,29 @@
   },
   "label_en": "Dig for TCG Cards With Your Friends",
   "wikidata": "Q141481927"
+ },
+ {
+  "ids": {
+   "igdb": "the-deadline",
+   "steam": "3827830"
+  },
+  "label_en": "The DeadLine",
+  "wikidata": "Q142313927"
+ },
+ {
+  "ids": {
+   "igdb": "ghost-in-the-sql-data",
+   "steam": "5072430"
+  },
+  "label_en": "Ghost in the SQL Data",
+  "wikidata": "Q142315927"
+ },
+ {
+  "ids": {
+   "igdb": "real-moon",
+   "steam": "4143610"
+  },
+  "label_en": "Real Moon",
+  "wikidata": "Q142316927"
  }
 ]

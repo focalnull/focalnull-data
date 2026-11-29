@@ -989,6 +989,14 @@
  },
  {
   "ids": {
+   "igdb": "ruinlander",
+   "steam": "1871100"
+  },
+  "label_en": "Ruinlander",
+  "wikidata": "Q135020670"
+ },
+ {
+  "ids": {
    "igdb": "descentium",
    "steam": "1927600"
   },
@@ -1160,6 +1168,14 @@
  },
  {
   "ids": {
+   "igdb": "cappu-dungeon",
+   "steam": "3139550"
+  },
+  "label_en": "Cappu Dungeon",
+  "wikidata": "Q135059670"
+ },
+ {
+  "ids": {
    "igdb": "i-wanna-be-the-king",
    "mobygames": "243461",
    "steam": "3168060"
@@ -1219,6 +1235,14 @@
  },
  {
   "ids": {
+   "igdb": "ultima-nex",
+   "steam": "3608430"
+  },
+  "label_en": "Ultima Nex",
+  "wikidata": "Q135077670"
+ },
+ {
+  "ids": {
    "igdb": "waxworks-curse-of-the-ancestors",
    "mobygames": "140195",
    "pcgamingwiki": "Waxworks:_Curse_of_the_Ancestors",
@@ -1271,5 +1295,21 @@
   },
   "label_en": "Scary Game 2: The Mad Shepherd",
   "wikidata": "Q141481670"
+ },
+ {
+  "ids": {
+   "igdb": "tung-tung-tung-survival",
+   "steam": "4855760"
+  },
+  "label_en": "Tung Tung Tung Survival",
+  "wikidata": "Q142313670"
+ },
+ {
+  "ids": {
+   "igdb": "falling-face-fragments",
+   "steam": "3905510"
+  },
+  "label_en": "Falling Face Fragments",
+  "wikidata": "Q142316670"
  }
 ]

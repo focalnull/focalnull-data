@@ -737,6 +737,17 @@
  },
  {
   "ids": {
+   "gog": "game/liminal_border_part_iii",
+   "howlongtobeat": "165475",
+   "igdb": "liminal-border-part-iii",
+   "mobygames": "237518",
+   "steam": "3094040"
+  },
+  "label_en": "Liminal Border Part III",
+  "wikidata": "Q129376161"
+ },
+ {
+  "ids": {
    "igdb": "the-funskin-project",
    "steam": "3232650"
   },
@@ -1085,5 +1096,13 @@
  {
   "label_en": "AFK Heroes",
   "wikidata": "Q142091161"
+ },
+ {
+  "ids": {
+   "igdb": "quasimorph-end-of-dream",
+   "steam": "2347110"
+  },
+  "label_en": "Quasimorph: End of Dream",
+  "wikidata": "Q142313161"
  }
 ]

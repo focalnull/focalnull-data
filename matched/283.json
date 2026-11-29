@@ -1026,6 +1026,14 @@
  },
  {
   "ids": {
+   "igdb": "cupids-chatroom",
+   "steam": "3157160"
+  },
+  "label_en": "Cupid's Chatroom",
+  "wikidata": "Q135060283"
+ },
+ {
+  "ids": {
    "igdb": "outrun--16",
    "steam": "3187540"
   },
@@ -1071,6 +1079,14 @@
  },
  {
   "ids": {
+   "igdb": "broomsweeper",
+   "steam": "3473250"
+  },
+  "label_en": "BroomSweeper",
+  "wikidata": "Q135074283"
+ },
+ {
+  "ids": {
    "igdb": "warmonger-45",
    "steam": "3512780"
   },
@@ -1079,10 +1095,26 @@
  },
  {
   "ids": {
+   "igdb": "behind-the-hydras-eyes",
+   "steam": "3554030"
+  },
+  "label_en": "Behind the Hydra's Eyes",
+  "wikidata": "Q135076283"
+ },
+ {
+  "ids": {
    "steam": "3680770"
   },
   "label_en": "Dungeon Star",
   "wikidata": "Q135079283"
+ },
+ {
+  "ids": {
+   "igdb": "demonborg-mining-co",
+   "steam": "3734930"
+  },
+  "label_en": "Demonborg Mining Co",
+  "wikidata": "Q135080283"
  },
  {
   "ids": {
@@ -1121,5 +1153,13 @@
   },
   "label_en": "Drive UP: Together",
   "wikidata": "Q142211283"
+ },
+ {
+  "ids": {
+   "igdb": "long-dream",
+   "steam": "2088030"
+  },
+  "label_en": "Long Dream",
+  "wikidata": "Q142313283"
  }
 ]

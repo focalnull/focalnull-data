@@ -961,6 +961,14 @@
  },
  {
   "ids": {
+   "igdb": "inkbrush-the-demon-wars",
+   "steam": "1597600"
+  },
+  "label_en": "InkBrush: The Demon Wars",
+  "wikidata": "Q134992389"
+ },
+ {
+  "ids": {
    "igdb": "vr-rock-climbing",
    "steam": "2142110"
   },
@@ -990,6 +998,14 @@
   },
   "label_en": "A-Mazing Enigmas",
   "wikidata": "Q135017389"
+ },
+ {
+  "ids": {
+   "igdb": "relic-guardian",
+   "steam": "2064610"
+  },
+  "label_en": "Relic Guardian - Tower Defense",
+  "wikidata": "Q135018389"
  },
  {
   "ids": {
@@ -1212,6 +1228,22 @@
  },
  {
   "ids": {
+   "igdb": "rename-the-history",
+   "steam": "3558380"
+  },
+  "label_en": "Rename the History",
+  "wikidata": "Q135076389"
+ },
+ {
+  "ids": {
+   "igdb": "arcane-seekers",
+   "steam": "3597990"
+  },
+  "label_en": "Arcane Seekers",
+  "wikidata": "Q135077389"
+ },
+ {
+  "ids": {
    "igdb": "tenfold-tales",
    "steam": "3640130"
   },
@@ -1270,5 +1302,21 @@
   },
   "label_en": "Shards of Order",
   "wikidata": "Q141480389"
+ },
+ {
+  "ids": {
+   "igdb": "lines-we-draw",
+   "steam": "4034540"
+  },
+  "label_en": "Lines We Draw",
+  "wikidata": "Q141481389"
+ },
+ {
+  "ids": {
+   "igdb": "we-are-so-dead",
+   "steam": "4796830"
+  },
+  "label_en": "We Are So Dead",
+  "wikidata": "Q142313389"
  }
 ]

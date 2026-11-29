@@ -903,6 +903,23 @@
  },
  {
   "ids": {
+   "igdb": "for-evelyn-ii-shards-of-creation",
+   "steam": "2248960"
+  },
+  "label_en": "For Evelyn II - Shards of Creation",
+  "wikidata": "Q135025379"
+ },
+ {
+  "ids": {
+   "igdb": "claire-a-la-mode",
+   "pcgamingwiki": "Claire_a_la_Mode",
+   "steam": "2292860"
+  },
+  "label_en": "Claire a la Mode",
+  "wikidata": "Q135026379"
+ },
+ {
+  "ids": {
    "igdb": "miuratale",
    "steam": "2334250"
   },
@@ -916,6 +933,14 @@
   },
   "label_en": "Save City R",
   "wikidata": "Q135030379"
+ },
+ {
+  "ids": {
+   "igdb": "light-of-coco",
+   "steam": "2428410"
+  },
+  "label_en": "Light of Coco",
+  "wikidata": "Q135031379"
  },
  {
   "ids": {
@@ -933,6 +958,14 @@
   },
   "label_en": "Bridge Crossing",
   "wikidata": "Q135033379"
+ },
+ {
+  "ids": {
+   "igdb": "escapent",
+   "steam": "2601820"
+  },
+  "label_en": "Escapen't",
+  "wikidata": "Q135043379"
  },
  {
   "ids": {
@@ -1080,10 +1113,30 @@
  },
  {
   "ids": {
+   "epic": "dont-fool-me-beauties-67bfc4",
+   "gog": "game/dont_fool_me_beauties",
+   "igdb": "dont-fool-me-beauties",
+   "mobygames": "244735",
+   "steam": "3516180"
+  },
+  "label_en": "Don't FOOL ME, Beauties!",
+  "wikidata": "Q135075379"
+ },
+ {
+  "ids": {
    "steam": "3558020"
   },
   "label_en": "Clicker Maker",
   "wikidata": "Q135076379"
+ },
+ {
+  "ids": {
+   "epic": "rise-of-the-penguins-2-penguins-dark-ascent-f7b0f1",
+   "igdb": "rise-of-the-penguins-2-penguins-dark-ascent",
+   "steam": "3597710"
+  },
+  "label_en": "Rise of the Penguins 2: Penguin's Dark Ascent",
+  "wikidata": "Q135077379"
  },
  {
   "ids": {
@@ -1105,6 +1158,15 @@
   },
   "label_en": "s.p.l.i.t",
   "wikidata": "Q135079379"
+ },
+ {
+  "ids": {
+   "igdb": "a-solitaire-mystery",
+   "pcgamingwiki": "A_Solitaire_Mystery",
+   "steam": "3743220"
+  },
+  "label_en": "A Solitaire Mystery",
+  "wikidata": "Q135080379"
  },
  {
   "ids": {
@@ -1160,5 +1222,13 @@
   },
   "label_en": "Memory Draw",
   "wikidata": "Q141481379"
+ },
+ {
+  "ids": {
+   "igdb": "pots-on",
+   "steam": "4914600"
+  },
+  "label_en": "Pot's On!",
+  "wikidata": "Q142313379"
  }
 ]

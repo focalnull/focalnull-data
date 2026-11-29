@@ -963,6 +963,14 @@
  },
  {
   "ids": {
+   "igdb": "auxin",
+   "steam": "2601450"
+  },
+  "label_en": "Auxin",
+  "wikidata": "Q135043372"
+ },
+ {
+  "ids": {
    "igdb": "niwa-japanese-garden-simulator",
    "steam": "2643210"
   },
@@ -1001,6 +1009,14 @@
   },
   "label_en": "Kick the Boss's Ass",
   "wikidata": "Q135054372"
+ },
+ {
+  "ids": {
+   "igdb": "hero-of-the-hive",
+   "steam": "3038640"
+  },
+  "label_en": "Hero of the Hive",
+  "wikidata": "Q135056372"
  },
  {
   "ids": {
@@ -1124,6 +1140,14 @@
  },
  {
   "ids": {
+   "igdb": "dustoria",
+   "steam": "3742110"
+  },
+  "label_en": "Dustoria",
+  "wikidata": "Q135080372"
+ },
+ {
+  "ids": {
    "igdb": "crasher",
    "pcgamingwiki": "Crasher",
    "steam": "90800"
@@ -1165,5 +1189,29 @@
   },
   "label_en": "Anime Dream Match: Rodents",
   "wikidata": "Q141480372"
+ },
+ {
+  "ids": {
+   "igdb": "ledgerbound",
+   "steam": "3315060"
+  },
+  "label_en": "Ledgerbound",
+  "wikidata": "Q142313372"
+ },
+ {
+  "ids": {
+   "igdb": "game-game-developer",
+   "steam": "4449070"
+  },
+  "label_en": "Game Game Developer",
+  "wikidata": "Q142316372"
+ },
+ {
+  "ids": {
+   "igdb": "the-electorate",
+   "steam": "3859180"
+  },
+  "label_en": "The Electorate",
+  "wikidata": "Q142317372"
  }
 ]

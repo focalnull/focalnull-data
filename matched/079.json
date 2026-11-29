@@ -1002,6 +1002,14 @@
  },
  {
   "ids": {
+   "igdb": "sector-zero--1",
+   "steam": "2352050"
+  },
+  "label_en": "SECTOR ZERO",
+  "wikidata": "Q135028079"
+ },
+ {
+  "ids": {
    "mobygames": "211631",
    "steam": "2416650"
   },
@@ -1035,6 +1043,15 @@
   },
   "label_en": "3D Chess Online",
   "wikidata": "Q135043079"
+ },
+ {
+  "ids": {
+   "igdb": "bean-beasts",
+   "mobygames": "252429",
+   "steam": "2631450"
+  },
+  "label_en": "Bean Beasts",
+  "wikidata": "Q135044079"
  },
  {
   "ids": {
@@ -1080,6 +1097,14 @@
  },
  {
   "ids": {
+   "igdb": "virtual-cottage-2",
+   "steam": "2943180"
+  },
+  "label_en": "Virtual Cottage 2",
+  "wikidata": "Q135053079"
+ },
+ {
+  "ids": {
    "igdb": "philosophers-lab",
    "steam": "2974370"
   },
@@ -1088,11 +1113,27 @@
  },
  {
   "ids": {
+   "igdb": "sloppy-forgeries",
+   "steam": "3030560"
+  },
+  "label_en": "Sloppy Forgeries",
+  "wikidata": "Q135056079"
+ },
+ {
+  "ids": {
    "igdb": "jazz-out",
    "steam": "3062440"
   },
   "label_en": "JAZZ OUT",
   "wikidata": "Q135057079"
+ },
+ {
+  "ids": {
+   "igdb": "labyrinth-sword-princess",
+   "steam": "3093640"
+  },
+  "label_en": "Labyrinth Sword Princess",
+  "wikidata": "Q135058079"
  },
  {
   "ids": {
@@ -1116,6 +1157,14 @@
   },
   "label_en": "Sweet Escape",
   "wikidata": "Q135061079"
+ },
+ {
+  "ids": {
+   "igdb": "grandpas-bee-haven",
+   "steam": "3209160"
+  },
+  "label_en": "Grandpa's Bee Haven",
+  "wikidata": "Q135062079"
  },
  {
   "ids": {
@@ -1181,11 +1230,35 @@
  },
  {
   "ids": {
+   "igdb": "midnight-billiards",
+   "steam": "3546480"
+  },
+  "label_en": "Midnight Billiards",
+  "wikidata": "Q135076079"
+ },
+ {
+  "ids": {
+   "igdb": "steal-the-pig",
+   "steam": "3585400"
+  },
+  "label_en": "Steal The Pig",
+  "wikidata": "Q135077079"
+ },
+ {
+  "ids": {
    "igdb": "hardpoint",
    "steam": "3627520"
   },
   "label_en": "Hardpoint",
   "wikidata": "Q135078079"
+ },
+ {
+  "ids": {
+   "igdb": "horror-tales-eats-the-world",
+   "steam": "3670730"
+  },
+  "label_en": "Horror Tales Eats The World",
+  "wikidata": "Q135079079"
  },
  {
   "ids": {
@@ -1245,5 +1318,21 @@
  {
   "label_en": "Fighting Beauty Wulong",
   "wikidata": "Q141613079"
+ },
+ {
+  "ids": {
+   "igdb": "aventura-copilului-albastru-si-urat",
+   "steam": "1530140"
+  },
+  "label_en": "Aventura Copilului Albastru și Urât",
+  "wikidata": "Q142313079"
+ },
+ {
+  "ids": {
+   "igdb": "book-shooter",
+   "steam": "3551370"
+  },
+  "label_en": "Book Shooter",
+  "wikidata": "Q142317079"
  }
 ]

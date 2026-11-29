@@ -991,6 +991,14 @@
  },
  {
   "ids": {
+   "igdb": "soulfall",
+   "steam": "3062830"
+  },
+  "label_en": "Soulfall",
+  "wikidata": "Q135057102"
+ },
+ {
+  "ids": {
    "igdb": "crash-puzzle-hammer-san",
    "steam": "3094270"
   },
@@ -1032,6 +1040,14 @@
  },
  {
   "ids": {
+   "igdb": "flaregate-network",
+   "steam": "3298430"
+  },
+  "label_en": "Flaregate Network",
+  "wikidata": "Q135065102"
+ },
+ {
+  "ids": {
    "igdb": "trackdown-genesis",
    "steam": "3330350"
   },
@@ -1056,6 +1072,14 @@
  },
  {
   "ids": {
+   "igdb": "cooking-clash",
+   "steam": "3399680"
+  },
+  "label_en": "Cooking Clash",
+  "wikidata": "Q135072102"
+ },
+ {
+  "ids": {
    "igdb": "billys-tower",
    "steam": "3433530"
   },
@@ -1069,6 +1093,14 @@
   },
   "label_en": "Mr. Blob's Honey-Do List",
   "wikidata": "Q135075102"
+ },
+ {
+  "ids": {
+   "igdb": "void-tech",
+   "steam": "3585900"
+  },
+  "label_en": "Void Tech",
+  "wikidata": "Q135077102"
  },
  {
   "ids": {
@@ -1125,5 +1157,28 @@
   },
   "label_en": "Last Ditch Effort",
   "wikidata": "Q141559102"
+ },
+ {
+  "ids": {
+   "mobygames": "231505"
+  },
+  "label_en": "Monkey Go Happy: Eggs",
+  "wikidata": "Q142272102"
+ },
+ {
+  "ids": {
+   "igdb": "terminus-day-zero",
+   "steam": "4416390"
+  },
+  "label_en": "Terminus: Day Zero",
+  "wikidata": "Q142316102"
+ },
+ {
+  "ids": {
+   "igdb": "snap-game",
+   "steam": "4280100"
+  },
+  "label_en": "Snap Game",
+  "wikidata": "Q142317102"
  }
 ]

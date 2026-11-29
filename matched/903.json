@@ -979,6 +979,14 @@
  },
  {
   "ids": {
+   "igdb": "dino-party",
+   "steam": "1939390"
+  },
+  "label_en": "Dino Party",
+  "wikidata": "Q135021903"
+ },
+ {
+  "ids": {
    "igdb": "the-phoenix-initiative",
    "steam": "2347410"
   },
@@ -1052,6 +1060,14 @@
   },
   "label_en": "Dizzy Fight",
   "wikidata": "Q135047903"
+ },
+ {
+  "ids": {
+   "igdb": "vanyslash",
+   "steam": "2871010"
+  },
+  "label_en": "VanySlash",
+  "wikidata": "Q135050903"
  },
  {
   "ids": {
@@ -1233,5 +1249,21 @@
   },
   "label_en": "Aquaphobia",
   "wikidata": "Q141620903"
+ },
+ {
+  "ids": {
+   "igdb": "dark-succubus",
+   "steam": "3732310"
+  },
+  "label_en": "Dark Succubus",
+  "wikidata": "Q142315903"
+ },
+ {
+  "ids": {
+   "igdb": "sky-realm-idle",
+   "steam": "1580820"
+  },
+  "label_en": "Sky Realm Idle",
+  "wikidata": "Q142316903"
  }
 ]

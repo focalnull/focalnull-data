@@ -994,12 +994,52 @@
  },
  {
   "ids": {
+   "igdb": "termina",
+   "steam": "1844460"
+  },
+  "label_en": "Termina",
+  "wikidata": "Q135020244"
+ },
+ {
+  "ids": {
+   "igdb": "catsploration",
+   "steam": "1710260"
+  },
+  "label_en": "Catsploration",
+  "wikidata": "Q135023244"
+ },
+ {
+  "ids": {
    "howlongtobeat": "99831",
    "igdb": "artemis-book-one",
    "steam": "1775530"
   },
   "label_en": "Artemis: Book One",
   "wikidata": "Q135024244"
+ },
+ {
+  "ids": {
+   "igdb": "the-first-mine",
+   "steam": "2328840"
+  },
+  "label_en": "The First Mine",
+  "wikidata": "Q135027244"
+ },
+ {
+  "ids": {
+   "igdb": "forest-of-deceit",
+   "steam": "2388580"
+  },
+  "label_en": "Forest of Deceit",
+  "wikidata": "Q135030244"
+ },
+ {
+  "ids": {
+   "igdb": "kingdom-flipper",
+   "steam": "2423020"
+  },
+  "label_en": "Kingdom Flipper",
+  "wikidata": "Q135031244"
  },
  {
   "ids": {
@@ -1260,6 +1300,15 @@
  },
  {
   "ids": {
+   "igdb": "shipping-store-simulator-2037",
+   "pcgamingwiki": "Shipping_Store_Simulator_2037",
+   "steam": "4098030"
+  },
+  "label_en": "Shipping Store Simulator 2037",
+  "wikidata": "Q140288244"
+ },
+ {
+  "ids": {
    "igdb": "awurda-first-wave",
    "steam": "3838270"
   },
@@ -1273,5 +1322,21 @@
   },
   "label_en": "Hentai Blackjack",
   "wikidata": "Q141481244"
+ },
+ {
+  "ids": {
+   "igdb": "scary-game",
+   "steam": "3809870"
+  },
+  "label_en": "Scary Game",
+  "wikidata": "Q142313244"
+ },
+ {
+  "ids": {
+   "igdb": "nullnest",
+   "steam": "4996910"
+  },
+  "label_en": "Nullnest",
+  "wikidata": "Q142317244"
  }
 ]

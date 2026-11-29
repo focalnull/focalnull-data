@@ -1120,6 +1120,14 @@
  },
  {
   "ids": {
+   "igdb": "tangy-td--1",
+   "steam": "2245620"
+  },
+  "label_en": "Tangy TD",
+  "wikidata": "Q135016555"
+ },
+ {
+  "ids": {
    "igdb": "trade-post-forest",
    "steam": "1995710"
   },
@@ -1182,6 +1190,22 @@
   },
   "label_en": "The Last Survivors",
   "wikidata": "Q135027555"
+ },
+ {
+  "ids": {
+   "igdb": "lockstone-mountains",
+   "steam": "2358900"
+  },
+  "label_en": "Lockstone Mountains",
+  "wikidata": "Q135028555"
+ },
+ {
+  "ids": {
+   "igdb": "wheres-fido",
+   "steam": "2473450"
+  },
+  "label_en": "Where's Fido?",
+  "wikidata": "Q135032555"
  },
  {
   "ids": {
@@ -1249,6 +1273,14 @@
  },
  {
   "ids": {
+   "igdb": "hellfire-wukong",
+   "steam": "2957760"
+  },
+  "label_en": "Hellfire: Wukong",
+  "wikidata": "Q135053555"
+ },
+ {
+  "ids": {
    "igdb": "light-de-deux",
    "steam": "2988460"
   },
@@ -1282,6 +1314,14 @@
  },
  {
   "ids": {
+   "igdb": "quality-dreams-reasonably-priced",
+   "steam": "3164710"
+  },
+  "label_en": "Quality Dreams, Reasonably Priced",
+  "wikidata": "Q135060555"
+ },
+ {
+  "ids": {
    "epic": "blackshard-dbd0e5",
    "gog": "game/blackshard",
    "howlongtobeat": "166307",
@@ -1311,6 +1351,14 @@
  },
  {
   "ids": {
+   "igdb": "rlll-tower-of-choices",
+   "steam": "3343690"
+  },
+  "label_en": "RLLL: Tower of Choices",
+  "wikidata": "Q135066555"
+ },
+ {
+  "ids": {
    "igdb": "neon-merger",
    "steam": "3604070"
   },
@@ -1324,6 +1372,14 @@
   },
   "label_en": "Abyssal Trench",
   "wikidata": "Q135078555"
+ },
+ {
+  "ids": {
+   "igdb": "train-your-fingers-lab",
+   "steam": "3692200"
+  },
+  "label_en": "Train Your Fingers - Lab",
+  "wikidata": "Q135079555"
  },
  {
   "ids": {
@@ -1377,5 +1433,22 @@
   },
   "label_en": "Signal Veil",
   "wikidata": "Q141629555"
+ },
+ {
+  "ids": {
+   "gog": "game/pluto",
+   "igdb": "pluto",
+   "steam": "3057670"
+  },
+  "label_en": "Pluto",
+  "wikidata": "Q142313555"
+ },
+ {
+  "ids": {
+   "igdb": "abbots-book",
+   "steam": "434430"
+  },
+  "label_en": "Abbot's Book",
+  "wikidata": "Q142314555"
  }
 ]

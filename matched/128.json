@@ -1011,6 +1011,14 @@
  },
  {
   "ids": {
+   "igdb": "catpuncher",
+   "steam": "2913180"
+  },
+  "label_en": "CatPuncher",
+  "wikidata": "Q135052128"
+ },
+ {
+  "ids": {
    "igdb": "logix-the-missing-part",
    "steam": "2944370"
   },
@@ -1102,6 +1110,14 @@
  },
  {
   "ids": {
+   "igdb": "hell-bug",
+   "steam": "3400470"
+  },
+  "label_en": "Hell Bug",
+  "wikidata": "Q135072128"
+ },
+ {
+  "ids": {
    "steam": "3434050"
   },
   "label_en": "Queen Naeja's Desires",
@@ -1129,6 +1145,22 @@
   },
   "label_en": "Super Slime Boy",
   "wikidata": "Q135076128"
+ },
+ {
+  "ids": {
+   "igdb": "suizokukan-project",
+   "steam": "3587080"
+  },
+  "label_en": "Suizokukan Project",
+  "wikidata": "Q135077128"
+ },
+ {
+  "ids": {
+   "igdb": "lone-survivors",
+   "steam": "3629280"
+  },
+  "label_en": "Lone Survivors",
+  "wikidata": "Q135078128"
  },
  {
   "ids": {
@@ -1214,5 +1246,13 @@
   },
   "label_en": "Sweat",
   "wikidata": "Q141481128"
+ },
+ {
+  "ids": {
+   "igdb": "hentai-asmodeus",
+   "steam": "1147510"
+  },
+  "label_en": "Hentai Asmodeus",
+  "wikidata": "Q142313128"
  }
 ]

@@ -940,6 +940,14 @@
  },
  {
   "ids": {
+   "igdb": "shoe-it-all",
+   "steam": "2978860"
+  },
+  "label_en": "Shoe it All!",
+  "wikidata": "Q135054209"
+ },
+ {
+  "ids": {
    "steam": "3033950"
   },
   "label_en": "Slalomancers",
@@ -1081,5 +1089,21 @@
   },
   "label_en": "Chunithm Mate",
   "wikidata": "Q141328209"
+ },
+ {
+  "ids": {
+   "igdb": "gensokyo-presumption-of-guilt-pansies-before-dawn",
+   "steam": "2325310"
+  },
+  "label_en": "Gensokyo: Presumption of Guilt - Pansies Before Dawn",
+  "wikidata": "Q142314209"
+ },
+ {
+  "ids": {
+   "igdb": "akari-and-the-abyss",
+   "steam": "2275710"
+  },
+  "label_en": "Akari and the Abyss",
+  "wikidata": "Q142317209"
  }
 ]

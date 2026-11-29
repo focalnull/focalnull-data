@@ -1098,6 +1098,14 @@
  },
  {
   "ids": {
+   "igdb": "supersonic-bridge-racing",
+   "steam": "2731160"
+  },
+  "label_en": "Supersonic Bridge Racing",
+  "wikidata": "Q135046939"
+ },
+ {
+  "ids": {
    "igdb": "magic-runes",
    "steam": "2807340"
   },
@@ -1229,6 +1237,14 @@
  },
  {
   "ids": {
+   "igdb": "ash-and-adams-existential-treads",
+   "steam": "3580340"
+  },
+  "label_en": "Ash & Adam's Existential Treads",
+  "wikidata": "Q135076939"
+ },
+ {
+  "ids": {
    "igdb": "dwarven-defender",
    "pcgamingwiki": "Dwarven_Defender",
    "steam": "1121630"
@@ -1287,5 +1303,21 @@
   },
   "label_en": "Hover Cup",
   "wikidata": "Q141481939"
+ },
+ {
+  "ids": {
+   "igdb": "no-socks-rpg",
+   "steam": "4929970"
+  },
+  "label_en": "No Socks RPG",
+  "wikidata": "Q142313939"
+ },
+ {
+  "ids": {
+   "igdb": "letherfall",
+   "steam": "3908270"
+  },
+  "label_en": "Letherfall",
+  "wikidata": "Q142316939"
  }
 ]

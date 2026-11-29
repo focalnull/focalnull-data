@@ -1094,6 +1094,14 @@
  },
  {
   "ids": {
+   "igdb": "memento-dawn",
+   "steam": "2319360"
+  },
+  "label_en": "Memento Dawn",
+  "wikidata": "Q135027021"
+ },
+ {
+  "ids": {
    "epic": "countless-army-9a65de",
    "igdb": "countless-army",
    "steam": "2413640"
@@ -1244,6 +1252,14 @@
  },
  {
   "ids": {
+   "igdb": "lastbane",
+   "steam": "3431220"
+  },
+  "label_en": "Lastbane",
+  "wikidata": "Q135073021"
+ },
+ {
+  "ids": {
    "igdb": "shameless-afterparty",
    "mobygames": "237609",
    "steam": "3463100"
@@ -1327,5 +1343,32 @@
  {
   "label_en": "Ball Rampage",
   "wikidata": "Q142028021"
+ },
+ {
+  "label_en": "Rabbitfoot Gakuen: Yasuragi no Koe",
+  "wikidata": "Q142307021"
+ },
+ {
+  "ids": {
+   "mobygames": "36104"
+  },
+  "label_en": "Football World Manager",
+  "wikidata": "Q142311021"
+ },
+ {
+  "ids": {
+   "igdb": "no-results-found",
+   "steam": "4911390"
+  },
+  "label_en": "No Results Found",
+  "wikidata": "Q142313021"
+ },
+ {
+  "ids": {
+   "igdb": "grandma-is-that-you",
+   "steam": "3924000"
+  },
+  "label_en": "Grandma, Is That You?",
+  "wikidata": "Q142317021"
  }
 ]

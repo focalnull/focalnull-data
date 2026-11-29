@@ -1000,6 +1000,14 @@
  },
  {
   "ids": {
+   "igdb": "kelder",
+   "steam": "2973450"
+  },
+  "label_en": "KELDER",
+  "wikidata": "Q135054044"
+ },
+ {
+  "ids": {
    "igdb": "bull-looney",
    "steam": "3029440"
   },
@@ -1049,10 +1057,26 @@
  },
  {
   "ids": {
+   "igdb": "rolln-with-da-punchez",
+   "steam": "3269380"
+  },
+  "label_en": "Roll'N With Da Punchez",
+  "wikidata": "Q135064044"
+ },
+ {
+  "ids": {
    "steam": "3328740"
   },
   "label_en": "I Can't Handle My Body",
   "wikidata": "Q135066044"
+ },
+ {
+  "ids": {
+   "igdb": "block-sprawl",
+   "steam": "3359840"
+  },
+  "label_en": "Block Sprawl",
+  "wikidata": "Q135067044"
  },
  {
   "ids": {
@@ -1061,6 +1085,14 @@
   },
   "label_en": "Supermarket Simulator Pro",
   "wikidata": "Q135072044"
+ },
+ {
+  "ids": {
+   "igdb": "sector-404",
+   "steam": "3431930"
+  },
+  "label_en": "Past Face",
+  "wikidata": "Q135073044"
  },
  {
   "ids": {
@@ -1080,11 +1112,27 @@
  },
  {
   "ids": {
+   "igdb": "mycelium-the-silent-contract",
+   "steam": "3583970"
+  },
+  "label_en": "Mycelium: The Silent Contract",
+  "wikidata": "Q135077044"
+ },
+ {
+  "ids": {
    "igdb": "dungeon-drops",
    "steam": "3625870"
   },
   "label_en": "Dungeon Drops",
   "wikidata": "Q135078044"
+ },
+ {
+  "ids": {
+   "igdb": "desktop-garden--1",
+   "steam": "3669610"
+  },
+  "label_en": "Desktop Garden",
+  "wikidata": "Q135079044"
  },
  {
   "ids": {
@@ -1138,5 +1186,37 @@
   },
   "label_en": "Hentai Detective",
   "wikidata": "Q141481044"
+ },
+ {
+  "ids": {
+   "igdb": "world-of-sea-battle",
+   "steam": "2948190"
+  },
+  "label_en": "World of Sea Battle",
+  "wikidata": "Q142312044"
+ },
+ {
+  "ids": {
+   "igdb": "man-of-the-house",
+   "steam": "1148150"
+  },
+  "label_en": "Man of the House",
+  "wikidata": "Q142313044"
+ },
+ {
+  "ids": {
+   "igdb": "dual-protocol-the-case-of-eva-and-miles",
+   "steam": "4660280"
+  },
+  "label_en": "Dual Protocol: The Case of Eva & Miles",
+  "wikidata": "Q142314044"
+ },
+ {
+  "ids": {
+   "igdb": "ancible-online",
+   "steam": "3442160"
+  },
+  "label_en": "Ancible Online",
+  "wikidata": "Q142317044"
  }
 ]

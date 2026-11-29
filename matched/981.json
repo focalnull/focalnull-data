@@ -1006,6 +1006,14 @@
  },
  {
   "ids": {
+   "igdb": "ghost-cam",
+   "steam": "2121930"
+  },
+  "label_en": "GHOST CAM",
+  "wikidata": "Q135013981"
+ },
+ {
+  "ids": {
    "igdb": "oak-adventure-the-maze",
    "steam": "2221760"
   },
@@ -1172,6 +1180,14 @@
  },
  {
   "ids": {
+   "igdb": "infernal-battles",
+   "steam": "3118140"
+  },
+  "label_en": "Infernal Battles",
+  "wikidata": "Q135058981"
+ },
+ {
+  "ids": {
    "igdb": "misa--1",
    "steam": "3148790"
   },
@@ -1317,5 +1333,29 @@
   },
   "label_en": "Hentai Nefiris",
   "wikidata": "Q141481981"
+ },
+ {
+  "ids": {
+   "igdb": "reshine",
+   "steam": "4253570"
+  },
+  "label_en": "Reshine",
+  "wikidata": "Q142313981"
+ },
+ {
+  "ids": {
+   "igdb": "shady-job",
+   "steam": "4190710"
+  },
+  "label_en": "Shady Job",
+  "wikidata": "Q142315981"
+ },
+ {
+  "ids": {
+   "igdb": "lovers-fun",
+   "steam": "4272540"
+  },
+  "label_en": "Lovers’ Fun!",
+  "wikidata": "Q142316981"
  }
 ]

@@ -999,6 +999,15 @@
  },
  {
   "ids": {
+   "igdb": "battle-for-vera",
+   "metacritic": "battle-for-vera",
+   "steam": "2882620"
+  },
+  "label_en": "Battle For Vera",
+  "wikidata": "Q130723781"
+ },
+ {
+  "ids": {
    "gog": "game/secret_agent_hd",
    "howlongtobeat": "94896",
    "igdb": "secret-agent-hd",
@@ -1152,6 +1161,14 @@
  },
  {
   "ids": {
+   "igdb": "kenoma-action-without-action",
+   "steam": "2933260"
+  },
+  "label_en": "Kenoma: Action Without Action",
+  "wikidata": "Q135052781"
+ },
+ {
+  "ids": {
    "igdb": "raid-on-rift",
    "steam": "2964680"
   },
@@ -1189,6 +1206,15 @@
   },
   "label_en": "JetWireClimber",
   "wikidata": "Q135057781"
+ },
+ {
+  "ids": {
+   "gog": "game/liz_and_roses_alchemy_factory",
+   "igdb": "liz-and-roses-alchemy-factory",
+   "steam": "3143550"
+  },
+  "label_en": "Liz and Rose's Alchemy Factory",
+  "wikidata": "Q135059781"
  },
  {
   "ids": {
@@ -1349,5 +1375,13 @@
   },
   "label_en": "Endless Isolation",
   "wikidata": "Q141481781"
+ },
+ {
+  "ids": {
+   "igdb": "smile-more",
+   "steam": "4467540"
+  },
+  "label_en": "Smile More",
+  "wikidata": "Q142313781"
  }
 ]

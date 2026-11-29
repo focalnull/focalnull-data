@@ -916,6 +916,14 @@
  },
  {
   "ids": {
+   "igdb": "alter-evo",
+   "steam": "2293640"
+  },
+  "label_en": "Alter Evo",
+  "wikidata": "Q135026401"
+ },
+ {
+  "ids": {
    "igdb": "wizard-shrimp",
    "steam": "2334500"
   },
@@ -956,6 +964,14 @@
  },
  {
   "ids": {
+   "igdb": "alternis",
+   "steam": "2749590"
+  },
+  "label_en": "Alternis",
+  "wikidata": "Q135047401"
+ },
+ {
+  "ids": {
    "igdb": "ninjurate",
    "steam": "2786870"
   },
@@ -979,6 +995,14 @@
   },
   "label_en": "Back to the Earth",
   "wikidata": "Q135050401"
+ },
+ {
+  "ids": {
+   "igdb": "cog-foo",
+   "steam": "3072500"
+  },
+  "label_en": "Cog Foo",
+  "wikidata": "Q135057401"
  },
  {
   "ids": {
@@ -1119,5 +1143,21 @@
   },
   "label_en": "Experiment 404",
   "wikidata": "Q141481401"
+ },
+ {
+  "ids": {
+   "igdb": "days-without-incident",
+   "steam": "3593490"
+  },
+  "label_en": "Days Without Incident",
+  "wikidata": "Q142313401"
+ },
+ {
+  "ids": {
+   "igdb": "vessels-noiret-mansion",
+   "steam": "4884960"
+  },
+  "label_en": "Vessels: Noiret Mansion",
+  "wikidata": "Q142316401"
  }
 ]

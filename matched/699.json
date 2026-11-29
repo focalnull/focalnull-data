@@ -902,6 +902,15 @@
  },
  {
   "ids": {
+   "igdb": "raygun-gadabout",
+   "pcgamingwiki": "Raygun_Gadabout",
+   "steam": "757940"
+  },
+  "label_en": "Raygun Gadabout",
+  "wikidata": "Q134965699"
+ },
+ {
+  "ids": {
    "igdb": "extreme-social-distancing",
    "steam": "1288550"
   },
@@ -915,6 +924,14 @@
   },
   "label_en": "Time Storm",
   "wikidata": "Q134990699"
+ },
+ {
+  "ids": {
+   "igdb": "nios",
+   "steam": "1568460"
+  },
+  "label_en": "NIOS",
+  "wikidata": "Q134991699"
  },
  {
   "ids": {
@@ -1001,6 +1018,14 @@
  },
  {
   "ids": {
+   "igdb": "meow-weight-loss-diary",
+   "steam": "2761460"
+  },
+  "label_en": "Meow Weight Loss Diary",
+  "wikidata": "Q135047699"
+ },
+ {
+  "ids": {
    "igdb": "grid-dungeons",
    "steam": "2798420"
   },
@@ -1033,6 +1058,14 @@
  },
  {
   "ids": {
+   "igdb": "department-of-collections",
+   "steam": "2962340"
+  },
+  "label_en": "Department of Collections",
+  "wikidata": "Q135053699"
+ },
+ {
+  "ids": {
    "igdb": "synaxarion-christian-stories-holy-martyr-savvas-the-goth",
    "steam": "3049610"
   },
@@ -1052,6 +1085,15 @@
   },
   "label_en": "Sex Machina",
   "wikidata": "Q135059699"
+ },
+ {
+  "ids": {
+   "igdb": "skull-horde",
+   "mobygames": "259068",
+   "steam": "3199360"
+  },
+  "label_en": "Skull Horde",
+  "wikidata": "Q135061699"
  },
  {
   "ids": {
@@ -1092,6 +1134,23 @@
   },
   "label_en": "Codebound",
   "wikidata": "Q135071699"
+ },
+ {
+  "ids": {
+   "igdb": "petes-world",
+   "steam": "3421280"
+  },
+  "label_en": "Pete's World",
+  "wikidata": "Q135072699"
+ },
+ {
+  "ids": {
+   "igdb": "bearly-brave",
+   "mobygames": "252642",
+   "steam": "3490280"
+  },
+  "label_en": "Bearly Brave",
+  "wikidata": "Q135074699"
  },
  {
   "ids": {

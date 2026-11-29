@@ -1123,6 +1123,14 @@
  },
  {
   "ids": {
+   "igdb": "garganta",
+   "steam": "2481990"
+  },
+  "label_en": "Garganta",
+  "wikidata": "Q135032794"
+ },
+ {
+  "ids": {
    "igdb": "backstage-murdered-sleep",
    "steam": "2687830"
   },
@@ -1197,11 +1205,27 @@
  },
  {
   "ids": {
+   "igdb": "fallen-priestess-my-sisters-demonic-bloodline",
+   "steam": "3111930"
+  },
+  "label_en": "Fallen Priestess: My Sister's Demonic Bloodline",
+  "wikidata": "Q135058794"
+ },
+ {
+  "ids": {
    "mobygames": "231336",
    "steam": "3201950"
   },
   "label_en": "Hentai OfficeLady Plus",
   "wikidata": "Q135061794"
+ },
+ {
+  "ids": {
+   "igdb": "metrocity",
+   "steam": "3260990"
+  },
+  "label_en": "Metrocity",
+  "wikidata": "Q135063794"
  },
  {
   "ids": {
@@ -1221,11 +1245,35 @@
  },
  {
   "ids": {
+   "igdb": "happy-puppy",
+   "steam": "3351040"
+  },
+  "label_en": "Happy Puppy",
+  "wikidata": "Q135066794"
+ },
+ {
+  "ids": {
+   "igdb": "choo-choo-survivor-2",
+   "steam": "3494210"
+  },
+  "label_en": "Choo Choo Survivor 2",
+  "wikidata": "Q135074794"
+ },
+ {
+  "ids": {
    "igdb": "the-path-of-blades",
    "steam": "3534460"
   },
   "label_en": "The Path of Blades",
   "wikidata": "Q135075794"
+ },
+ {
+  "ids": {
+   "igdb": "gallery-theft",
+   "steam": "3574680"
+  },
+  "label_en": "Gallery Theft",
+  "wikidata": "Q135076794"
  },
  {
   "ids": {
@@ -1281,6 +1329,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "110257",
+   "igdb": "cricket-captain-2022",
+   "mobygames": "201653",
+   "steam": "1975570"
+  },
+  "label_en": "Cricket Captain 2022",
+  "wikidata": "Q140361794"
+ },
+ {
+  "ids": {
    "igdb": "dungeonsweeper",
    "steam": "4109840"
   },
@@ -1293,5 +1351,21 @@
   },
   "label_en": "Zumba: Jurassic Marble Quest",
   "wikidata": "Q141481794"
+ },
+ {
+  "ids": {
+   "igdb": "pushed-a-bot",
+   "steam": "3965810"
+  },
+  "label_en": "Pushed a 'Bot!",
+  "wikidata": "Q142316794"
+ },
+ {
+  "ids": {
+   "igdb": "last-pill-bar",
+   "steam": "4603670"
+  },
+  "label_en": "Last Pill Bar",
+  "wikidata": "Q142317794"
  }
 ]

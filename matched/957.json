@@ -94,7 +94,7 @@
    "pcgamingwiki": "NiGHTS_into_Dreams...",
    "steam": "219950"
   },
-  "label_en": "NiGHTS into Dreams",
+  "label_en": "Nights into Dreams",
   "wikidata": "Q1855957"
  },
  {
@@ -1131,6 +1131,14 @@
  },
  {
   "ids": {
+   "igdb": "scorchie-adventures",
+   "steam": "3176520"
+  },
+  "label_en": "Scorchie Adventures",
+  "wikidata": "Q135060957"
+ },
+ {
+  "ids": {
    "steam": "3236570"
   },
   "label_en": "The Burden Of Aldrin",
@@ -1242,5 +1250,21 @@
  {
   "label_en": "Iskrio",
   "wikidata": "Q142214957"
+ },
+ {
+  "ids": {
+   "igdb": "angel-engine",
+   "steam": "4173750"
+  },
+  "label_en": "Angel Engine",
+  "wikidata": "Q142313957"
+ },
+ {
+  "ids": {
+   "igdb": "shellmobile-titan-rampart",
+   "steam": "3839810"
+  },
+  "label_en": "ShellMobile: Titan Rampart",
+  "wikidata": "Q142315957"
  }
 ]

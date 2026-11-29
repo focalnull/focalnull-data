@@ -1187,6 +1187,14 @@
  },
  {
   "ids": {
+   "igdb": "dragon-puncher",
+   "steam": "3026300"
+  },
+  "label_en": "Dragon Puncher",
+  "wikidata": "Q135055920"
+ },
+ {
+  "ids": {
    "igdb": "a-fascinating-story-ice-cream",
    "mobygames": "231751",
    "steam": "3088520"
@@ -1336,6 +1344,14 @@
  },
  {
   "ids": {
+   "igdb": "bonetox",
+   "steam": "4185750"
+  },
+  "label_en": "Bonetox",
+  "wikidata": "Q141480920"
+ },
+ {
+  "ids": {
    "igdb": "gravity-grove",
    "steam": "4239290"
   },
@@ -1348,5 +1364,30 @@
   },
   "label_en": "The Smurfs",
   "wikidata": "Q141963920"
+ },
+ {
+  "ids": {
+   "gog": "game/hellslave_ii_judgment_of_the_archon",
+   "igdb": "hellslave-ii-judgment-of-the-archon",
+   "steam": "3399900"
+  },
+  "label_en": "HellSlave II: Judgment of the Archon",
+  "wikidata": "Q142313920"
+ },
+ {
+  "ids": {
+   "igdb": "lucky-shot--2",
+   "steam": "4092940"
+  },
+  "label_en": "Lucky Shot",
+  "wikidata": "Q142315920"
+ },
+ {
+  "ids": {
+   "igdb": "mining-wizards",
+   "steam": "4205900"
+  },
+  "label_en": "Mining Wizards",
+  "wikidata": "Q142316920"
  }
 ]

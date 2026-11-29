@@ -903,6 +903,14 @@
  },
  {
   "ids": {
+   "igdb": "mini-tank-mayhem",
+   "steam": "2096260"
+  },
+  "label_en": "Mini Tank Mayhem",
+  "wikidata": "Q135019279"
+ },
+ {
+  "ids": {
    "igdb": "missing-mildred",
    "steam": "1847030"
   },
@@ -1046,6 +1054,14 @@
  },
  {
   "ids": {
+   "igdb": "jupiter-hell-classic",
+   "steam": "3126530"
+  },
+  "label_en": "Jupiter Hell Classic",
+  "wikidata": "Q135059279"
+ },
+ {
+  "ids": {
    "igdb": "crust-shump",
    "steam": "3157260"
   },
@@ -1059,6 +1075,14 @@
   },
   "label_en": "Elemental Guardians",
   "wikidata": "Q135061279"
+ },
+ {
+  "ids": {
+   "igdb": "irreversible--1",
+   "steam": "3215560"
+  },
+  "label_en": "Irreversible",
+  "wikidata": "Q135062279"
  },
  {
   "ids": {
@@ -1083,6 +1107,15 @@
   },
   "label_en": "Floorball Practice",
   "wikidata": "Q135071279"
+ },
+ {
+  "ids": {
+   "igdb": "puzzle-spy-international",
+   "mobygames": "258350",
+   "steam": "3406690"
+  },
+  "label_en": "Puzzle Spy International",
+  "wikidata": "Q135072279"
  },
  {
   "ids": {
@@ -1176,5 +1209,22 @@
   },
   "label_en": "Sublight",
   "wikidata": "Q141671279"
+ },
+ {
+  "ids": {
+   "epic": "bult-e853d6",
+   "igdb": "bult-hunting-simulator",
+   "steam": "3929200"
+  },
+  "label_en": "Bult: Hunting Simulator",
+  "wikidata": "Q142313279"
+ },
+ {
+  "ids": {
+   "igdb": "takeover-2",
+   "steam": "4423270"
+  },
+  "label_en": "Takeover 2",
+  "wikidata": "Q142314279"
  }
 ]

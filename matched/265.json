@@ -680,6 +680,15 @@
  },
  {
   "ids": {
+   "igdb": "all-on-board",
+   "metacritic": "all-on-board",
+   "steam": "2192970"
+  },
+  "label_en": "All On Board!",
+  "wikidata": "Q130357265"
+ },
+ {
+  "ids": {
    "howlongtobeat": "120275",
    "igdb": "ghost-party-nyanbaba",
    "mobygames": "214425",
@@ -888,6 +897,14 @@
  },
  {
   "ids": {
+   "igdb": "last-mile",
+   "steam": "2948430"
+  },
+  "label_en": "Last mile",
+  "wikidata": "Q135053265"
+ },
+ {
+  "ids": {
    "igdb": "random-hero-defense",
    "steam": "2980610"
   },
@@ -904,11 +921,27 @@
  },
  {
   "ids": {
+   "igdb": "mad-metal",
+   "steam": "3068230"
+  },
+  "label_en": "Mad Metal",
+  "wikidata": "Q135057265"
+ },
+ {
+  "ids": {
    "igdb": "starlair",
    "steam": "3126380"
   },
   "label_en": "Starlair",
   "wikidata": "Q135059265"
+ },
+ {
+  "ids": {
+   "igdb": "randy-the-racoon",
+   "steam": "3187000"
+  },
+  "label_en": "Randy The Racoon",
+  "wikidata": "Q135061265"
  },
  {
   "ids": {
@@ -933,6 +966,14 @@
   },
   "label_en": "CHASERS",
   "wikidata": "Q135067265"
+ },
+ {
+  "ids": {
+   "igdb": "crown-of-hispania",
+   "steam": "3374640"
+  },
+  "label_en": "Crown Of Hispania",
+  "wikidata": "Q135071265"
  },
  {
   "ids": {
@@ -1035,5 +1076,29 @@
   },
   "label_en": "Pixel Puzzles Christmas Jigsaws",
   "wikidata": "Q141481265"
+ },
+ {
+  "ids": {
+   "igdb": "alices-gaze",
+   "steam": "4529120"
+  },
+  "label_en": "Alice's Gaze",
+  "wikidata": "Q142313265"
+ },
+ {
+  "ids": {
+   "igdb": "ragdore",
+   "steam": "3860100"
+  },
+  "label_en": "Ragdore",
+  "wikidata": "Q142314265"
+ },
+ {
+  "ids": {
+   "igdb": "the-dawning-letters-sunrise",
+   "steam": "2689440"
+  },
+  "label_en": "The Dawning Letters: Sunrise",
+  "wikidata": "Q142316265"
  }
 ]

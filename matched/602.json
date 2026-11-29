@@ -1169,6 +1169,14 @@
  },
  {
   "ids": {
+   "igdb": "little-knight--1",
+   "steam": "1867900"
+  },
+  "label_en": "Little Knight",
+  "wikidata": "Q135020602"
+ },
+ {
+  "ids": {
    "igdb": "sinisistar-lite-version",
    "mobygames": "240939",
    "steam": "1794780"
@@ -1301,6 +1309,14 @@
  },
  {
   "ids": {
+   "igdb": "isles-and-tiles",
+   "steam": "3165460"
+  },
+  "label_en": "Isles & Tiles",
+  "wikidata": "Q135060602"
+ },
+ {
+  "ids": {
    "igdb": "nexus-station",
    "steam": "3224910"
   },
@@ -1337,6 +1353,22 @@
   },
   "label_en": "Metal Slugger Ops",
   "wikidata": "Q135073602"
+ },
+ {
+  "ids": {
+   "igdb": "kingdom-wars--1",
+   "steam": "3525240"
+  },
+  "label_en": "Kingdom Wars",
+  "wikidata": "Q135075602"
+ },
+ {
+  "ids": {
+   "igdb": "naroike",
+   "steam": "3566730"
+  },
+  "label_en": "Naroike",
+  "wikidata": "Q135076602"
  },
  {
   "ids": {
@@ -1439,5 +1471,29 @@
   },
   "label_en": "Idle Iktah",
   "wikidata": "Q141481602"
+ },
+ {
+  "ids": {
+   "igdb": "meow-my-crop",
+   "steam": "4201710"
+  },
+  "label_en": "Meow My Crop!",
+  "wikidata": "Q142313602"
+ },
+ {
+  "ids": {
+   "igdb": "sexophobia",
+   "steam": "4657570"
+  },
+  "label_en": "Sexophobia",
+  "wikidata": "Q142314602"
+ },
+ {
+  "ids": {
+   "igdb": "ketchup-and-mayonnaise",
+   "steam": "1753270"
+  },
+  "label_en": "Ketchup and Mayonnaise",
+  "wikidata": "Q142317602"
  }
 ]

@@ -1054,6 +1054,14 @@
  },
  {
   "ids": {
+   "igdb": "deckbuilder-fantasy",
+   "steam": "2691360"
+  },
+  "label_en": "Deckbuilder Fantasy",
+  "wikidata": "Q135045870"
+ },
+ {
+  "ids": {
    "igdb": "grigorinightdragon",
    "steam": "2727870"
   },
@@ -1135,6 +1143,14 @@
  },
  {
   "ids": {
+   "igdb": "scaling-up",
+   "steam": "3291850"
+  },
+  "label_en": "Scaling Up",
+  "wikidata": "Q135064870"
+ },
+ {
+  "ids": {
    "steam": "3392980"
   },
   "label_en": "Typeshot",
@@ -1170,6 +1186,14 @@
   },
   "label_en": "Do Up",
   "wikidata": "Q135077870"
+ },
+ {
+  "ids": {
+   "igdb": "flowershop-master-yuukarin",
+   "steam": "3710340"
+  },
+  "label_en": "Flowershop Master Yuukarin!",
+  "wikidata": "Q135079870"
  },
  {
   "ids": {
@@ -1221,5 +1245,21 @@
   },
   "label_en": "101 Cats in Sydney",
   "wikidata": "Q141481870"
+ },
+ {
+  "ids": {
+   "igdb": "lolita-expedition",
+   "steam": "1687940"
+  },
+  "label_en": "Lolita Expedition",
+  "wikidata": "Q142315870"
+ },
+ {
+  "ids": {
+   "igdb": "toxic-marriage-punisher",
+   "steam": "2421340"
+  },
+  "label_en": "Toxic Marriage Punisher",
+  "wikidata": "Q142316870"
  }
 ]

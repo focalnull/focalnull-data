@@ -680,6 +680,17 @@
  },
  {
   "ids": {
+   "epic": "tracks-of-thought-06122b",
+   "gog": "game/tracks_of_thought",
+   "howlongtobeat": "94259",
+   "igdb": "tracks-of-thought",
+   "steam": "1487630"
+  },
+  "label_en": "Tracks of Thought",
+  "wikidata": "Q122920531"
+ },
+ {
+  "ids": {
    "epic": "the-jackbox-party-pack-10-c6f152",
    "howlongtobeat": "141634",
    "igdb": "the-jackbox-party-pack-10",
@@ -1064,6 +1075,14 @@
  },
  {
   "ids": {
+   "igdb": "pieced-together",
+   "steam": "2891370"
+  },
+  "label_en": "Pieced Together",
+  "wikidata": "Q135051531"
+ },
+ {
+  "ids": {
    "igdb": "the-unholy-priest",
    "steam": "2925970"
   },
@@ -1094,6 +1113,15 @@
   },
   "label_en": "Security Guard Sex - Episode 3",
   "wikidata": "Q135055531"
+ },
+ {
+  "ids": {
+   "epic": "liminal-exit-712d85",
+   "igdb": "liminal-exit",
+   "steam": "3044220"
+  },
+  "label_en": "Liminal Exit",
+  "wikidata": "Q135056531"
  },
  {
   "ids": {
@@ -1153,6 +1181,22 @@
  },
  {
   "ids": {
+   "igdb": "tooned-out-duo-dippin",
+   "steam": "3646750"
+  },
+  "label_en": "Tooned Out Duo Dippin",
+  "wikidata": "Q135078531"
+ },
+ {
+  "ids": {
+   "igdb": "cursor-blast",
+   "steam": "3691030"
+  },
+  "label_en": "Cursor Blast",
+  "wikidata": "Q135079531"
+ },
+ {
+  "ids": {
    "igdb": "the-hunter-cursed-by-night",
    "steam": "2782100"
   },
@@ -1189,5 +1233,21 @@
   },
   "label_en": "Hentai Celestia",
   "wikidata": "Q141480531"
+ },
+ {
+  "ids": {
+   "igdb": "femboy-love-story",
+   "steam": "3715730"
+  },
+  "label_en": "Femboy Love Story",
+  "wikidata": "Q142313531"
+ },
+ {
+  "ids": {
+   "igdb": "netdive",
+   "steam": "3718870"
+  },
+  "label_en": "NetDive",
+  "wikidata": "Q142317531"
  }
 ]

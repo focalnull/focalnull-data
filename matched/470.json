@@ -1219,11 +1219,27 @@
  },
  {
   "ids": {
+   "igdb": "detective-sherlock-shadow-stalker--2",
+   "steam": "3561740"
+  },
+  "label_en": "Sherlock Holmes: Night Stalker - The World's First AI Detective Game",
+  "wikidata": "Q135076470"
+ },
+ {
+  "ids": {
    "igdb": "squeeze",
    "steam": "3600950"
   },
   "label_en": "Squeeze",
   "wikidata": "Q135077470"
+ },
+ {
+  "ids": {
+   "igdb": "g--1",
+   "steam": "3755190"
+  },
+  "label_en": "G!",
+  "wikidata": "Q135080470"
  },
  {
   "ids": {
@@ -1276,5 +1292,21 @@
   },
   "label_en": "Modavuj Multiplayer Market Simulator",
   "wikidata": "Q141481470"
+ },
+ {
+  "ids": {
+   "igdb": "full-metal-coffin",
+   "steam": "3529670"
+  },
+  "label_en": "Full Metal Coffin",
+  "wikidata": "Q142316470"
+ },
+ {
+  "ids": {
+   "igdb": "qianli-the-vastscape-scroll",
+   "steam": "4358380"
+  },
+  "label_en": "Qianli: The Vastscape Scroll",
+  "wikidata": "Q142317470"
  }
 ]

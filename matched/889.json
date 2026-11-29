@@ -986,6 +986,14 @@
  },
  {
   "ids": {
+   "igdb": "light-on",
+   "steam": "2316640"
+  },
+  "label_en": "Cat Engineer: Light On",
+  "wikidata": "Q135026889"
+ },
+ {
+  "ids": {
    "howlongtobeat": "154602",
    "igdb": "real-web-legends-carters-quest",
    "mobygames": "244711",
@@ -1028,6 +1036,14 @@
  },
  {
   "ids": {
+   "igdb": "wisps-of-the-elements",
+   "steam": "2767430"
+  },
+  "label_en": "Wisps of the Elements",
+  "wikidata": "Q135047889"
+ },
+ {
+  "ids": {
    "igdb": "mission-rovee",
    "steam": "2838040"
   },
@@ -1050,6 +1066,14 @@
   },
   "label_en": "Unsought",
   "wikidata": "Q135054889"
+ },
+ {
+  "ids": {
+   "igdb": "sky-bound-hero",
+   "steam": "3055810"
+  },
+  "label_en": "Sky Bound Hero",
+  "wikidata": "Q135056889"
  },
  {
   "ids": {
@@ -1098,6 +1122,14 @@
   },
   "label_en": "Hyper Tunnel",
   "wikidata": "Q135065889"
+ },
+ {
+  "ids": {
+   "igdb": "firefly-village",
+   "steam": "3393740"
+  },
+  "label_en": "Firefly Village",
+  "wikidata": "Q135071889"
  },
  {
   "ids": {
@@ -1205,5 +1237,21 @@
  {
   "label_en": "Alien Evolution",
   "wikidata": "Q141981889"
+ },
+ {
+  "ids": {
+   "igdb": "les-aventures-de-fierot",
+   "steam": "1643440"
+  },
+  "label_en": "Les aventures de Fierot",
+  "wikidata": "Q142315889"
+ },
+ {
+  "ids": {
+   "igdb": "too-well-hidden",
+   "steam": "3990760"
+  },
+  "label_en": "Too Well Hidden",
+  "wikidata": "Q142316889"
  }
 ]

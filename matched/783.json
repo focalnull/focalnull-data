@@ -944,6 +944,16 @@
   "wikidata": "Q134965783"
  },
  {
+  "enwiki": "Welcome To The Dark Place",
+  "ids": {
+   "igdb": "welcome-to-the-dark-place",
+   "pcgamingwiki": "Welcome_To_The_Dark_Place",
+   "steam": "1135700"
+  },
+  "label_en": "Welcome To The Dark Place",
+  "wikidata": "Q134967783"
+ },
+ {
   "ids": {
    "igdb": "blobkin-blaster",
    "mobygames": "194927",
@@ -1129,6 +1139,15 @@
  },
  {
   "ids": {
+   "igdb": "ink-reverie",
+   "mobygames": "245105",
+   "steam": "3084260"
+  },
+  "label_en": "Ink Reverie",
+  "wikidata": "Q135057783"
+ },
+ {
+  "ids": {
    "igdb": "astra-era-of-anguish",
    "steam": "3111620"
   },
@@ -1217,6 +1236,14 @@
  },
  {
   "ids": {
+   "igdb": "pixel-ronin",
+   "steam": "3613790"
+  },
+  "label_en": "Pixel Ronin",
+  "wikidata": "Q135081783"
+ },
+ {
+  "ids": {
    "igdb": "hell-heroes",
    "steam": "1363040"
   },
@@ -1278,5 +1305,21 @@
   },
   "label_en": "Last Dive: Echo Trench",
   "wikidata": "Q141481783"
+ },
+ {
+  "ids": {
+   "igdb": "skinfreak",
+   "steam": "4007340"
+  },
+  "label_en": "Skinfreak",
+  "wikidata": "Q142313783"
+ },
+ {
+  "ids": {
+   "igdb": "helen-keller-simulator",
+   "steam": "3287230"
+  },
+  "label_en": "Helen Keller Simulator",
+  "wikidata": "Q142316783"
  }
 ]

@@ -1081,6 +1081,22 @@
  },
  {
   "ids": {
+   "igdb": "verse-vr",
+   "steam": "2958710"
+  },
+  "label_en": "Verse VR",
+  "wikidata": "Q135053587"
+ },
+ {
+  "ids": {
+   "igdb": "fluffs-adventure-a-tale-of-fur-and-steel",
+   "steam": "2989700"
+  },
+  "label_en": "Fluff's Adventure: A Tale of Fur and Steel",
+  "wikidata": "Q135054587"
+ },
+ {
+  "ids": {
    "igdb": "rap-pop-jump-core",
    "steam": "3015190"
   },
@@ -1153,10 +1169,26 @@
  },
  {
   "ids": {
+   "igdb": "not-sure-about-that",
+   "steam": "3485770"
+  },
+  "label_en": "Smart Jump",
+  "wikidata": "Q135074587"
+ },
+ {
+  "ids": {
    "steam": "3566280"
   },
   "label_en": "Cabin Fever: A Descent into Darkness",
   "wikidata": "Q135076587"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-fortress",
+   "steam": "3605370"
+  },
+  "label_en": "The Last Fortress",
+  "wikidata": "Q135077587"
  },
  {
   "ids": {
@@ -1181,6 +1213,15 @@
   },
   "label_en": "Scribe",
   "wikidata": "Q135453587"
+ },
+ {
+  "ids": {
+   "igdb": "leaves-3",
+   "pcgamingwiki": "Leaves_3",
+   "steam": "4460170"
+  },
+  "label_en": "Leaves 3",
+  "wikidata": "Q139573587"
  },
  {
   "ids": {
@@ -1210,9 +1251,26 @@
  },
  {
   "ids": {
-   "igdb": "teacade"
+   "igdb": "sheepy",
+   "steam": "1448600"
   },
-  "label_en": "Teacade",
-  "wikidata": "Q141779587"
+  "label_en": "Sheepy",
+  "wikidata": "Q142313587"
+ },
+ {
+  "ids": {
+   "igdb": "everlast-undying-tale",
+   "steam": "3818450"
+  },
+  "label_en": "Everlast: Undying Tale",
+  "wikidata": "Q142314587"
+ },
+ {
+  "ids": {
+   "igdb": "golemworks",
+   "steam": "3918970"
+  },
+  "label_en": "Golemworks",
+  "wikidata": "Q142317587"
  }
 ]

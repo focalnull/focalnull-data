@@ -1107,6 +1107,14 @@
  },
  {
   "ids": {
+   "igdb": "frogmageddon",
+   "steam": "3201190"
+  },
+  "label_en": "Frogmageddon",
+  "wikidata": "Q135061757"
+ },
+ {
+  "ids": {
    "igdb": "relentless-expanse",
    "steam": "3229480"
   },
@@ -1129,6 +1137,14 @@
   },
   "label_en": "Only Out",
   "wikidata": "Q135066757"
+ },
+ {
+  "ids": {
+   "igdb": "machine-tower-2984",
+   "steam": "3452900"
+  },
+  "label_en": "Machine Tower 2984",
+  "wikidata": "Q135073757"
  },
  {
   "ids": {
@@ -1189,5 +1205,13 @@
   },
   "label_en": "100 Tavern Cats",
   "wikidata": "Q141480757"
+ },
+ {
+  "ids": {
+   "igdb": "sol-school-of-labyrinth",
+   "steam": "4736830"
+  },
+  "label_en": "S.O.L School Of Labyrinth",
+  "wikidata": "Q142316757"
  }
 ]

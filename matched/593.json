@@ -187,7 +187,7 @@
    "igdb": "tokimeki-memorial-taisen-puzzle-dama",
    "mobygames": "61272"
   },
-  "label_en": "Tokimeki Memorial Taisen Puzzle-Dama",
+  "label_en": "Tokimeki Memorial taisen Puzzle-dama",
   "wikidata": "Q7813593"
  },
  {
@@ -868,6 +868,14 @@
  },
  {
   "ids": {
+   "igdb": "bleakmoor-house",
+   "steam": "3741750"
+  },
+  "label_en": "Bleakmoor House",
+  "wikidata": "Q134965593"
+ },
+ {
+  "ids": {
    "howlongtobeat": "108183",
    "igdb": "it-stares-back",
    "mobygames": "169457",
@@ -909,6 +917,16 @@
   },
   "label_en": "Slide Furry Futanari",
   "wikidata": "Q135020593"
+ },
+ {
+  "ids": {
+   "epic": "wholesome-out-and-about-1f99a7",
+   "howlongtobeat": "147816",
+   "igdb": "out-and-about",
+   "steam": "1671570"
+  },
+  "label_en": "Out and About",
+  "wikidata": "Q135022593"
  },
  {
   "ids": {
@@ -994,6 +1012,22 @@
  },
  {
   "ids": {
+   "igdb": "whatnever",
+   "steam": "2958820"
+  },
+  "label_en": "Whatnever",
+  "wikidata": "Q135053593"
+ },
+ {
+  "ids": {
+   "igdb": "season-island",
+   "steam": "3046230"
+  },
+  "label_en": "Season Island",
+  "wikidata": "Q135056593"
+ },
+ {
+  "ids": {
    "igdb": "jigsort-journey-puzzle-blend",
    "steam": "3078820"
   },
@@ -1073,6 +1107,14 @@
  },
  {
   "ids": {
+   "igdb": "mina",
+   "steam": "3525320"
+  },
+  "label_en": "Mina",
+  "wikidata": "Q135075593"
+ },
+ {
+  "ids": {
    "igdb": "ammo-garden",
    "steam": "3566660"
   },
@@ -1087,6 +1129,14 @@
   },
   "label_en": "Trails",
   "wikidata": "Q135077593"
+ },
+ {
+  "ids": {
+   "igdb": "novaxandria-volume-01",
+   "steam": "3648660"
+  },
+  "label_en": "Novaxandria Volume 01",
+  "wikidata": "Q135078593"
  },
  {
   "ids": {
@@ -1158,5 +1208,13 @@
   },
   "label_en": "Lovely Anime Puzzle: Spring",
   "wikidata": "Q141481593"
+ },
+ {
+  "ids": {
+   "igdb": "under-the-river",
+   "steam": "4021870"
+  },
+  "label_en": "Under the River",
+  "wikidata": "Q142313593"
  }
 ]

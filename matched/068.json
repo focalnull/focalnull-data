@@ -1057,6 +1057,14 @@
  },
  {
   "ids": {
+   "igdb": "hidden-cats-in-old-city-block",
+   "steam": "2774180"
+  },
+  "label_en": "Hidden Cats In Old City Block",
+  "wikidata": "Q135048068"
+ },
+ {
+  "ids": {
    "igdb": "the-dust-of-the-violet-crystals",
    "steam": "2843830"
   },
@@ -1112,6 +1120,15 @@
  },
  {
   "ids": {
+   "igdb": "party-madness",
+   "mobygames": "236581",
+   "steam": "3150970"
+  },
+  "label_en": "Party Madness",
+  "wikidata": "Q135060068"
+ },
+ {
+  "ids": {
    "igdb": "bubble-battle",
    "steam": "3180520"
   },
@@ -1163,6 +1180,14 @@
   },
   "label_en": "Grocery Store Tycoon - First Store",
   "wikidata": "Q135073068"
+ },
+ {
+  "ids": {
+   "igdb": "brominion",
+   "steam": "3505330"
+  },
+  "label_en": "Brominion",
+  "wikidata": "Q135075068"
  },
  {
   "ids": {
@@ -1235,5 +1260,21 @@
   },
   "label_en": "Harvest Dice Profit",
   "wikidata": "Q141482068"
+ },
+ {
+  "ids": {
+   "igdb": "keep-on-mining",
+   "steam": "3769130"
+  },
+  "label_en": "Keep on Mining!",
+  "wikidata": "Q142312068"
+ },
+ {
+  "ids": {
+   "igdb": "dice-hoarder",
+   "steam": "3687090"
+  },
+  "label_en": "Dice Hoarder",
+  "wikidata": "Q142313068"
  }
 ]

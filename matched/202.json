@@ -1031,6 +1031,15 @@
  },
  {
   "ids": {
+   "gog": "game/forgotten_23",
+   "igdb": "forgotten-23",
+   "steam": "2815080"
+  },
+  "label_en": "Forgotten 23",
+  "wikidata": "Q135049202"
+ },
+ {
+  "ids": {
    "igdb": "nightmares-mansion-scary-dreams",
    "steam": "2879770"
   },
@@ -1077,6 +1086,14 @@
   },
   "label_en": "Escape The Garage",
   "wikidata": "Q135059202"
+ },
+ {
+  "ids": {
+   "igdb": "aegis-force-the-scorian-war",
+   "steam": "3154550"
+  },
+  "label_en": "Aegis Force: The Scorian War",
+  "wikidata": "Q135060202"
  },
  {
   "ids": {
@@ -1150,6 +1167,22 @@
  },
  {
   "ids": {
+   "igdb": "whispers-of-the-hourglass",
+   "steam": "3677140"
+  },
+  "label_en": "Whispers of the Hourglass",
+  "wikidata": "Q135079202"
+ },
+ {
+  "ids": {
+   "igdb": "black-arhat-wujing",
+   "steam": "3728380"
+  },
+  "label_en": "Black Arhat: Wujing",
+  "wikidata": "Q135080202"
+ },
+ {
+  "ids": {
    "mobygames": "172755",
    "steam": "1734470"
   },
@@ -1190,5 +1223,21 @@
   },
   "label_en": "Einstein Riddle Island Puzzle",
   "wikidata": "Q141481202"
+ },
+ {
+  "ids": {
+   "igdb": "hangtime",
+   "steam": "3861120"
+  },
+  "label_en": "Hangtime!",
+  "wikidata": "Q142314202"
+ },
+ {
+  "ids": {
+   "igdb": "seacret-1",
+   "steam": "3814830"
+  },
+  "label_en": "SeaCret 1",
+  "wikidata": "Q142317202"
  }
 ]

@@ -1126,6 +1126,14 @@
  },
  {
   "ids": {
+   "igdb": "rope-kun-adventure",
+   "steam": "2919070"
+  },
+  "label_en": "Rope-Kun Adventure",
+  "wikidata": "Q135052297"
+ },
+ {
+  "ids": {
    "igdb": "the-last-pussy-survival-lesson",
    "mobygames": "245232",
    "steam": "2949600"
@@ -1171,6 +1179,14 @@
  },
  {
   "ids": {
+   "igdb": "spire-surge-and-sea",
+   "steam": "3249340"
+  },
+  "label_en": "Spire, Surge, and Sea",
+  "wikidata": "Q135063297"
+ },
+ {
+  "ids": {
    "steam": "3277670"
   },
   "label_en": "Cozy Dash",
@@ -1201,11 +1217,27 @@
  },
  {
   "ids": {
+   "igdb": "why-do-boys-play-games",
+   "steam": "3513340"
+  },
+  "label_en": "Why Do Boys Play Games?",
+  "wikidata": "Q135075297"
+ },
+ {
+  "ids": {
    "igdb": "towerdefense-blobsmash",
    "steam": "3594450"
   },
   "label_en": "TowerDefense BlobSmash",
   "wikidata": "Q135077297"
+ },
+ {
+  "ids": {
+   "igdb": "pyrosynchist",
+   "steam": "3636140"
+  },
+  "label_en": "Pyrosynchist",
+  "wikidata": "Q135078297"
  },
  {
   "ids": {
@@ -1284,5 +1316,21 @@
   },
   "label_en": "Blue Blink",
   "wikidata": "Q141633297"
+ },
+ {
+  "ids": {
+   "igdb": "the-wheelchair-man",
+   "steam": "4757300"
+  },
+  "label_en": "The Wheelchair Man",
+  "wikidata": "Q142314297"
+ },
+ {
+  "ids": {
+   "igdb": "tower-of-the-dragon",
+   "steam": "2686940"
+  },
+  "label_en": "Tower of the Dragon",
+  "wikidata": "Q142317297"
  }
 ]

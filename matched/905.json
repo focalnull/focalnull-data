@@ -932,6 +932,14 @@
  },
  {
   "ids": {
+   "igdb": "backdraft--1",
+   "steam": "2218060"
+  },
+  "label_en": "Backdraft",
+  "wikidata": "Q135015905"
+ },
+ {
+  "ids": {
    "igdb": "blood-hospital",
    "steam": "2015610"
   },
@@ -953,6 +961,15 @@
   },
   "label_en": "Portal Walk",
   "wikidata": "Q135022905"
+ },
+ {
+  "ids": {
+   "epic": "age-of-barbarians-chronicles-fce9e3",
+   "igdb": "age-of-barbarians-chronicles",
+   "steam": "1753500"
+  },
+  "label_en": "Age of Barbarians Chronicles",
+  "wikidata": "Q135023905"
  },
  {
   "ids": {
@@ -993,6 +1010,15 @@
   },
   "label_en": "Timeshift",
   "wikidata": "Q135030905"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "171043",
+   "igdb": "lost-infinity",
+   "steam": "2583530"
+  },
+  "label_en": "Lost Infinity",
+  "wikidata": "Q135042905"
  },
  {
   "ids": {
@@ -1108,11 +1134,27 @@
  },
  {
   "ids": {
+   "igdb": "distractor",
+   "steam": "3292750"
+  },
+  "label_en": "Distractor",
+  "wikidata": "Q135064905"
+ },
+ {
+  "ids": {
    "igdb": "western-shadowlands--1",
    "steam": "3324530"
   },
   "label_en": "Western Shadowlands",
   "wikidata": "Q135065905"
+ },
+ {
+  "ids": {
+   "igdb": "vicious-cycle",
+   "steam": "3355080"
+  },
+  "label_en": "Vicious Cycle",
+  "wikidata": "Q135066905"
  },
  {
   "ids": {
@@ -1152,6 +1194,14 @@
   },
   "label_en": "The Presidential Assassins",
   "wikidata": "Q135078905"
+ },
+ {
+  "ids": {
+   "igdb": "hellsprint",
+   "steam": "3711160"
+  },
+  "label_en": "SINKER",
+  "wikidata": "Q135079905"
  },
  {
   "ids": {
@@ -1223,5 +1273,34 @@
   },
   "label_en": "Cultivation: Mystic Realm of Spirit Mountain",
   "wikidata": "Q141481905"
+ },
+ {
+  "ids": {
+   "igdb": "gaiabreaker",
+   "metacritic": "gaiabreaker",
+   "mobygames": "100857"
+  },
+  "label_en": "Gaiabreaker",
+  "wikidata": "Q142241905"
+ },
+ {
+  "label_en": "Bakumatsu Kourinden Oni",
+  "wikidata": "Q142247905"
+ },
+ {
+  "ids": {
+   "igdb": "castle-idler",
+   "steam": "4082900"
+  },
+  "label_en": "Castle Idler",
+  "wikidata": "Q142315905"
+ },
+ {
+  "ids": {
+   "igdb": "roxanne",
+   "steam": "3552790"
+  },
+  "label_en": "Roxanne",
+  "wikidata": "Q142316905"
  }
 ]

@@ -874,6 +874,14 @@
  },
  {
   "ids": {
+   "igdb": "brave-new-wonders",
+   "steam": "2403830"
+  },
+  "label_en": "Brave New Wonders",
+  "wikidata": "Q135030746"
+ },
+ {
+  "ids": {
    "igdb": "magicshop2",
    "mobygames": "240013",
    "steam": "2441170"
@@ -1007,10 +1015,26 @@
  },
  {
   "ids": {
+   "igdb": "princess-of-frozen-flowers",
+   "steam": "3349560"
+  },
+  "label_en": "Princess of Frozen Flowers",
+  "wikidata": "Q135066746"
+ },
+ {
+  "ids": {
    "steam": "3389220"
   },
   "label_en": "Castle Bomber RED",
   "wikidata": "Q135071746"
+ },
+ {
+  "ids": {
+   "igdb": "transpawt-train",
+   "steam": "3422460"
+  },
+  "label_en": "Transpawt Train",
+  "wikidata": "Q135072746"
  },
  {
   "ids": {
@@ -1019,6 +1043,14 @@
   },
   "label_en": "Run-Sprint-Parkour!",
   "wikidata": "Q135073746"
+ },
+ {
+  "ids": {
+   "igdb": "obscurite-magie-3-the-divine-stones",
+   "steam": "3531980"
+  },
+  "label_en": "Obscurite Magie 3: The Divine Stones",
+  "wikidata": "Q135075746"
  },
  {
   "ids": {
@@ -1043,6 +1075,14 @@
   },
   "label_en": "Blitzstrike",
   "wikidata": "Q135078746"
+ },
+ {
+  "ids": {
+   "igdb": "wima-magicamia-cute-girls-magic-battle-3dtps",
+   "steam": "3703280"
+  },
+  "label_en": "Wima Magicamia Cute Girls Magic Battle 3DTPS",
+  "wikidata": "Q135079746"
  },
  {
   "ids": {

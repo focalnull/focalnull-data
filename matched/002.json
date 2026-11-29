@@ -1076,6 +1076,14 @@
  },
  {
   "ids": {
+   "igdb": "deadwood-drive",
+   "steam": "3028410"
+  },
+  "label_en": "Deadwood Drive",
+  "wikidata": "Q135056002"
+ },
+ {
+  "ids": {
    "igdb": "hexagod",
    "mobygames": "256204",
    "steam": "3059390"
@@ -1097,6 +1105,32 @@
   },
   "label_en": "TiME WASTER",
   "wikidata": "Q135062002"
+ },
+ {
+  "ids": {
+   "igdb": "the-backrooms-rescue-expedition",
+   "steam": "3267550"
+  },
+  "label_en": "The Backrooms: Rescue Expedition",
+  "wikidata": "Q135064002"
+ },
+ {
+  "ids": {
+   "igdb": "orbcraft-survivors",
+   "steam": "3327240"
+  },
+  "label_en": "Orbcraft Survivors",
+  "wikidata": "Q135066002"
+ },
+ {
+  "ids": {
+   "igdb": "loot-of-baal",
+   "mobygames": "244859",
+   "pcgamingwiki": "Loot_of_Baal",
+   "steam": "3358250"
+  },
+  "label_en": "Loot of Baal",
+  "wikidata": "Q135067002"
  },
  {
   "ids": {
@@ -1207,5 +1241,37 @@
   },
   "label_en": "Ducks in Disguise",
   "wikidata": "Q141482002"
+ },
+ {
+  "ids": {
+   "mobygames": "231521"
+  },
+  "label_en": "Fast Fixed",
+  "wikidata": "Q142273002"
+ },
+ {
+  "ids": {
+   "igdb": "word-game-episode-0",
+   "steam": "1507970"
+  },
+  "label_en": "Word Game: Episode 0",
+  "wikidata": "Q142313002"
+ },
+ {
+  "ids": {
+   "igdb": "oboro-no-ichi",
+   "steam": "4559930"
+  },
+  "label_en": "Oboro no Ichi",
+  "wikidata": "Q142314002"
+ },
+ {
+  "ids": {
+   "gog": "game/shinos_insatiable_pursuit_of_knowledge",
+   "igdb": "shinos-insatiable-pursuit-of-knowledge",
+   "steam": "3990310"
+  },
+  "label_en": "Shino's Insatiable Pursuit of Knowledge",
+  "wikidata": "Q142317002"
  }
 ]

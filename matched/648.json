@@ -23,6 +23,7 @@
  {
   "enwiki": "Mortal Kombat: Armageddon",
   "ids": {
+   "howlongtobeat": "6211",
    "igdb": "mortal-kombat-armageddon",
    "metacritic": "mortal-kombat-armageddon",
    "mobygames": "25887"
@@ -919,6 +920,14 @@
  },
  {
   "ids": {
+   "igdb": "thieves-of-dingirra",
+   "steam": "617990"
+  },
+  "label_en": "Thieves Of Dingirra",
+  "wikidata": "Q134965648"
+ },
+ {
+  "ids": {
    "igdb": "airlock-arena-profit-or-perish",
    "mobygames": "240547",
    "steam": "1111920"
@@ -973,6 +982,14 @@
   },
   "label_en": "Putinator",
   "wikidata": "Q135017648"
+ },
+ {
+  "ids": {
+   "igdb": "sophonce",
+   "steam": "2074150"
+  },
+  "label_en": "Sophonce",
+  "wikidata": "Q135018648"
  },
  {
   "ids": {
@@ -1130,6 +1147,24 @@
  },
  {
   "ids": {
+   "gog": "game/graphite",
+   "igdb": "graphite",
+   "pcgamingwiki": "Graphite",
+   "steam": "3080560"
+  },
+  "label_en": "Graphite",
+  "wikidata": "Q135057648"
+ },
+ {
+  "ids": {
+   "igdb": "nice-to-yeet-you",
+   "steam": "3108230"
+  },
+  "label_en": "Nice To Yeet You",
+  "wikidata": "Q135058648"
+ },
+ {
+  "ids": {
    "igdb": "opus-cortex",
    "steam": "3139280"
   },
@@ -1264,5 +1299,13 @@
  {
   "label_en": "80s Mania Wrestling Returns",
   "wikidata": "Q141454648"
+ },
+ {
+  "ids": {
+   "igdb": "too-many-toys",
+   "steam": "5028390"
+  },
+  "label_en": "Too Many Toys!",
+  "wikidata": "Q142313648"
  }
 ]

@@ -858,6 +858,15 @@
  },
  {
   "ids": {
+   "epic": "memory-rewind-cf4a7e",
+   "igdb": "memory-rewind",
+   "steam": "2611140"
+  },
+  "label_en": "Memory Rewind",
+  "wikidata": "Q134965188"
+ },
+ {
+  "ids": {
    "igdb": "hover-shooting-defence",
    "steam": "2575970"
   },
@@ -1128,6 +1137,14 @@
  },
  {
   "ids": {
+   "igdb": "under-a-desert-sun-seekers-of-the-cursed-vessel",
+   "steam": "3273880"
+  },
+  "label_en": "Under a Desert Sun: Seekers of the Cursed Vessel",
+  "wikidata": "Q135064188"
+ },
+ {
+  "ids": {
    "igdb": "dimensional-illusion",
    "steam": "3300950"
   },
@@ -1205,5 +1222,21 @@
   },
   "label_en": "Jarred Defense",
   "wikidata": "Q141482188"
+ },
+ {
+  "ids": {
+   "igdb": "total-football-online",
+   "steam": "4517460"
+  },
+  "label_en": "Total Football Online",
+  "wikidata": "Q142313188"
+ },
+ {
+  "ids": {
+   "igdb": "hackers-journey",
+   "steam": "4730180"
+  },
+  "label_en": "Hacker’s Journey",
+  "wikidata": "Q142314188"
  }
 ]

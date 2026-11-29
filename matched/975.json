@@ -47,6 +47,7 @@
  {
   "enwiki": "Mortal Kombat: Shaolin Monks",
   "ids": {
+   "howlongtobeat": "6214",
    "igdb": "mortal-kombat-shaolin-monks",
    "mobygames": "19711"
   },
@@ -977,6 +978,14 @@
  },
  {
   "ids": {
+   "igdb": "rocklings",
+   "steam": "2627370"
+  },
+  "label_en": "Rocklings",
+  "wikidata": "Q135043975"
+ },
+ {
+  "ids": {
    "igdb": "the-og-cake-factory",
    "mobygames": "237689",
    "steam": "2665040"
@@ -1001,6 +1010,14 @@
   },
   "label_en": "Blood On The Thames",
   "wikidata": "Q135046975"
+ },
+ {
+  "ids": {
+   "igdb": "chaos-front",
+   "steam": "2770330"
+  },
+  "label_en": "Chaos Front",
+  "wikidata": "Q135047975"
  },
  {
   "ids": {
@@ -1108,6 +1125,24 @@
  },
  {
   "ids": {
+   "igdb": "dragon-conqueror",
+   "metacritic": "dragon-conqueror",
+   "mobygames": "244840",
+   "steam": "3396400"
+  },
+  "label_en": "Dragon Conqueror",
+  "wikidata": "Q135071975"
+ },
+ {
+  "ids": {
+   "igdb": "putt-down",
+   "steam": "3622010"
+  },
+  "label_en": "Putt Down",
+  "wikidata": "Q135077975"
+ },
+ {
+  "ids": {
    "steam": "3666950"
   },
   "label_en": "Aim Trainer Bee Pro",
@@ -1194,5 +1229,28 @@
  {
   "label_en": "Lagarta",
   "wikidata": "Q141981975"
+ },
+ {
+  "ids": {
+   "mobygames": "9721"
+  },
+  "label_en": "Total Soccer",
+  "wikidata": "Q142306975"
+ },
+ {
+  "ids": {
+   "igdb": "yggdra-refrain",
+   "steam": "3761580"
+  },
+  "label_en": "Yggdra Refrain",
+  "wikidata": "Q142313975"
+ },
+ {
+  "ids": {
+   "igdb": "jukai-maze",
+   "steam": "4182030"
+  },
+  "label_en": "Jukai Maze",
+  "wikidata": "Q142316975"
  }
 ]

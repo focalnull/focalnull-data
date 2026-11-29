@@ -1019,6 +1019,22 @@
  },
  {
   "ids": {
+   "igdb": "angel-guardian",
+   "steam": "2508440"
+  },
+  "label_en": "Angel Guardian",
+  "wikidata": "Q135033538"
+ },
+ {
+  "ids": {
+   "igdb": "sands-of-skullcreek",
+   "steam": "2566840"
+  },
+  "label_en": "Sands of Skullcreek",
+  "wikidata": "Q135042538"
+ },
+ {
+  "ids": {
    "howlongtobeat": "148279",
    "igdb": "buried-shards",
    "steam": "2649170"
@@ -1033,6 +1049,22 @@
   },
   "label_en": "EternAlgoRhythm",
   "wikidata": "Q135045538"
+ },
+ {
+  "ids": {
+   "igdb": "the-hell-city-builder-of-the-dead",
+   "steam": "2715410"
+  },
+  "label_en": "The HELL : City Builder of the Dead",
+  "wikidata": "Q135046538"
+ },
+ {
+  "ids": {
+   "igdb": "the-censor",
+   "steam": "2755480"
+  },
+  "label_en": "The Censor",
+  "wikidata": "Q135047538"
  },
  {
   "ids": {
@@ -1054,11 +1086,27 @@
  },
  {
   "ids": {
+   "igdb": "bunny-bunker",
+   "steam": "2926130"
+  },
+  "label_en": "Bunny Bunker",
+  "wikidata": "Q135052538"
+ },
+ {
+  "ids": {
    "igdb": "immunity-wars",
    "steam": "2957280"
   },
   "label_en": "Immunity Wars",
   "wikidata": "Q135053538"
+ },
+ {
+  "ids": {
+   "igdb": "space-diva",
+   "steam": "3044510"
+  },
+  "label_en": "Space Diva",
+  "wikidata": "Q135056538"
  },
  {
   "ids": {
@@ -1091,6 +1139,38 @@
   },
   "label_en": "End's Reach",
   "wikidata": "Q135066538"
+ },
+ {
+  "ids": {
+   "igdb": "rpg-chess",
+   "steam": "3383450"
+  },
+  "label_en": "RPG Chess",
+  "wikidata": "Q135071538"
+ },
+ {
+  "ids": {
+   "igdb": "death-ring-second-impact",
+   "steam": "3415580"
+  },
+  "label_en": "Death Ring: Second Impact",
+  "wikidata": "Q135072538"
+ },
+ {
+  "ids": {
+   "igdb": "eastern-era",
+   "steam": "3446240"
+  },
+  "label_en": "Eastern Era",
+  "wikidata": "Q135073538"
+ },
+ {
+  "ids": {
+   "igdb": "polyglock",
+   "steam": "3522530"
+  },
+  "label_en": "POLYGLOCK",
+  "wikidata": "Q135075538"
  },
  {
   "ids": {
@@ -1173,5 +1253,21 @@
  {
   "label_en": "Table Game World CCFOLIA for Nintendo Switch 2",
   "wikidata": "Q142097538"
+ },
+ {
+  "ids": {
+   "igdb": "cross-maid",
+   "steam": "1424870"
+  },
+  "label_en": "Cross Maid",
+  "wikidata": "Q142314538"
+ },
+ {
+  "ids": {
+   "igdb": "words-from-pluto-dot-dot-dot",
+   "steam": "4302030"
+  },
+  "label_en": "Words from Pluto...",
+  "wikidata": "Q142317538"
  }
 ]

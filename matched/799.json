@@ -852,6 +852,14 @@
  },
  {
   "ids": {
+   "igdb": "truck-mechanic-dangerous-paths",
+   "steam": "995680"
+  },
+  "label_en": "Truck Mechanic: Dangerous Paths",
+  "wikidata": "Q134965799"
+ },
+ {
+  "ids": {
    "howlongtobeat": "72823",
    "igdb": "omon-simulator",
    "pcgamingwiki": "OMON_Simulator",
@@ -972,6 +980,14 @@
  },
  {
   "ids": {
+   "igdb": "whispering-death",
+   "steam": "2802460"
+  },
+  "label_en": "Whispering Death",
+  "wikidata": "Q135048799"
+ },
+ {
+  "ids": {
    "steam": "2901090"
   },
   "label_en": "Musicmatron",
@@ -1044,6 +1060,14 @@
  },
  {
   "ids": {
+   "igdb": "fantasy-idle-dungeon",
+   "steam": "3424610"
+  },
+  "label_en": "Fantasy Idle Dungeon",
+  "wikidata": "Q135072799"
+ },
+ {
+  "ids": {
    "mobygames": "243576",
    "steam": "3454440"
   },
@@ -1073,6 +1097,14 @@
   },
   "label_en": "PUP BOY COWBOY: Infinite Desert Edition",
   "wikidata": "Q135078799"
+ },
+ {
+  "ids": {
+   "igdb": "internal-incident",
+   "steam": "3705550"
+  },
+  "label_en": "Internal Incident",
+  "wikidata": "Q135079799"
  },
  {
   "ids": {
@@ -1155,5 +1187,29 @@
   },
   "label_en": "Smoke Town",
   "wikidata": "Q141481799"
+ },
+ {
+  "ids": {
+   "igdb": "fishing-at-the-lake-full-of-cats",
+   "steam": "3963070"
+  },
+  "label_en": "Fishing at the Lake Full of Cats",
+  "wikidata": "Q142313799"
+ },
+ {
+  "ids": {
+   "igdb": "lost-girl-platformer",
+   "steam": "3027160"
+  },
+  "label_en": "Lost Girl Platformer",
+  "wikidata": "Q142316799"
+ },
+ {
+  "ids": {
+   "igdb": "aetheria-online",
+   "steam": "1008000"
+  },
+  "label_en": "Aetheria Online",
+  "wikidata": "Q142317799"
  }
 ]

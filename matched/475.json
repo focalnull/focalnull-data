@@ -1169,6 +1169,15 @@
  },
  {
   "ids": {
+   "igdb": "ultra-maze",
+   "pcgamingwiki": "Ultra_Maze",
+   "steam": "3341190"
+  },
+  "label_en": "Ultra Maze",
+  "wikidata": "Q135066475"
+ },
+ {
+  "ids": {
    "steam": "3381760"
   },
   "label_en": "Plant poker",
@@ -1181,6 +1190,14 @@
   },
   "label_en": "The Duck Amikaze Strikes Back",
   "wikidata": "Q135072475"
+ },
+ {
+  "ids": {
+   "igdb": "living-with-temptation-2-french-confessions",
+   "steam": "3444540"
+  },
+  "label_en": "Living with Temptation 2: French Confessions",
+  "wikidata": "Q135073475"
  },
  {
   "ids": {
@@ -1216,6 +1233,14 @@
  },
  {
   "ids": {
+   "igdb": "swamp-keeper",
+   "steam": "3689390"
+  },
+  "label_en": "Swamp Keeper",
+  "wikidata": "Q135079475"
+ },
+ {
+  "ids": {
    "igdb": "train-simulator-pacific-surfliner-la-san-diego-route-add-on",
    "steam": "222606"
   },
@@ -1229,6 +1254,14 @@
   },
   "label_en": "Summer Sex Saga 🏄‍♂️💦",
   "wikidata": "Q135453475"
+ },
+ {
+  "ids": {
+   "igdb": "kevins-playing-in-berlin",
+   "steam": "3982990"
+  },
+  "label_en": "kevin’s PLAYING in berlin",
+  "wikidata": "Q137840475"
  },
  {
   "ids": {
@@ -1260,5 +1293,29 @@
   },
   "label_en": "Dungeon Companion",
   "wikidata": "Q141481475"
+ },
+ {
+  "ids": {
+   "igdb": "how-to-grow-a-black-hole",
+   "steam": "4562150"
+  },
+  "label_en": "How to Grow a Black Hole",
+  "wikidata": "Q142313475"
+ },
+ {
+  "ids": {
+   "igdb": "spider-roulette",
+   "steam": "3900650"
+  },
+  "label_en": "Spider Roulette",
+  "wikidata": "Q142316475"
+ },
+ {
+  "ids": {
+   "igdb": "dead-sector--2",
+   "steam": "4736470"
+  },
+  "label_en": "Dead Sector",
+  "wikidata": "Q142317475"
  }
 ]

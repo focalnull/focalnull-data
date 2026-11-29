@@ -921,6 +921,14 @@
  },
  {
   "ids": {
+   "igdb": "strange-day",
+   "steam": "3419550"
+  },
+  "label_en": "Strange day",
+  "wikidata": "Q134965491"
+ },
+ {
+  "ids": {
    "steam": "1448520"
   },
   "label_en": "Magicians' Legacy: Prologue",
@@ -995,6 +1003,14 @@
   },
   "label_en": "Thrusta X",
   "wikidata": "Q135025491"
+ },
+ {
+  "ids": {
+   "igdb": "the-lost-sheep",
+   "steam": "2298350"
+  },
+  "label_en": "The Lost Sheep",
+  "wikidata": "Q135026491"
  },
  {
   "ids": {
@@ -1075,6 +1091,19 @@
  },
  {
   "ids": {
+   "epic": "he-is-coming-9bf399",
+   "gog": "game/he_is_coming",
+   "howlongtobeat": "155253",
+   "igdb": "he-is-coming",
+   "mobygames": "252032",
+   "pcgamingwiki": "He_is_Coming",
+   "steam": "2824490"
+  },
+  "label_en": "He is Coming",
+  "wikidata": "Q135049491"
+ },
+ {
+  "ids": {
    "igdb": "count-to-ten",
    "steam": "2857690"
   },
@@ -1113,6 +1142,14 @@
   },
   "label_en": "Doomed Stars",
   "wikidata": "Q135055491"
+ },
+ {
+  "ids": {
+   "igdb": "void-icarus",
+   "steam": "3042560"
+  },
+  "label_en": "Void: Icarus",
+  "wikidata": "Q135056491"
  },
  {
   "ids": {
@@ -1284,5 +1321,13 @@
   },
   "label_en": "Velocide Overdrive",
   "wikidata": "Q141481491"
+ },
+ {
+  "ids": {
+   "igdb": "forest-hustle",
+   "steam": "4168290"
+  },
+  "label_en": "Forest Hustle",
+  "wikidata": "Q142313491"
  }
 ]

@@ -1089,6 +1089,14 @@
  },
  {
   "ids": {
+   "igdb": "wag",
+   "steam": "2829430"
+  },
+  "label_en": "WAG",
+  "wikidata": "Q135049633"
+ },
+ {
+  "ids": {
    "igdb": "the-limb",
    "steam": "2960070"
   },
@@ -1187,6 +1195,22 @@
   },
   "label_en": "The Indie Mixtape",
   "wikidata": "Q135075633"
+ },
+ {
+  "ids": {
+   "igdb": "shattered-dreams-redemption",
+   "steam": "3567910"
+  },
+  "label_en": "Shattered Dreams: Redemption",
+  "wikidata": "Q135076633"
+ },
+ {
+  "ids": {
+   "igdb": "a-bottled-up-island",
+   "steam": "3607380"
+  },
+  "label_en": "A Bottled Up Island",
+  "wikidata": "Q135077633"
  },
  {
   "ids": {

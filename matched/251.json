@@ -899,6 +899,14 @@
  },
  {
   "ids": {
+   "igdb": "cat-at-home",
+   "steam": "2499570"
+  },
+  "label_en": "Cat at Home",
+  "wikidata": "Q135033251"
+ },
+ {
+  "ids": {
    "igdb": "womb",
    "steam": "2523530"
   },
@@ -962,6 +970,14 @@
   },
   "label_en": "Rogue Station Defense",
   "wikidata": "Q135053251"
+ },
+ {
+  "ids": {
+   "igdb": "vortica",
+   "steam": "2980170"
+  },
+  "label_en": "Vortica",
+  "wikidata": "Q135054251"
  },
  {
   "ids": {
@@ -1037,6 +1053,14 @@
   },
   "label_en": "MojiCraft",
   "wikidata": "Q135065251"
+ },
+ {
+  "ids": {
+   "igdb": "towers-heritage",
+   "steam": "3366130"
+  },
+  "label_en": "Towers Heritage",
+  "wikidata": "Q135067251"
  },
  {
   "ids": {
@@ -1131,5 +1155,13 @@
   },
   "label_en": "Marshallese Dominatrixes Are the Best",
   "wikidata": "Q141481251"
+ },
+ {
+  "ids": {
+   "igdb": "procelio",
+   "steam": "4173970"
+  },
+  "label_en": "Procelio",
+  "wikidata": "Q142314251"
  }
 ]

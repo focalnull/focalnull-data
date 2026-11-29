@@ -21,6 +21,7 @@
   "enwiki": "Mortal Kombat 4",
   "ids": {
    "gog": "game/mortal_kombat_4",
+   "howlongtobeat": "6204",
    "igdb": "mortal-kombat-4",
    "mobygames": "1128",
    "pcgamingwiki": "Mortal_Kombat_4"
@@ -210,6 +211,7 @@
   "wikidata": "Q58205269"
  },
  {
+  "enwiki": "Ys III: Wanderers from Ys (2005 video game)",
   "ids": {
    "mobygames": "61197"
   },
@@ -924,6 +926,14 @@
  },
  {
   "ids": {
+   "igdb": "connected-clue",
+   "steam": "1777200"
+  },
+  "label_en": "Connected Clue",
+  "wikidata": "Q135024269"
+ },
+ {
+  "ids": {
    "howlongtobeat": "150573",
    "igdb": "scp-operations--1",
    "mobygames": "218122",
@@ -942,6 +952,14 @@
   },
   "label_en": "The Symbiant Re:Union",
   "wikidata": "Q135028269"
+ },
+ {
+  "ids": {
+   "igdb": "versus--2",
+   "steam": "2424510"
+  },
+  "label_en": "Versus",
+  "wikidata": "Q135031269"
  },
  {
   "ids": {
@@ -977,6 +995,14 @@
   },
   "label_en": "Climber Animals: Together",
   "wikidata": "Q135047269"
+ },
+ {
+  "ids": {
+   "igdb": "attribute2",
+   "steam": "2817420"
+  },
+  "label_en": "Attribute2",
+  "wikidata": "Q135049269"
  },
  {
   "ids": {
@@ -1017,6 +1043,14 @@
   },
   "label_en": "GTR - Garage Town Racing",
   "wikidata": "Q135056269"
+ },
+ {
+  "ids": {
+   "igdb": "crown-and-adventure",
+   "steam": "3098140"
+  },
+  "label_en": "Crown and Adventure",
+  "wikidata": "Q135058269"
  },
  {
   "ids": {
@@ -1149,5 +1183,21 @@
   },
   "label_en": "Moving Day: Make It Home",
   "wikidata": "Q141481269"
+ },
+ {
+  "ids": {
+   "igdb": "garisani-detective-agency",
+   "steam": "4481850"
+  },
+  "label_en": "Garisani Detective Agency",
+  "wikidata": "Q142313269"
+ },
+ {
+  "ids": {
+   "igdb": "sucker-for-love-crush-landing",
+   "steam": "3848900"
+  },
+  "label_en": "Sucker for Love: Crush Landing",
+  "wikidata": "Q142314269"
  }
 ]

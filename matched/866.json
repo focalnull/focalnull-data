@@ -992,6 +992,14 @@
  },
  {
   "ids": {
+   "igdb": "troleu",
+   "steam": "2731330"
+  },
+  "label_en": "Elevated Dread",
+  "wikidata": "Q130731866"
+ },
+ {
+  "ids": {
    "igdb": "with-good-intentions",
    "mobygames": "193957",
    "steam": "1903720"
@@ -1111,6 +1119,30 @@
  },
  {
   "ids": {
+   "igdb": "a-fistful-of-yankees",
+   "steam": "2936470"
+  },
+  "label_en": "A Fistful Of Yankees",
+  "wikidata": "Q135052866"
+ },
+ {
+  "ids": {
+   "igdb": "politics-the-game",
+   "steam": "2999060"
+  },
+  "label_en": "Politics The Game",
+  "wikidata": "Q135054866"
+ },
+ {
+  "ids": {
+   "igdb": "sex-any-cost-but-free",
+   "steam": "3055230"
+  },
+  "label_en": "Sex any cost but free",
+  "wikidata": "Q135056866"
+ },
+ {
+  "ids": {
    "igdb": "bass-defense-first-memorythms",
    "steam": "3086940"
   },
@@ -1185,10 +1217,34 @@
  },
  {
   "ids": {
+   "igdb": "guild-encounters",
+   "steam": "3496990"
+  },
+  "label_en": "Guild Encounters",
+  "wikidata": "Q135074866"
+ },
+ {
+  "ids": {
    "steam": "3537720"
   },
   "label_en": "Quantum Tank",
   "wikidata": "Q135075866"
+ },
+ {
+  "ids": {
+   "igdb": "the-death-forest",
+   "steam": "3577080"
+  },
+  "label_en": "Aokigahara : The death forest",
+  "wikidata": "Q135076866"
+ },
+ {
+  "ids": {
+   "igdb": "paradox-protocol",
+   "steam": "3617470"
+  },
+  "label_en": "Paradox Protocol",
+  "wikidata": "Q135077866"
  },
  {
   "ids": {
@@ -1270,5 +1326,29 @@
   },
   "label_en": "101 Dogs Hidden in Miami",
   "wikidata": "Q141481866"
+ },
+ {
+  "ids": {
+   "igdb": "mercury-elopement-syndrome",
+   "steam": "4417890"
+  },
+  "label_en": "Mercury Elopement Syndrome",
+  "wikidata": "Q142315866"
+ },
+ {
+  "ids": {
+   "igdb": "mister-versatile-a-gay-superhero-visual-novel",
+   "steam": "1260670"
+  },
+  "label_en": "Mister Versatile: A Gay Superhero Visual Novel",
+  "wikidata": "Q142316866"
+ },
+ {
+  "ids": {
+   "igdb": "mad-merchant",
+   "steam": "4665920"
+  },
+  "label_en": "Mad Merchant",
+  "wikidata": "Q142317866"
  }
 ]

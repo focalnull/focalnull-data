@@ -1206,11 +1206,27 @@
  },
  {
   "ids": {
+   "igdb": "solitary-sentinel",
+   "steam": "2967790"
+  },
+  "label_en": "Solitary Sentinel",
+  "wikidata": "Q135053896"
+ },
+ {
+  "ids": {
    "igdb": "falco-totem-destroyer",
    "steam": "2999760"
   },
   "label_en": "Falco Totem Destroyer",
   "wikidata": "Q135054896"
+ },
+ {
+  "ids": {
+   "igdb": "swingmania",
+   "steam": "3025280"
+  },
+  "label_en": "swingmania",
+  "wikidata": "Q135055896"
  },
  {
   "ids": {
@@ -1277,6 +1293,14 @@
  },
  {
   "ids": {
+   "igdb": "game-for-aliens",
+   "steam": "3354320"
+  },
+  "label_en": "Game for Aliens",
+  "wikidata": "Q135066896"
+ },
+ {
+  "ids": {
    "steam": "3427470"
   },
   "label_en": "Gem Exploration",
@@ -1292,11 +1316,27 @@
  },
  {
   "ids": {
+   "igdb": "air-dash-sky-racing-simulator",
+   "steam": "3538320"
+  },
+  "label_en": "Core Rush ! Dash Arena",
+  "wikidata": "Q135075896"
+ },
+ {
+  "ids": {
    "igdb": "an-ordinary-top-down-shooter",
    "steam": "3661840"
   },
   "label_en": "An Ordinary Top-Down Shooter",
   "wikidata": "Q135078896"
+ },
+ {
+  "ids": {
+   "igdb": "far-from-dead",
+   "steam": "1042320"
+  },
+  "label_en": "FAR FROM DEAD",
+  "wikidata": "Q135080896"
  },
  {
   "ids": {
@@ -1361,5 +1401,29 @@
   },
   "label_en": "Around The Core",
   "wikidata": "Q141481896"
+ },
+ {
+  "ids": {
+   "igdb": "frukt",
+   "steam": "3880400"
+  },
+  "label_en": "Frukt",
+  "wikidata": "Q142313896"
+ },
+ {
+  "ids": {
+   "igdb": "guinea-pig-temple",
+   "steam": "4169070"
+  },
+  "label_en": "Guinea Pig Temple",
+  "wikidata": "Q142315896"
+ },
+ {
+  "ids": {
+   "igdb": "greedy-goose",
+   "steam": "2992230"
+  },
+  "label_en": "Greedy Goose",
+  "wikidata": "Q142316896"
  }
 ]

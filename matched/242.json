@@ -1068,6 +1068,14 @@
  },
  {
   "ids": {
+   "igdb": "soul-dier",
+   "steam": "2134980"
+  },
+  "label_en": "Soul Dier - Part 1",
+  "wikidata": "Q135014242"
+ },
+ {
+  "ids": {
    "igdb": "sex-simulator-love-room",
    "steam": "2185080"
   },
@@ -1225,6 +1233,14 @@
  },
  {
   "ids": {
+   "igdb": "dind",
+   "steam": "2780120"
+  },
+  "label_en": "DinD",
+  "wikidata": "Q135048242"
+ },
+ {
+  "ids": {
    "howlongtobeat": "153573",
    "igdb": "kubits-gallery",
    "steam": "2816260"
@@ -1239,6 +1255,23 @@
   },
   "label_en": "I Want To Be Happy",
   "wikidata": "Q135050242"
+ },
+ {
+  "ids": {
+   "gog": "game/holy_shoot",
+   "igdb": "holy-shoot",
+   "steam": "2881660"
+  },
+  "label_en": "Holy Shoot",
+  "wikidata": "Q135051242"
+ },
+ {
+  "ids": {
+   "igdb": "disc-frenzy",
+   "steam": "2917550"
+  },
+  "label_en": "Disc Frenzy",
+  "wikidata": "Q135052242"
  },
  {
   "ids": {
@@ -1291,6 +1324,30 @@
  },
  {
   "ids": {
+   "igdb": "yokai-art-2-tales-of-the-nine-tails",
+   "steam": "3405160"
+  },
+  "label_en": "Yokai Art 2: Tales of the Nine-Tails",
+  "wikidata": "Q135072242"
+ },
+ {
+  "ids": {
+   "igdb": "roguefall",
+   "steam": "3471820"
+  },
+  "label_en": "Roguefall",
+  "wikidata": "Q135074242"
+ },
+ {
+  "ids": {
+   "igdb": "the-horde-wants-you-dead",
+   "steam": "3552820"
+  },
+  "label_en": "The Horde Wants You Dead",
+  "wikidata": "Q135076242"
+ },
+ {
+  "ids": {
    "igdb": "backrooms-the-silence",
    "steam": "3592170"
   },
@@ -1304,6 +1361,14 @@
   },
   "label_en": "Save Your Soul",
   "wikidata": "Q135080242"
+ },
+ {
+  "ids": {
+   "igdb": "palliative-reach-for-an-angel",
+   "steam": "1807740"
+  },
+  "label_en": "Reach for an Angel",
+  "wikidata": "Q135081242"
  },
  {
   "label_en": "Season Ticket Baseball 2003",
@@ -1364,5 +1429,21 @@
   },
   "label_en": "Hentai Romance",
   "wikidata": "Q141481242"
+ },
+ {
+  "ids": {
+   "igdb": "dicevaders",
+   "steam": "3917700"
+  },
+  "label_en": "Dicevaders",
+  "wikidata": "Q142313242"
+ },
+ {
+  "ids": {
+   "igdb": "meow-palace-forbidden-city",
+   "steam": "3915610"
+  },
+  "label_en": "Meow Palace: Forbidden City",
+  "wikidata": "Q142314242"
  }
 ]

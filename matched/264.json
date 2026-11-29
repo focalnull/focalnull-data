@@ -1146,6 +1146,14 @@
  },
  {
   "ids": {
+   "igdb": "sepulchron",
+   "steam": "3156910"
+  },
+  "label_en": "Sepulchron",
+  "wikidata": "Q135060264"
+ },
+ {
+  "ids": {
    "mobygames": "232972",
    "steam": "3186950"
   },
@@ -1291,5 +1299,13 @@
   },
   "label_en": "Slime In Abysm",
   "wikidata": "Q141480264"
+ },
+ {
+  "ids": {
+   "igdb": "building-0-hakuei-university",
+   "steam": "4315850"
+  },
+  "label_en": "Building 0: Hakuei University",
+  "wikidata": "Q142317264"
  }
 ]

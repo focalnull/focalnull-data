@@ -158,6 +158,15 @@
   "wikidata": "Q4085190"
  },
  {
+  "enwiki": "Apple Jack (video game)",
+  "ids": {
+   "igdb": "apple-jack",
+   "mobygames": "48372"
+  },
+  "label_en": "Apple Jack",
+  "wikidata": "Q4781190"
+ },
+ {
   "enwiki": "Bubble Ball",
   "label_en": "Bubble Ball",
   "wikidata": "Q4982190"
@@ -937,6 +946,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "131858",
+   "igdb": "dimhaven-the-lost-source",
+   "steam": "2458980"
+  },
+  "label_en": "Dimhaven Enigmas",
+  "wikidata": "Q135032190"
+ },
+ {
+  "ids": {
    "igdb": "rolling-atop-it",
    "steam": "2497340"
   },
@@ -987,6 +1005,14 @@
   },
   "label_en": "The DeLuca Family - Season 1",
   "wikidata": "Q135049190"
+ },
+ {
+  "ids": {
+   "igdb": "super-drift-blade",
+   "steam": "2847740"
+  },
+  "label_en": "Super Drift Blade",
+  "wikidata": "Q135050190"
  },
  {
   "ids": {
@@ -1045,6 +1071,14 @@
  },
  {
   "ids": {
+   "igdb": "machinefall",
+   "steam": "3213120"
+  },
+  "label_en": "Machinefall",
+  "wikidata": "Q135062190"
+ },
+ {
+  "ids": {
    "igdb": "upstream",
    "steam": "3245890"
   },
@@ -1061,6 +1095,15 @@
  },
  {
   "ids": {
+   "epic": "denden-tokyo-horror-51a4a3",
+   "igdb": "den-den-tokyo-horror",
+   "steam": "3301010"
+  },
+  "label_en": "Den-Den: Tokyo Horror",
+  "wikidata": "Q135065190"
+ },
+ {
+  "ids": {
    "igdb": "inside-the-forest--1",
    "steam": "3363820"
   },
@@ -1074,6 +1117,14 @@
   },
   "label_en": "Peek-A-Mimic Christmas Castle",
   "wikidata": "Q135071190"
+ },
+ {
+  "ids": {
+   "igdb": "fire-hero-pixel-rescue",
+   "steam": "3403090"
+  },
+  "label_en": "Fire Hero - Pixel Rescue",
+  "wikidata": "Q135072190"
  },
  {
   "ids": {
@@ -1174,5 +1225,29 @@
  {
   "label_en": "Kita e: Photo Memories",
   "wikidata": "Q142211190"
+ },
+ {
+  "ids": {
+   "igdb": "nandao-ni-shi-gal-gaoshou",
+   "steam": "4513880"
+  },
+  "label_en": "Nandao Ni Shi Gal Gaoshou",
+  "wikidata": "Q142313190"
+ },
+ {
+  "ids": {
+   "igdb": "memeticbox",
+   "steam": "5352720"
+  },
+  "label_en": "MemeticBox",
+  "wikidata": "Q142314190"
+ },
+ {
+  "ids": {
+   "igdb": "hell-wait",
+   "steam": "3936340"
+  },
+  "label_en": "Hell Wait",
+  "wikidata": "Q142317190"
  }
 ]

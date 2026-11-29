@@ -123,6 +123,7 @@
   "wikidata": "Q11524342"
  },
  {
+  "enwiki": "Nobunaga Oda Den",
   "label_en": "Nobunaga Oda Den",
   "wikidata": "Q11608342"
  },
@@ -888,6 +889,17 @@
  },
  {
   "ids": {
+   "gog": "game/roots_in_the_sky_the_hand_of_glory_2",
+   "howlongtobeat": "143797",
+   "igdb": "roots-in-the-sky-the-hand-of-glory-2",
+   "pcgamingwiki": "Roots_in_the_Sky:_The_Hand_of_Glory_2",
+   "steam": "2062380"
+  },
+  "label_en": "Roots in the Sky - The Hand of Glory 2",
+  "wikidata": "Q135018342"
+ },
+ {
+  "ids": {
    "igdb": "future-and-girls",
    "steam": "2098970"
   },
@@ -954,6 +966,14 @@
  },
  {
   "ids": {
+   "igdb": "pakinpaks",
+   "steam": "2707950"
+  },
+  "label_en": "Pakinpaks",
+  "wikidata": "Q135046342"
+ },
+ {
+  "ids": {
    "metacritic": "nova-hearts-the-spark",
    "steam": "2747740"
   },
@@ -1017,6 +1037,14 @@
  },
  {
   "ids": {
+   "igdb": "webstore-mogul",
+   "steam": "3100540"
+  },
+  "label_en": "Webstore Mogul",
+  "wikidata": "Q135058342"
+ },
+ {
+  "ids": {
    "igdb": "slidezzle",
    "steam": "3129170"
   },
@@ -1039,6 +1067,22 @@
   },
   "label_en": "Elara's Light",
   "wikidata": "Q135062342"
+ },
+ {
+  "ids": {
+   "igdb": "drone-sector",
+   "steam": "3279440"
+  },
+  "label_en": "Drone Sector",
+  "wikidata": "Q135064342"
+ },
+ {
+  "ids": {
+   "igdb": "tiny-isle",
+   "steam": "3337180"
+  },
+  "label_en": "Tiny Isle",
+  "wikidata": "Q135066342"
  },
  {
   "ids": {
@@ -1085,6 +1129,14 @@
   },
   "label_en": "Scionide",
   "wikidata": "Q135078342"
+ },
+ {
+  "ids": {
+   "igdb": "amerta--1",
+   "steam": "2138360"
+  },
+  "label_en": "Amerta",
+  "wikidata": "Q135081342"
  },
  {
   "ids": {
@@ -1159,5 +1211,21 @@
   },
   "label_en": "Monster Mine Clash",
   "wikidata": "Q141481342"
+ },
+ {
+  "ids": {
+   "igdb": "particul",
+   "steam": "4273120"
+  },
+  "label_en": "Particul",
+  "wikidata": "Q142313342"
+ },
+ {
+  "ids": {
+   "igdb": "toll-booth-simulator",
+   "steam": "3896300"
+  },
+  "label_en": "Toll Booth Simulator",
+  "wikidata": "Q142317342"
  }
 ]

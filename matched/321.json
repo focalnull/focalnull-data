@@ -1019,12 +1019,28 @@
  },
  {
   "ids": {
+   "igdb": "strange-seed",
+   "steam": "2463690"
+  },
+  "label_en": "Strange Seed",
+  "wikidata": "Q135032321"
+ },
+ {
+  "ids": {
    "igdb": "rts-tactical-warfare-siege-survival",
    "mobygames": "238220",
    "steam": "2599770"
   },
   "label_en": "Tactical Warfare",
   "wikidata": "Q135043321"
+ },
+ {
+  "ids": {
+   "igdb": "inflatum",
+   "steam": "2707080"
+  },
+  "label_en": "Inflatum",
+  "wikidata": "Q135046321"
  },
  {
   "ids": {
@@ -1067,6 +1083,14 @@
   },
   "label_en": "Furriend",
   "wikidata": "Q135054321"
+ },
+ {
+  "ids": {
+   "igdb": "crystal-covenant",
+   "steam": "3070320"
+  },
+  "label_en": "Crystal Covenant",
+  "wikidata": "Q135057321"
  },
  {
   "ids": {
@@ -1145,6 +1169,14 @@
  },
  {
   "ids": {
+   "igdb": "tiny-vending-machines",
+   "steam": "3595460"
+  },
+  "label_en": "Tiny Vending Machines",
+  "wikidata": "Q135077321"
+ },
+ {
+  "ids": {
    "igdb": "the-forgotten-mine",
    "steam": "3637450"
   },
@@ -1207,5 +1239,29 @@
   },
   "label_en": "Smart Farm",
   "wikidata": "Q141481321"
+ },
+ {
+  "ids": {
+   "igdb": "short-stories-collection-of-class-tangerine",
+   "steam": "701930"
+  },
+  "label_en": "Short Stories Collection of Class Tangerine",
+  "wikidata": "Q142313321"
+ },
+ {
+  "ids": {
+   "igdb": "exorcism-agency",
+   "steam": "3408380"
+  },
+  "label_en": "Exorcism Agency",
+  "wikidata": "Q142314321"
+ },
+ {
+  "ids": {
+   "igdb": "harem-girl-nikki",
+   "steam": "1008210"
+  },
+  "label_en": "Harem Girl: Nikki",
+  "wikidata": "Q142316321"
  }
 ]

@@ -1249,6 +1249,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "163172",
+   "igdb": "aim-assault",
+   "steam": "3047310"
+  },
+  "label_en": "Aim Assault",
+  "wikidata": "Q135056625"
+ },
+ {
+  "ids": {
    "gog": "game/au_revoir",
    "igdb": "au-revoir",
    "steam": "3079600"
@@ -1298,6 +1307,14 @@
  },
  {
   "ids": {
+   "igdb": "sorted--1",
+   "steam": "3315490"
+  },
+  "label_en": "Sorted",
+  "wikidata": "Q135065625"
+ },
+ {
+  "ids": {
    "igdb": "sweet-spring-festival",
    "mobygames": "236578",
    "steam": "3385450"
@@ -1339,6 +1356,30 @@
   },
   "label_en": "Banished Knight",
   "wikidata": "Q135076625"
+ },
+ {
+  "ids": {
+   "igdb": "life-in-the-janitors-room-with-a-jk-girl",
+   "steam": "3606830"
+  },
+  "label_en": "Life in The Janitor's Room with A JK Girl",
+  "wikidata": "Q135077625"
+ },
+ {
+  "ids": {
+   "igdb": "fields-of-fortune",
+   "steam": "3649980"
+  },
+  "label_en": "Fields of Fortune",
+  "wikidata": "Q135078625"
+ },
+ {
+  "ids": {
+   "igdb": "coreward",
+   "steam": "3695440"
+  },
+  "label_en": "Coreward",
+  "wikidata": "Q135079625"
  },
  {
   "ids": {
@@ -1407,5 +1448,31 @@
   },
   "label_en": "Color Splash: Fruits",
   "wikidata": "Q141481625"
+ },
+ {
+  "ids": {
+   "gog": "game/midnight_saturn",
+   "igdb": "midnight-saturn",
+   "steam": "3909740"
+  },
+  "label_en": "Midnight Saturn",
+  "wikidata": "Q141655625"
+ },
+ {
+  "ids": {
+   "epic": "fate-war-5dab39",
+   "igdb": "fate-war",
+   "steam": "3581600"
+  },
+  "label_en": "Fate War",
+  "wikidata": "Q142313625"
+ },
+ {
+  "ids": {
+   "igdb": "on-and-off",
+   "steam": "4914570"
+  },
+  "label_en": "On & Off",
+  "wikidata": "Q142316625"
  }
 ]

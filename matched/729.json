@@ -1050,6 +1050,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "137903",
+   "igdb": "neo-junk-city",
+   "pcgamingwiki": "Neo_Junk_City",
+   "steam": "2378230"
+  },
+  "label_en": "Neo Junk City",
+  "wikidata": "Q135029729"
+ },
+ {
+  "ids": {
    "igdb": "green-zone",
    "steam": "2440480"
   },
@@ -1102,6 +1112,14 @@
   },
   "label_en": "Sakura Isekai Adventure 2",
   "wikidata": "Q135049729"
+ },
+ {
+  "ids": {
+   "igdb": "maze-and-fairy-tale",
+   "steam": "2865300"
+  },
+  "label_en": "Maze and Fairy tale",
+  "wikidata": "Q135050729"
  },
  {
   "ids": {
@@ -1162,10 +1180,51 @@
  },
  {
   "ids": {
+   "igdb": "backrooms-anomaly",
+   "mobygames": "248329",
+   "steam": "3451970"
+  },
+  "label_en": "BACKROOMS ANOMALY",
+  "wikidata": "Q135073729"
+ },
+ {
+  "ids": {
+   "igdb": "drifters-dont-brake-midnight",
+   "steam": "3491670"
+  },
+  "label_en": "Drifters Don't Brake: Midnight",
+  "wikidata": "Q135074729"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-chronomancer",
+   "steam": "3571690"
+  },
+  "label_en": "The Last Chronomancer",
+  "wikidata": "Q135076729"
+ },
+ {
+  "ids": {
+   "igdb": "rumbly",
+   "steam": "3612210"
+  },
+  "label_en": "Rumbly",
+  "wikidata": "Q135077729"
+ },
+ {
+  "ids": {
    "steam": "3654190"
   },
   "label_en": "Orcalypse",
   "wikidata": "Q135078729"
+ },
+ {
+  "ids": {
+   "igdb": "between-adventures-idle",
+   "steam": "3702540"
+  },
+  "label_en": "Between Adventures IDLE",
+  "wikidata": "Q135079729"
  },
  {
   "ids": {
@@ -1236,5 +1295,21 @@
   },
   "label_en": "Shooting Blocks",
   "wikidata": "Q142171729"
+ },
+ {
+  "ids": {
+   "igdb": "cardaire-eternal-aces",
+   "steam": "4077320"
+  },
+  "label_en": "Cardaire: Eternal Aces",
+  "wikidata": "Q142316729"
+ },
+ {
+  "ids": {
+   "igdb": "danmo-three-kingdoms-battle-of-wits",
+   "steam": "3905040"
+  },
+  "label_en": "Danmo Three Kingdoms: Battle of Wits",
+  "wikidata": "Q142317729"
  }
 ]

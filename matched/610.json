@@ -1029,6 +1029,23 @@
  },
  {
   "ids": {
+   "igdb": "two-sides-of-hell",
+   "steam": "2569650"
+  },
+  "label_en": "Two Sides of Hell",
+  "wikidata": "Q135042610"
+ },
+ {
+  "ids": {
+   "gog": "game/duskpunk",
+   "igdb": "duskpunk",
+   "steam": "2610880"
+  },
+  "label_en": "Duskpunk",
+  "wikidata": "Q135043610"
+ },
+ {
+  "ids": {
    "mobygames": "225738",
    "steam": "2651310"
   },
@@ -1106,6 +1123,14 @@
  },
  {
   "ids": {
+   "igdb": "tides-of-the-endless",
+   "steam": "3015920"
+  },
+  "label_en": "Tides of The Endless",
+  "wikidata": "Q135055610"
+ },
+ {
+  "ids": {
    "igdb": "the-show--1",
    "steam": "3107520"
   },
@@ -1155,6 +1180,14 @@
  },
  {
   "ids": {
+   "igdb": "gravethorn",
+   "steam": "3567010"
+  },
+  "label_en": "Gravethorn",
+  "wikidata": "Q135076610"
+ },
+ {
+  "ids": {
    "igdb": "the-bloody-cross",
    "steam": "3606450"
   },
@@ -1199,6 +1232,9 @@
   "wikidata": "Q138331610"
  },
  {
+  "ids": {
+   "mobygames": "51858"
+  },
   "label_en": "'Nam 1965-1975",
   "wikidata": "Q140408610"
  },
@@ -1218,9 +1254,25 @@
  },
  {
   "ids": {
+   "igdb": "unmourned-vr",
+   "steam": "4403900"
+  },
+  "label_en": "Unmourned VR",
+  "wikidata": "Q141481610"
+ },
+ {
+  "ids": {
    "igdb": "maimai-dx-prism-plus"
   },
   "label_en": "Maimai DX Prism Plus",
   "wikidata": "Q141596610"
+ },
+ {
+  "ids": {
+   "igdb": "alice-nation",
+   "steam": "3755350"
+  },
+  "label_en": "Alice Nation",
+  "wikidata": "Q142313610"
  }
 ]

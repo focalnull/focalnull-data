@@ -1045,6 +1045,14 @@
  },
  {
   "ids": {
+   "igdb": "board-game-party",
+   "steam": "1906040"
+  },
+  "label_en": "Board game party",
+  "wikidata": "Q135081280"
+ },
+ {
+  "ids": {
    "igdb": "kaboom--3",
    "steam": "2055370"
   },
@@ -1094,5 +1102,13 @@
   },
   "label_en": "The Seventh Seal",
   "wikidata": "Q141481280"
+ },
+ {
+  "ids": {
+   "igdb": "magical-battle-cry",
+   "steam": "895110"
+  },
+  "label_en": "Magical Battle Cry",
+  "wikidata": "Q142313280"
  }
 ]

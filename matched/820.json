@@ -1018,10 +1018,34 @@
  },
  {
   "ids": {
+   "igdb": "into-the-crypt--1",
+   "steam": "1879270"
+  },
+  "label_en": "Flames of Galinor",
+  "wikidata": "Q135020820"
+ },
+ {
+  "ids": {
+   "igdb": "diamond-hunt--3",
+   "steam": "1935810"
+  },
+  "label_en": "Diamond Hunt",
+  "wikidata": "Q135021820"
+ },
+ {
+  "ids": {
    "steam": "1685880"
   },
   "label_en": "Neko Puzzle",
   "wikidata": "Q135022820"
+ },
+ {
+  "ids": {
+   "igdb": "trans-theft-horso",
+   "steam": "2268550"
+  },
+  "label_en": "Trans Theft Horso",
+  "wikidata": "Q135025820"
  },
  {
   "ids": {
@@ -1165,6 +1189,14 @@
  },
  {
   "ids": {
+   "igdb": "100-cyprus-cats",
+   "steam": "3495030"
+  },
+  "label_en": "100 Cyprus Cats",
+  "wikidata": "Q135074820"
+ },
+ {
+  "ids": {
    "howlongtobeat": "167697",
    "igdb": "nature-picross",
    "steam": "3575350"
@@ -1174,11 +1206,35 @@
  },
  {
   "ids": {
+   "igdb": "deck-of-stabs",
+   "steam": "3658250"
+  },
+  "label_en": "Deck of Stabs",
+  "wikidata": "Q135078820"
+ },
+ {
+  "ids": {
+   "igdb": "the-fantastic-adventures-of-mr-don-and-friends",
+   "steam": "3706640"
+  },
+  "label_en": "The Fantastic Adventures of Mr. Don and Friends",
+  "wikidata": "Q135079820"
+ },
+ {
+  "ids": {
    "igdb": "emirati-tales",
    "steam": "953280"
   },
   "label_en": "Emirati Tales",
   "wikidata": "Q135080820"
+ },
+ {
+  "ids": {
+   "igdb": "necrodungeon",
+   "steam": "3728400"
+  },
+  "label_en": "Necrodungeon",
+  "wikidata": "Q135081820"
  },
  {
   "ids": {
@@ -1254,5 +1310,13 @@
   },
   "label_en": "Bad Ice-Cream Triple Scoop",
   "wikidata": "Q142065820"
+ },
+ {
+  "ids": {
+   "igdb": "push-push",
+   "steam": "3967820"
+  },
+  "label_en": "Push Push",
+  "wikidata": "Q142316820"
  }
 ]

@@ -1015,6 +1015,14 @@
  },
  {
   "ids": {
+   "igdb": "tower-survivor",
+   "steam": "2306960"
+  },
+  "label_en": "Valkyrie Eternal",
+  "wikidata": "Q135026698"
+ },
+ {
+  "ids": {
    "igdb": "rfa-station",
    "steam": "2342880"
   },
@@ -1223,11 +1231,35 @@
  },
  {
   "ids": {
+   "igdb": "arachnoid--2",
+   "steam": "3490530"
+  },
+  "label_en": "Arachnoid",
+  "wikidata": "Q135074698"
+ },
+ {
+  "ids": {
+   "igdb": "love-is-a-demon",
+   "steam": "3530240"
+  },
+  "label_en": "Love is a Demon",
+  "wikidata": "Q135075698"
+ },
+ {
+  "ids": {
    "igdb": "unlog",
    "steam": "3570210"
   },
   "label_en": "Unlog",
   "wikidata": "Q135076698"
+ },
+ {
+  "ids": {
+   "igdb": "guild-of-hunters",
+   "steam": "3610380"
+  },
+  "label_en": "Guild of Hunters",
+  "wikidata": "Q135077698"
  },
  {
   "ids": {
@@ -1308,5 +1340,13 @@
   },
   "label_en": "Wonderfall",
   "wikidata": "Q142152698"
+ },
+ {
+  "ids": {
+   "igdb": "lucid-clowder",
+   "steam": "3834120"
+  },
+  "label_en": "Lucid Clowder",
+  "wikidata": "Q142316698"
  }
 ]

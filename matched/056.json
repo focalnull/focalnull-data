@@ -945,6 +945,16 @@
  },
  {
   "ids": {
+   "epic": "loftia-2b7234",
+   "igdb": "loftia",
+   "metacritic": "loftia",
+   "steam": "2320980"
+  },
+  "label_en": "Loftia",
+  "wikidata": "Q135027056"
+ },
+ {
+  "ids": {
    "igdb": "get-out-joey",
    "steam": "2384890"
   },
@@ -1045,6 +1055,22 @@
  },
  {
   "ids": {
+   "igdb": "billies-wheelie",
+   "steam": "3180310"
+  },
+  "label_en": "Billie's Wheelie",
+  "wikidata": "Q135061056"
+ },
+ {
+  "ids": {
+   "igdb": "with-my-little-eye",
+   "steam": "3208630"
+  },
+  "label_en": "With My Little Eye",
+  "wikidata": "Q135062056"
+ },
+ {
+  "ids": {
    "steam": "3240020"
   },
   "label_en": "Mansion Mayhem",
@@ -1074,6 +1100,15 @@
  },
  {
   "ids": {
+   "igdb": "monmusu-girls-autobattler",
+   "metacritic": "monmusu-girls-autobattler",
+   "steam": "3432270"
+  },
+  "label_en": "Monmusu Girls: Autobattler",
+  "wikidata": "Q135073056"
+ },
+ {
+  "ids": {
    "igdb": "sleeper-s9",
    "steam": "3505040"
   },
@@ -1086,6 +1121,14 @@
   },
   "label_en": "Truck Town: Kids and Toddlers Driving Game",
   "wikidata": "Q135077056"
+ },
+ {
+  "ids": {
+   "igdb": "parable-academy",
+   "steam": "3626300"
+  },
+  "label_en": "Parable Academy",
+  "wikidata": "Q135078056"
  },
  {
   "ids": {
@@ -1159,5 +1202,29 @@
   },
   "label_en": "CPU Invaders: Micro Spheres",
   "wikidata": "Q141482056"
+ },
+ {
+  "ids": {
+   "igdb": "buy-a-croquette--1",
+   "steam": "2167960"
+  },
+  "label_en": "Buy a Croquette!",
+  "wikidata": "Q142312056"
+ },
+ {
+  "ids": {
+   "igdb": "seek-girl-iii",
+   "steam": "1191210"
+  },
+  "label_en": "Seek Girl III",
+  "wikidata": "Q142313056"
+ },
+ {
+  "ids": {
+   "igdb": "derelict-star",
+   "steam": "3641010"
+  },
+  "label_en": "Derelict Star",
+  "wikidata": "Q142316056"
  }
 ]

@@ -866,6 +866,14 @@
  },
  {
   "ids": {
+   "igdb": "letters-to-arralla",
+   "steam": "2189310"
+  },
+  "label_en": "Letters To Arralla",
+  "wikidata": "Q135015307"
+ },
+ {
+  "ids": {
    "igdb": "our-little-chase",
    "steam": "2234870"
   },
@@ -1001,6 +1009,14 @@
  },
  {
   "ids": {
+   "igdb": "super-platform-tag",
+   "steam": "3127570"
+  },
+  "label_en": "Super Platform Tag",
+  "wikidata": "Q135059307"
+ },
+ {
+  "ids": {
    "igdb": "mind-weaver",
    "steam": "3158220"
   },
@@ -1018,11 +1034,27 @@
  },
  {
   "ids": {
+   "igdb": "tearscape",
+   "steam": "3216340"
+  },
+  "label_en": "Tearscape",
+  "wikidata": "Q135062307"
+ },
+ {
+  "ids": {
    "igdb": "bread--1",
    "steam": "3249680"
   },
   "label_en": "Bread",
   "wikidata": "Q135063307"
+ },
+ {
+  "ids": {
+   "igdb": "lanesplit",
+   "steam": "3278310"
+  },
+  "label_en": "LANESPLIT",
+  "wikidata": "Q135064307"
  },
  {
   "ids": {
@@ -1080,6 +1112,17 @@
   "wikidata": "Q135077307"
  },
  {
+  "enwiki": "Servant of the Lake",
+  "ids": {
+   "gog": "game/servant_of_the_lake",
+   "igdb": "servant-of-the-lake",
+   "pcgamingwiki": "Servant_of_the_Lake",
+   "steam": "3636770"
+  },
+  "label_en": "Servant of the Lake",
+  "wikidata": "Q135078307"
+ },
+ {
   "ids": {
    "igdb": "memory-the-original-matching-game-from-ravensburger",
    "steam": "2073750"
@@ -1127,5 +1170,29 @@
  {
   "label_en": "Tentama 2wins",
   "wikidata": "Q141924307"
+ },
+ {
+  "ids": {
+   "igdb": "the-piper-of-dawn",
+   "steam": "3804370"
+  },
+  "label_en": "The Piper of Dawn",
+  "wikidata": "Q142313307"
+ },
+ {
+  "ids": {
+   "igdb": "score-the-fear",
+   "steam": "3500750"
+  },
+  "label_en": "Score the Fear",
+  "wikidata": "Q142314307"
+ },
+ {
+  "ids": {
+   "igdb": "faehnor-online--1",
+   "steam": "4314280"
+  },
+  "label_en": "Faehnor Online",
+  "wikidata": "Q142316307"
  }
 ]

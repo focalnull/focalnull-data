@@ -1069,6 +1069,14 @@
  },
  {
   "ids": {
+   "igdb": "autarkis",
+   "steam": "2378160"
+  },
+  "label_en": "AUTARKIS",
+  "wikidata": "Q135029721"
+ },
+ {
+  "ids": {
    "igdb": "axe-me-down",
    "steam": "2402720"
   },
@@ -1221,6 +1229,14 @@
  },
  {
   "ids": {
+   "igdb": "lone-apocalypse",
+   "steam": "3653610"
+  },
+  "label_en": "Lone Apocalypse",
+  "wikidata": "Q135078721"
+ },
+ {
+  "ids": {
    "steam": "3396990"
   },
   "label_en": "Tawa Defense",
@@ -1320,5 +1336,29 @@
   },
   "label_en": "Touch Me II",
   "wikidata": "Q141800721"
+ },
+ {
+  "ids": {
+   "igdb": "pirate-ships",
+   "steam": "4011110"
+  },
+  "label_en": "Pirate Ships",
+  "wikidata": "Q142313721"
+ },
+ {
+  "ids": {
+   "igdb": "dragon-spirits-2",
+   "steam": "1965190"
+  },
+  "label_en": "Dragon Spirits 2",
+  "wikidata": "Q142316721"
+ },
+ {
+  "ids": {
+   "igdb": "jumpng-disable",
+   "steam": "2901630"
+  },
+  "label_en": "Jumpng Disable",
+  "wikidata": "Q142317721"
  }
 ]

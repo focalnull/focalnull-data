@@ -974,6 +974,14 @@
  },
  {
   "ids": {
+   "igdb": "nevergrind",
+   "steam": "948820"
+  },
+  "label_en": "Nevergrind",
+  "wikidata": "Q134965768"
+ },
+ {
+  "ids": {
    "epic": "mage-math-b7ca14",
    "igdb": "mage-math",
    "pcgamingwiki": "Mage_Math",
@@ -1039,6 +1047,14 @@
   },
   "label_en": "Warmonger: Sins of the Naga",
   "wikidata": "Q135024768"
+ },
+ {
+  "ids": {
+   "igdb": "psalm-vr",
+   "steam": "2266060"
+  },
+  "label_en": "Psalm VR",
+  "wikidata": "Q135025768"
  },
  {
   "ids": {
@@ -1322,5 +1338,21 @@
   },
   "label_en": "Mining and Dwarves",
   "wikidata": "Q141481768"
+ },
+ {
+  "ids": {
+   "igdb": "ghost-of-tokyo",
+   "steam": "4620930"
+  },
+  "label_en": "Ghost of Tokyo",
+  "wikidata": "Q142313768"
+ },
+ {
+  "ids": {
+   "igdb": "trashy-cashy",
+   "steam": "4631110"
+  },
+  "label_en": "Trashy Cashy",
+  "wikidata": "Q142316768"
  }
 ]

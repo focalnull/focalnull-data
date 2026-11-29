@@ -974,6 +974,14 @@
  },
  {
   "ids": {
+   "igdb": "alek",
+   "steam": "1511740"
+  },
+  "label_en": "ALEK",
+  "wikidata": "Q134995167"
+ },
+ {
+  "ids": {
    "igdb": "karakuri-kengeki",
    "steam": "2230050"
   },
@@ -1040,6 +1048,14 @@
  },
  {
   "ids": {
+   "igdb": "mirror-throne-auto-battler",
+   "steam": "2520490"
+  },
+  "label_en": "Mirror Throne: Auto Battler",
+  "wikidata": "Q135034167"
+ },
+ {
+  "ids": {
    "igdb": "running-fox",
    "steam": "2551870"
   },
@@ -1094,6 +1110,22 @@
   },
   "label_en": "Rhythm Reunion - Indie Dating Sim Visual Novel",
   "wikidata": "Q135049167"
+ },
+ {
+  "ids": {
+   "igdb": "becoming-captain",
+   "steam": "2846800"
+  },
+  "label_en": "Becoming Captain - The Roguelike Deckbuilder",
+  "wikidata": "Q135050167"
+ },
+ {
+  "ids": {
+   "igdb": "avoid-game",
+   "steam": "2879020"
+  },
+  "label_en": "AVOID GAME",
+  "wikidata": "Q135051167"
  },
  {
   "ids": {
@@ -1155,6 +1187,14 @@
  },
  {
   "ids": {
+   "igdb": "fischers-fishing-journey",
+   "steam": "3363270"
+  },
+  "label_en": "Fischer's Fishing Journey",
+  "wikidata": "Q135067167"
+ },
+ {
+  "ids": {
    "steam": "3371650"
   },
   "label_en": "Car Mechanic Workshop",
@@ -1180,6 +1220,14 @@
  },
  {
   "ids": {
+   "igdb": "prophecy-of-ashen",
+   "steam": "3508730"
+  },
+  "label_en": "Prophecy of Ashen",
+  "wikidata": "Q135075167"
+ },
+ {
+  "ids": {
    "steam": "3588760"
   },
   "label_en": "Spacenoids",
@@ -1192,6 +1240,14 @@
   },
   "label_en": "The Still",
   "wikidata": "Q135078167"
+ },
+ {
+  "ids": {
+   "igdb": "paradise-sea",
+   "steam": "3675130"
+  },
+  "label_en": "Paradise Sea",
+  "wikidata": "Q135079167"
  },
  {
   "ids": {
@@ -1268,5 +1324,29 @@
   },
   "label_en": "Legendary Tales V: Price of Power - Collector's Edition",
   "wikidata": "Q141482167"
+ },
+ {
+  "ids": {
+   "igdb": "that-one-otter-game",
+   "steam": "3823460"
+  },
+  "label_en": "That One Otter Game",
+  "wikidata": "Q142313167"
+ },
+ {
+  "ids": {
+   "igdb": "hubble-bubble",
+   "steam": "5013160"
+  },
+  "label_en": "Hubble Bubble",
+  "wikidata": "Q142314167"
+ },
+ {
+  "ids": {
+   "igdb": "starweaver-express-per-aspera-ad-astra",
+   "steam": "3664060"
+  },
+  "label_en": "Starweaver Express: Per Aspera Ad Astra",
+  "wikidata": "Q142316167"
  }
 ]

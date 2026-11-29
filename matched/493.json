@@ -1036,6 +1036,14 @@
  },
  {
   "ids": {
+   "igdb": "death-scourges",
+   "steam": "2198250"
+  },
+  "label_en": "DEATH SCOURGES",
+  "wikidata": "Q135015493"
+ },
+ {
+  "ids": {
    "igdb": "riley-in-the-abyss",
    "steam": "2244020"
   },
@@ -1110,6 +1118,30 @@
  },
  {
   "ids": {
+   "igdb": "master-of-luna",
+   "steam": "2393510"
+  },
+  "label_en": "Master of Luna",
+  "wikidata": "Q135030493"
+ },
+ {
+  "ids": {
+   "igdb": "high-fructose",
+   "steam": "2506550"
+  },
+  "label_en": "High Fructose",
+  "wikidata": "Q135033493"
+ },
+ {
+  "ids": {
+   "igdb": "pigeons-mission",
+   "steam": "2676220"
+  },
+  "label_en": "Pigeon's Mission",
+  "wikidata": "Q135045493"
+ },
+ {
+  "ids": {
    "igdb": "a-difficult-game-about-jumping",
    "steam": "2925330"
   },
@@ -1151,6 +1183,15 @@
  },
  {
   "ids": {
+   "igdb": "hand-of-fate-hordes",
+   "pcgamingwiki": "Hordes_of_Fate:_A_Hand_of_Fate_Adventure",
+   "steam": "3075410"
+  },
+  "label_en": "Hordes of Fate : A Hand of Fate Adventure",
+  "wikidata": "Q135057493"
+ },
+ {
+  "ids": {
    "steam": "3104370"
   },
   "label_en": "VIVA NOBOTS",
@@ -1166,11 +1207,27 @@
  },
  {
   "ids": {
+   "igdb": "tales-of-valkyrie",
+   "steam": "3193300"
+  },
+  "label_en": "Tales of Valkyrie",
+  "wikidata": "Q135061493"
+ },
+ {
+  "ids": {
    "igdb": "fruity-rogue",
    "steam": "3221570"
   },
   "label_en": "Fruity Rogue",
   "wikidata": "Q135062493"
+ },
+ {
+  "ids": {
+   "igdb": "shrooms-tower-defence",
+   "steam": "3310170"
+  },
+  "label_en": "Shrooms! Tower Defence",
+  "wikidata": "Q135065493"
  },
  {
   "ids": {
@@ -1181,11 +1238,27 @@
  },
  {
   "ids": {
+   "igdb": "cursed-blood--1",
+   "steam": "3382290"
+  },
+  "label_en": "Cursed Blood",
+  "wikidata": "Q135071493"
+ },
+ {
+  "ids": {
    "igdb": "kidnap--1",
    "steam": "3481550"
   },
   "label_en": "K.I.D.N.A.P",
   "wikidata": "Q135074493"
+ },
+ {
+  "ids": {
+   "igdb": "nano-squadron",
+   "steam": "3521220"
+  },
+  "label_en": "Nano Squadron",
+  "wikidata": "Q135075493"
  },
  {
   "ids": {
@@ -1241,5 +1314,21 @@
   },
   "label_en": "Hentai Mizugi",
   "wikidata": "Q141480493"
+ },
+ {
+  "ids": {
+   "igdb": "chinese-driving-test-simulator",
+   "steam": "1815440"
+  },
+  "label_en": "Chinese Driving Test Simulator",
+  "wikidata": "Q142313493"
+ },
+ {
+  "ids": {
+   "igdb": "saint-of-chains",
+   "steam": "4079340"
+  },
+  "label_en": "Saint of Chains",
+  "wikidata": "Q142317493"
  }
 ]

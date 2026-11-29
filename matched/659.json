@@ -96,11 +96,6 @@
   "wikidata": "Q4836659"
  },
  {
-  "enwiki": "Debutante Detective Corps",
-  "label_en": "Debutante Detective Corps",
-  "wikidata": "Q5248659"
- },
- {
   "enwiki": "He-Man: The Most Powerful Game in the Universe",
   "ids": {
    "igdb": "he-man-the-most-powerful-game-in-the-universe"
@@ -973,6 +968,14 @@
  },
  {
   "ids": {
+   "igdb": "cult-of-flies",
+   "steam": "2512380"
+  },
+  "label_en": "CULT OF FLIES",
+  "wikidata": "Q135033659"
+ },
+ {
+  "ids": {
    "igdb": "go-bananas",
    "steam": "2613730"
   },
@@ -1011,6 +1014,15 @@
   },
   "label_en": "Forgotten Secrets: Escape Room",
   "wikidata": "Q135049659"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "152712",
+   "igdb": "below-rusted-gods",
+   "steam": "2895680"
+  },
+  "label_en": "Below, Rusted Gods",
+  "wikidata": "Q135051659"
  },
  {
   "ids": {
@@ -1154,5 +1166,21 @@
   },
   "label_en": "Shade of the Marionette: The Story of Piyorita",
   "wikidata": "Q141490659"
+ },
+ {
+  "ids": {
+   "igdb": "4wheel-challenge",
+   "steam": "3504700"
+  },
+  "label_en": "4Wheel Challenge",
+  "wikidata": "Q142313659"
+ },
+ {
+  "ids": {
+   "igdb": "for-stella",
+   "steam": "1142040"
+  },
+  "label_en": "For Stella",
+  "wikidata": "Q142316659"
  }
 ]

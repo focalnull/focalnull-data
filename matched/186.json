@@ -1025,6 +1025,14 @@
  },
  {
   "ids": {
+   "igdb": "chop-chop-together",
+   "steam": "3065360"
+  },
+  "label_en": "Chop Chop Together",
+  "wikidata": "Q135057186"
+ },
+ {
+  "ids": {
    "igdb": "nether-dungeons--1",
    "mobygames": "234403",
    "steam": "3096270"
@@ -1148,5 +1156,21 @@
   },
   "label_en": "Exitrance",
   "wikidata": "Q141482186"
+ },
+ {
+  "ids": {
+   "igdb": "sexual-void",
+   "steam": "1310910"
+  },
+  "label_en": "Sexual Void",
+  "wikidata": "Q142313186"
+ },
+ {
+  "ids": {
+   "igdb": "fragments-of-dread-fale-haven",
+   "steam": "3992030"
+  },
+  "label_en": "Fragments of Dread: Fale Haven",
+  "wikidata": "Q142314186"
  }
 ]

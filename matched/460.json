@@ -864,6 +864,14 @@
  },
  {
   "ids": {
+   "igdb": "bird--3",
+   "steam": "2196750"
+  },
+  "label_en": "B.I.R.D.",
+  "wikidata": "Q135015460"
+ },
+ {
+  "ids": {
    "igdb": "sudoqube",
    "steam": "1991790"
   },
@@ -898,6 +906,14 @@
   },
   "label_en": "Vlobs",
   "wikidata": "Q135025460"
+ },
+ {
+  "ids": {
+   "igdb": "dreadstone-keep",
+   "steam": "2296120"
+  },
+  "label_en": "Dreadstone Keep",
+  "wikidata": "Q135026460"
  },
  {
   "ids": {
@@ -1047,6 +1063,14 @@
  },
  {
   "ids": {
+   "igdb": "conquest-tactics-realm-of-sin",
+   "steam": "3308960"
+  },
+  "label_en": "Conquest Tactics : Realm of Sin",
+  "wikidata": "Q135065460"
+ },
+ {
+  "ids": {
    "epic": "hero-of-the-kingdom-the-lost-tales-3-4c728d",
    "gog": "game/hero_of_the_kingdom_the_lost_tales_3",
    "howlongtobeat": "159969",
@@ -1145,5 +1169,21 @@
   },
   "label_en": "Emoji Battlefield: Island Warfare",
   "wikidata": "Q141481460"
+ },
+ {
+  "ids": {
+   "igdb": "the-kotonoha-sisters-and-the-legend-of-lysant-island",
+   "steam": "1569180"
+  },
+  "label_en": "The Kotonoha Sisters and the Legend of Lysant Island",
+  "wikidata": "Q142316460"
+ },
+ {
+  "ids": {
+   "igdb": "hobby-horse-first-ride",
+   "steam": "3775160"
+  },
+  "label_en": "Hobby Horse: First Ride",
+  "wikidata": "Q142317460"
  }
 ]

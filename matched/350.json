@@ -1134,6 +1134,14 @@
  },
  {
   "ids": {
+   "igdb": "master-of-piece",
+   "steam": "3009310"
+  },
+  "label_en": "Master of Piece",
+  "wikidata": "Q135055350"
+ },
+ {
+  "ids": {
    "howlongtobeat": "158878",
    "igdb": "the-nightmare-chronicles-horror-in-da-hood",
    "steam": "3037620"
@@ -1164,6 +1172,14 @@
   },
   "label_en": "Eclipse : Special Forces",
   "wikidata": "Q135064350"
+ },
+ {
+  "ids": {
+   "igdb": "escape-floor-13",
+   "steam": "3305060"
+  },
+  "label_en": "Escape Floor 13",
+  "wikidata": "Q135065350"
  },
  {
   "ids": {
@@ -1279,5 +1295,17 @@
  {
   "label_en": "Asthmonautes",
   "wikidata": "Q141889350"
+ },
+ {
+  "label_en": "Debutante Detective Corps",
+  "wikidata": "Q142269350"
+ },
+ {
+  "ids": {
+   "igdb": "arctic-shift-fuel-station",
+   "steam": "4371450"
+  },
+  "label_en": "Arctic Shift: Fuel Station",
+  "wikidata": "Q142317350"
  }
 ]

@@ -868,12 +868,28 @@
  },
  {
   "ids": {
+   "igdb": "dollhouse--2",
+   "steam": "3187400"
+  },
+  "label_en": "Dollhouse",
+  "wikidata": "Q134965400"
+ },
+ {
+  "ids": {
    "igdb": "the-dawn-snipers-way",
    "pcgamingwiki": "The_Dawn:_Sniper's_Way",
    "steam": "1035600"
   },
   "label_en": "The Dawn: Sniper's Way",
   "wikidata": "Q134967400"
+ },
+ {
+  "ids": {
+   "igdb": "zavod-conveyor-logic",
+   "steam": "1437200"
+  },
+  "label_en": "ZAVOD: Conveyor Logic",
+  "wikidata": "Q134990400"
  },
  {
   "ids": {
@@ -892,6 +908,14 @@
   },
   "label_en": "Sex Gym 3D",
   "wikidata": "Q135015400"
+ },
+ {
+  "ids": {
+   "igdb": "never-immortal",
+   "steam": "2239930"
+  },
+  "label_en": "Never Immortal",
+  "wikidata": "Q135016400"
  },
  {
   "ids": {
@@ -1058,11 +1082,27 @@
  },
  {
   "ids": {
+   "igdb": "dont-drop-the-cake",
+   "steam": "3160640"
+  },
+  "label_en": "Don't Drop The Cake",
+  "wikidata": "Q135060400"
+ },
+ {
+  "ids": {
    "igdb": "astropods-starside-glaze",
    "steam": "3281620"
   },
   "label_en": "Astropods: Starside Glaze",
   "wikidata": "Q135064400"
+ },
+ {
+  "ids": {
+   "igdb": "tinymon",
+   "steam": "3306960"
+  },
+  "label_en": "Tinymon RPG",
+  "wikidata": "Q135065400"
  },
  {
   "ids": {
@@ -1104,6 +1144,14 @@
   },
   "label_en": "Forest Of Siege",
   "wikidata": "Q135079400"
+ },
+ {
+  "ids": {
+   "igdb": "pet-oddities-desktop-shelter",
+   "steam": "3746450"
+  },
+  "label_en": "Pet Oddities: Desktop Shelter",
+  "wikidata": "Q135080400"
  },
  {
   "ids": {
@@ -1157,5 +1205,21 @@
   },
   "label_en": "Higanbana no Saku Yoru ni",
   "wikidata": "Q141948400"
+ },
+ {
+  "ids": {
+   "igdb": "bazooka-rhythm-game",
+   "steam": "3634430"
+  },
+  "label_en": "Bazooka: Rhythm Game",
+  "wikidata": "Q142313400"
+ },
+ {
+  "ids": {
+   "igdb": "the-eternal-woods",
+   "steam": "4509630"
+  },
+  "label_en": "The Eternal Woods",
+  "wikidata": "Q142317400"
  }
 ]

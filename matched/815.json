@@ -1144,6 +1144,16 @@
   "wikidata": "Q130393815"
  },
  {
+  "ids": {
+   "gog": "game/imperial_grace",
+   "howlongtobeat": "106982",
+   "igdb": "imperial-grace",
+   "steam": "1652580"
+  },
+  "label_en": "Imperial Grace",
+  "wikidata": "Q130731815"
+ },
+ {
   "label_en": "Chiptest",
   "wikidata": "Q133934815"
  },
@@ -1179,6 +1189,14 @@
   },
   "label_en": "The Asher Asylum",
   "wikidata": "Q135015815"
+ },
+ {
+  "ids": {
+   "igdb": "boomerang-jack",
+   "steam": "2010010"
+  },
+  "label_en": "Boomerang Jack",
+  "wikidata": "Q135017815"
  },
  {
   "ids": {
@@ -1223,6 +1241,15 @@
  },
  {
   "ids": {
+   "igdb": "odd-town--1",
+   "pcgamingwiki": "Odd_Town",
+   "steam": "2688780"
+  },
+  "label_en": "Odd Town",
+  "wikidata": "Q135045815"
+ },
+ {
+  "ids": {
    "igdb": "pirates-showdown-enhanced-edition",
    "steam": "2764840"
   },
@@ -1261,6 +1288,14 @@
   },
   "label_en": "Teatime Samurai",
   "wikidata": "Q135054815"
+ },
+ {
+  "ids": {
+   "igdb": "the-banker-tycoon",
+   "steam": "3022560"
+  },
+  "label_en": "The Banker Tycoon",
+  "wikidata": "Q135055815"
  },
  {
   "ids": {
@@ -1304,6 +1339,22 @@
  },
  {
   "ids": {
+   "igdb": "terradune",
+   "steam": "3454780"
+  },
+  "label_en": "Terradune",
+  "wikidata": "Q135073815"
+ },
+ {
+  "ids": {
+   "igdb": "100-africa-cats",
+   "steam": "3495020"
+  },
+  "label_en": "100 Africa Cats",
+  "wikidata": "Q135074815"
+ },
+ {
+  "ids": {
    "igdb": "only-sliding",
    "steam": "3575260"
   },
@@ -1335,6 +1386,14 @@
   },
   "label_en": "Game Master Plus",
   "wikidata": "Q135080815"
+ },
+ {
+  "ids": {
+   "igdb": "continuum-keeper",
+   "steam": "3691780"
+  },
+  "label_en": "Continuum Keeper",
+  "wikidata": "Q135081815"
  },
  {
   "ids": {
@@ -1402,5 +1461,21 @@
   },
   "label_en": "Troublemaker 3: Fallen Dynasty",
   "wikidata": "Q142065815"
+ },
+ {
+  "ids": {
+   "igdb": "jeffrey-eggstein",
+   "steam": "4775410"
+  },
+  "label_en": "Jeffrey Eggstein",
+  "wikidata": "Q142313815"
+ },
+ {
+  "ids": {
+   "igdb": "code-market",
+   "steam": "5451260"
+  },
+  "label_en": "Code Market",
+  "wikidata": "Q142317815"
  }
 ]

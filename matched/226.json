@@ -1017,6 +1017,14 @@
   "wikidata": "Q134290226"
  },
  {
+  "ids": {
+   "igdb": "desert-race-adventures",
+   "steam": "496170"
+  },
+  "label_en": "Desert Race Adventures",
+  "wikidata": "Q134967226"
+ },
+ {
   "enwiki": "Spinal Breakers",
   "ids": {
    "igdb": "spinal-breakers",
@@ -1122,6 +1130,14 @@
   },
   "label_en": "Wine Hunt: Aim Fidelity",
   "wikidata": "Q135031226"
+ },
+ {
+  "ids": {
+   "igdb": "soar-up-the-charts",
+   "steam": "2460020"
+  },
+  "label_en": "Soar Up The Charts",
+  "wikidata": "Q135032226"
  },
  {
   "ids": {
@@ -1394,5 +1410,13 @@
  {
   "label_en": "Bokujō Monogatari: Shiawase no Uta",
   "wikidata": "Q142153226"
+ },
+ {
+  "ids": {
+   "igdb": "water-margin-scrolls",
+   "steam": "3583540"
+  },
+  "label_en": "Water Margin Scrolls",
+  "wikidata": "Q142314226"
  }
 ]

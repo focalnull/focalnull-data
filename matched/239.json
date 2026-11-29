@@ -755,6 +755,14 @@
   "wikidata": "Q130723239"
  },
  {
+  "ids": {
+   "igdb": "five-nights-at-freddys-sister-location",
+   "steam": "506610"
+  },
+  "label_en": "Five Nights at Freddy's Sister Location VR",
+  "wikidata": "Q130732239"
+ },
+ {
   "enwiki": "Reforj",
   "ids": {
    "igdb": "reforj",
@@ -769,6 +777,14 @@
   },
   "label_en": "Baldi's Fun New School Remastered",
   "wikidata": "Q131619239"
+ },
+ {
+  "ids": {
+   "igdb": "rc-car-maniacs",
+   "steam": "2717940"
+  },
+  "label_en": "RC: Car Maniacs",
+  "wikidata": "Q134965239"
  },
  {
   "ids": {
@@ -806,6 +822,14 @@
   },
   "label_en": "SCP: Undeads Winter's",
   "wikidata": "Q134992239"
+ },
+ {
+  "ids": {
+   "igdb": "megabattle",
+   "steam": "1602030"
+  },
+  "label_en": "MegaBattle",
+  "wikidata": "Q134994239"
  },
  {
   "ids": {
@@ -997,6 +1021,15 @@
  },
  {
   "ids": {
+   "igdb": "treasure-n-trio",
+   "mobygames": "249023",
+   "steam": "3214530"
+  },
+  "label_en": "Treasure 'n Trio",
+  "wikidata": "Q135062239"
+ },
+ {
+  "ids": {
    "epic": "karaoke-love-song-eb8b1c",
    "igdb": "karaoke-love-song",
    "steam": "3302150"
@@ -1045,6 +1078,14 @@
  },
  {
   "ids": {
+   "igdb": "kaz",
+   "steam": "3633760"
+  },
+  "label_en": "Kaz",
+  "wikidata": "Q135078239"
+ },
+ {
+  "ids": {
    "igdb": "karma-jump",
    "steam": "3731770"
   },
@@ -1088,5 +1129,21 @@
   },
   "label_en": "Hentai Sexy Mom",
   "wikidata": "Q141481239"
+ },
+ {
+  "ids": {
+   "igdb": "q-up",
+   "steam": "3730790"
+  },
+  "label_en": "Q-Up",
+  "wikidata": "Q142313239"
+ },
+ {
+  "ids": {
+   "igdb": "stardom-riichi-mahjong",
+   "steam": "3676110"
+  },
+  "label_en": "Stardom: Riichi Mahjong",
+  "wikidata": "Q142317239"
  }
 ]

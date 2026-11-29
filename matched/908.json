@@ -1054,6 +1054,14 @@
  },
  {
   "ids": {
+   "igdb": "bunny-hop-hop",
+   "steam": "3292830"
+  },
+  "label_en": "Bunny Hop Hop",
+  "wikidata": "Q135064908"
+ },
+ {
+  "ids": {
    "igdb": "super-star-shooter-classic",
    "mobygames": "236028",
    "steam": "3324560"
@@ -1177,5 +1185,21 @@
   "enwiki": "Marl Jong!!",
   "label_en": "Marl Jong!!",
   "wikidata": "Q141973908"
+ },
+ {
+  "ids": {
+   "igdb": "next-reign-kingdom",
+   "steam": "4536900"
+  },
+  "label_en": "Next Reign: Kingdom",
+  "wikidata": "Q142315908"
+ },
+ {
+  "ids": {
+   "igdb": "chicken-fren",
+   "steam": "3947490"
+  },
+  "label_en": "Chicken Fren",
+  "wikidata": "Q142316908"
  }
 ]

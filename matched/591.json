@@ -943,6 +943,14 @@
  },
  {
   "ids": {
+   "igdb": "chains-on-sand",
+   "steam": "3730720"
+  },
+  "label_en": "Chains on Sand",
+  "wikidata": "Q134965591"
+ },
+ {
+  "ids": {
    "igdb": "inbound-ufo",
    "pcgamingwiki": "Inbound_UFO",
    "steam": "1093950"
@@ -1070,6 +1078,14 @@
  },
  {
   "ids": {
+   "igdb": "desperate-1-after-sunset",
+   "steam": "2680030"
+  },
+  "label_en": "Desperate 1: After Sunset",
+  "wikidata": "Q135045591"
+ },
+ {
+  "ids": {
    "epic": "my-corp-cargo-simulator-23bb5b",
    "igdb": "my-corp-cargo-simulator",
    "steam": "2757600"
@@ -1132,6 +1148,14 @@
   },
   "label_en": "Tiny Pixels Vol. 2 - Stormy Knights",
   "wikidata": "Q135057591"
+ },
+ {
+  "ids": {
+   "igdb": "veins-like-tapeworms",
+   "steam": "3106780"
+  },
+  "label_en": "Veins Like Tapeworms",
+  "wikidata": "Q135058591"
  },
  {
   "ids": {
@@ -1266,7 +1290,32 @@
   "wikidata": "Q141481591"
  },
  {
+  "ids": {
+   "gog": "game/hope_01",
+   "igdb": "hope-01",
+   "steam": "4562940"
+  },
+  "label_en": "HOPE 01",
+  "wikidata": "Q141488591"
+ },
+ {
   "label_en": "FHX Restoration (Ferentus, Herrcot, Xiones)",
   "wikidata": "Q141596591"
+ },
+ {
+  "ids": {
+   "igdb": "the-well-is-not-empty",
+   "steam": "4505150"
+  },
+  "label_en": "The Well Is Not Empty",
+  "wikidata": "Q142314591"
+ },
+ {
+  "ids": {
+   "igdb": "chicken-fries",
+   "steam": "4158040"
+  },
+  "label_en": "Chicken Fries",
+  "wikidata": "Q142317591"
  }
 ]

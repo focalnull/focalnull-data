@@ -1147,6 +1147,14 @@
  },
  {
   "ids": {
+   "igdb": "folk-tales-ala-geyik",
+   "steam": "2763830"
+  },
+  "label_en": "Folk Tales: Alageyik",
+  "wikidata": "Q135047778"
+ },
+ {
+  "ids": {
    "igdb": "celestial-impact-invasion",
    "steam": "2801260"
   },
@@ -1238,6 +1246,14 @@
  },
  {
   "ids": {
+   "igdb": "amberspire",
+   "steam": "3350750"
+  },
+  "label_en": "Amberspire",
+  "wikidata": "Q135066778"
+ },
+ {
+  "ids": {
    "igdb": "backrooms-exploration--1",
    "steam": "3423660"
   },
@@ -1277,6 +1293,14 @@
  },
  {
   "ids": {
+   "igdb": "the-saint-wifes-newlywed-trials",
+   "steam": "3655890"
+  },
+  "label_en": "The Saint Wife's Newlywed Trials",
+  "wikidata": "Q135078778"
+ },
+ {
+  "ids": {
    "epic": "werewolf-the-apocalypse-purgatory-db8b1f",
    "gog": "game/werewolf_the_apocalypse_purgatory",
    "igdb": "werewolf-the-apocalypse-purgatory",
@@ -1293,5 +1317,21 @@
   },
   "label_en": "100 Blacksmith Cats",
   "wikidata": "Q141480778"
+ },
+ {
+  "ids": {
+   "igdb": "safari-tv",
+   "steam": "5118500"
+  },
+  "label_en": "Safari-TV",
+  "wikidata": "Q142313778"
+ },
+ {
+  "ids": {
+   "igdb": "lowmoor-idle-rpg-an-adventurers-chronicle",
+   "steam": "4977360"
+  },
+  "label_en": "Lowmoor Idle RPG: An Adventurer's Chronicle",
+  "wikidata": "Q142316778"
  }
 ]

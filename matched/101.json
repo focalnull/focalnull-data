@@ -1041,6 +1041,22 @@
  },
  {
   "ids": {
+   "igdb": "otters-and-stones",
+   "steam": "3506060"
+  },
+  "label_en": "otters and stones",
+  "wikidata": "Q135075101"
+ },
+ {
+  "ids": {
+   "igdb": "backrooms-no-way-out",
+   "steam": "3628360"
+  },
+  "label_en": "Backrooms: No Way Out",
+  "wikidata": "Q135078101"
+ },
+ {
+  "ids": {
    "igdb": "dodge-the-creeps",
    "steam": "3722250"
   },
@@ -1085,5 +1101,13 @@
   },
   "label_en": "Donutal",
   "wikidata": "Q138412101"
+ },
+ {
+  "ids": {
+   "igdb": "sword-x-hime",
+   "steam": "1384630"
+  },
+  "label_en": "Sword x Hime",
+  "wikidata": "Q142313101"
  }
 ]

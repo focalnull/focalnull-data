@@ -1065,6 +1065,14 @@
  },
  {
   "ids": {
+   "igdb": "relicwar",
+   "steam": "1646800"
+  },
+  "label_en": "RelicWar",
+  "wikidata": "Q134994840"
+ },
+ {
+  "ids": {
    "igdb": "hentai-sexy-nurses",
    "mobygames": "222298",
    "steam": "2166370"
@@ -1114,6 +1122,14 @@
   },
   "label_en": "Auto Checkup Simulator",
   "wikidata": "Q135031840"
+ },
+ {
+  "ids": {
+   "igdb": "double-date-yuri-visual-novel",
+   "steam": "2538520"
+  },
+  "label_en": "Double Date - Yuri Visual Novel",
+  "wikidata": "Q135041840"
  },
  {
   "ids": {
@@ -1247,6 +1263,14 @@
   "wikidata": "Q135063840"
  },
  {
+  "ids": {
+   "igdb": "pirate-cove-simulator",
+   "steam": "3290660"
+  },
+  "label_en": "Pirate Cove Simulator",
+  "wikidata": "Q135064840"
+ },
+ {
   "enwiki": "Spooky Express",
   "ids": {
    "igdb": "spooky-express",
@@ -1367,5 +1391,21 @@
  {
   "label_en": "Sensible Soccer: European Champions 92/93",
   "wikidata": "Q140510840"
+ },
+ {
+  "ids": {
+   "igdb": "tidy-farm",
+   "steam": "5226940"
+  },
+  "label_en": "Tidy Farm",
+  "wikidata": "Q142313840"
+ },
+ {
+  "ids": {
+   "igdb": "ocean-keeper-co-op",
+   "steam": "3937360"
+  },
+  "label_en": "Ocean Keeper Co-op",
+  "wikidata": "Q142316840"
  }
 ]

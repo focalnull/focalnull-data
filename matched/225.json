@@ -943,6 +943,14 @@
  },
  {
   "ids": {
+   "igdb": "everwayne",
+   "steam": "2498600"
+  },
+  "label_en": "Everwayne",
+  "wikidata": "Q135033225"
+ },
+ {
+  "ids": {
    "mobygames": "209522",
    "steam": "2522560"
   },
@@ -1121,6 +1129,15 @@
  },
  {
   "ids": {
+   "epic": "the-light-of-celestia-8f1272",
+   "igdb": "the-light-of-celestia",
+   "steam": "3552470"
+  },
+  "label_en": "The Light of Celestia",
+  "wikidata": "Q135076225"
+ },
+ {
+  "ids": {
    "gog": "game/cosplayers_quest",
    "igdb": "cosplayers-quest",
    "mobygames": "252671",
@@ -1128,6 +1145,14 @@
   },
   "label_en": "Cosplayer's Quest",
   "wikidata": "Q135077225"
+ },
+ {
+  "ids": {
+   "igdb": "happy-surprise-garden",
+   "steam": "3633400"
+  },
+  "label_en": "Happy Surprise Garden",
+  "wikidata": "Q135078225"
  },
  {
   "ids": {
@@ -1213,5 +1238,21 @@
   },
   "label_en": "Slither Realm",
   "wikidata": "Q141481225"
+ },
+ {
+  "ids": {
+   "igdb": "dreams-of-amelia",
+   "steam": "3411670"
+  },
+  "label_en": "Dreams of Amelia",
+  "wikidata": "Q142314225"
+ },
+ {
+  "ids": {
+   "igdb": "mupo",
+   "steam": "4146650"
+  },
+  "label_en": "Mupo",
+  "wikidata": "Q142317225"
  }
 ]

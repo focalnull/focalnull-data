@@ -864,6 +864,15 @@
  },
  {
   "ids": {
+   "igdb": "selini",
+   "pcgamingwiki": "Selini",
+   "steam": "1434050"
+  },
+  "label_en": "SELINI",
+  "wikidata": "Q134990375"
+ },
+ {
+  "ids": {
    "igdb": "bean",
    "steam": "1596850"
   },
@@ -1045,10 +1054,27 @@
  },
  {
   "ids": {
+   "epic": "monday-syndrom-3a08bd",
+   "igdb": "monday-syndrome",
+   "steam": "3305970"
+  },
+  "label_en": "Monday Syndrome",
+  "wikidata": "Q135065375"
+ },
+ {
+  "ids": {
    "steam": "3409980"
   },
   "label_en": "Your Girls",
   "wikidata": "Q135072375"
+ },
+ {
+  "ids": {
+   "igdb": "rag-doll",
+   "steam": "3441370"
+  },
+  "label_en": "Rag Doll",
+  "wikidata": "Q135073375"
  },
  {
   "ids": {
@@ -1151,5 +1177,21 @@
   },
   "label_en": "Canyons",
   "wikidata": "Q141695375"
+ },
+ {
+  "ids": {
+   "igdb": "anywhere-rpg",
+   "steam": "5103870"
+  },
+  "label_en": "Anywhere RPG",
+  "wikidata": "Q142316375"
+ },
+ {
+  "ids": {
+   "igdb": "sniper-camouflage-orange-spy-warrior-i-buried-two-bodies-in-the-garden-and-the-police-havent-figured-out-yet-that-theyre-missing-because-they-were-a-lonely-old-couple-who-had-no-relatives-simulator-2026",
+   "steam": "4323130"
+  },
+  "label_en": "Sniper Camouflage Orange Spy Warrior I Buried Two Bodies in the Garden and the Police Haven't Figured Out Yet That They're Missing Because They Were a Lonely Old Couple Who Had No Relatives Simulator 2026",
+  "wikidata": "Q142317375"
  }
 ]

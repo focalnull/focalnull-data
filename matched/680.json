@@ -1054,6 +1054,14 @@
  },
  {
   "ids": {
+   "igdb": "alices-world",
+   "steam": "2439560"
+  },
+  "label_en": "Alice's World",
+  "wikidata": "Q135031680"
+ },
+ {
+  "ids": {
    "igdb": "cocked-and-loaded",
    "steam": "2513110"
   },
@@ -1082,6 +1090,23 @@
   },
   "label_en": "Hentai Nekomimi",
   "wikidata": "Q135046680"
+ },
+ {
+  "ids": {
+   "gog": "game/another_farm_roguelike_rebirth",
+   "igdb": "another-farm-roguelike-rebirth",
+   "steam": "2760790"
+  },
+  "label_en": "Another Farm Roguelike: Rebirth",
+  "wikidata": "Q135047680"
+ },
+ {
+  "ids": {
+   "igdb": "dimachaerus",
+   "steam": "2831070"
+  },
+  "label_en": "Dimachaerus",
+  "wikidata": "Q135049680"
  },
  {
   "ids": {
@@ -1295,5 +1320,21 @@
   "enwiki": "20th Century Trivia Challenge",
   "label_en": "20th Century Trivia Challenge",
   "wikidata": "Q141485680"
+ },
+ {
+  "ids": {
+   "igdb": "the-simen-rumors",
+   "steam": "4291080"
+  },
+  "label_en": "The Simen Rumors",
+  "wikidata": "Q142313680"
+ },
+ {
+  "ids": {
+   "igdb": "big-bad-pharma",
+   "steam": "4953610"
+  },
+  "label_en": "Big Bad Pharma",
+  "wikidata": "Q142316680"
  }
 ]

@@ -888,6 +888,14 @@
  },
  {
   "ids": {
+   "igdb": "rebel-engine--1",
+   "steam": "1977200"
+  },
+  "label_en": "Payloaders Strike!",
+  "wikidata": "Q135017175"
+ },
+ {
+  "ids": {
    "igdb": "beat-slug-hyperway",
    "steam": "2053770"
   },
@@ -958,6 +966,15 @@
   },
   "label_en": "Dogu the Adventurer",
   "wikidata": "Q135032175"
+ },
+ {
+  "ids": {
+   "gog": "game/brotherhood",
+   "igdb": "brotherhood",
+   "steam": "2635450"
+  },
+  "label_en": "Brotherhood",
+  "wikidata": "Q135044175"
  },
  {
   "ids": {
@@ -1035,6 +1052,14 @@
  },
  {
   "ids": {
+   "igdb": "supercar-evolution-2025",
+   "steam": "3273680"
+  },
+  "label_en": "Supercar Evolution 2025",
+  "wikidata": "Q135064175"
+ },
+ {
+  "ids": {
    "igdb": "secret-bureau",
    "steam": "3300500"
   },
@@ -1099,6 +1124,14 @@
  },
  {
   "ids": {
+   "igdb": "royal-lord",
+   "steam": "3675700"
+  },
+  "label_en": "KingdomMonarch",
+  "wikidata": "Q135079175"
+ },
+ {
+  "ids": {
    "igdb": "plebs",
    "steam": "1902180"
   },
@@ -1129,5 +1162,21 @@
   "enwiki": "Lollipop Chainsaw 2 Back2Back",
   "label_en": "Lollipop Chainsaw 2 Back2Back",
   "wikidata": "Q141499175"
+ },
+ {
+  "ids": {
+   "igdb": "pornographer",
+   "steam": "4734170"
+  },
+  "label_en": "Pornographer",
+  "wikidata": "Q142313175"
+ },
+ {
+  "ids": {
+   "igdb": "pickupbal",
+   "steam": "4272720"
+  },
+  "label_en": "Pickupbal",
+  "wikidata": "Q142314175"
  }
 ]

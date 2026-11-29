@@ -1187,6 +1187,22 @@
  },
  {
   "ids": {
+   "igdb": "polytropos-a-tactical-odyssey",
+   "steam": "3227320"
+  },
+  "label_en": "Polytropos: A Tactical Odyssey",
+  "wikidata": "Q135062688"
+ },
+ {
+  "ids": {
+   "igdb": "odyssey-to-the-frozen-legion",
+   "steam": "3256840"
+  },
+  "label_en": "Odyssey to the Frozen Legion",
+  "wikidata": "Q135063688"
+ },
+ {
+  "ids": {
    "igdb": "the-basement-ritual",
    "steam": "3285930"
   },
@@ -1224,6 +1240,14 @@
   },
   "label_en": "Bald Ball",
   "wikidata": "Q135074688"
+ },
+ {
+  "ids": {
+   "igdb": "paddle-paddle-paddle",
+   "steam": "3570070"
+  },
+  "label_en": "Paddle Paddle Paddle",
+  "wikidata": "Q135076688"
  },
  {
   "ids": {
@@ -1313,5 +1337,21 @@
   },
   "label_en": "Princess Maker Q",
   "wikidata": "Q142107688"
+ },
+ {
+  "ids": {
+   "igdb": "dichotomy-illusion-the-coser-disassembly-incident",
+   "steam": "3679440"
+  },
+  "label_en": "Dichotomy Illusion: The Coser Disassembly Incident",
+  "wikidata": "Q142313688"
+ },
+ {
+  "ids": {
+   "igdb": "gloveup",
+   "steam": "4714010"
+  },
+  "label_en": "GloveUp!",
+  "wikidata": "Q142316688"
  }
 ]

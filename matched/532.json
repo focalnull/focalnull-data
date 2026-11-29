@@ -1183,6 +1183,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "133636",
+   "igdb": "tax-force",
+   "steam": "2508290"
+  },
+  "label_en": "Tax-Force",
+  "wikidata": "Q135033532"
+ },
+ {
+  "ids": {
    "igdb": "breaking-box-walk",
    "steam": "2566520"
   },
@@ -1296,11 +1305,27 @@
  },
  {
   "ids": {
+   "igdb": "ox-and-horse-work-in-hell",
+   "steam": "3415340"
+  },
+  "label_en": "Ox & Horse Work in Hell",
+  "wikidata": "Q135072532"
+ },
+ {
+  "ids": {
    "igdb": "tantalus--1",
    "steam": "3446210"
   },
   "label_en": "Tantalus",
   "wikidata": "Q135073532"
+ },
+ {
+  "ids": {
+   "igdb": "the-core--2",
+   "steam": "3564330"
+  },
+  "label_en": "The Core",
+  "wikidata": "Q135076532"
  },
  {
   "ids": {
@@ -1362,5 +1387,21 @@
   },
   "label_en": "Lured In",
   "wikidata": "Q141481532"
+ },
+ {
+  "ids": {
+   "igdb": "killed-by-love-99-times",
+   "steam": "3090080"
+  },
+  "label_en": "Killed by Love 99 Times",
+  "wikidata": "Q142313532"
+ },
+ {
+  "ids": {
+   "igdb": "heroes-of-magic-and-cards",
+   "steam": "3843360"
+  },
+  "label_en": "Heroes of Magic & Cards",
+  "wikidata": "Q142317532"
  }
 ]

@@ -1184,6 +1184,16 @@
  },
  {
   "ids": {
+   "epic": "annulus-648492",
+   "igdb": "annulus--1",
+   "mobygames": "258869",
+   "steam": "2445840"
+  },
+  "label_en": "Annulus",
+  "wikidata": "Q135031865"
+ },
+ {
+  "ids": {
    "igdb": "shred-the-undead",
    "steam": "2484270"
   },
@@ -1234,6 +1244,14 @@
  },
  {
   "ids": {
+   "igdb": "geometry-raid",
+   "steam": "2766600"
+  },
+  "label_en": "Geometry raid",
+  "wikidata": "Q135047865"
+ },
+ {
+  "ids": {
    "howlongtobeat": "146555",
    "igdb": "crowborne",
    "steam": "2837460"
@@ -1265,6 +1283,14 @@
   },
   "label_en": "FRAY Game",
   "wikidata": "Q135053865"
+ },
+ {
+  "ids": {
+   "igdb": "rising-army",
+   "steam": "2999050"
+  },
+  "label_en": "Rising Army",
+  "wikidata": "Q135054865"
  },
  {
   "ids": {
@@ -1317,11 +1343,28 @@
  },
  {
   "ids": {
+   "igdb": "mushroom-hunter-world",
+   "pcgamingwiki": "Mushroom_Hunter_World",
+   "steam": "3262810"
+  },
+  "label_en": "Mushroom Hunter World",
+  "wikidata": "Q135063865"
+ },
+ {
+  "ids": {
    "igdb": "addled-clicker",
    "steam": "3291870"
   },
   "label_en": "Addled Clicker",
   "wikidata": "Q135064865"
+ },
+ {
+  "ids": {
+   "igdb": "joltt-battle-pillars",
+   "steam": "3353130"
+  },
+  "label_en": "Joltt - Battle Pillars",
+  "wikidata": "Q135066865"
  },
  {
   "ids": {
@@ -1338,6 +1381,14 @@
   },
   "label_en": "Spirits' Forest",
   "wikidata": "Q135072865"
+ },
+ {
+  "ids": {
+   "igdb": "idle-critter-adventure",
+   "steam": "3457230"
+  },
+  "label_en": "Idle Critter Adventure",
+  "wikidata": "Q135073865"
  },
  {
   "ids": {
@@ -1376,6 +1427,14 @@
   },
   "label_en": "Mythic Ascendancy",
   "wikidata": "Q135078865"
+ },
+ {
+  "ids": {
+   "igdb": "colony-13-into-the-void",
+   "steam": "3710070"
+  },
+  "label_en": "COLONY 13 - Into The Void",
+  "wikidata": "Q135079865"
  },
  {
   "ids": {
@@ -1419,6 +1478,14 @@
  },
  {
   "ids": {
+   "igdb": "fallosophy",
+   "steam": "3989550"
+  },
+  "label_en": "Pinfall",
+  "wikidata": "Q136802865"
+ },
+ {
+  "ids": {
    "mobygames": "43530"
   },
   "label_en": "Die CD-i mit der Maus: Auf dem Bauernhof",
@@ -1434,5 +1501,21 @@
  {
   "label_en": "Mabel's Doodleblaster",
   "wikidata": "Q142227865"
+ },
+ {
+  "ids": {
+   "igdb": "creepy-shift-uncle-joes-motel",
+   "steam": "3734400"
+  },
+  "label_en": "Creepy Shift: Uncle Joe’s Motel",
+  "wikidata": "Q142315865"
+ },
+ {
+  "ids": {
+   "igdb": "fall-again",
+   "steam": "4565980"
+  },
+  "label_en": "Fall Again",
+  "wikidata": "Q142317865"
  }
 ]

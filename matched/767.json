@@ -336,6 +336,18 @@
  },
  {
   "ids": {
+   "epic": "3-minutes-to-midnight-3b506f",
+   "gog": "game/3_minutes_to_midnight_a_comedy_graphic_adventure",
+   "igdb": "3-minutes-to-midnight",
+   "mobygames": "231055",
+   "pcgamingwiki": "3_Minutes_to_Midnight",
+   "steam": "832500"
+  },
+  "label_en": "3 Minutes to Midnight",
+  "wikidata": "Q109251767"
+ },
+ {
+  "ids": {
    "howlongtobeat": "124440",
    "igdb": "ultima-adventum",
    "steam": "1576480"
@@ -928,6 +940,14 @@
  },
  {
   "ids": {
+   "igdb": "artificial-extinction-2",
+   "steam": "1570450"
+  },
+  "label_en": "Artificial Extinction 2",
+  "wikidata": "Q134991767"
+ },
+ {
+  "ids": {
    "igdb": "not-born-to-be-king",
    "steam": "2161630"
   },
@@ -994,6 +1014,14 @@
  },
  {
   "ids": {
+   "igdb": "arrows-and-antiquity",
+   "steam": "2310430"
+  },
+  "label_en": "Arrows and Antiquity",
+  "wikidata": "Q135026767"
+ },
+ {
+  "ids": {
    "howlongtobeat": "132508",
    "igdb": "day-in-day-out",
    "steam": "2345140"
@@ -1042,11 +1070,35 @@
  },
  {
   "ids": {
+   "igdb": "renxia",
+   "steam": "2686910"
+  },
+  "label_en": "Renxia",
+  "wikidata": "Q135045767"
+ },
+ {
+  "ids": {
+   "igdb": "youra",
+   "steam": "2724180"
+  },
+  "label_en": "Youra The Game",
+  "wikidata": "Q135046767"
+ },
+ {
+  "ids": {
    "igdb": "project-legion--1",
    "steam": "2800850"
   },
   "label_en": "Project Legion",
   "wikidata": "Q135048767"
+ },
+ {
+  "ids": {
+   "igdb": "koltera-2",
+   "steam": "2834700"
+  },
+  "label_en": "Koltera 2",
+  "wikidata": "Q135049767"
  },
  {
   "ids": {
@@ -1127,6 +1179,15 @@
  },
  {
   "ids": {
+   "igdb": "asuka-idol-journey",
+   "mobygames": "255500",
+   "steam": "3229900"
+  },
+  "label_en": "Asuka Idol Journey",
+  "wikidata": "Q135062767"
+ },
+ {
+  "ids": {
    "igdb": "whole-note",
    "steam": "3259710"
   },
@@ -1176,10 +1237,26 @@
  },
  {
   "ids": {
+   "igdb": "sphenoid",
+   "steam": "3533010"
+  },
+  "label_en": "Sphenoid",
+  "wikidata": "Q135075767"
+ },
+ {
+  "ids": {
    "steam": "3613830"
   },
   "label_en": "FocusFlow Field",
   "wikidata": "Q135077767"
+ },
+ {
+  "ids": {
+   "igdb": "torrent-empire",
+   "steam": "3703940"
+  },
+  "label_en": "Torrent Empire",
+  "wikidata": "Q135079767"
  },
  {
   "ids": {
@@ -1228,5 +1305,13 @@
   },
   "label_en": "Orb Breaker",
   "wikidata": "Q141481767"
+ },
+ {
+  "ids": {
+   "igdb": "land-of-ghosts",
+   "steam": "4612480"
+  },
+  "label_en": "Land of Ghosts",
+  "wikidata": "Q142316767"
  }
 ]

@@ -52,6 +52,14 @@
   "wikidata": "Q1315644"
  },
  {
+  "enwiki": "3D Movie Maker",
+  "ids": {
+   "igdb": "3d-movie-maker--1"
+  },
+  "label_en": "3D Movie Maker",
+  "wikidata": "Q1604644"
+ },
+ {
   "ids": {
    "igdb": "the-carl-lewis-challenge",
    "mobygames": "454"
@@ -931,6 +939,14 @@
  },
  {
   "ids": {
+   "igdb": "lost-in-cheese--1",
+   "steam": "2341100"
+  },
+  "label_en": "Lost in Cheese",
+  "wikidata": "Q135027644"
+ },
+ {
+  "ids": {
    "igdb": "my-horse-bonded-spirits",
    "steam": "2376970"
   },
@@ -1124,6 +1140,14 @@
  },
  {
   "ids": {
+   "igdb": "jester-a-foolish-ritual",
+   "steam": "3607770"
+  },
+  "label_en": "Jester: A Foolish Ritual",
+  "wikidata": "Q135077644"
+ },
+ {
+  "ids": {
    "mobygames": "105041",
    "steam": "771560"
   },
@@ -1180,5 +1204,22 @@
   },
   "label_en": "Be King",
   "wikidata": "Q141480644"
+ },
+ {
+  "ids": {
+   "gog": "game/cicada_communication",
+   "igdb": "cicada-communication",
+   "steam": "3500590"
+  },
+  "label_en": "Cicada Communication",
+  "wikidata": "Q141655644"
+ },
+ {
+  "ids": {
+   "igdb": "dont-panic-it-is-just-turbulence",
+   "steam": "4187140"
+  },
+  "label_en": "Don't Panic! It Is Just Turbulence",
+  "wikidata": "Q142313644"
  }
 ]

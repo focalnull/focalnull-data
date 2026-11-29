@@ -903,6 +903,16 @@
   "wikidata": "Q131195359"
  },
  {
+  "ids": {
+   "epic": "highway-police-simulator-b0b4a6",
+   "igdb": "highway-police-simulator",
+   "mobygames": "236159",
+   "steam": "2789130"
+  },
+  "label_en": "Highway Police Simulator",
+  "wikidata": "Q131611359"
+ },
+ {
   "label_en": "Obakeidoro 2: Chase & Seek",
   "wikidata": "Q133808359"
  },
@@ -1015,6 +1025,15 @@
  },
  {
   "ids": {
+   "igdb": "drink-human-beans",
+   "mobygames": "251819",
+   "steam": "2248170"
+  },
+  "label_en": "DRINK HUMAN BEANS",
+  "wikidata": "Q135025359"
+ },
+ {
+  "ids": {
    "igdb": "celestial-force-magical-mayhem",
    "steam": "2292180"
   },
@@ -1081,6 +1100,14 @@
   },
   "label_en": "Hentai Stories",
   "wikidata": "Q135044359"
+ },
+ {
+  "ids": {
+   "igdb": "duplicity-loop",
+   "steam": "2708580"
+  },
+  "label_en": "duplicity loop",
+  "wikidata": "Q135046359"
  },
  {
   "ids": {
@@ -1226,6 +1253,22 @@
  },
  {
   "ids": {
+   "igdb": "babelomania",
+   "steam": "3515630"
+  },
+  "label_en": "BABELOMANIA",
+  "wikidata": "Q135075359"
+ },
+ {
+  "ids": {
+   "igdb": "unboxing-1-bit-paradox",
+   "steam": "3596910"
+  },
+  "label_en": "UNBOXING: 1-BIT PARADOX",
+  "wikidata": "Q135077359"
+ },
+ {
+  "ids": {
    "igdb": "selling-game",
    "steam": "3684050"
   },
@@ -1275,5 +1318,14 @@
   },
   "label_en": "Fofumia",
   "wikidata": "Q141738359"
+ },
+ {
+  "ids": {
+   "epic": "crimson-oath-6e2510",
+   "igdb": "crimson-oath",
+   "steam": "3333250"
+  },
+  "label_en": "Crimson Oath",
+  "wikidata": "Q142313359"
  }
 ]

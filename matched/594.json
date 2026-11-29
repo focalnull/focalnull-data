@@ -900,6 +900,14 @@
  },
  {
   "ids": {
+   "igdb": "just-climb",
+   "steam": "2359390"
+  },
+  "label_en": "Just Climb",
+  "wikidata": "Q135028594"
+ },
+ {
+  "ids": {
    "igdb": "castlewatch",
    "steam": "2376020"
   },
@@ -957,6 +965,15 @@
  },
  {
   "ids": {
+   "igdb": "block-factory--1",
+   "mobygames": "244920",
+   "steam": "2827680"
+  },
+  "label_en": "Block Factory",
+  "wikidata": "Q135049594"
+ },
+ {
+  "ids": {
    "igdb": "eternal-cocoon",
    "mobygames": "227634",
    "steam": "2860660"
@@ -973,6 +990,14 @@
   },
   "label_en": "H.E.N.T.A.L.K.E.R.",
   "wikidata": "Q135052594"
+ },
+ {
+  "ids": {
+   "igdb": "boardwalk-builders",
+   "steam": "2958890"
+  },
+  "label_en": "Boardwalk Builders",
+  "wikidata": "Q135053594"
  },
  {
   "ids": {
@@ -1069,6 +1094,15 @@
  },
  {
   "ids": {
+   "igdb": "blood-vial",
+   "pcgamingwiki": "Blood_Vial",
+   "steam": "3648730"
+  },
+  "label_en": "Blood Vial",
+  "wikidata": "Q135078594"
+ },
+ {
+  "ids": {
    "igdb": "painfighting",
    "steam": "2492350"
   },
@@ -1126,5 +1160,21 @@
   },
   "label_en": "EUcraft",
   "wikidata": "Q141481594"
+ },
+ {
+  "ids": {
+   "igdb": "bandit-simulator-td",
+   "steam": "4267800"
+  },
+  "label_en": "Bandit Simulator TD",
+  "wikidata": "Q142313594"
+ },
+ {
+  "ids": {
+   "igdb": "i-fell-for-her",
+   "steam": "4562850"
+  },
+  "label_en": "I Fell for Her",
+  "wikidata": "Q142317594"
  }
 ]

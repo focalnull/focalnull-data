@@ -208,7 +208,8 @@
  },
  {
   "ids": {
-   "igdb": "sangoku-hime-sangoku-ransei-haruten-no-saihai"
+   "igdb": "sangoku-hime-sangoku-ransei-haruten-no-saihai",
+   "mobygames": "254313"
   },
   "label_en": "Sangoku Hime ~Ranse, Tenka Sanbun no Kei~",
   "wikidata": "Q11355988"
@@ -1139,6 +1140,14 @@
  },
  {
   "ids": {
+   "igdb": "chickn-mushroom-soup",
+   "steam": "2771590"
+  },
+  "label_en": "Chick'n Mushroom Soup",
+  "wikidata": "Q135047988"
+ },
+ {
+  "ids": {
    "steam": "2841360"
   },
   "label_en": "AIPet",
@@ -1155,11 +1164,27 @@
  },
  {
   "ids": {
+   "igdb": "wizzerd-quest-2",
+   "steam": "2907890"
+  },
+  "label_en": "Wizzerd Quest 2",
+  "wikidata": "Q135051988"
+ },
+ {
+  "ids": {
    "igdb": "miniparty",
    "steam": "2971870"
   },
   "label_en": "Miniparty",
   "wikidata": "Q135053988"
+ },
+ {
+  "ids": {
+   "igdb": "lootbound",
+   "steam": "3091140"
+  },
+  "label_en": "Lootbound",
+  "wikidata": "Q135057988"
  },
  {
   "ids": {
@@ -1202,11 +1227,27 @@
  },
  {
   "ids": {
+   "igdb": "i-write-games-not-tragedies",
+   "steam": "3396670"
+  },
+  "label_en": "I Write Games Not Tragedies",
+  "wikidata": "Q135071988"
+ },
+ {
+  "ids": {
    "igdb": "fungi-crossing",
    "steam": "3430160"
   },
   "label_en": "Fungi Crossing",
   "wikidata": "Q135072988"
+ },
+ {
+  "ids": {
+   "igdb": "torn-veil",
+   "steam": "3502340"
+  },
+  "label_en": "Torn Veil",
+  "wikidata": "Q135074988"
  },
  {
   "ids": {
@@ -1216,6 +1257,22 @@
   },
   "label_en": "Rune Dice",
   "wikidata": "Q135075988"
+ },
+ {
+  "ids": {
+   "igdb": "uh-oh-airlines",
+   "steam": "3582430"
+  },
+  "label_en": "Uh Oh Airlines",
+  "wikidata": "Q135076988"
+ },
+ {
+  "ids": {
+   "igdb": "the-drunken-beard",
+   "steam": "3622810"
+  },
+  "label_en": "The Drunken Beard",
+  "wikidata": "Q135077988"
  },
  {
   "ids": {
@@ -1270,5 +1327,37 @@
   },
   "label_en": "Hentai Slut",
   "wikidata": "Q141481988"
+ },
+ {
+  "ids": {
+   "igdb": "matchmaking-inc",
+   "steam": "2103130"
+  },
+  "label_en": "Matchmaking Inc.",
+  "wikidata": "Q142312988"
+ },
+ {
+  "ids": {
+   "igdb": "the-legend-of-the-sacred-stone-ex",
+   "steam": "1886830"
+  },
+  "label_en": "The Legend of The Sacred Stone EX",
+  "wikidata": "Q142313988"
+ },
+ {
+  "ids": {
+   "igdb": "life-below",
+   "steam": "2932150"
+  },
+  "label_en": "Life Below",
+  "wikidata": "Q142315988"
+ },
+ {
+  "ids": {
+   "igdb": "kuukiyomi-consider-it-world-thailand-ver",
+   "steam": "3606690"
+  },
+  "label_en": "Kuukiyomi: Consider It World - Thailand Ver.",
+  "wikidata": "Q142316988"
  }
 ]

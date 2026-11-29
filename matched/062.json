@@ -900,11 +900,27 @@
  },
  {
   "ids": {
+   "igdb": "vertigo-rush",
+   "steam": "1483380"
+  },
+  "label_en": "Vertigo Rush",
+  "wikidata": "Q134995062"
+ },
+ {
+  "ids": {
    "igdb": "rome-defenders-the-first-wave",
    "steam": "2125810"
   },
   "label_en": "Rome Defenders - The First Wave",
   "wikidata": "Q135014062"
+ },
+ {
+  "ids": {
+   "igdb": "lillysia",
+   "steam": "2176030"
+  },
+  "label_en": "Lillysia",
+  "wikidata": "Q135015062"
  },
  {
   "ids": {
@@ -920,6 +936,14 @@
   },
   "label_en": "Land of chaos",
   "wikidata": "Q135019062"
+ },
+ {
+  "ids": {
+   "igdb": "into-evil",
+   "steam": "1893440"
+  },
+  "label_en": "INTO EVIL",
+  "wikidata": "Q135021062"
  },
  {
   "ids": {
@@ -1008,6 +1032,14 @@
  },
  {
   "ids": {
+   "igdb": "p4st3l",
+   "steam": "2875820"
+  },
+  "label_en": "P4ST3L",
+  "wikidata": "Q135051062"
+ },
+ {
+  "ids": {
    "igdb": "global-elite",
    "steam": "2942470"
   },
@@ -1055,6 +1087,14 @@
  },
  {
   "ids": {
+   "igdb": "bereaved-soldiers-of-fate",
+   "steam": "3208720"
+  },
+  "label_en": "Bereaved: Soldiers of Fate",
+  "wikidata": "Q135062062"
+ },
+ {
+  "ids": {
    "igdb": "stories-to-tell-greyville-stay",
    "steam": "3240540"
   },
@@ -1099,6 +1139,14 @@
   },
   "label_en": "VERY BAD DREAMS",
   "wikidata": "Q135071062"
+ },
+ {
+  "ids": {
+   "igdb": "dark-lord-leona",
+   "steam": "3464630"
+  },
+  "label_en": "Dark Lord Leona",
+  "wikidata": "Q135074062"
  },
  {
   "ids": {
@@ -1154,6 +1202,15 @@
  },
  {
   "ids": {
+   "igdb": "space-rock-breaker",
+   "pcgamingwiki": "Space_Rock_Breaker",
+   "steam": "4035270"
+  },
+  "label_en": "Space Rock Breaker",
+  "wikidata": "Q140180062"
+ },
+ {
+  "ids": {
    "igdb": "so-hungry--1"
   },
   "label_en": "So Hungry",
@@ -1166,5 +1223,13 @@
   },
   "label_en": "Xeno Girlfriend",
   "wikidata": "Q141481062"
+ },
+ {
+  "ids": {
+   "igdb": "conquerors-blade-three-kingdoms",
+   "steam": "4651220"
+  },
+  "label_en": "Conqueror's Blade: Three Kingdoms",
+  "wikidata": "Q142313062"
  }
 ]

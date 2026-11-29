@@ -988,6 +988,14 @@
  },
  {
   "ids": {
+   "igdb": "solitaire-battle",
+   "steam": "3795960"
+  },
+  "label_en": "Solitaire Battle",
+  "wikidata": "Q130731756"
+ },
+ {
+  "ids": {
    "igdb": "drowning-drowning",
    "mobygames": "145594"
   },
@@ -1024,10 +1032,26 @@
  },
  {
   "ids": {
+   "igdb": "infinity-hexadome-tactics",
+   "steam": "1498550"
+  },
+  "label_en": "Infinity: HexaDome Tactics",
+  "wikidata": "Q134990756"
+ },
+ {
+  "ids": {
    "steam": "1570260"
   },
   "label_en": "Time Loop Nibiru",
   "wikidata": "Q134991756"
+ },
+ {
+  "ids": {
+   "igdb": "squareman-boy",
+   "steam": "1639710"
+  },
+  "label_en": "SquareMan-Boy",
+  "wikidata": "Q134994756"
  },
  {
   "ids": {
@@ -1224,6 +1248,14 @@
  },
  {
   "ids": {
+   "igdb": "cats-catching-mice-the-black-and-white-world",
+   "steam": "3319150"
+  },
+  "label_en": "Cats Catching Mice: The Black and White World",
+  "wikidata": "Q135065756"
+ },
+ {
+  "ids": {
    "steam": "3423000"
   },
   "label_en": "Up & Over",
@@ -1252,6 +1284,14 @@
   },
   "label_en": "3D Puzzle Maker",
   "wikidata": "Q135078756"
+ },
+ {
+  "ids": {
+   "igdb": "kindred-high-tide",
+   "steam": "3703340"
+  },
+  "label_en": "Kindred [High Tide]",
+  "wikidata": "Q135079756"
  },
  {
   "ids": {
@@ -1313,10 +1353,26 @@
  },
  {
   "ids": {
+   "igdb": "100-artroom-cats",
+   "steam": "4118440"
+  },
+  "label_en": "100 Artroom Cats",
+  "wikidata": "Q141480756"
+ },
+ {
+  "ids": {
    "igdb": "team-panic",
    "steam": "4753590"
   },
   "label_en": "Team Panic",
   "wikidata": "Q141481756"
+ },
+ {
+  "ids": {
+   "igdb": "police-officer",
+   "steam": "4281060"
+  },
+  "label_en": "Police Officer",
+  "wikidata": "Q142316756"
  }
 ]

@@ -948,11 +948,30 @@
  },
  {
   "ids": {
+   "howlongtobeat": "153796",
+   "igdb": "seraphim-slum",
+   "mobygames": "227386",
+   "steam": "2791180"
+  },
+  "label_en": "Seraphim Slum",
+  "wikidata": "Q130723546"
+ },
+ {
+  "ids": {
    "igdb": "rushberry-mercs",
    "steam": "1258990"
   },
   "label_en": "Rushberry Mercs",
   "wikidata": "Q134964546"
+ },
+ {
+  "ids": {
+   "igdb": "organized-inside",
+   "pcgamingwiki": "Organized_Inside",
+   "steam": "3609750"
+  },
+  "label_en": "Organized Inside",
+  "wikidata": "Q134965546"
  },
  {
   "ids": {
@@ -1226,5 +1245,29 @@
   },
   "label_en": "Sexorcism: Lust Confession",
   "wikidata": "Q141481546"
+ },
+ {
+  "ids": {
+   "igdb": "big-winner",
+   "steam": "3315330"
+  },
+  "label_en": "Big Winner",
+  "wikidata": "Q142313546"
+ },
+ {
+  "ids": {
+   "igdb": "alteredblood-plus",
+   "steam": "4318080"
+  },
+  "label_en": "Alteredblood+",
+  "wikidata": "Q142314546"
+ },
+ {
+  "ids": {
+   "igdb": "kaiju-harvest",
+   "steam": "4819300"
+  },
+  "label_en": "Kaiju Harvest",
+  "wikidata": "Q142317546"
  }
 ]

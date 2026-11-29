@@ -916,6 +916,14 @@
  },
  {
   "ids": {
+   "igdb": "graveyard-shift--3",
+   "steam": "1650820"
+  },
+  "label_en": "Graveyard Shift",
+  "wikidata": "Q134994881"
+ },
+ {
+  "ids": {
    "igdb": "kardun",
    "mobygames": "196749",
    "steam": "2117170"
@@ -1000,6 +1008,15 @@
  },
  {
   "ids": {
+   "igdb": "dobbel-dungeon",
+   "mobygames": "255267",
+   "steam": "2622820"
+  },
+  "label_en": "Dobbel Dungeon",
+  "wikidata": "Q135043881"
+ },
+ {
+  "ids": {
    "igdb": "manasoul",
    "steam": "2660840"
   },
@@ -1042,6 +1059,14 @@
  },
  {
   "ids": {
+   "igdb": "stuntboost",
+   "steam": "2999500"
+  },
+  "label_en": "STUNTBOOST",
+  "wikidata": "Q135054881"
+ },
+ {
+  "ids": {
    "igdb": "hentai-senpai-konbini-no-shirigaru-onna",
    "mobygames": "226158",
    "steam": "3024920"
@@ -1065,6 +1090,14 @@
   },
   "label_en": "Tower of the Ice Lich",
   "wikidata": "Q135057881"
+ },
+ {
+  "ids": {
+   "igdb": "microvania--1",
+   "steam": "3114890"
+  },
+  "label_en": "Microvania",
+  "wikidata": "Q135058881"
  },
  {
   "ids": {
@@ -1111,6 +1144,14 @@
  },
  {
   "ids": {
+   "igdb": "recurrence--1",
+   "steam": "3354130"
+  },
+  "label_en": "Recurrence",
+  "wikidata": "Q135066881"
+ },
+ {
+  "ids": {
    "igdb": "valient-worlds-adventure-of-falken",
    "steam": "3393610"
   },
@@ -1123,6 +1164,14 @@
   },
   "label_en": "The Ten",
   "wikidata": "Q135072881"
+ },
+ {
+  "ids": {
+   "igdb": "station-master-rpg",
+   "steam": "3458220"
+  },
+  "label_en": "Station Master RPG",
+  "wikidata": "Q135073881"
  },
  {
   "ids": {
@@ -1235,5 +1284,29 @@
   },
   "label_en": "Walk",
   "wikidata": "Q141481881"
+ },
+ {
+  "ids": {
+   "igdb": "water-you-doing",
+   "steam": "4429930"
+  },
+  "label_en": "Water You Doing?",
+  "wikidata": "Q142313881"
+ },
+ {
+  "ids": {
+   "igdb": "crococo",
+   "steam": "4699110"
+  },
+  "label_en": "Crococo",
+  "wikidata": "Q142315881"
+ },
+ {
+  "ids": {
+   "igdb": "buried-tapes-the-cleaner",
+   "steam": "3949740"
+  },
+  "label_en": "Buried Tapes: The Cleaner",
+  "wikidata": "Q142316881"
  }
 ]

@@ -1191,6 +1191,14 @@
  },
  {
   "ids": {
+   "igdb": "blood-radiant",
+   "steam": "2697460"
+  },
+  "label_en": "Blood Radiant",
+  "wikidata": "Q135046028"
+ },
+ {
+  "ids": {
    "igdb": "cyber-rush",
    "steam": "2735020"
   },
@@ -1231,6 +1239,14 @@
  },
  {
   "ids": {
+   "igdb": "long-drive-north",
+   "steam": "3179350"
+  },
+  "label_en": "Long Drive North: Co-Op RV Simulator",
+  "wikidata": "Q135061028"
+ },
+ {
+  "ids": {
    "howlongtobeat": "162306",
    "igdb": "universe-horizon",
    "steam": "3207880"
@@ -1264,6 +1280,14 @@
  },
  {
   "ids": {
+   "igdb": "air-master-hanemaru",
+   "steam": "3397780"
+  },
+  "label_en": "Air Master HANEMARU",
+  "wikidata": "Q135072028"
+ },
+ {
+  "ids": {
    "igdb": "clockwork-palace-mysteries-of-the-mughal-mechanicum",
    "steam": "3463220"
   },
@@ -1272,11 +1296,35 @@
  },
  {
   "ids": {
+   "igdb": "martys-funducational-tour",
+   "steam": "3503830"
+  },
+  "label_en": "Marty's Funducational Tour!",
+  "wikidata": "Q135075028"
+ },
+ {
+  "ids": {
+   "igdb": "the-adventures-of-candle-boy",
+   "steam": "3624580"
+  },
+  "label_en": "The Adventures of Candle Boy",
+  "wikidata": "Q135078028"
+ },
+ {
+  "ids": {
    "igdb": "spinzap",
    "steam": "1283380"
   },
   "label_en": "SpinZap",
   "wikidata": "Q135081028"
+ },
+ {
+  "ids": {
+   "igdb": "the-transference",
+   "steam": "2645200"
+  },
+  "label_en": "The Transference",
+  "wikidata": "Q135082028"
  },
  {
   "ids": {
@@ -1340,5 +1388,29 @@
   },
   "label_en": "Where Foxes",
   "wikidata": "Q141480028"
+ },
+ {
+  "ids": {
+   "igdb": "the-spike-cross",
+   "steam": "3983810"
+  },
+  "label_en": "The Spike Cross",
+  "wikidata": "Q142313028"
+ },
+ {
+  "ids": {
+   "igdb": "teeth-brushing-simulator",
+   "steam": "1073220"
+  },
+  "label_en": "Teeth Brushing Simulator",
+  "wikidata": "Q142314028"
+ },
+ {
+  "ids": {
+   "igdb": "countryballs-at-war",
+   "steam": "2767910"
+  },
+  "label_en": "Countryballs At War",
+  "wikidata": "Q142317028"
  }
 ]

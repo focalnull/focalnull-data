@@ -1079,6 +1079,15 @@
  },
  {
   "ids": {
+   "epic": "prohibeast-4a181f",
+   "igdb": "prohibeast",
+   "steam": "3503790"
+  },
+  "label_en": "PROHIBEAST",
+  "wikidata": "Q135075027"
+ },
+ {
+  "ids": {
    "igdb": "the-bloom-initiative",
    "steam": "3543740"
   },
@@ -1199,5 +1208,29 @@
   },
   "label_en": "Space Memory: Fairies",
   "wikidata": "Q141482027"
+ },
+ {
+  "ids": {
+   "igdb": "my-voice-zoo",
+   "steam": "4015530"
+  },
+  "label_en": "My Voice Zoo",
+  "wikidata": "Q142313027"
+ },
+ {
+  "ids": {
+   "igdb": "thunder-tank-iron-shield",
+   "steam": "4486290"
+  },
+  "label_en": "Thunder Tank: Iron Shield",
+  "wikidata": "Q142314027"
+ },
+ {
+  "ids": {
+   "igdb": "desert-blossom",
+   "steam": "1970450"
+  },
+  "label_en": "Desert Blossom",
+  "wikidata": "Q142317027"
  }
 ]

@@ -1092,6 +1092,15 @@
  },
  {
   "ids": {
+   "igdb": "heavenstrafer",
+   "mobygames": "251824",
+   "steam": "2599580"
+  },
+  "label_en": "Heavenstrafer",
+  "wikidata": "Q135043315"
+ },
+ {
+  "ids": {
    "igdb": "jack-styler",
    "steam": "2640940"
   },
@@ -1276,5 +1285,21 @@
  {
   "label_en": "Nobunaga's Ambition Online",
   "wikidata": "Q142221315"
+ },
+ {
+  "ids": {
+   "igdb": "detstvo",
+   "steam": "5007280"
+  },
+  "label_en": "Detstvo",
+  "wikidata": "Q142314315"
+ },
+ {
+  "ids": {
+   "igdb": "a-taste-of-home",
+   "steam": "4161930"
+  },
+  "label_en": "A Taste of Home",
+  "wikidata": "Q142317315"
  }
 ]

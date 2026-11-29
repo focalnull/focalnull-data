@@ -850,6 +850,14 @@
  },
  {
   "ids": {
+   "igdb": "primarch",
+   "steam": "1668970"
+  },
+  "label_en": "Primarch",
+  "wikidata": "Q135022554"
+ },
+ {
+  "ids": {
    "igdb": "the-hardest-game-in-the-universe-2",
    "steam": "1792700"
   },
@@ -1005,11 +1013,27 @@
  },
  {
   "ids": {
+   "igdb": "hunters-arena-revolution",
+   "steam": "3013930"
+  },
+  "label_en": "Hunter's Arena: Revolution",
+  "wikidata": "Q135055554"
+ },
+ {
+  "ids": {
    "igdb": "pollen--1",
    "steam": "3077560"
   },
   "label_en": "Pollen",
   "wikidata": "Q135057554"
+ },
+ {
+  "ids": {
+   "igdb": "hyperblade-2050-dystopian-sports-manager",
+   "steam": "3106110"
+  },
+  "label_en": "HyperBlade 2050 - Dystopian Sports Manager",
+  "wikidata": "Q135058554"
  },
  {
   "ids": {
@@ -1034,6 +1058,14 @@
   },
   "label_en": "Tower One",
   "wikidata": "Q135061554"
+ },
+ {
+  "ids": {
+   "igdb": "theres-nothing-underground",
+   "steam": "3223370"
+  },
+  "label_en": "There's Nothing Underground",
+  "wikidata": "Q135062554"
  },
  {
   "ids": {
@@ -1074,6 +1106,14 @@
   },
   "label_en": "zu xing",
   "wikidata": "Q135074554"
+ },
+ {
+  "ids": {
+   "igdb": "mad-television-tycoon",
+   "steam": "3565020"
+  },
+  "label_en": "Mad Television Tycoon",
+  "wikidata": "Q135076554"
  },
  {
   "ids": {
@@ -1126,5 +1166,29 @@
  {
   "label_en": "Shock Wave 2: Beyond the Gate",
   "wikidata": "Q142200554"
+ },
+ {
+  "ids": {
+   "igdb": "tidy-up-history",
+   "steam": "4870430"
+  },
+  "label_en": "Tidy Up History",
+  "wikidata": "Q142313554"
+ },
+ {
+  "ids": {
+   "igdb": "next-girl-please",
+   "steam": "4602300"
+  },
+  "label_en": "Next Girl, Please",
+  "wikidata": "Q142314554"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-disease-z",
+   "steam": "1843400"
+  },
+  "label_en": "The Last Disease Z",
+  "wikidata": "Q142317554"
  }
 ]

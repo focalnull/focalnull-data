@@ -551,6 +551,14 @@
  },
  {
   "ids": {
+   "igdb": "tavern-keeper",
+   "steam": "436780"
+  },
+  "label_en": "Tavern Keeper",
+  "wikidata": "Q121603478"
+ },
+ {
+  "ids": {
    "igdb": "caracoland",
    "pcgamingwiki": "Caracoland",
    "steam": "982050"
@@ -989,6 +997,15 @@
  },
  {
   "ids": {
+   "gog": "game/space_station_designer",
+   "igdb": "space-station-designer",
+   "steam": "1447650"
+  },
+  "label_en": "Space Station Designer",
+  "wikidata": "Q134990478"
+ },
+ {
+  "ids": {
    "howlongtobeat": "169526",
    "igdb": "dread",
    "steam": "1558760"
@@ -1003,6 +1020,15 @@
   },
   "label_en": "Eggcelerate! to the Tropics",
   "wikidata": "Q134994478"
+ },
+ {
+  "ids": {
+   "igdb": "frostys-cold-hard-produce",
+   "mobygames": "245153",
+   "steam": "2243850"
+  },
+  "label_en": "Frosty's Cold Hard Produce!",
+  "wikidata": "Q135016478"
  },
  {
   "ids": {
@@ -1109,6 +1135,15 @@
  },
  {
   "ids": {
+   "epic": "polygon-bit-battle-royale-e82833",
+   "igdb": "polygon-bit-battle-royale",
+   "steam": "2790190"
+  },
+  "label_en": "Polygon Bit Battle Royale",
+  "wikidata": "Q135048478"
+ },
+ {
+  "ids": {
    "igdb": "tales-of-lost-ages-vol-1",
    "steam": "2857070"
   },
@@ -1131,6 +1166,14 @@
   },
   "label_en": "Astrumis - Survive Together",
   "wikidata": "Q135052478"
+ },
+ {
+  "ids": {
+   "igdb": "unity-chan-desktop-companion",
+   "steam": "2955310"
+  },
+  "label_en": "Unity-Chan: Desktop Companion",
+  "wikidata": "Q135053478"
  },
  {
   "ids": {
@@ -1190,6 +1233,23 @@
  },
  {
   "ids": {
+   "igdb": "jane-austen-simulator-pride-and-prejudice",
+   "steam": "3283120"
+  },
+  "label_en": "Jane Austen Simulator: Pride and Prejudice",
+  "wikidata": "Q135064478"
+ },
+ {
+  "ids": {
+   "igdb": "as-long-as-youre-here",
+   "pcgamingwiki": "As_Long_As_You're_Here",
+   "steam": "3309750"
+  },
+  "label_en": "As Long As You're Here",
+  "wikidata": "Q135065478"
+ },
+ {
+  "ids": {
    "steam": "3341140"
   },
   "label_en": "Qurtys",
@@ -1217,6 +1277,14 @@
   },
   "label_en": "Midnight Taco",
   "wikidata": "Q135074478"
+ },
+ {
+  "ids": {
+   "igdb": "100-cats-istanbul",
+   "steam": "3561830"
+  },
+  "label_en": "100 Cats Istanbul",
+  "wikidata": "Q135076478"
  },
  {
   "ids": {
@@ -1322,5 +1390,13 @@
   },
   "label_en": "Clash of Builders",
   "wikidata": "Q141481478"
+ },
+ {
+  "ids": {
+   "igdb": "farming-incremental-but-with-guns",
+   "steam": "4651120"
+  },
+  "label_en": "Farming Incremental But With Guns",
+  "wikidata": "Q142316478"
  }
 ]

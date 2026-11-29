@@ -935,6 +935,14 @@
  },
  {
   "ids": {
+   "igdb": "auto-dungeon--1",
+   "steam": "2849990"
+  },
+  "label_en": "Auto Dungeon",
+  "wikidata": "Q135050273"
+ },
+ {
+  "ids": {
    "igdb": "confronted",
    "steam": "2882610"
   },
@@ -957,6 +965,14 @@
   },
   "label_en": "Hentai Sister",
   "wikidata": "Q135054273"
+ },
+ {
+  "ids": {
+   "igdb": "titans-of-the-past",
+   "steam": "3098170"
+  },
+  "label_en": "Titans of the Past",
+  "wikidata": "Q135058273"
  },
  {
   "ids": {
@@ -1025,6 +1041,14 @@
  },
  {
   "ids": {
+   "igdb": "dream-slayers",
+   "steam": "3553650"
+  },
+  "label_en": "Dream Slayers",
+  "wikidata": "Q135076273"
+ },
+ {
+  "ids": {
    "igdb": "launching-over-it",
    "steam": "3593180"
   },
@@ -1088,5 +1112,21 @@
   },
   "label_en": "Gamble: Hard Exit",
   "wikidata": "Q141481273"
+ },
+ {
+  "ids": {
+   "igdb": "little-incrementisle",
+   "steam": "4877110"
+  },
+  "label_en": "Little Incrementisle",
+  "wikidata": "Q142313273"
+ },
+ {
+  "ids": {
+   "igdb": "ball-picker-clean-up-the-golf-yard",
+   "steam": "5035380"
+  },
+  "label_en": "Ball Picker: Clean Up the Golf Yard",
+  "wikidata": "Q142314273"
  }
 ]

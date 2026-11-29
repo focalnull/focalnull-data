@@ -1018,6 +1018,14 @@
  },
  {
   "ids": {
+   "igdb": "the-office-type",
+   "steam": "1408090"
+  },
+  "label_en": "The Office Type",
+  "wikidata": "Q134990169"
+ },
+ {
+  "ids": {
    "igdb": "chaos-chain",
    "mobygames": "182670",
    "steam": "1536730"
@@ -1066,6 +1074,14 @@
   },
   "label_en": "Castrum Novum VR - Life in a Roman colony",
   "wikidata": "Q135018169"
+ },
+ {
+  "ids": {
+   "igdb": "apocalypse-factory",
+   "steam": "2091150"
+  },
+  "label_en": "Apocalypse Factory",
+  "wikidata": "Q135019169"
  },
  {
   "ids": {
@@ -1148,6 +1164,14 @@
   },
   "label_en": "Duel of Honor",
   "wikidata": "Q135044169"
+ },
+ {
+  "ids": {
+   "igdb": "plinio-needs-a-hand",
+   "steam": "2671760"
+  },
+  "label_en": "Plinio Needs a Hand",
+  "wikidata": "Q135045169"
  },
  {
   "ids": {
@@ -1280,6 +1304,14 @@
  },
  {
   "ids": {
+   "igdb": "the-curse-of-tethria",
+   "steam": "3726380"
+  },
+  "label_en": "The Curse of Tethria",
+  "wikidata": "Q135080169"
+ },
+ {
+  "ids": {
    "steam": "1898830"
   },
   "label_en": "VBridger",
@@ -1329,5 +1361,13 @@
   },
   "label_en": "The Escapists 3",
   "wikidata": "Q141696169"
+ },
+ {
+  "ids": {
+   "igdb": "love-and-sex-second-base--1",
+   "steam": "1264710"
+  },
+  "label_en": "Love & Sex: Second Base",
+  "wikidata": "Q142313169"
  }
 ]

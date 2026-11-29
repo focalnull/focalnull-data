@@ -474,6 +474,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "138182",
+   "igdb": "efootball-2022",
+   "metacritic": "efootball-2024",
+   "steam": "1665460"
+  },
+  "label_en": "eFootball",
+  "wikidata": "Q120670173"
+ },
+ {
+  "ids": {
    "howlongtobeat": "41618",
    "igdb": "sora",
    "metacritic": "sora",
@@ -1096,6 +1106,14 @@
  },
  {
   "ids": {
+   "igdb": "city-defense-z",
+   "steam": "2635500"
+  },
+  "label_en": "City Defense Z",
+  "wikidata": "Q135044173"
+ },
+ {
+  "ids": {
    "igdb": "skyline-sprint-turbo-tracks",
    "steam": "2702810"
   },
@@ -1171,6 +1189,14 @@
  },
  {
   "ids": {
+   "igdb": "greedy-darts",
+   "steam": "3212590"
+  },
+  "label_en": "Greedy Darts",
+  "wikidata": "Q135062173"
+ },
+ {
+  "ids": {
    "igdb": "retro-runner",
    "steam": "3245090"
   },
@@ -1184,6 +1210,14 @@
   },
   "label_en": "Rabbit Trail",
   "wikidata": "Q135071173"
+ },
+ {
+  "ids": {
+   "igdb": "mau-squared",
+   "steam": "3402390"
+  },
+  "label_en": "Mau Squared",
+  "wikidata": "Q135072173"
  },
  {
   "ids": {
@@ -1208,6 +1242,14 @@
   },
   "label_en": "Witch Hazel",
   "wikidata": "Q135075173"
+ },
+ {
+  "ids": {
+   "igdb": "yumis-adventure",
+   "steam": "3550270"
+  },
+  "label_en": "Yumi's Adventure",
+  "wikidata": "Q135076173"
  },
  {
   "ids": {
@@ -1297,5 +1339,21 @@
   },
   "label_en": "Loner Dog: Snuff Puppy Carnage Society",
   "wikidata": "Q141515173"
+ },
+ {
+  "ids": {
+   "igdb": "a-game-about-chopping-trees",
+   "steam": "4512570"
+  },
+  "label_en": "A Game About Chopping Trees",
+  "wikidata": "Q142313173"
+ },
+ {
+  "ids": {
+   "igdb": "pone",
+   "steam": "3922920"
+  },
+  "label_en": "Pone",
+  "wikidata": "Q142314173"
  }
 ]

@@ -909,6 +909,17 @@
  },
  {
   "ids": {
+   "gog": "game/undead_west",
+   "howlongtobeat": "138607",
+   "igdb": "undead-west",
+   "metacritic": "undead-west",
+   "steam": "2527880"
+  },
+  "label_en": "Undead West",
+  "wikidata": "Q124518580"
+ },
+ {
+  "ids": {
    "gog": "game/baladins",
    "howlongtobeat": "129863",
    "igdb": "baladins",
@@ -1034,6 +1045,14 @@
  },
  {
   "ids": {
+   "igdb": "morgenstern",
+   "steam": "1627210"
+  },
+  "label_en": "Morgenstern",
+  "wikidata": "Q134994580"
+ },
+ {
+  "ids": {
    "igdb": "timore-remake",
    "steam": "2150970"
   },
@@ -1075,6 +1094,14 @@
   },
   "label_en": "Dimension Dash",
   "wikidata": "Q135020580"
+ },
+ {
+  "ids": {
+   "igdb": "eternity-egg",
+   "steam": "1670690"
+  },
+  "label_en": "Eternity Egg",
+  "wikidata": "Q135022580"
  },
  {
   "ids": {
@@ -1141,6 +1168,14 @@
  },
  {
   "ids": {
+   "igdb": "toi-2-attack",
+   "steam": "2610040"
+  },
+  "label_en": "Toi 2 Attack",
+  "wikidata": "Q135043580"
+ },
+ {
+  "ids": {
    "howlongtobeat": "162583",
    "igdb": "super-puzzled-cat",
    "mobygames": "239882",
@@ -1199,6 +1234,14 @@
  },
  {
   "ids": {
+   "igdb": "fight-life-vanguard",
+   "steam": "2927700"
+  },
+  "label_en": "Fight Life: Vanguard",
+  "wikidata": "Q135052580"
+ },
+ {
+  "ids": {
    "epic": "phoenix-contract-9c8c33",
    "igdb": "phoenix-contract",
    "steam": "2989670"
@@ -1225,11 +1268,27 @@
  },
  {
   "ids": {
+   "igdb": "eclipse-below",
+   "steam": "3106690"
+  },
+  "label_en": "Eclipse Below",
+  "wikidata": "Q135058580"
+ },
+ {
+  "ids": {
    "igdb": "compactory",
    "steam": "3137310"
   },
   "label_en": "Compactory",
   "wikidata": "Q135059580"
+ },
+ {
+  "ids": {
+   "igdb": "rhyolite",
+   "steam": "3195990"
+  },
+  "label_en": "Rhyolite",
+  "wikidata": "Q135061580"
  },
  {
   "ids": {
@@ -1246,6 +1305,14 @@
   },
   "label_en": "Soli-tair-ror",
   "wikidata": "Q135063580"
+ },
+ {
+  "ids": {
+   "igdb": "psychic-kung-fu-master",
+   "steam": "3313720"
+  },
+  "label_en": "Psychic Kung Fu Master",
+  "wikidata": "Q135065580"
  },
  {
   "ids": {
@@ -1360,5 +1427,22 @@
   },
   "label_en": "Lovely Anime Puzzle: Easter",
   "wikidata": "Q141481580"
+ },
+ {
+  "ids": {
+   "igdb": "can-i-come-in",
+   "steam": "4969200"
+  },
+  "label_en": "Can I Come In?",
+  "wikidata": "Q142314580"
+ },
+ {
+  "ids": {
+   "gog": "game/yoru_ga_kuru_square_of_the_moon_remastered",
+   "igdb": "yoru-ga-kuru-square-of-the-moon-remastered",
+   "steam": "2901150"
+  },
+  "label_en": "Yoru ga Kuru!: Square of the Moon - Remastered",
+  "wikidata": "Q142317580"
  }
 ]

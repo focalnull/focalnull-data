@@ -1122,6 +1122,14 @@
  },
  {
   "ids": {
+   "igdb": "deck-of-treads",
+   "steam": "3321160"
+  },
+  "label_en": "Deck of Treads",
+  "wikidata": "Q135065819"
+ },
+ {
+  "ids": {
    "mobygames": "243059",
    "steam": "3391270"
   },
@@ -1135,6 +1143,23 @@
   },
   "label_en": "Fantasy Quest Realm Survival",
   "wikidata": "Q135072819"
+ },
+ {
+  "ids": {
+   "igdb": "shadows-of-memory-ll",
+   "steam": "3454930"
+  },
+  "label_en": "Shadows Of Memory ll",
+  "wikidata": "Q135073819"
+ },
+ {
+  "ids": {
+   "igdb": "100-zombie-cats",
+   "mobygames": "245544",
+   "steam": "3495050"
+  },
+  "label_en": "100 Zombie Cats",
+  "wikidata": "Q135074819"
  },
  {
   "ids": {
@@ -1167,6 +1192,14 @@
   },
   "label_en": "Meaning Of Flower",
   "wikidata": "Q135078819"
+ },
+ {
+  "ids": {
+   "igdb": "fluffy-kitchen-saga",
+   "steam": "3706590"
+  },
+  "label_en": "Fluffy Kitchen Saga",
+  "wikidata": "Q135079819"
  },
  {
   "ids": {
@@ -1239,6 +1272,15 @@
   "wikidata": "Q136373819"
  },
  {
+  "ids": {
+   "igdb": "metro-gravity",
+   "pcgamingwiki": "Metro_Gravity",
+   "steam": "2986450"
+  },
+  "label_en": "Metro Gravity",
+  "wikidata": "Q137362819"
+ },
+ {
   "label_en": "HackShield in the Class",
   "wikidata": "Q138331819"
  },
@@ -1272,5 +1314,13 @@
   },
   "label_en": "Dark-Sat",
   "wikidata": "Q141626819"
+ },
+ {
+  "ids": {
+   "igdb": "xol-space-mech-wars",
+   "steam": "3123770"
+  },
+  "label_en": "XOL: Space Mech Wars",
+  "wikidata": "Q142317819"
  }
 ]

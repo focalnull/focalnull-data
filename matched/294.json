@@ -1064,6 +1064,14 @@
  },
  {
   "ids": {
+   "igdb": "seeing-red--1",
+   "steam": "3127240"
+  },
+  "label_en": "Seeing Red",
+  "wikidata": "Q135059294"
+ },
+ {
+  "ids": {
    "igdb": "mudrunner-vr",
    "steam": "3188340"
   },
@@ -1111,6 +1119,14 @@
   },
   "label_en": "College Escape",
   "wikidata": "Q135077294"
+ },
+ {
+  "ids": {
+   "igdb": "dimensional-gates",
+   "steam": "3636130"
+  },
+  "label_en": "Dimensional Gates",
+  "wikidata": "Q135078294"
  },
  {
   "ids": {
@@ -1182,5 +1198,29 @@
   },
   "label_en": "Marked for Mayhem",
   "wikidata": "Q141581294"
+ },
+ {
+  "ids": {
+   "igdb": "wielders-of-the-essence",
+   "steam": "3546610"
+  },
+  "label_en": "Wielders of the Essence",
+  "wikidata": "Q142313294"
+ },
+ {
+  "ids": {
+   "igdb": "erma-the-game",
+   "steam": "4150180"
+  },
+  "label_en": "Erma: The Game",
+  "wikidata": "Q142314294"
+ },
+ {
+  "ids": {
+   "igdb": "obsessed-night-shift",
+   "steam": "3831660"
+  },
+  "label_en": "Obsessed: Night Shift",
+  "wikidata": "Q142316294"
  }
 ]

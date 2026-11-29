@@ -1102,6 +1102,14 @@
  },
  {
   "ids": {
+   "igdb": "jurassic-architect",
+   "steam": "1737370"
+  },
+  "label_en": "Jurassic Architect",
+  "wikidata": "Q135023657"
+ },
+ {
+  "ids": {
    "gog": "game/glowing_stones_heroes_awakening",
    "igdb": "glowing-stones-heroes-awakening",
    "steam": "2262220"
@@ -1159,6 +1167,14 @@
   },
   "label_en": "Cosmic Clash",
   "wikidata": "Q135033657"
+ },
+ {
+  "ids": {
+   "igdb": "halchemist",
+   "steam": "2571730"
+  },
+  "label_en": "Halchemist",
+  "wikidata": "Q135042657"
  },
  {
   "ids": {
@@ -1269,6 +1285,14 @@
  },
  {
   "ids": {
+   "igdb": "skeleseller",
+   "steam": "3226210"
+  },
+  "label_en": "Skeleseller",
+  "wikidata": "Q135062657"
+ },
+ {
+  "ids": {
    "igdb": "octopticom-3d",
    "steam": "3316580"
   },
@@ -1284,11 +1308,35 @@
  },
  {
   "ids": {
+   "igdb": "impartial",
+   "steam": "3420000"
+  },
+  "label_en": "Impartial",
+  "wikidata": "Q135072657"
+ },
+ {
+  "ids": {
+   "igdb": "gears-of-glory",
+   "steam": "3450120"
+  },
+  "label_en": "Gears of Glory",
+  "wikidata": "Q135073657"
+ },
+ {
+  "ids": {
    "igdb": "juggling",
    "steam": "3488800"
   },
   "label_en": "Juggling",
   "wikidata": "Q135074657"
+ },
+ {
+  "ids": {
+   "igdb": "corot",
+   "steam": "3527920"
+  },
+  "label_en": "CoRoT",
+  "wikidata": "Q135075657"
  },
  {
   "ids": {
@@ -1391,5 +1439,21 @@
   },
   "label_en": "Bad Ice-Cream Resort",
   "wikidata": "Q142088657"
+ },
+ {
+  "ids": {
+   "igdb": "beatercore",
+   "steam": "3711050"
+  },
+  "label_en": "BeaterCore",
+  "wikidata": "Q142313657"
+ },
+ {
+  "ids": {
+   "igdb": "elven-love",
+   "steam": "798590"
+  },
+  "label_en": "Elven Love",
+  "wikidata": "Q142316657"
  }
 ]

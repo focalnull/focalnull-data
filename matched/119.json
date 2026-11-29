@@ -285,7 +285,7 @@
    "igdb": "hungry-shark-world",
    "mobygames": "96704"
   },
-  "label_en": "Hungry Shark World",
+  "label_en": "Bastián Cordoba",
   "wikidata": "Q24037119"
  },
  {
@@ -1043,6 +1043,14 @@
  },
  {
   "ids": {
+   "igdb": "akayo-therapy",
+   "steam": "2227870"
+  },
+  "label_en": "Akayo Therapy",
+  "wikidata": "Q135016119"
+ },
+ {
+  "ids": {
    "igdb": "platboarder",
    "steam": "2050210"
   },
@@ -1244,6 +1252,14 @@
  },
  {
   "ids": {
+   "igdb": "sizzle-and-stack",
+   "steam": "3629080"
+  },
+  "label_en": "Sizzle & Stack",
+  "wikidata": "Q135078119"
+ },
+ {
+  "ids": {
    "igdb": "ascension-of-the-dead",
    "steam": "3723580"
   },
@@ -1282,6 +1298,15 @@
  },
  {
   "ids": {
+   "igdb": "you-know-the-drill--1",
+   "pcgamingwiki": "You_Know_The_Drill",
+   "steam": "3833760"
+  },
+  "label_en": "You Know The Drill",
+  "wikidata": "Q140180119"
+ },
+ {
+  "ids": {
    "igdb": "hentai-world-slice",
    "steam": "3530080"
   },
@@ -1296,5 +1321,29 @@
   },
   "label_en": "Hidden Hijinks: No Cats in the Orgy, Please!",
   "wikidata": "Q141481119"
+ },
+ {
+  "ids": {
+   "igdb": "lichtung",
+   "steam": "4407100"
+  },
+  "label_en": "Lichtung",
+  "wikidata": "Q141482119"
+ },
+ {
+  "ids": {
+   "igdb": "lost-wiki-kozlovka",
+   "steam": "4018950"
+  },
+  "label_en": "Lost Wiki: Kozlovka",
+  "wikidata": "Q142313119"
+ },
+ {
+  "ids": {
+   "igdb": "sex-king-from-rags-to-sexcess",
+   "steam": "4467560"
+  },
+  "label_en": "Sex King: From Rags to Sexcess",
+  "wikidata": "Q142314119"
  }
 ]

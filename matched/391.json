@@ -1102,6 +1102,14 @@
  },
  {
   "ids": {
+   "igdb": "retro-drive",
+   "steam": "2142380"
+  },
+  "label_en": "Retro Drive: Revamped",
+  "wikidata": "Q135014391"
+ },
+ {
+  "ids": {
    "igdb": "box-rush-2-ice-worlds",
    "steam": "1988880"
   },
@@ -1191,6 +1199,14 @@
  },
  {
   "ids": {
+   "igdb": "runeomicon",
+   "steam": "3160570"
+  },
+  "label_en": "Runeomicon",
+  "wikidata": "Q135060391"
+ },
+ {
+  "ids": {
    "steam": "3217980"
   },
   "label_en": "SurvivalWorld",
@@ -1211,6 +1227,14 @@
   },
   "label_en": "horrher",
   "wikidata": "Q135066391"
+ },
+ {
+  "ids": {
+   "igdb": "midio",
+   "steam": "3378950"
+  },
+  "label_en": "MiDiO!",
+  "wikidata": "Q135071391"
  },
  {
   "ids": {
@@ -1242,6 +1266,24 @@
   },
   "label_en": "Fallen Vestige",
   "wikidata": "Q135075391"
+ },
+ {
+  "ids": {
+   "igdb": "backseat-drivers",
+   "mobygames": "248960",
+   "pcgamingwiki": "Backseat_Drivers",
+   "steam": "3558400"
+  },
+  "label_en": "Backseat Drivers",
+  "wikidata": "Q135076391"
+ },
+ {
+  "ids": {
+   "igdb": "last-wave",
+   "steam": "3598040"
+  },
+  "label_en": "Last Wave",
+  "wikidata": "Q135077391"
  },
  {
   "ids": {
@@ -1332,5 +1374,13 @@
   },
   "label_en": "Nano Flat Owner",
   "wikidata": "Q141481391"
+ },
+ {
+  "ids": {
+   "igdb": "mafia-queens",
+   "steam": "4193390"
+  },
+  "label_en": "Mafia Queens",
+  "wikidata": "Q142313391"
  }
 ]

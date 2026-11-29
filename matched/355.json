@@ -870,6 +870,14 @@
  },
  {
   "ids": {
+   "igdb": "thiefs-shelter",
+   "steam": "1430930"
+  },
+  "label_en": "Thief's Shelter",
+  "wikidata": "Q134990355"
+ },
+ {
+  "ids": {
    "igdb": "wall-street-bets",
    "mobygames": "159914",
    "steam": "1545970"
@@ -1043,6 +1051,14 @@
  },
  {
   "ids": {
+   "igdb": "hillbilly-hellfire",
+   "steam": "2920890"
+  },
+  "label_en": "HillbillyHellfire",
+  "wikidata": "Q135052355"
+ },
+ {
+  "ids": {
    "igdb": "show-me-how-to-live",
    "steam": "2951920"
   },
@@ -1145,6 +1161,22 @@
   },
   "label_en": "New Year Home",
   "wikidata": "Q135073355"
+ },
+ {
+  "ids": {
+   "igdb": "melodic-mage",
+   "steam": "3515490"
+  },
+  "label_en": "Melodic Mage",
+  "wikidata": "Q135075355"
+ },
+ {
+  "ids": {
+   "igdb": "whotfire",
+   "steam": "3596610"
+  },
+  "label_en": "Whotfire",
+  "wikidata": "Q135077355"
  },
  {
   "ids": {

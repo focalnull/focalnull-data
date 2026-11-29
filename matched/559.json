@@ -1133,6 +1133,14 @@
  },
  {
   "ids": {
+   "igdb": "era-one",
+   "steam": "2509200"
+  },
+  "label_en": "ERA ONE",
+  "wikidata": "Q135033559"
+ },
+ {
+  "ids": {
    "igdb": "gloves-on",
    "steam": "2567880"
   },
@@ -1145,6 +1153,14 @@
   },
   "label_en": "The Witch's Cauldron Prologue",
   "wikidata": "Q135046559"
+ },
+ {
+  "ids": {
+   "igdb": "strashna-2",
+   "steam": "2756580"
+  },
+  "label_en": "Strashna 2",
+  "wikidata": "Q135047559"
  },
  {
   "ids": {
@@ -1241,6 +1257,14 @@
   },
   "label_en": "Space Menace 2",
   "wikidata": "Q135059559"
+ },
+ {
+  "ids": {
+   "igdb": "fishing-mega-game",
+   "steam": "3223510"
+  },
+  "label_en": "Fishing Mega-Game",
+  "wikidata": "Q135062559"
  },
  {
   "ids": {
@@ -1354,5 +1378,21 @@
   },
   "label_en": "Balak City",
   "wikidata": "Q142234559"
+ },
+ {
+  "ids": {
+   "igdb": "call-of-girls",
+   "steam": "4128590"
+  },
+  "label_en": "Call of Girls",
+  "wikidata": "Q142313559"
+ },
+ {
+  "ids": {
+   "igdb": "maru-expedition-we-can-fly",
+   "steam": "3818230"
+  },
+  "label_en": "Maru Expedition: We Can Fly",
+  "wikidata": "Q142314559"
  }
 ]

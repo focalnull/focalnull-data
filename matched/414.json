@@ -50,7 +50,7 @@
   "ids": {
    "mobygames": "165512"
   },
-  "label_en": "Arena",
+  "label_en": "Dofus Arena",
   "wikidata": "Q3098414"
  },
  {
@@ -968,6 +968,14 @@
  },
  {
   "ids": {
+   "igdb": "barely-working",
+   "steam": "2241000"
+  },
+  "label_en": "Barely Working",
+  "wikidata": "Q135016414"
+ },
+ {
+  "ids": {
    "igdb": "floor-is-lava--1",
    "steam": "2065860"
   },
@@ -1126,6 +1134,14 @@
  },
  {
   "ids": {
+   "igdb": "twelves-shadow",
+   "steam": "3478590"
+  },
+  "label_en": "Twelves:Shadow",
+  "wikidata": "Q135074414"
+ },
+ {
+  "ids": {
    "igdb": "hungrities",
    "steam": "3560280"
   },
@@ -1154,6 +1170,16 @@
  },
  {
   "ids": {
+   "gog": "game/mole",
+   "igdb": "mole--4",
+   "pcgamingwiki": "Mole",
+   "steam": "4064510"
+  },
+  "label_en": "Mole",
+  "wikidata": "Q141303414"
+ },
+ {
+  "ids": {
    "igdb": "civil-purgatory",
    "steam": "3902690"
   },
@@ -1167,5 +1193,21 @@
   },
   "label_en": "Niph",
   "wikidata": "Q141481414"
+ },
+ {
+  "ids": {
+   "igdb": "shelve-the-potions",
+   "steam": "4928820"
+  },
+  "label_en": "Shelve the Potions!",
+  "wikidata": "Q142313414"
+ },
+ {
+  "ids": {
+   "igdb": "zombie-city-together",
+   "steam": "4888720"
+  },
+  "label_en": "Zombie City Together",
+  "wikidata": "Q142317414"
  }
 ]

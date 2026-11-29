@@ -285,7 +285,7 @@
   "wikidata": "Q107317077"
  },
  {
-  "label_en": "Kashimashi: Girl Meets Girl Hajimete no Natsu Monogatari",
+  "label_en": "Kashimashi: Girl Meets Girl – Hajimete no Natsu Monogatari",
   "wikidata": "Q107350077"
  },
  {
@@ -1070,6 +1070,14 @@
  },
  {
   "ids": {
+   "igdb": "mischief",
+   "steam": "2844360"
+  },
+  "label_en": "Mischief",
+  "wikidata": "Q135050077"
+ },
+ {
+  "ids": {
    "igdb": "skuf-backrooms",
    "steam": "2911290"
   },
@@ -1083,6 +1091,14 @@
   },
   "label_en": "Better With A Friend",
   "wikidata": "Q135053077"
+ },
+ {
+  "ids": {
+   "igdb": "the-whittled-horse",
+   "steam": "3062450"
+  },
+  "label_en": "The Whittled Horse",
+  "wikidata": "Q135057077"
  },
  {
   "ids": {
@@ -1160,6 +1176,14 @@
  },
  {
   "ids": {
+   "igdb": "holder-of-place",
+   "steam": "3464970"
+  },
+  "label_en": "Holder of Place",
+  "wikidata": "Q135074077"
+ },
+ {
+  "ids": {
    "igdb": "flowcity-builder",
    "steam": "3721590"
   },
@@ -1224,5 +1248,21 @@
   },
   "label_en": "The Legend of Mala Tokmachka",
   "wikidata": "Q141482077"
+ },
+ {
+  "ids": {
+   "igdb": "master-healer-kale-with-useless-party",
+   "steam": "4634490"
+  },
+  "label_en": "Master Healer Kale With Useless Party",
+  "wikidata": "Q142313077"
+ },
+ {
+  "ids": {
+   "igdb": "nitroglycerine",
+   "steam": "3759140"
+  },
+  "label_en": "Nitroglycerine!",
+  "wikidata": "Q142316077"
  }
 ]

@@ -753,6 +753,15 @@
  },
  {
   "ids": {
+   "igdb": "bomberhit",
+   "metacritic": "bomberhit",
+   "steam": "3006670"
+  },
+  "label_en": "BomberHit",
+  "wikidata": "Q126179095"
+ },
+ {
+  "ids": {
    "igdb": "astral-druids",
    "mobygames": "216444",
    "steam": "2702220"
@@ -839,6 +848,14 @@
   },
   "label_en": "Crisis Arcana",
   "wikidata": "Q134990095"
+ },
+ {
+  "ids": {
+   "igdb": "one-rainy-night",
+   "steam": "1530190"
+  },
+  "label_en": "One Rainy Night",
+  "wikidata": "Q134991095"
  },
  {
   "ids": {
@@ -1034,6 +1051,23 @@
  },
  {
   "ids": {
+   "igdb": "mystic-explorer",
+   "steam": "3151420"
+  },
+  "label_en": "Mystic Explorer",
+  "wikidata": "Q135060095"
+ },
+ {
+  "ids": {
+   "igdb": "av-director-life",
+   "mobygames": "248580",
+   "steam": "3181220"
+  },
+  "label_en": "AV Director Life!",
+  "wikidata": "Q135061095"
+ },
+ {
+  "ids": {
    "howlongtobeat": "166941",
    "igdb": "stage-cleared",
    "steam": "3209860"
@@ -1060,11 +1094,28 @@
  },
  {
   "ids": {
+   "igdb": "kingdom-ascension",
+   "steam": "3330160"
+  },
+  "label_en": "Kingdom Ascension",
+  "wikidata": "Q135066095"
+ },
+ {
+  "ids": {
    "igdb": "watermelon-simulator",
    "steam": "3361220"
   },
   "label_en": "Watermelon Simulator",
   "wikidata": "Q135067095"
+ },
+ {
+  "ids": {
+   "igdb": "loki-the-lynx",
+   "mobygames": "252001",
+   "steam": "3369250"
+  },
+  "label_en": "Loki The Lynx",
+  "wikidata": "Q135071095"
  },
  {
   "ids": {
@@ -1114,6 +1165,14 @@
   },
   "label_en": "Zero Gravity Heroes",
   "wikidata": "Q135078095"
+ },
+ {
+  "ids": {
+   "igdb": "sherman-commander",
+   "steam": "1451050"
+  },
+  "label_en": "Sherman Commander",
+  "wikidata": "Q135081095"
  },
  {
   "ids": {
@@ -1171,5 +1230,29 @@
   },
   "label_en": "Box of Broken Nails",
   "wikidata": "Q141481095"
+ },
+ {
+  "ids": {
+   "igdb": "shiina-takis-decameron",
+   "steam": "3269960"
+  },
+  "label_en": "Shiina Taki's Decameron",
+  "wikidata": "Q142312095"
+ },
+ {
+  "ids": {
+   "igdb": "outhold",
+   "steam": "3767740"
+  },
+  "label_en": "Outhold",
+  "wikidata": "Q142313095"
+ },
+ {
+  "ids": {
+   "igdb": "once10",
+   "steam": "1009950"
+  },
+  "label_en": "Once10",
+  "wikidata": "Q142317095"
  }
 ]

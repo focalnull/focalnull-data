@@ -1049,6 +1049,14 @@
  },
  {
   "ids": {
+   "igdb": "dark-memories-prologue",
+   "steam": "2725230"
+  },
+  "label_en": "Dark Memories: Prologue",
+  "wikidata": "Q135046801"
+ },
+ {
+  "ids": {
    "igdb": "summer-nightmare--1",
    "steam": "2867970"
   },
@@ -1109,6 +1117,23 @@
  },
  {
   "ids": {
+   "igdb": "bad-dream-afterlife",
+   "pcgamingwiki": "Bad_Dream:_Afterlife",
+   "steam": "3202410"
+  },
+  "label_en": "Bad Dream: Afterlife",
+  "wikidata": "Q135061801"
+ },
+ {
+  "ids": {
+   "igdb": "kitty-loves-birds",
+   "steam": "3230860"
+  },
+  "label_en": "Kitty Loves Birds",
+  "wikidata": "Q135062801"
+ },
+ {
+  "ids": {
    "igdb": "firelore-short-tales",
    "steam": "3289270"
   },
@@ -1122,6 +1147,14 @@
   },
   "label_en": "Specter: The Battle of the Mind",
   "wikidata": "Q135066801"
+ },
+ {
+  "ids": {
+   "igdb": "schoolboy-escape-2-village",
+   "steam": "3454570"
+  },
+  "label_en": "Schoolboy Escape 2: Village",
+  "wikidata": "Q135073801"
  },
  {
   "ids": {
@@ -1219,5 +1252,21 @@
   },
   "label_en": "Solitaire Deck",
   "wikidata": "Q141481801"
+ },
+ {
+  "ids": {
+   "igdb": "wuxia-master",
+   "steam": "933300"
+  },
+  "label_en": "Wuxia Master",
+  "wikidata": "Q142313801"
+ },
+ {
+  "ids": {
+   "igdb": "a-night-with-brazilian-waifu--1",
+   "steam": "3629180"
+  },
+  "label_en": "A Night With: Brazilian Waifu",
+  "wikidata": "Q142316801"
  }
 ]

@@ -968,11 +968,27 @@
  },
  {
   "ids": {
+   "igdb": "anime-angels-feat-tomozero",
+   "steam": "2529620"
+  },
+  "label_en": "Anime Angels (feat. Tomozero)",
+  "wikidata": "Q135034416"
+ },
+ {
+  "ids": {
    "igdb": "deadlocked--2",
    "steam": "2562100"
   },
   "label_en": "Deadlocked",
   "wikidata": "Q135042416"
+ },
+ {
+  "ids": {
+   "igdb": "global-magnates-shipping-tycoon",
+   "steam": "2644590"
+  },
+  "label_en": "Global Magnates: Shipping Tycoon",
+  "wikidata": "Q135044416"
  },
  {
   "ids": {
@@ -1013,6 +1029,14 @@
   },
   "label_en": "Aard and Wyzz: The rise of minions",
   "wikidata": "Q135054416"
+ },
+ {
+  "ids": {
+   "igdb": "haifa",
+   "steam": "3009970"
+  },
+  "label_en": "Haifa",
+  "wikidata": "Q135055416"
  },
  {
   "ids": {
@@ -1138,6 +1162,14 @@
  },
  {
   "ids": {
+   "igdb": "beneath-the-quiet-where-it-ends",
+   "steam": "3747400"
+  },
+  "label_en": "Beneath the Quiet: Where It Ends",
+  "wikidata": "Q135080416"
+ },
+ {
+  "ids": {
    "igdb": "hentai-miko--1",
    "steam": "2326840"
   },
@@ -1186,5 +1218,29 @@
   },
   "label_en": "BarrelBots",
   "wikidata": "Q141481416"
+ },
+ {
+  "ids": {
+   "igdb": "angels-online-global",
+   "steam": "4018020"
+  },
+  "label_en": "Angels Online Global",
+  "wikidata": "Q142313416"
+ },
+ {
+  "ids": {
+   "igdb": "frog-climb",
+   "steam": "4584940"
+  },
+  "label_en": "Frog Climb",
+  "wikidata": "Q142316416"
+ },
+ {
+  "ids": {
+   "igdb": "kimono-girls",
+   "steam": "1139140"
+  },
+  "label_en": "Kimono Girls",
+  "wikidata": "Q142317416"
  }
 ]

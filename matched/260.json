@@ -891,11 +891,28 @@
  },
  {
   "ids": {
+   "igdb": "a-fox-tale",
+   "steam": "1371570"
+  },
+  "label_en": "A Fox Tale",
+  "wikidata": "Q134981260"
+ },
+ {
+  "ids": {
    "igdb": "air-fleet",
    "steam": "1421380"
   },
   "label_en": "Air Fleet",
   "wikidata": "Q134990260"
+ },
+ {
+  "ids": {
+   "igdb": "ultimate-theater-simulator",
+   "pcgamingwiki": "Ultimate_Theater_Simulator",
+   "steam": "1541370"
+  },
+  "label_en": "Ultimate Theater Simulator",
+  "wikidata": "Q134991260"
  },
  {
   "ids": {
@@ -929,6 +946,14 @@
   },
   "label_en": "INCOMER",
   "wikidata": "Q135019260"
+ },
+ {
+  "ids": {
+   "igdb": "toroban",
+   "steam": "1961850"
+  },
+  "label_en": "Toroban",
+  "wikidata": "Q135022260"
  },
  {
   "ids": {
@@ -998,10 +1023,28 @@
  },
  {
   "ids": {
+   "howlongtobeat": "156367",
+   "igdb": "fear-the-timeloop",
+   "pcgamingwiki": "Fear_the_Timeloop",
+   "steam": "2918090"
+  },
+  "label_en": "Fear The Timeloop",
+  "wikidata": "Q135052260"
+ },
+ {
+  "ids": {
    "steam": "2980320"
   },
   "label_en": "Hexwielder",
   "wikidata": "Q135054260"
+ },
+ {
+  "ids": {
+   "igdb": "broken-aperture",
+   "steam": "3067970"
+  },
+  "label_en": "Broken Aperture",
+  "wikidata": "Q135057260"
  },
  {
   "ids": {
@@ -1021,6 +1064,15 @@
  },
  {
   "ids": {
+   "epic": "hoomanz-c5c063",
+   "igdb": "hoomanz",
+   "steam": "3156450"
+  },
+  "label_en": "Hoomanz!",
+  "wikidata": "Q135060260"
+ },
+ {
+  "ids": {
    "howlongtobeat": "165148",
    "igdb": "their-navy-is-their-doom",
    "steam": "3186930"
@@ -1035,6 +1087,14 @@
   },
   "label_en": "Chores in the Night",
   "wikidata": "Q135062260"
+ },
+ {
+  "ids": {
+   "igdb": "tin-lord",
+   "steam": "3277010"
+  },
+  "label_en": "Tin Lord",
+  "wikidata": "Q135064260"
  },
  {
   "ids": {
@@ -1100,6 +1160,14 @@
   },
   "label_en": "Shadow Sprinter",
   "wikidata": "Q135078260"
+ },
+ {
+  "ids": {
+   "igdb": "clean-freak-perfect-cook",
+   "steam": "3680040"
+  },
+  "label_en": "Clean Freak! Perfect Cook!",
+  "wikidata": "Q135079260"
  },
  {
   "ids": {
@@ -1178,5 +1246,13 @@
   },
   "label_en": "Lepidarium",
   "wikidata": "Q141481260"
+ },
+ {
+  "ids": {
+   "igdb": "world-of-eggs-idle-adventures",
+   "steam": "3381130"
+  },
+  "label_en": "World of Eggs: Idle Adventures",
+  "wikidata": "Q142314260"
  }
 ]

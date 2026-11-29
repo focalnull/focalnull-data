@@ -917,6 +917,15 @@
  },
  {
   "ids": {
+   "igdb": "space-control",
+   "mobygames": "258434",
+   "steam": "1759150"
+  },
+  "label_en": "Space Control",
+  "wikidata": "Q135023993"
+ },
+ {
+  "ids": {
    "igdb": "meteoric-vr",
    "steam": "1816770"
   },
@@ -938,6 +947,14 @@
   },
   "label_en": "Ascendant's Roguelike",
   "wikidata": "Q135027993"
+ },
+ {
+  "ids": {
+   "igdb": "monster-mop-up--1",
+   "steam": "2451310"
+  },
+  "label_en": "Monster Mop Up",
+  "wikidata": "Q135031993"
  },
  {
   "ids": {
@@ -993,6 +1010,14 @@
  },
  {
   "ids": {
+   "igdb": "sudoku-acres",
+   "steam": "2873860"
+  },
+  "label_en": "Sudoku Acres",
+  "wikidata": "Q135050993"
+ },
+ {
+  "ids": {
    "igdb": "will-i-survive-tonight",
    "steam": "2940420"
   },
@@ -1010,12 +1035,28 @@
  },
  {
   "ids": {
+   "igdb": "wizard-duel",
+   "steam": "3059160"
+  },
+  "label_en": "Wizard Duel",
+  "wikidata": "Q135056993"
+ },
+ {
+  "ids": {
    "igdb": "101-cats-in-shanghai",
    "mobygames": "235251",
    "steam": "3118580"
   },
   "label_en": "101 Cats Hidden in Shanghai",
   "wikidata": "Q135058993"
+ },
+ {
+  "ids": {
+   "igdb": "rana-card",
+   "steam": "3177890"
+  },
+  "label_en": "Rana Card",
+  "wikidata": "Q135060993"
  },
  {
   "ids": {
@@ -1031,6 +1072,14 @@
   },
   "label_en": "Canis Watch",
   "wikidata": "Q135063993"
+ },
+ {
+  "ids": {
+   "igdb": "starsim-battlezone",
+   "steam": "3295350"
+  },
+  "label_en": "StarSim: BattleZone",
+  "wikidata": "Q135064993"
  },
  {
   "ids": {
@@ -1063,6 +1112,14 @@
   },
   "label_en": "Restoring the Past",
   "wikidata": "Q135073993"
+ },
+ {
+  "ids": {
+   "igdb": "upalu-mundi",
+   "steam": "3623200"
+  },
+  "label_en": "Upalu Mundi",
+  "wikidata": "Q135077993"
  },
  {
   "ids": {

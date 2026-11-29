@@ -1097,6 +1097,14 @@
  },
  {
   "ids": {
+   "igdb": "99-managers-futsal-edition",
+   "steam": "3334770"
+  },
+  "label_en": "99 Managers Futsal Edition",
+  "wikidata": "Q135066267"
+ },
+ {
+  "ids": {
    "igdb": "hockey-pong--1",
    "mobygames": "9078",
    "steam": "3374820"
@@ -1111,6 +1119,31 @@
   },
   "label_en": "Bowling Simulator",
   "wikidata": "Q135072267"
+ },
+ {
+  "ids": {
+   "igdb": "ultimate-grandma-simulator",
+   "steam": "3511870"
+  },
+  "label_en": "Ultimate Grandma Simulator",
+  "wikidata": "Q135075267"
+ },
+ {
+  "ids": {
+   "igdb": "i-offered-you-the-crown",
+   "mobygames": "245108",
+   "steam": "3635280"
+  },
+  "label_en": "I Offered You the Crown",
+  "wikidata": "Q135078267"
+ },
+ {
+  "ids": {
+   "igdb": "book-of-fei",
+   "steam": "3733510"
+  },
+  "label_en": "Book of Fei",
+  "wikidata": "Q135080267"
  },
  {
   "ids": {
@@ -1146,5 +1179,29 @@
  {
   "label_en": "Le manoir du comte Frozarda",
   "wikidata": "Q141964267"
+ },
+ {
+  "ids": {
+   "igdb": "lunar-mirror",
+   "steam": "1910790"
+  },
+  "label_en": "Lunar Mirror",
+  "wikidata": "Q142313267"
+ },
+ {
+  "ids": {
+   "igdb": "fish-to-cats-catch-and-feed",
+   "steam": "4051900"
+  },
+  "label_en": "Fish to Cats: Catch & Feed",
+  "wikidata": "Q142314267"
+ },
+ {
+  "ids": {
+   "igdb": "cup-of-ethanol",
+   "steam": "1127360"
+  },
+  "label_en": "Cup of Ethanol",
+  "wikidata": "Q142317267"
  }
 ]

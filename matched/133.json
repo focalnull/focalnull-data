@@ -941,6 +941,14 @@
  },
  {
   "ids": {
+   "igdb": "untrusted-hackers-at-large",
+   "steam": "2508150"
+  },
+  "label_en": "Untrusted: hackers at large",
+  "wikidata": "Q134965133"
+ },
+ {
+  "ids": {
    "howlongtobeat": "146576",
    "igdb": "rebellion-godsoul-awakening",
    "mobygames": "241399",
@@ -1084,6 +1092,14 @@
  },
  {
   "ids": {
+   "igdb": "wonderia",
+   "steam": "2593340"
+  },
+  "label_en": "Wonderia",
+  "wikidata": "Q135043133"
+ },
+ {
+  "ids": {
    "igdb": "black-mountain-kings",
    "steam": "2633460"
   },
@@ -1141,11 +1157,35 @@
  },
  {
   "ids": {
+   "igdb": "shockwave-triggers",
+   "steam": "2912910"
+  },
+  "label_en": "SHOCKWAVE TRIGGERS",
+  "wikidata": "Q135052133"
+ },
+ {
+  "ids": {
+   "igdb": "undead-kingdom-survivors",
+   "steam": "2944350"
+  },
+  "label_en": "Undead Kingdom Survivors",
+  "wikidata": "Q135053133"
+ },
+ {
+  "ids": {
    "igdb": "escape-and-build",
    "steam": "2976230"
   },
   "label_en": "Escape And Build",
   "wikidata": "Q135054133"
+ },
+ {
+  "ids": {
+   "igdb": "kamikaze-empire",
+   "steam": "3031720"
+  },
+  "label_en": "Kamikaze Empire",
+  "wikidata": "Q135056133"
  },
  {
   "ids": {
@@ -1214,11 +1254,52 @@
  },
  {
   "ids": {
+   "igdb": "app-empire-tycoon",
+   "steam": "3468180"
+  },
+  "label_en": "App Empire Tycoon",
+  "wikidata": "Q135074133"
+ },
+ {
+  "ids": {
    "igdb": "million-clicker",
    "steam": "3507390"
   },
   "label_en": "Million Clicker",
   "wikidata": "Q135075133"
+ },
+ {
+  "ids": {
+   "igdb": "terrors-to-unveil-day-off",
+   "steam": "3587490"
+  },
+  "label_en": "Terrors to Unveil - Day Off",
+  "wikidata": "Q135077133"
+ },
+ {
+  "ids": {
+   "igdb": "prototype-juan-a-tale-of-two-mundos",
+   "steam": "3629490"
+  },
+  "label_en": "Prototype Juan: A Tale of Two Mundos",
+  "wikidata": "Q135078133"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "176412",
+   "igdb": "how-to-train-your-cock",
+   "steam": "3673060"
+  },
+  "label_en": "How to Train Your Cock",
+  "wikidata": "Q135079133"
+ },
+ {
+  "ids": {
+   "igdb": "delivery-service-courier",
+   "steam": "3723970"
+  },
+  "label_en": "Delivery Service : Courier",
+  "wikidata": "Q135080133"
  },
  {
   "ids": {
@@ -1287,5 +1368,29 @@
  {
   "label_en": "LunaReverse",
   "wikidata": "Q142153133"
+ },
+ {
+  "ids": {
+   "igdb": "bongo-waifu",
+   "steam": "3861430"
+  },
+  "label_en": "Bongo Waifu",
+  "wikidata": "Q142313133"
+ },
+ {
+  "ids": {
+   "igdb": "caloriemate-liquid-for-game-creators",
+   "steam": "3156040"
+  },
+  "label_en": "CalorieMate Liquid for Game Creators",
+  "wikidata": "Q142314133"
+ },
+ {
+  "ids": {
+   "igdb": "desktop-pals",
+   "steam": "2614720"
+  },
+  "label_en": "Desktop Pals",
+  "wikidata": "Q142317133"
  }
 ]

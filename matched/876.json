@@ -1158,6 +1158,14 @@
  },
  {
   "ids": {
+   "igdb": "cumrooms",
+   "steam": "3114500"
+  },
+  "label_en": "Cumrooms",
+  "wikidata": "Q135058876"
+ },
+ {
+  "ids": {
    "epic": "texas-holdem-poker-pokerist-2a447c",
    "howlongtobeat": "159346",
    "igdb": "texas-holdem-poker-pokerist",
@@ -1165,6 +1173,14 @@
   },
   "label_en": "Texas Hold'em Poker: Pokerist",
   "wikidata": "Q135060876"
+ },
+ {
+  "ids": {
+   "igdb": "county-of-fortune",
+   "steam": "3204330"
+  },
+  "label_en": "County of Fortune",
+  "wikidata": "Q135061876"
  },
  {
   "ids": {
@@ -1188,6 +1204,14 @@
   },
   "label_en": "Last Shift",
   "wikidata": "Q135065876"
+ },
+ {
+  "ids": {
+   "igdb": "abject-abyss",
+   "steam": "3353810"
+  },
+  "label_en": "Abject Abyss",
+  "wikidata": "Q135066876"
  },
  {
   "ids": {
@@ -1282,9 +1306,34 @@
  },
  {
   "ids": {
+   "igdb": "love-fall-in-death",
+   "pcgamingwiki": "Love:_Fall_in_Death",
+   "steam": "3077540"
+  },
+  "label_en": "Love: Fall in Death",
+  "wikidata": "Q141480876"
+ },
+ {
+  "ids": {
    "igdb": "flavors-of-spain"
   },
   "label_en": "Flavors of Spain",
   "wikidata": "Q141481876"
+ },
+ {
+  "ids": {
+   "igdb": "dissolution-of-the-silent-union",
+   "steam": "4530240"
+  },
+  "label_en": "Dissolution of the Silent Union",
+  "wikidata": "Q142313876"
+ },
+ {
+  "ids": {
+   "igdb": "tsugunohi-the-thread-that-beckons-to-heaven",
+   "steam": "4830660"
+  },
+  "label_en": "Tsugunohi: The Thread That Beckons to Heaven",
+  "wikidata": "Q142316876"
  }
 ]

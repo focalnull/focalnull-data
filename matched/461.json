@@ -996,11 +996,27 @@
  },
  {
   "ids": {
+   "igdb": "coffeeshop-simulator",
+   "steam": "3162390"
+  },
+  "label_en": "CoffeeShop Simulator",
+  "wikidata": "Q135060461"
+ },
+ {
+  "ids": {
    "igdb": "deep-sea-pursuit",
    "steam": "3192540"
   },
   "label_en": "Deep Sea Pursuit",
   "wikidata": "Q135061461"
+ },
+ {
+  "ids": {
+   "igdb": "horse-manager",
+   "steam": "3220650"
+  },
+  "label_en": "Horse Manager",
+  "wikidata": "Q135062461"
  },
  {
   "ids": {
@@ -1016,6 +1032,14 @@
   },
   "label_en": "City Multi Fun",
   "wikidata": "Q135066461"
+ },
+ {
+  "ids": {
+   "igdb": "hungry--2",
+   "steam": "3381030"
+  },
+  "label_en": "Hungry",
+  "wikidata": "Q135071461"
  },
  {
   "ids": {
@@ -1133,5 +1157,21 @@
  {
   "label_en": "Girls und Panzer Hakunetsu! Mahjong Tag Battle Desu!",
   "wikidata": "Q142153461"
+ },
+ {
+  "ids": {
+   "igdb": "hyper-demon-pvp",
+   "steam": "2801700"
+  },
+  "label_en": "Hyper Demon PvP",
+  "wikidata": "Q142316461"
+ },
+ {
+  "ids": {
+   "igdb": "doomfields",
+   "steam": "3868720"
+  },
+  "label_en": "Doomfields",
+  "wikidata": "Q142317461"
  }
 ]

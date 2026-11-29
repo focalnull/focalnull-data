@@ -939,6 +939,14 @@
  },
  {
   "ids": {
+   "igdb": "talespinner",
+   "steam": "1725410"
+  },
+  "label_en": "Talespinner",
+  "wikidata": "Q135023497"
+ },
+ {
+  "ids": {
    "igdb": "ricave",
    "steam": "2358360"
   },
@@ -1050,6 +1058,14 @@
  },
  {
   "ids": {
+   "igdb": "scirocco-thugs",
+   "steam": "3042790"
+  },
+  "label_en": "Sirocco Thugs",
+  "wikidata": "Q135056497"
+ },
+ {
+  "ids": {
    "igdb": "prop-hunt-planet",
    "steam": "3135070"
   },
@@ -1070,6 +1086,14 @@
   },
   "label_en": "Hardstrike: The Fall",
   "wikidata": "Q135062497"
+ },
+ {
+  "ids": {
+   "igdb": "itrp-vacuum-bless",
+   "steam": "3341780"
+  },
+  "label_en": "ITRP _ Vacuum Bless",
+  "wikidata": "Q135066497"
  },
  {
   "ids": {
@@ -1187,5 +1211,29 @@
  {
   "label_en": "Bowling Stryke",
   "wikidata": "Q142045497"
+ },
+ {
+  "ids": {
+   "igdb": "flats-full-of-cats",
+   "steam": "4098230"
+  },
+  "label_en": "Flats Full of Cats",
+  "wikidata": "Q142313497"
+ },
+ {
+  "ids": {
+   "igdb": "replicat",
+   "steam": "3509430"
+  },
+  "label_en": "Replicat",
+  "wikidata": "Q142314497"
+ },
+ {
+  "ids": {
+   "igdb": "spire-of-chaos-arcana-unleashed",
+   "steam": "4140180"
+  },
+  "label_en": "Spire of Chaos: Arcana Unleashed",
+  "wikidata": "Q142317497"
  }
 ]

@@ -851,6 +851,15 @@
  },
  {
   "ids": {
+   "igdb": "mazgeon",
+   "pcgamingwiki": "Mazgeon",
+   "steam": "1124970"
+  },
+  "label_en": "Mazgeon",
+  "wikidata": "Q134967712"
+ },
+ {
+  "ids": {
    "igdb": "nowaithero",
    "steam": "1289900"
   },
@@ -977,6 +986,14 @@
  },
  {
   "ids": {
+   "igdb": "iter-8",
+   "steam": "2832310"
+  },
+  "label_en": "ITER",
+  "wikidata": "Q135049712"
+ },
+ {
+  "ids": {
    "igdb": "hentai-uniform",
    "mobygames": "222275",
    "steam": "2864720"
@@ -1026,6 +1043,22 @@
   },
   "label_en": "I Am Legion: Stand Survivors",
   "wikidata": "Q135058712"
+ },
+ {
+  "ids": {
+   "igdb": "100-thailand-cats",
+   "steam": "3141090"
+  },
+  "label_en": "100 Thailand Cats",
+  "wikidata": "Q135059712"
+ },
+ {
+  "ids": {
+   "igdb": "sea-walker-saga",
+   "steam": "3169360"
+  },
+  "label_en": "Sea Walker Saga",
+  "wikidata": "Q135060712"
  },
  {
   "ids": {
@@ -1081,6 +1114,14 @@
   },
   "label_en": "101 Cats Hidden in Thailand",
   "wikidata": "Q135075712"
+ },
+ {
+  "ids": {
+   "igdb": "frontier-path-of-shadows",
+   "steam": "3570490"
+  },
+  "label_en": "Frontier: Path of Shadows",
+  "wikidata": "Q135076712"
  },
  {
   "ids": {
@@ -1157,5 +1198,21 @@
   },
   "label_en": "The Larper",
   "wikidata": "Q141481712"
+ },
+ {
+  "ids": {
+   "igdb": "love-of-magic",
+   "steam": "1270210"
+  },
+  "label_en": "Love of Magic",
+  "wikidata": "Q142313712"
+ },
+ {
+  "ids": {
+   "igdb": "electronic-woodfish",
+   "steam": "4790970"
+  },
+  "label_en": "Electronic Woodfish",
+  "wikidata": "Q142316712"
  }
 ]

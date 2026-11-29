@@ -1023,6 +1023,15 @@
  },
  {
   "ids": {
+   "igdb": "atomcraft--1",
+   "pcgamingwiki": "Atomcraft",
+   "steam": "2803490"
+  },
+  "label_en": "Atomcraft",
+  "wikidata": "Q135048837"
+ },
+ {
+  "ids": {
    "igdb": "cozy-marbles",
    "steam": "2836460"
   },
@@ -1209,5 +1218,29 @@
   },
   "label_en": "Feather's Edge",
   "wikidata": "Q139548837"
+ },
+ {
+  "ids": {
+   "igdb": "frutiger-home",
+   "steam": "3935530"
+  },
+  "label_en": "Frutiger Home",
+  "wikidata": "Q142313837"
+ },
+ {
+  "ids": {
+   "igdb": "stellar-witch",
+   "steam": "3822990"
+  },
+  "label_en": "Stellar Witch",
+  "wikidata": "Q142316837"
+ },
+ {
+  "ids": {
+   "igdb": "epoch-cycle",
+   "steam": "3869660"
+  },
+  "label_en": "Epoch Cycle",
+  "wikidata": "Q142317837"
  }
 ]

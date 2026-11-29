@@ -381,6 +381,7 @@
   "wikidata": "Q92310074"
  },
  {
+  "enwiki": "Kirby Fighters Deluxe",
   "ids": {
    "howlongtobeat": "21648",
    "igdb": "kirby-fighters-deluxe",
@@ -1084,6 +1085,14 @@
  },
  {
   "ids": {
+   "igdb": "weed-shop-4-highland",
+   "steam": "2631140"
+  },
+  "label_en": "Weed Shop 4: Highland",
+  "wikidata": "Q135044074"
+ },
+ {
+  "ids": {
    "igdb": "kevin-1997-2077",
    "steam": "2699290"
   },
@@ -1301,5 +1310,20 @@
   },
   "label_en": "Stillflow",
   "wikidata": "Q141482074"
+ },
+ {
+  "ids": {
+   "mobygames": "34630"
+  },
+  "label_en": "Tracon: Air Traffic Control Simulator",
+  "wikidata": "Q142307074"
+ },
+ {
+  "ids": {
+   "igdb": "the-jackbox-party-pack-12",
+   "steam": "4199960"
+  },
+  "label_en": "The Jackbox Party Pack 12",
+  "wikidata": "Q142317074"
  }
 ]

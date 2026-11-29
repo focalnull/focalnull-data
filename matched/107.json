@@ -1019,11 +1019,28 @@
  },
  {
   "ids": {
+   "igdb": "candy-shop-simulator",
+   "steam": "2811530"
+  },
+  "label_en": "Candy Shop Simulator",
+  "wikidata": "Q135049107"
+ },
+ {
+  "ids": {
    "igdb": "nora-wanna-rise",
    "steam": "2845130"
   },
   "label_en": "Nora Wanna Rise",
   "wikidata": "Q135050107"
+ },
+ {
+  "ids": {
+   "igdb": "touhou-makuka-sai-fantastic-danmaku-festival-part-iii",
+   "pcgamingwiki": "Touhou_Makuka_Sai_～_Fantastic_Danmaku_Festival_Part_III",
+   "steam": "2877170"
+  },
+  "label_en": "Touhou Makuka Sai ~ Fantastic Danmaku Festival Part III",
+  "wikidata": "Q135051107"
  },
  {
   "ids": {
@@ -1056,6 +1073,14 @@
   },
   "label_en": "Pickup Trash Simulator Remastered",
   "wikidata": "Q135057107"
+ },
+ {
+  "ids": {
+   "igdb": "uhilant",
+   "steam": "3121850"
+  },
+  "label_en": "UHILANT",
+  "wikidata": "Q135059107"
  },
  {
   "ids": {
@@ -1211,7 +1236,38 @@
   "wikidata": "Q141481107"
  },
  {
+  "ids": {
+   "igdb": "paver-tidy-up-together",
+   "steam": "5120650"
+  },
+  "label_en": "Paver: Tidy Up Together",
+  "wikidata": "Q141482107"
+ },
+ {
   "label_en": "ESPN Fantasy Sports",
   "wikidata": "Q141776107"
+ },
+ {
+  "ids": {
+   "mobygames": "190403"
+  },
+  "label_en": "Battle Blues",
+  "wikidata": "Q142110107"
+ },
+ {
+  "ids": {
+   "igdb": "vital-shell",
+   "steam": "3741860"
+  },
+  "label_en": "Vital Shell",
+  "wikidata": "Q142313107"
+ },
+ {
+  "ids": {
+   "igdb": "volvys-adventure-reslimed",
+   "steam": "4523120"
+  },
+  "label_en": "Volvy’s Adventure: Reslimed",
+  "wikidata": "Q142314107"
  }
 ]

@@ -1207,6 +1207,14 @@
  },
  {
   "ids": {
+   "igdb": "rise-of-transport",
+   "steam": "3602150"
+  },
+  "label_en": "Rise Of Transport",
+  "wikidata": "Q135077509"
+ },
+ {
+  "ids": {
    "steam": "3645880"
   },
   "label_en": "Hungry Lily & The Fallen Knight",
@@ -1270,5 +1278,13 @@
   },
   "label_en": "Crystal of Death",
   "wikidata": "Q141481509"
+ },
+ {
+  "ids": {
+   "igdb": "cat-chess",
+   "steam": "4163030"
+  },
+  "label_en": "Cat Chess",
+  "wikidata": "Q142313509"
  }
 ]

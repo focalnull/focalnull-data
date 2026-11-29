@@ -893,6 +893,14 @@
  },
  {
   "ids": {
+   "igdb": "ancient-farm",
+   "steam": "1933930"
+  },
+  "label_en": "Ancient Farm",
+  "wikidata": "Q135021789"
+ },
+ {
+  "ids": {
    "igdb": "skiing-vr",
    "steam": "1683690"
   },
@@ -987,6 +995,14 @@
  },
  {
   "ids": {
+   "igdb": "block-catching",
+   "steam": "2657570"
+  },
+  "label_en": "Block Catching",
+  "wikidata": "Q135044789"
+ },
+ {
+  "ids": {
    "igdb": "barrhell",
    "steam": "2687680"
   },
@@ -1016,6 +1032,14 @@
   },
   "label_en": "Physical Spheres",
   "wikidata": "Q135051789"
+ },
+ {
+  "ids": {
+   "igdb": "moonray-battle-lands",
+   "steam": "2933510"
+  },
+  "label_en": "Moonray: Battle Lands",
+  "wikidata": "Q135052789"
  },
  {
   "ids": {
@@ -1065,6 +1089,15 @@
  },
  {
   "ids": {
+   "epic": "corporeal-c5db54",
+   "igdb": "corporeal--1",
+   "steam": "3260970"
+  },
+  "label_en": "CORPOREAL",
+  "wikidata": "Q135063789"
+ },
+ {
+  "ids": {
    "igdb": "xmas-surprise",
    "mobygames": "238171",
    "steam": "3289010"
@@ -1079,6 +1112,30 @@
   },
   "label_en": "Snapshot Spirit Live!",
   "wikidata": "Q135066789"
+ },
+ {
+  "ids": {
+   "igdb": "horrors-glade",
+   "steam": "3424000"
+  },
+  "label_en": "Horrors Glade",
+  "wikidata": "Q135072789"
+ },
+ {
+  "ids": {
+   "igdb": "alternative-alliance-alpha",
+   "steam": "3614500"
+  },
+  "label_en": "Alternative Alliance Alpha",
+  "wikidata": "Q135077789"
+ },
+ {
+  "ids": {
+   "igdb": "aleato",
+   "steam": "3656050"
+  },
+  "label_en": "Aleato",
+  "wikidata": "Q135078789"
  },
  {
   "ids": {
@@ -1163,5 +1220,13 @@
   },
   "label_en": "My Spa Resort",
   "wikidata": "Q141479789"
+ },
+ {
+  "ids": {
+   "igdb": "plinbo",
+   "steam": "3948580"
+  },
+  "label_en": "Plinbo",
+  "wikidata": "Q142313789"
  }
 ]

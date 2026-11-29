@@ -1102,6 +1102,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "131196",
+   "igdb": "timestamps-lost-love--1",
+   "steam": "2850940"
+  },
+  "label_en": "Timestamps: Lost Love",
+  "wikidata": "Q135050305"
+ },
+ {
+  "ids": {
    "steam": "2919300"
   },
   "label_en": "siX Planes",
@@ -1127,6 +1136,15 @@
  },
  {
   "ids": {
+   "igdb": "devils-drizzle",
+   "mobygames": "252173",
+   "steam": "3035880"
+  },
+  "label_en": "Devil's Drizzle",
+  "wikidata": "Q135056305"
+ },
+ {
+  "ids": {
    "howlongtobeat": "38076",
    "igdb": "super-sky-arena",
    "mobygames": "83642",
@@ -1143,6 +1161,14 @@
   },
   "label_en": "Eternal Link",
   "wikidata": "Q135059305"
+ },
+ {
+  "ids": {
+   "igdb": "deadline-savior",
+   "steam": "3158070"
+  },
+  "label_en": "Deadline Savior",
+  "wikidata": "Q135060305"
  },
  {
   "ids": {
@@ -1200,11 +1226,27 @@
  },
  {
   "ids": {
+   "igdb": "battle-food-mania",
+   "steam": "3594680"
+  },
+  "label_en": "Battle Food Mania",
+  "wikidata": "Q135077305"
+ },
+ {
+  "ids": {
    "igdb": "deep-dark",
    "steam": "3636750"
   },
   "label_en": "DEEP DARK",
   "wikidata": "Q135078305"
+ },
+ {
+  "ids": {
+   "igdb": "moonminers",
+   "steam": "3681820"
+  },
+  "label_en": "MoonMiners",
+  "wikidata": "Q135079305"
  },
  {
   "ids": {
@@ -1266,5 +1308,13 @@
   },
   "label_en": "Conan: The Black Pyramid",
   "wikidata": "Q142153305"
+ },
+ {
+  "ids": {
+   "igdb": "galvatein-adventurers-guild",
+   "steam": "3208930"
+  },
+  "label_en": "Galvatein: Adventurer’s Guild",
+  "wikidata": "Q142313305"
  }
 ]

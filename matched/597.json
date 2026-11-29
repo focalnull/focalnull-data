@@ -116,6 +116,9 @@
  },
  {
   "enwiki": "Maji Suki: Marginal Skip",
+  "ids": {
+   "mobygames": "212948"
+  },
   "label_en": "Maji Suki: Marginal Skip",
   "wikidata": "Q3843597"
  },
@@ -1024,6 +1027,14 @@
  },
  {
   "ids": {
+   "igdb": "flaw",
+   "steam": "2510060"
+  },
+  "label_en": "FLAW",
+  "wikidata": "Q135033597"
+ },
+ {
+  "ids": {
    "igdb": "muscle-girl-lisa-training-diary",
    "mobygames": "228567",
    "steam": "2610630"
@@ -1104,6 +1115,14 @@
  },
  {
   "ids": {
+   "igdb": "shiba-sweet",
+   "steam": "3015360"
+  },
+  "label_en": "Shiba Sweet",
+  "wikidata": "Q135055597"
+ },
+ {
+  "ids": {
    "steam": "3046290"
   },
   "label_en": "Tyraels Ascension: Hell Walker - The Video Game",
@@ -1135,6 +1154,14 @@
   },
   "label_en": "Gun Factory Simulator",
   "wikidata": "Q135059597"
+ },
+ {
+  "ids": {
+   "igdb": "good",
+   "steam": "3165530"
+  },
+  "label_en": "good",
+  "wikidata": "Q135060597"
  },
  {
   "ids": {
@@ -1281,5 +1308,21 @@
   },
   "label_en": "The Woman Above",
   "wikidata": "Q141481597"
+ },
+ {
+  "ids": {
+   "igdb": "apotheosis-engine",
+   "steam": "4665590"
+  },
+  "label_en": "Apotheosis Engine",
+  "wikidata": "Q142313597"
+ },
+ {
+  "ids": {
+   "igdb": "blood-park",
+   "steam": "4703570"
+  },
+  "label_en": "Blood Park",
+  "wikidata": "Q142317597"
  }
 ]

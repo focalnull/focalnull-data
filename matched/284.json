@@ -784,6 +784,14 @@
  },
  {
   "ids": {
+   "igdb": "greenhouse--1",
+   "steam": "2842250"
+  },
+  "label_en": "Greenhouse",
+  "wikidata": "Q134965284"
+ },
+ {
+  "ids": {
    "igdb": "parabolus",
    "mobygames": "129909",
    "pcgamingwiki": "Parabolus",
@@ -1022,6 +1030,14 @@
  },
  {
   "ids": {
+   "igdb": "block-block-block",
+   "steam": "3375490"
+  },
+  "label_en": "Block Block Block",
+  "wikidata": "Q135071284"
+ },
+ {
+  "ids": {
    "steam": "3406710"
   },
   "label_en": "VR Japanese Sharpshooter",
@@ -1043,6 +1059,14 @@
   },
   "label_en": "babyRun",
   "wikidata": "Q135074284"
+ },
+ {
+  "ids": {
+   "igdb": "epoch-makers",
+   "steam": "3512870"
+  },
+  "label_en": "Epoch Makers",
+  "wikidata": "Q135075284"
  },
  {
   "ids": {
@@ -1139,5 +1163,29 @@
  {
   "label_en": "Kita e: Diamond Dust + Kiss is Beginning",
   "wikidata": "Q142211284"
+ },
+ {
+  "ids": {
+   "igdb": "shelves-and-sorcery-tidy-up-the-enchanted-shop",
+   "steam": "3614130"
+  },
+  "label_en": "Shelves and Sorcery: Tidy Up the Enchanted Shop",
+  "wikidata": "Q142313284"
+ },
+ {
+  "ids": {
+   "igdb": "elder-ring",
+   "steam": "1687530"
+  },
+  "label_en": "Elder Ring",
+  "wikidata": "Q142314284"
+ },
+ {
+  "ids": {
+   "igdb": "horny-massage-clinic",
+   "steam": "4484400"
+  },
+  "label_en": "Horny Massage Clinic",
+  "wikidata": "Q142317284"
  }
 ]

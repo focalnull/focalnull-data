@@ -1059,6 +1059,14 @@
  },
  {
   "ids": {
+   "igdb": "distant-oceanic-getaway",
+   "steam": "2861290"
+  },
+  "label_en": "Distant Oceanic Getaway",
+  "wikidata": "Q135050619"
+ },
+ {
+  "ids": {
    "igdb": "unstable-cylinder",
    "steam": "2894280"
   },
@@ -1118,12 +1126,36 @@
  },
  {
   "ids": {
+   "igdb": "lustful-blackjack-my-succubus-dealer",
+   "steam": "3418710"
+  },
+  "label_en": "Lustful BlackJack: My Succubus Dealer",
+  "wikidata": "Q135072619"
+ },
+ {
+  "ids": {
    "igdb": "sub-verge--1",
    "mobygames": "241406",
    "steam": "3487020"
   },
   "label_en": "Sub-Verge",
   "wikidata": "Q135074619"
+ },
+ {
+  "ids": {
+   "igdb": "complex-629",
+   "steam": "3525840"
+  },
+  "label_en": "Complex 629",
+  "wikidata": "Q135075619"
+ },
+ {
+  "ids": {
+   "igdb": "heroines-of-swords-and-spells-2",
+   "steam": "3567620"
+  },
+  "label_en": "Heroines of Swords & Spells 2",
+  "wikidata": "Q135076619"
  },
  {
   "ids": {
@@ -1182,6 +1214,15 @@
  },
  {
   "ids": {
+   "epic": "reaper-actual-2aa9cc",
+   "igdb": "reaper-actual",
+   "steam": "2995670"
+  },
+  "label_en": "Reaper Actual",
+  "wikidata": "Q140390619"
+ },
+ {
+  "ids": {
    "igdb": "hentai-im-coming",
    "steam": "1271630"
   },
@@ -1199,5 +1240,13 @@
  {
   "label_en": "Taipei Rush",
   "wikidata": "Q142005619"
+ },
+ {
+  "ids": {
+   "igdb": "backrooms-code-yellow",
+   "steam": "4694270"
+  },
+  "label_en": "Backrooms: Code Yellow",
+  "wikidata": "Q142313619"
  }
 ]

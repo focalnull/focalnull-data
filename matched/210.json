@@ -794,6 +794,14 @@
  },
  {
   "ids": {
+   "igdb": "duppy-detective-tashia",
+   "steam": "1958800"
+  },
+  "label_en": "Duppy Detective Tashia",
+  "wikidata": "Q135022210"
+ },
+ {
+  "ids": {
    "igdb": "blazingangel-mistletear",
    "mobygames": "206190",
    "steam": "1708340"
@@ -944,6 +952,14 @@
  },
  {
   "ids": {
+   "igdb": "multiending-heroes",
+   "steam": "3213800"
+  },
+  "label_en": "MultiEnding Heroes",
+  "wikidata": "Q135062210"
+ },
+ {
+  "ids": {
    "howlongtobeat": "167630",
    "igdb": "spider-land",
    "steam": "3246230"
@@ -976,11 +992,35 @@
  },
  {
   "ids": {
+   "igdb": "medieval-archer-simulator",
+   "steam": "3509970"
+  },
+  "label_en": "Medieval Archer Simulator",
+  "wikidata": "Q135075210"
+ },
+ {
+  "ids": {
    "igdb": "garden-masters",
    "steam": "3590760"
   },
   "label_en": "Garden Masters",
   "wikidata": "Q135077210"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-screening",
+   "steam": "3632740"
+  },
+  "label_en": "The Last Screening",
+  "wikidata": "Q135078210"
+ },
+ {
+  "ids": {
+   "igdb": "quiz-kingdom-elementary-math-kids-rpg",
+   "steam": "3728830"
+  },
+  "label_en": "Quiz Kingdom: Elementary Math Kids RPG",
+  "wikidata": "Q135080210"
  },
  {
   "ids": {
@@ -1030,5 +1070,21 @@
   },
   "label_en": "Truck City",
   "wikidata": "Q141480210"
+ },
+ {
+  "ids": {
+   "igdb": "the-loves-ordeal",
+   "steam": "3709650"
+  },
+  "label_en": "The Love's Ordeal",
+  "wikidata": "Q142314210"
+ },
+ {
+  "ids": {
+   "igdb": "message",
+   "steam": "2659150"
+  },
+  "label_en": "_Message:",
+  "wikidata": "Q142317210"
  }
 ]

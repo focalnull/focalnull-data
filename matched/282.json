@@ -913,6 +913,22 @@
  },
  {
   "ids": {
+   "igdb": "reverse-module",
+   "steam": "1712320"
+  },
+  "label_en": "Reverse Module",
+  "wikidata": "Q135023282"
+ },
+ {
+  "ids": {
+   "igdb": "mythmatch",
+   "steam": "1778050"
+  },
+  "label_en": "Mythmatch",
+  "wikidata": "Q135024282"
+ },
+ {
+  "ids": {
    "igdb": "be-frugal",
    "steam": "2288280"
   },
@@ -943,6 +959,14 @@
   },
   "label_en": "Roman Conquest: Rise to Power",
   "wikidata": "Q135031282"
+ },
+ {
+  "ids": {
+   "igdb": "we-escaped-a-twisted-game",
+   "steam": "2524930"
+  },
+  "label_en": "We Escaped a Twisted Game",
+  "wikidata": "Q135034282"
  },
  {
   "ids": {
@@ -1018,6 +1042,14 @@
  },
  {
   "ids": {
+   "igdb": "wordban",
+   "steam": "3126790"
+  },
+  "label_en": "Wordban: a text-based Sokoban game",
+  "wikidata": "Q135059282"
+ },
+ {
+  "ids": {
    "igdb": "necrocatic-clicker",
    "steam": "3157070"
   },
@@ -1051,6 +1083,14 @@
  },
  {
   "ids": {
+   "igdb": "dino-space-station",
+   "steam": "3406740"
+  },
+  "label_en": "Dino Space Station",
+  "wikidata": "Q135072282"
+ },
+ {
+  "ids": {
    "igdb": "dungeon-story--1",
    "steam": "3553970"
   },
@@ -1072,6 +1112,15 @@
   },
   "label_en": "Galactic Plague 2000",
   "wikidata": "Q135078282"
+ },
+ {
+  "ids": {
+   "igdb": "crisis-in-the-kremlin-the-cold-war",
+   "mobygames": "244982",
+   "steam": "1922740"
+  },
+  "label_en": "Crisis in the Kremlin: The Cold War",
+  "wikidata": "Q135081282"
  },
  {
   "ids": {
@@ -1131,5 +1180,13 @@
  {
   "label_en": "Jikkyō Powerful Pro Yakyū 9 Ketteiban",
   "wikidata": "Q142153282"
+ },
+ {
+  "ids": {
+   "igdb": "idle-pixel-fantasy",
+   "steam": "3916620"
+  },
+  "label_en": "Idle Pixel Fantasy",
+  "wikidata": "Q142313282"
  }
 ]

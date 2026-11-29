@@ -1068,6 +1068,30 @@
  },
  {
   "ids": {
+   "igdb": "stitched-together",
+   "steam": "2732800"
+  },
+  "label_en": "Stitched Together",
+  "wikidata": "Q135046979"
+ },
+ {
+  "ids": {
+   "igdb": "waving-around",
+   "steam": "2770500"
+  },
+  "label_en": "Waving Around",
+  "wikidata": "Q135047979"
+ },
+ {
+  "ids": {
+   "igdb": "betrayed",
+   "steam": "2873490"
+  },
+  "label_en": "BETRAYED",
+  "wikidata": "Q135050979"
+ },
+ {
+  "ids": {
    "igdb": "trolls-vs-vikings-reborn",
    "mobygames": "200210",
    "steam": "2940040"
@@ -1125,6 +1149,22 @@
  },
  {
   "ids": {
+   "igdb": "endseeker",
+   "steam": "3266800"
+  },
+  "label_en": "EndSeeker",
+  "wikidata": "Q135063979"
+ },
+ {
+  "ids": {
+   "igdb": "space-is-red--1",
+   "steam": "3357480"
+  },
+  "label_en": "Space is Red",
+  "wikidata": "Q135066979"
+ },
+ {
+  "ids": {
    "steam": "3396550"
   },
   "label_en": "Hospital hospitality",
@@ -1165,6 +1205,14 @@
   },
   "label_en": "April Grove",
   "wikidata": "Q135077979"
+ },
+ {
+  "ids": {
+   "igdb": "runway-66",
+   "steam": "3667120"
+  },
+  "label_en": "Runway 66",
+  "wikidata": "Q135078979"
  },
  {
   "ids": {
@@ -1213,5 +1261,21 @@
   },
   "label_en": "Hentai Sake",
   "wikidata": "Q141481979"
+ },
+ {
+  "ids": {
+   "igdb": "be-a-maid-in-the-demon-world-the-secret-cafe-of-the-demon-angel-hero",
+   "steam": "1377550"
+  },
+  "label_en": "Be a Maid in the Demon World: The Secret Cafe of the Demon Angel Hero",
+  "wikidata": "Q142313979"
+ },
+ {
+  "ids": {
+   "igdb": "magic-tower-and-maidens",
+   "steam": "2090950"
+  },
+  "label_en": "Magic Tower & Maidens",
+  "wikidata": "Q142316979"
  }
 ]

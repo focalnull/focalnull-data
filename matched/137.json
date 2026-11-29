@@ -887,11 +887,43 @@
  },
  {
   "ids": {
+   "igdb": "florida-interstate-86",
+   "steam": "2324760"
+  },
+  "label_en": "Florida Interstate '86",
+  "wikidata": "Q135027137"
+ },
+ {
+  "ids": {
+   "igdb": "ember-the-werefox",
+   "steam": "2353100"
+  },
+  "label_en": "Ember the Werefox",
+  "wikidata": "Q135028137"
+ },
+ {
+  "ids": {
    "igdb": "home-designer-makeover-blast",
    "steam": "2367560"
   },
   "label_en": "Home Designer Makeover Blast",
   "wikidata": "Q135029137"
+ },
+ {
+  "ids": {
+   "igdb": "starshapes",
+   "steam": "2386910"
+  },
+  "label_en": "Starshapes",
+  "wikidata": "Q135030137"
+ },
+ {
+  "ids": {
+   "igdb": "backrooms-wits-end",
+   "steam": "2419010"
+  },
+  "label_en": "Backrooms: Wit's End",
+  "wikidata": "Q135031137"
  },
  {
   "ids": {
@@ -934,6 +966,14 @@
   },
   "label_en": "Supreme Ruler Global Outbreak",
   "wikidata": "Q135051137"
+ },
+ {
+  "ids": {
+   "igdb": "bravest-coconut",
+   "steam": "2913190"
+  },
+  "label_en": "Bravest Coconut",
+  "wikidata": "Q135052137"
  },
  {
   "ids": {
@@ -1148,5 +1188,29 @@
   },
   "label_en": "Cold Trigger",
   "wikidata": "Q141482137"
+ },
+ {
+  "ids": {
+   "igdb": "brick-by-brick-tidy-up-the-small-town",
+   "steam": "5228920"
+  },
+  "label_en": "Brick by Brick: Tidy Up the Small Town!",
+  "wikidata": "Q142313137"
+ },
+ {
+  "ids": {
+   "igdb": "be-queen-bee",
+   "steam": "4267840"
+  },
+  "label_en": "Be Queen Bee",
+  "wikidata": "Q142314137"
+ },
+ {
+  "ids": {
+   "igdb": "the-wind-and-the-wisp",
+   "steam": "3729770"
+  },
+  "label_en": "The Wind and the Wisp",
+  "wikidata": "Q142316137"
  }
 ]

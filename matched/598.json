@@ -1037,6 +1037,14 @@
  },
  {
   "ids": {
+   "igdb": "island-robot-farm",
+   "steam": "3196520"
+  },
+  "label_en": "Island Robot Farm",
+  "wikidata": "Q135061598"
+ },
+ {
+  "ids": {
    "igdb": "pit-of-goblin",
    "pcgamingwiki": "PIT_OF_GOBLIN",
    "steam": "3253530"
@@ -1070,6 +1078,14 @@
   },
   "label_en": "Mewseum: Masterpieces",
   "wikidata": "Q135072598"
+ },
+ {
+  "ids": {
+   "igdb": "wild-space",
+   "steam": "3525350"
+  },
+  "label_en": "Wild Space",
+  "wikidata": "Q135075598"
  },
  {
   "ids": {
@@ -1165,5 +1181,13 @@
   },
   "label_en": "Haul Yeah!",
   "wikidata": "Q141774598"
+ },
+ {
+  "ids": {
+   "igdb": "folded-fables-tidy-up-the-dragon-hoard",
+   "steam": "4995030"
+  },
+  "label_en": "Folded Fables: Tidy Up The Dragon Hoard",
+  "wikidata": "Q142313598"
  }
 ]

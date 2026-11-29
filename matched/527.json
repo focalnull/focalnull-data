@@ -847,6 +847,14 @@
  },
  {
   "ids": {
+   "igdb": "home-before-winter",
+   "steam": "2199790"
+  },
+  "label_en": "Home Before Winter (HBW)",
+  "wikidata": "Q135015527"
+ },
+ {
+  "ids": {
    "igdb": "sex-simulator-the-cabin",
    "steam": "2245030"
   },
@@ -912,6 +920,14 @@
  },
  {
   "ids": {
+   "igdb": "poligonvr--1",
+   "steam": "2336430"
+  },
+  "label_en": "PoligonVR",
+  "wikidata": "Q135027527"
+ },
+ {
+  "ids": {
    "igdb": "alaca",
    "steam": "2534660"
   },
@@ -966,6 +982,14 @@
   },
   "label_en": "Event World VR",
   "wikidata": "Q135048527"
+ },
+ {
+  "ids": {
+   "igdb": "my-adventure-book",
+   "steam": "2825390"
+  },
+  "label_en": "My Adventure Book",
+  "wikidata": "Q135049527"
  },
  {
   "ids": {
@@ -1062,6 +1086,14 @@
   },
   "label_en": "Enter the Dojo",
   "wikidata": "Q135077527"
+ },
+ {
+  "ids": {
+   "igdb": "odd-dorable",
+   "steam": "3690890"
+  },
+  "label_en": "Odd Dorable",
+  "wikidata": "Q135079527"
  },
  {
   "ids": {

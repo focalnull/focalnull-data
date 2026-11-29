@@ -263,6 +263,10 @@
   "wikidata": "Q24256605"
  },
  {
+  "label_en": "Dofus: Battles 2",
+  "wikidata": "Q24650605"
+ },
+ {
   "enwiki": "Pong: The Next Level",
   "ids": {
    "igdb": "pong-the-next-level",
@@ -1013,6 +1017,14 @@
  },
  {
   "ids": {
+   "igdb": "the-crazy-hyper-dungeon-chronicles",
+   "steam": "2510490"
+  },
+  "label_en": "The Crazy Hyper-Dungeon Chronicles",
+  "wikidata": "Q135033605"
+ },
+ {
+  "ids": {
    "igdb": "flightmare--1",
    "steam": "2569570"
   },
@@ -1029,11 +1041,28 @@
  },
  {
   "ids": {
+   "igdb": "blacksmith-ignite-the-forge",
+   "mobygames": "245018",
+   "steam": "2651220"
+  },
+  "label_en": "Blacksmith: Ignite the Forge",
+  "wikidata": "Q135044605"
+ },
+ {
+  "ids": {
    "igdb": "monowave",
    "steam": "2680440"
   },
   "label_en": "MONOWAVE",
   "wikidata": "Q135045605"
+ },
+ {
+  "ids": {
+   "igdb": "handsum",
+   "steam": "2718020"
+  },
+  "label_en": "Handsum",
+  "wikidata": "Q135046605"
  },
  {
   "ids": {
@@ -1120,11 +1149,29 @@
  },
  {
   "ids": {
+   "igdb": "jumpbound",
+   "metacritic": "jumpbound",
+   "mobygames": "248348",
+   "steam": "3448250"
+  },
+  "label_en": "Jumpbound",
+  "wikidata": "Q135073605"
+ },
+ {
+  "ids": {
    "igdb": "isle-frontier",
    "steam": "3486520"
   },
   "label_en": "Isle Frontier",
   "wikidata": "Q135074605"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-good-boy",
+   "steam": "3524950"
+  },
+  "label_en": "The Last Good Boy",
+  "wikidata": "Q135075605"
  },
  {
   "ids": {
@@ -1190,5 +1237,29 @@
   },
   "label_en": "The Crab Is Walking",
   "wikidata": "Q141492605"
+ },
+ {
+  "ids": {
+   "igdb": "hentai-pussy-2",
+   "steam": "1072120"
+  },
+  "label_en": "Hentai Pussy 2",
+  "wikidata": "Q142313605"
+ },
+ {
+  "ids": {
+   "igdb": "cam-master-private-desires",
+   "steam": "4293350"
+  },
+  "label_en": "Cam Master: Private Desires",
+  "wikidata": "Q142314605"
+ },
+ {
+  "ids": {
+   "igdb": "ricochet-abyss",
+   "steam": "3084370"
+  },
+  "label_en": "Ricochet Abyss",
+  "wikidata": "Q142317605"
  }
 ]

@@ -1203,6 +1203,14 @@
  },
  {
   "ids": {
+   "igdb": "gun-store-simulator",
+   "steam": "3179840"
+  },
+  "label_en": "Gun Store Simulator",
+  "wikidata": "Q135061039"
+ },
+ {
+  "ids": {
    "igdb": "metrogether--1",
    "steam": "3239770"
   },
@@ -1224,6 +1232,14 @@
   },
   "label_en": "Westfall",
   "wikidata": "Q135072039"
+ },
+ {
+  "ids": {
+   "igdb": "lords-of-the-void",
+   "steam": "3431770"
+  },
+  "label_en": "Lords of the Void",
+  "wikidata": "Q135073039"
  },
  {
   "ids": {
@@ -1336,5 +1352,29 @@
   },
   "label_en": "Accident Investigator Simulator: Black Box",
   "wikidata": "Q141482039"
+ },
+ {
+  "ids": {
+   "igdb": "keep-digging",
+   "steam": "3585800"
+  },
+  "label_en": "Keep Digging",
+  "wikidata": "Q142313039"
+ },
+ {
+  "ids": {
+   "igdb": "los-pilarcitos",
+   "steam": "4189740"
+  },
+  "label_en": "Los Pilarcitos",
+  "wikidata": "Q142314039"
+ },
+ {
+  "ids": {
+   "igdb": "catch-meow-if-you-can--1",
+   "steam": "4306070"
+  },
+  "label_en": "Catch Meow if You Can",
+  "wikidata": "Q142316039"
  }
 ]

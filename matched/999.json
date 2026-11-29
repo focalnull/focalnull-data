@@ -803,6 +803,14 @@
  },
  {
   "ids": {
+   "igdb": "piczle-world-of-puzzles",
+   "steam": "2174300"
+  },
+  "label_en": "Piczle World of Puzzles",
+  "wikidata": "Q135014999"
+ },
+ {
+  "ids": {
    "mobygames": "196750",
    "steam": "2222860"
   },
@@ -1064,5 +1072,29 @@
   },
   "label_en": "Professional Chef",
   "wikidata": "Q141481999"
+ },
+ {
+  "ids": {
+   "igdb": "crisis-the-third-way",
+   "steam": "4111170"
+  },
+  "label_en": "Crisis: The Third Way",
+  "wikidata": "Q142312999"
+ },
+ {
+  "ids": {
+   "igdb": "lusty-chapters",
+   "steam": "3762510"
+  },
+  "label_en": "Lusty Chapters",
+  "wikidata": "Q142313999"
+ },
+ {
+  "ids": {
+   "igdb": "sashimi-slayer",
+   "steam": "3671910"
+  },
+  "label_en": "Sashimi Slayer",
+  "wikidata": "Q142316999"
  }
 ]

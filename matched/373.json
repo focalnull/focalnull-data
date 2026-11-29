@@ -852,6 +852,14 @@
  },
  {
   "ids": {
+   "igdb": "gladieaters",
+   "steam": "2141280"
+  },
+  "label_en": "GladiEATers",
+  "wikidata": "Q135014373"
+ },
+ {
+  "ids": {
    "igdb": "the-cooking-class",
    "steam": "2238310"
   },
@@ -881,6 +889,14 @@
   },
   "label_en": "Monster of Nyum",
   "wikidata": "Q135020373"
+ },
+ {
+  "ids": {
+   "igdb": "sultan-of-egypt",
+   "steam": "1911200"
+  },
+  "label_en": "Sultan Of Egypt",
+  "wikidata": "Q135021373"
  },
  {
   "ids": {
@@ -986,6 +1002,14 @@
  },
  {
   "ids": {
+   "igdb": "toyful-wonderworld",
+   "steam": "2886580"
+  },
+  "label_en": "Toyful Wonderworld",
+  "wikidata": "Q135051373"
+ },
+ {
+  "ids": {
    "igdb": "heavenssea",
    "steam": "2983370"
   },
@@ -1068,11 +1092,27 @@
  },
  {
   "ids": {
+   "igdb": "karim-and-the-60-thieves",
+   "steam": "3597660"
+  },
+  "label_en": "Karim and the 60 Thieves",
+  "wikidata": "Q135077373"
+ },
+ {
+  "ids": {
    "igdb": "operation-escape",
    "steam": "3639190"
   },
   "label_en": "Operation : Escape",
   "wikidata": "Q135078373"
+ },
+ {
+  "ids": {
+   "igdb": "backstabbing-king",
+   "steam": "3742140"
+  },
+  "label_en": "Backstabbing King",
+  "wikidata": "Q135080373"
  },
  {
   "ids": {
@@ -1104,5 +1144,22 @@
   },
   "label_en": "Coloring Game 10k",
   "wikidata": "Q141480373"
+ },
+ {
+  "ids": {
+   "epic": "no-im-not-a-femboy-a9f633",
+   "igdb": "no-im-not-a-femboy",
+   "steam": "4104530"
+  },
+  "label_en": "No, I'm Not a Femboy",
+  "wikidata": "Q142313373"
+ },
+ {
+  "ids": {
+   "igdb": "beghost",
+   "steam": "3957810"
+  },
+  "label_en": "Beghost",
+  "wikidata": "Q142317373"
  }
 ]

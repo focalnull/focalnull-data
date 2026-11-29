@@ -1001,6 +1001,22 @@
  },
  {
   "ids": {
+   "igdb": "mimetic--1",
+   "steam": "1580020"
+  },
+  "label_en": "Mimesis - Prop hunt hide and seek",
+  "wikidata": "Q134991997"
+ },
+ {
+  "ids": {
+   "igdb": "northwind",
+   "steam": "1476400"
+  },
+  "label_en": "Northwind",
+  "wikidata": "Q134994997"
+ },
+ {
+  "ids": {
    "igdb": "a-survivor-girl",
    "steam": "2122640"
   },
@@ -1060,6 +1076,27 @@
  },
  {
   "ids": {
+   "gog": "game/primal_planet",
+   "howlongtobeat": "151787",
+   "igdb": "primal-planet",
+   "pcgamingwiki": "Primal_Planet",
+   "steam": "2350270"
+  },
+  "label_en": "Primal Planet",
+  "wikidata": "Q135027997"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "130003",
+   "igdb": "breathedge-2",
+   "pcgamingwiki": "Breathedge_2",
+   "steam": "2412960"
+  },
+  "label_en": "Breathedge 2",
+  "wikidata": "Q135030997"
+ },
+ {
+  "ids": {
    "howlongtobeat": "164933",
    "igdb": "pancake-patrol",
    "steam": "2587840"
@@ -1114,6 +1151,14 @@
   },
   "label_en": "Forest Fellers",
   "wikidata": "Q135050997"
+ },
+ {
+  "ids": {
+   "igdb": "ink-link",
+   "steam": "2908170"
+  },
+  "label_en": "Ink Link",
+  "wikidata": "Q135051997"
  },
  {
   "ids": {
@@ -1181,6 +1226,14 @@
  },
  {
   "ids": {
+   "igdb": "match-app",
+   "steam": "3267520"
+  },
+  "label_en": "MATCH APP!",
+  "wikidata": "Q135063997"
+ },
+ {
+  "ids": {
    "igdb": "beyond-stories-jester",
    "steam": "3295280"
   },
@@ -1216,11 +1269,27 @@
  },
  {
   "ids": {
+   "igdb": "zima",
+   "steam": "3502590"
+  },
+  "label_en": "Zima",
+  "wikidata": "Q135074997"
+ },
+ {
+  "ids": {
    "igdb": "foxxel-quest",
    "steam": "3582540"
   },
   "label_en": "Foxxel Quest",
   "wikidata": "Q135076997"
+ },
+ {
+  "ids": {
+   "igdb": "silk-roads-ii-paths-of-fortune",
+   "steam": "3667850"
+  },
+  "label_en": "Silk Roads II: Paths of Fortune",
+  "wikidata": "Q135078997"
  },
  {
   "ids": {
@@ -1246,6 +1315,17 @@
   },
   "label_en": "Block-ed",
   "wikidata": "Q135452997"
+ },
+ {
+  "enwiki": "Assetto Corsa Rally",
+  "ids": {
+   "igdb": "assetto-corsa-rally",
+   "mobygames": "252516",
+   "pcgamingwiki": "Assetto_Corsa_Rally",
+   "steam": "3917090"
+  },
+  "label_en": "Assetto Corsa Rally",
+  "wikidata": "Q136555997"
  },
  {
   "ids": {
@@ -1278,5 +1358,21 @@
   },
   "label_en": "Barro 2026",
   "wikidata": "Q141481997"
+ },
+ {
+  "ids": {
+   "igdb": "sex-with-the-devil",
+   "steam": "1202690"
+  },
+  "label_en": "Sex with the Devil",
+  "wikidata": "Q142312997"
+ },
+ {
+  "ids": {
+   "igdb": "midnight-syndrome",
+   "steam": "2877030"
+  },
+  "label_en": "Midnight Syndrome",
+  "wikidata": "Q142316997"
  }
 ]

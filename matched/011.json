@@ -1157,6 +1157,14 @@
  },
  {
   "ids": {
+   "igdb": "obfuscation",
+   "steam": "3119050"
+  },
+  "label_en": "Obfuscation",
+  "wikidata": "Q135059011"
+ },
+ {
+  "ids": {
    "igdb": "keyboard-soldier",
    "steam": "3178910"
   },
@@ -1209,11 +1217,35 @@
  },
  {
   "ids": {
+   "igdb": "differences-online",
+   "steam": "3462600"
+  },
+  "label_en": "Differences Online",
+  "wikidata": "Q135074011"
+ },
+ {
+  "ids": {
+   "igdb": "toxic-yuri",
+   "steam": "3503300"
+  },
+  "label_en": "Toxic Yuri",
+  "wikidata": "Q135075011"
+ },
+ {
+  "ids": {
    "igdb": "2deez",
    "steam": "3583000"
   },
   "label_en": "2Deez",
   "wikidata": "Q135077011"
+ },
+ {
+  "ids": {
+   "igdb": "unfound-footage",
+   "steam": "3623640"
+  },
+  "label_en": "Unfound Footage",
+  "wikidata": "Q135078011"
  },
  {
   "ids": {
@@ -1295,5 +1327,29 @@
  {
   "label_en": "Sloth Jam",
   "wikidata": "Q141821011"
+ },
+ {
+  "ids": {
+   "igdb": "worst-class-ever",
+   "steam": "5175310"
+  },
+  "label_en": "Worst Class Ever",
+  "wikidata": "Q142313011"
+ },
+ {
+  "ids": {
+   "igdb": "reincarnated-as-a-dark-lord-before-taking-over-the-world-with-power-999999999",
+   "steam": "4204590"
+  },
+  "label_en": "Reincarnated as a Dark Lord Before Taking Over the World with Power 999999999",
+  "wikidata": "Q142314011"
+ },
+ {
+  "ids": {
+   "igdb": "unholy-torturer",
+   "steam": "1158010"
+  },
+  "label_en": "UnHolY ToRturEr",
+  "wikidata": "Q142317011"
  }
 ]

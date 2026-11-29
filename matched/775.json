@@ -1271,11 +1271,28 @@
  },
  {
   "ids": {
+   "gog": "game/tukoni_forest_keepers",
+   "igdb": "tukoni-forest-keepers",
+   "steam": "2933200"
+  },
+  "label_en": "Tukoni: Forest Keepers",
+  "wikidata": "Q135052775"
+ },
+ {
+  "ids": {
    "igdb": "nurikabe-world",
    "steam": "2964540"
   },
   "label_en": "Nurikabe World",
   "wikidata": "Q135053775"
+ },
+ {
+  "ids": {
+   "igdb": "project-nova--2",
+   "steam": "2995990"
+  },
+  "label_en": "Project: Nova",
+  "wikidata": "Q135054775"
  },
  {
   "ids": {
@@ -1310,6 +1327,15 @@
   },
   "label_en": "Aesthetic Clicker",
   "wikidata": "Q135058775"
+ },
+ {
+  "ids": {
+   "igdb": "gigantes-ex-machina",
+   "mobygames": "252176",
+   "steam": "3201070"
+  },
+  "label_en": "Gigantes Ex Machina",
+  "wikidata": "Q135061775"
  },
  {
   "ids": {
@@ -1358,6 +1384,23 @@
   },
   "label_en": "Puffin Parcel Post",
   "wikidata": "Q135076775"
+ },
+ {
+  "ids": {
+   "igdb": "rollin-garry",
+   "steam": "3704020"
+  },
+  "label_en": "Rollin' Garry",
+  "wikidata": "Q135079775"
+ },
+ {
+  "ids": {
+   "igdb": "fairtravel-battle",
+   "pcgamingwiki": "Fairtravel_Battle_CCG",
+   "steam": "917820"
+  },
+  "label_en": "Fairtravel Battle CCG",
+  "wikidata": "Q135080775"
  },
  {
   "ids": {
@@ -1430,5 +1473,21 @@
   },
   "label_en": "Boomliner",
   "wikidata": "Q141480775"
+ },
+ {
+  "ids": {
+   "igdb": "drill-bird",
+   "steam": "3809940"
+  },
+  "label_en": "Drill Bird",
+  "wikidata": "Q142313775"
+ },
+ {
+  "ids": {
+   "igdb": "artesnaut",
+   "steam": "4485620"
+  },
+  "label_en": "Artesnaut",
+  "wikidata": "Q142316775"
  }
 ]

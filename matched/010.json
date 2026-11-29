@@ -320,6 +320,15 @@
   "wikidata": "Q92277010"
  },
  {
+  "enwiki": "Sea Power: Naval Combat in the Missile Age",
+  "ids": {
+   "igdb": "sea-power-naval-combat-in-the-missile-age",
+   "steam": "1286220"
+  },
+  "label_en": "Sea Power",
+  "wikidata": "Q100298010"
+ },
+ {
   "ids": {
    "epic": "el-hijo-6b63c5",
    "gog": "game/el_hijo_a_wild_west_tale",
@@ -1011,6 +1020,31 @@
  },
  {
   "ids": {
+   "igdb": "anlife-motion-learning-life-evolution",
+   "mobygames": "255089",
+   "steam": "2452130"
+  },
+  "label_en": "ANLIFE: Motion-Learning Life Evolution",
+  "wikidata": "Q135032010"
+ },
+ {
+  "ids": {
+   "igdb": "tales-of-wakana",
+   "steam": "2489950"
+  },
+  "label_en": "Tales Of Wakana",
+  "wikidata": "Q135033010"
+ },
+ {
+  "ids": {
+   "igdb": "robokid",
+   "steam": "2588400"
+  },
+  "label_en": "Robokid",
+  "wikidata": "Q135043010"
+ },
+ {
+  "ids": {
    "igdb": "pellet-packer-micro-munch",
    "steam": "2629260"
   },
@@ -1155,6 +1189,14 @@
  },
  {
   "ids": {
+   "igdb": "goldfish",
+   "steam": "3462330"
+  },
+  "label_en": "Goldfish",
+  "wikidata": "Q135074010"
+ },
+ {
+  "ids": {
    "steam": "3543230"
   },
   "label_en": "littleRedNina",
@@ -1187,6 +1229,14 @@
   "wikidata": "Q135081010"
  },
  {
+  "ids": {
+   "igdb": "transilio",
+   "steam": "2551050"
+  },
+  "label_en": "Transilio",
+  "wikidata": "Q135082010"
+ },
+ {
   "label_en": "Otome Daoshi: Fighting for Love",
   "wikidata": "Q135215010"
  },
@@ -1207,6 +1257,14 @@
  },
  {
   "ids": {
+   "igdb": "rasen",
+   "steam": "3967860"
+  },
+  "label_en": "Rasen",
+  "wikidata": "Q141481010"
+ },
+ {
+  "ids": {
    "igdb": "plant-anywhere",
    "steam": "4507050"
   },
@@ -1219,5 +1277,36 @@
   },
   "label_en": "LemonFC - Der Fußball-Manager",
   "wikidata": "Q141517010"
+ },
+ {
+  "ids": {
+   "steam": "5179740"
+  },
+  "label_en": "Ugly Within",
+  "wikidata": "Q142307010"
+ },
+ {
+  "ids": {
+   "igdb": "potato-please",
+   "steam": "5266240"
+  },
+  "label_en": "Potato Please",
+  "wikidata": "Q142313010"
+ },
+ {
+  "ids": {
+   "igdb": "ch13-rest-stop",
+   "steam": "3927170"
+  },
+  "label_en": "CH13: Rest Stop",
+  "wikidata": "Q142314010"
+ },
+ {
+  "ids": {
+   "igdb": "the-wednesday",
+   "steam": "1119610"
+  },
+  "label_en": "The Wednesday",
+  "wikidata": "Q142317010"
  }
 ]

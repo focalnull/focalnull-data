@@ -909,6 +909,14 @@
  },
  {
   "ids": {
+   "igdb": "panic-floor",
+   "steam": "1971670"
+  },
+  "label_en": "Panic Floor!!",
+  "wikidata": "Q135017061"
+ },
+ {
+  "ids": {
    "igdb": "hacker-life-simulator",
    "steam": "2025550"
   },
@@ -947,6 +955,14 @@
   },
   "label_en": "Sex Adventures - Love Yacht",
   "wikidata": "Q135026061"
+ },
+ {
+  "ids": {
+   "igdb": "a-corgis-cozy-hike",
+   "steam": "2321250"
+  },
+  "label_en": "A Corgi's Cozy Hike",
+  "wikidata": "Q135027061"
  },
  {
   "ids": {
@@ -1093,6 +1109,14 @@
  },
  {
   "ids": {
+   "igdb": "caemdale",
+   "steam": "3720630"
+  },
+  "label_en": "Caemdale",
+  "wikidata": "Q135080061"
+ },
+ {
+  "ids": {
    "epic": "speechless-d31e08",
    "igdb": "speechless",
    "steam": "1369350"
@@ -1160,5 +1184,25 @@
   },
   "label_en": "Wordless Forest",
   "wikidata": "Q141482061"
+ },
+ {
+  "label_en": "Dot Brawl",
+  "wikidata": "Q142293061"
+ },
+ {
+  "ids": {
+   "igdb": "leaf-it-alone",
+   "steam": "3981100"
+  },
+  "label_en": "Leaf It Alone",
+  "wikidata": "Q142312061"
+ },
+ {
+  "ids": {
+   "igdb": "sifu-kidnapped-adventure-in-the-womens-kingdom",
+   "steam": "4225940"
+  },
+  "label_en": "Sifu Kidnapped!: Adventure in the Women's Kingdom",
+  "wikidata": "Q142313061"
  }
 ]

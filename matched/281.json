@@ -917,6 +917,15 @@
   "wikidata": "Q126696281"
  },
  {
+  "enwiki": "Political Arena",
+  "ids": {
+   "igdb": "political-arena",
+   "steam": "1670920"
+  },
+  "label_en": "Political Arena",
+  "wikidata": "Q126959281"
+ },
+ {
   "ids": {
    "igdb": "gal-guardians-servants-of-the-dark",
    "metacritic": "gal-guardians-servants-of-the-dark",
@@ -1083,6 +1092,14 @@
  },
  {
   "ids": {
+   "igdb": "dungeon-twist",
+   "steam": "2706030"
+  },
+  "label_en": "Dungeon Twist",
+  "wikidata": "Q135046281"
+ },
+ {
+  "ids": {
    "igdb": "we-need-more-steam",
    "steam": "2745080"
   },
@@ -1129,6 +1146,14 @@
   },
   "label_en": "OutRoad Fury",
   "wikidata": "Q135054281"
+ },
+ {
+  "ids": {
+   "igdb": "plungeez",
+   "steam": "3069080"
+  },
+  "label_en": "Plungeez",
+  "wikidata": "Q135057281"
  },
  {
   "ids": {
@@ -1207,6 +1232,14 @@
  },
  {
   "ids": {
+   "igdb": "jawless-fishtank",
+   "steam": "3635800"
+  },
+  "label_en": "Jawless Fishtank",
+  "wikidata": "Q135078281"
+ },
+ {
+  "ids": {
    "steam": "3680550"
   },
   "label_en": "Pixel Nitro Rush",
@@ -1282,5 +1315,29 @@
   },
   "label_en": "Sovereign Tower",
   "wikidata": "Q141592281"
+ },
+ {
+  "ids": {
+   "igdb": "uvs-nirmana",
+   "steam": "2536720"
+  },
+  "label_en": "U.V.S. Nirmana",
+  "wikidata": "Q142314281"
+ },
+ {
+  "ids": {
+   "igdb": "caravan-carnage-fruity-road",
+   "steam": "3330940"
+  },
+  "label_en": "Caravan Carnage: Fruity Road",
+  "wikidata": "Q142316281"
+ },
+ {
+  "ids": {
+   "igdb": "one-last-hand",
+   "steam": "4209830"
+  },
+  "label_en": "One Last Hand",
+  "wikidata": "Q142317281"
  }
 ]

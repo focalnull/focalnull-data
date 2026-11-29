@@ -923,6 +923,14 @@
  },
  {
   "ids": {
+   "igdb": "the-woods--1",
+   "steam": "2145950"
+  },
+  "label_en": "The Woods",
+  "wikidata": "Q135014479"
+ },
+ {
+  "ids": {
    "igdb": "hentai-miko",
    "mobygames": "205190",
    "steam": "2243950"
@@ -999,6 +1007,14 @@
  },
  {
   "ids": {
+   "igdb": "proxy-adventure-simulation-room",
+   "steam": "2297570"
+  },
+  "label_en": "Proxy Adventure: Simulation Room",
+  "wikidata": "Q135026479"
+ },
+ {
+  "ids": {
    "igdb": "peace-is-your-destiny",
    "steam": "2373080"
   },
@@ -1072,6 +1088,14 @@
  },
  {
   "ids": {
+   "igdb": "scouts-out",
+   "steam": "2924980"
+  },
+  "label_en": "Scouts Out",
+  "wikidata": "Q135052479"
+ },
+ {
+  "ids": {
    "igdb": "nocturnal-relics",
    "steam": "2955420"
   },
@@ -1089,6 +1113,14 @@
  },
  {
   "ids": {
+   "igdb": "deviation-game",
+   "steam": "3104020"
+  },
+  "label_en": "Deviation Game",
+  "wikidata": "Q135058479"
+ },
+ {
+  "ids": {
    "igdb": "lightning-katana",
    "mobygames": "237707",
    "steam": "3162850"
@@ -1103,6 +1135,14 @@
   },
   "label_en": "Nettle",
   "wikidata": "Q135061479"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-prisoner",
+   "steam": "3341150"
+  },
+  "label_en": "The Last Prisoner",
+  "wikidata": "Q135066479"
  },
  {
   "ids": {
@@ -1136,6 +1176,30 @@
   },
   "label_en": "Yes Sir!",
   "wikidata": "Q135075479"
+ },
+ {
+  "ids": {
+   "igdb": "recyclic",
+   "steam": "3601590"
+  },
+  "label_en": "Recyclic",
+  "wikidata": "Q135077479"
+ },
+ {
+  "ids": {
+   "igdb": "frog-and-blade",
+   "steam": "3644110"
+  },
+  "label_en": "Frog & Blade",
+  "wikidata": "Q135078479"
+ },
+ {
+  "ids": {
+   "igdb": "ever-war",
+   "steam": "3757480"
+  },
+  "label_en": "Ever War",
+  "wikidata": "Q135080479"
  },
  {
   "ids": {
@@ -1193,5 +1257,21 @@
  {
   "label_en": "Smart or Not",
   "wikidata": "Q142050479"
+ },
+ {
+  "ids": {
+   "igdb": "finals-week",
+   "steam": "4715160"
+  },
+  "label_en": "Finals Week",
+  "wikidata": "Q142313479"
+ },
+ {
+  "ids": {
+   "igdb": "sora-no-ao-to-shiro-to",
+   "steam": "2135500"
+  },
+  "label_en": "Sora no Ao to Shiro to",
+  "wikidata": "Q142317479"
  }
 ]

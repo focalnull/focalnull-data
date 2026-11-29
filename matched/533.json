@@ -1100,6 +1100,22 @@
  },
  {
   "ids": {
+   "igdb": "one-king-is-enough",
+   "steam": "2858880"
+  },
+  "label_en": "One King Is Enough",
+  "wikidata": "Q135050533"
+ },
+ {
+  "ids": {
+   "igdb": "puzzled-hive",
+   "steam": "2891580"
+  },
+  "label_en": "Puzzled Hive",
+  "wikidata": "Q135051533"
+ },
+ {
+  "ids": {
    "steam": "2957080"
   },
   "label_en": "Wild Realms",
@@ -1130,6 +1146,14 @@
   },
   "label_en": "They Are Rising",
   "wikidata": "Q135059533"
+ },
+ {
+  "ids": {
+   "igdb": "bloodmoon--1",
+   "steam": "3342610"
+  },
+  "label_en": "Bloodmoon",
+  "wikidata": "Q135066533"
  },
  {
   "ids": {
@@ -1207,5 +1231,13 @@
   },
   "label_en": "Twenty One",
   "wikidata": "Q141481533"
+ },
+ {
+  "ids": {
+   "igdb": "scream-under-the-house",
+   "steam": "3916390"
+  },
+  "label_en": "Scream Under the House",
+  "wikidata": "Q142317533"
  }
 ]

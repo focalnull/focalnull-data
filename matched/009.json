@@ -848,6 +848,14 @@
  },
  {
   "ids": {
+   "igdb": "afterblast",
+   "steam": "1338490"
+  },
+  "label_en": "AFTERBLAST",
+  "wikidata": "Q134981009"
+ },
+ {
+  "ids": {
    "howlongtobeat": "93852",
    "igdb": "the-lost-artifacts",
    "steam": "1389170"
@@ -1106,6 +1114,14 @@
  },
  {
   "ids": {
+   "igdb": "mauri-mursus-odyssey",
+   "steam": "3207480"
+  },
+  "label_en": "Mauri Mursu's Odyssey",
+  "wikidata": "Q135062009"
+ },
+ {
+  "ids": {
    "igdb": "og-memory-synthwave-vampires",
    "steam": "3238650"
   },
@@ -1138,6 +1154,14 @@
  },
  {
   "ids": {
+   "igdb": "finger-party",
+   "steam": "3430630"
+  },
+  "label_en": "Finger Party",
+  "wikidata": "Q135073009"
+ },
+ {
+  "ids": {
    "steam": "3543170"
   },
   "label_en": "Animal   Match",
@@ -1150,6 +1174,14 @@
   },
   "label_en": "Orange You Glad i Didn't Say Banana",
   "wikidata": "Q135077009"
+ },
+ {
+  "ids": {
+   "igdb": "detective-club-gallery-of-shadows-collectors-edition",
+   "steam": "3623550"
+  },
+  "label_en": "Detective Club: Gallery of Shadows Collector's Edition",
+  "wikidata": "Q135078009"
  },
  {
   "ids": {
@@ -1231,5 +1263,28 @@
   },
   "label_en": "Mike the Hooper",
   "wikidata": "Q141482009"
+ },
+ {
+  "ids": {
+   "mobygames": "15239"
+  },
+  "label_en": "Microsoft Soccer",
+  "wikidata": "Q142307009"
+ },
+ {
+  "ids": {
+   "igdb": "deskrawl-idle-arpg--1",
+   "steam": "4623570"
+  },
+  "label_en": "Deskrawl: Idle ARPG",
+  "wikidata": "Q142313009"
+ },
+ {
+  "ids": {
+   "igdb": "mycompany996",
+   "steam": "1249060"
+  },
+  "label_en": "MyCompany996",
+  "wikidata": "Q142314009"
  }
 ]

@@ -204,7 +204,7 @@
    "howlongtobeat": "43940",
    "igdb": "crayon-shin-chan-2-daimaou-no-gyakushuu"
   },
-  "label_en": "Crayon Shin-chan 2 - Dai maō no gyakushū",
+  "label_en": "Crayon Shin-chan 2 - Daimaō no gyakushū",
   "wikidata": "Q11113131"
  },
  {
@@ -930,6 +930,14 @@
  },
  {
   "ids": {
+   "igdb": "sunken-realms",
+   "steam": "1897860"
+  },
+  "label_en": "Sunken Realms",
+  "wikidata": "Q135021131"
+ },
+ {
+  "ids": {
    "igdb": "dragons-dilemma",
    "steam": "1954250"
   },
@@ -1001,6 +1009,23 @@
   },
   "label_en": "Ninja Forest Maze",
   "wikidata": "Q135045131"
+ },
+ {
+  "ids": {
+   "igdb": "major-minor-2-dot-0-re-vision",
+   "steam": "2701070"
+  },
+  "label_en": "Major\\Minor 2.0: (Re)Vision",
+  "wikidata": "Q135046131"
+ },
+ {
+  "ids": {
+   "igdb": "the-house-of-tesla-definitive-edition",
+   "pcgamingwiki": "The_House_of_Tesla",
+   "steam": "2738230"
+  },
+  "label_en": "The House of Tesla",
+  "wikidata": "Q135047131"
  },
  {
   "ids": {
@@ -1078,6 +1103,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "184101",
+   "igdb": "third-crisis-neon-nights--1",
+   "mobygames": "258471",
+   "steam": "3400350"
+  },
+  "label_en": "Third Crisis: Neon Nights",
+  "wikidata": "Q135072131"
+ },
+ {
+  "ids": {
    "steam": "3434200"
   },
   "label_en": "So Far Up",
@@ -1091,6 +1126,14 @@
   },
   "label_en": "DOG WITCH",
   "wikidata": "Q135076131"
+ },
+ {
+  "ids": {
+   "igdb": "dino-rocks",
+   "steam": "3673090"
+  },
+  "label_en": "Dino Rocks",
+  "wikidata": "Q135079131"
  },
  {
   "ids": {
@@ -1156,5 +1199,13 @@
   },
   "label_en": "Demonolition",
   "wikidata": "Q141481131"
+ },
+ {
+  "ids": {
+   "igdb": "goooool",
+   "steam": "3024540"
+  },
+  "label_en": "Goooool!",
+  "wikidata": "Q142313131"
  }
 ]

@@ -908,6 +908,14 @@
  },
  {
   "ids": {
+   "igdb": "wish-me-well",
+   "steam": "2140310"
+  },
+  "label_en": "Wish Me Well",
+  "wikidata": "Q135014351"
+ },
+ {
+  "ids": {
    "igdb": "magic-boutique-of-royal-blue",
    "mobygames": "220961",
    "steam": "2191570"
@@ -1008,6 +1016,14 @@
  },
  {
   "ids": {
+   "igdb": "roll-the-bones",
+   "steam": "2527550"
+  },
+  "label_en": "Roll The Bones",
+  "wikidata": "Q135034351"
+ },
+ {
+  "ids": {
    "igdb": "counter-ops-blackout-assault",
    "steam": "2559820"
   },
@@ -1096,6 +1112,14 @@
  },
  {
   "ids": {
+   "igdb": "a-difficult-game-about-letters",
+   "steam": "3440890"
+  },
+  "label_en": "A Difficult Game About Letters",
+  "wikidata": "Q135073351"
+ },
+ {
+  "ids": {
    "steam": "3475710"
   },
   "label_en": "Dungeon Spheres",
@@ -1126,11 +1150,27 @@
  },
  {
   "ids": {
+   "igdb": "videoclub-simulator",
+   "steam": "3638630"
+  },
+  "label_en": "Videoclub Simulator",
+  "wikidata": "Q135078351"
+ },
+ {
+  "ids": {
    "igdb": "only-up-climb-the-tower",
    "steam": "3683640"
   },
   "label_en": "Only up?Climb The Tower!",
   "wikidata": "Q135079351"
+ },
+ {
+  "ids": {
+   "igdb": "mega-dimension-ripper-9000",
+   "steam": "3739660"
+  },
+  "label_en": "Mega Dimension Ripper 9000",
+  "wikidata": "Q135080351"
  },
  {
   "ids": {
@@ -1173,5 +1213,13 @@
   },
   "label_en": "Dirtzone",
   "wikidata": "Q141480351"
+ },
+ {
+  "ids": {
+   "igdb": "chomp-garden",
+   "steam": "4457150"
+  },
+  "label_en": "Chomp Garden",
+  "wikidata": "Q142317351"
  }
 ]

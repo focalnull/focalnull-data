@@ -916,6 +916,14 @@
  },
  {
   "ids": {
+   "igdb": "duck-and-the-land-of-flightless-birds",
+   "steam": "1735030"
+  },
+  "label_en": "Duck and the Land of Flightless Birds",
+  "wikidata": "Q135023624"
+ },
+ {
+  "ids": {
    "igdb": "reverseroom",
    "steam": "2261130"
   },
@@ -1197,5 +1205,21 @@
  {
   "label_en": "B-Project: Kaikan Everyday",
   "wikidata": "Q141554624"
+ },
+ {
+  "ids": {
+   "igdb": "holy-grail-for-dummies",
+   "steam": "4435720"
+  },
+  "label_en": "Holy Grail for Dummies",
+  "wikidata": "Q142313624"
+ },
+ {
+  "ids": {
+   "igdb": "thems-tale-the-road-to-her",
+   "steam": "4213600"
+  },
+  "label_en": "Them's Tale: The Road to Her",
+  "wikidata": "Q142316624"
  }
 ]

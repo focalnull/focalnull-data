@@ -461,7 +461,7 @@
   "ids": {
    "howlongtobeat": "129235",
    "igdb": "phantom-blade-zero",
-   "metacritic": "phantom-blade-0",
+   "metacritic": "phantom-blade-zero",
    "mobygames": "251606",
    "pcgamingwiki": "Phantom_Blade_Zero",
    "steam": "4115450"
@@ -1017,6 +1017,15 @@
  },
  {
   "ids": {
+   "gog": "game/heir_of_the_dog",
+   "igdb": "heir-of-the-dog",
+   "steam": "2431920"
+  },
+  "label_en": "Heir of the Dog",
+  "wikidata": "Q135031482"
+ },
+ {
+  "ids": {
    "howlongtobeat": "143225",
    "igdb": "nova-hearts",
    "metacritic": "nova-hearts",
@@ -1043,11 +1052,27 @@
  },
  {
   "ids": {
+   "igdb": "sinned-arena",
+   "steam": "2789980"
+  },
+  "label_en": "Sinned Arena",
+  "wikidata": "Q135048482"
+ },
+ {
+  "ids": {
    "igdb": "jumpy-jumptime",
    "steam": "2824170"
   },
   "label_en": "Jumpy Jumptime",
   "wikidata": "Q135049482"
+ },
+ {
+  "ids": {
+   "igdb": "nimillion-the-last-expedition",
+   "steam": "2889880"
+  },
+  "label_en": "Nimillion - The last expedition",
+  "wikidata": "Q135051482"
  },
  {
   "ids": {
@@ -1116,6 +1141,14 @@
  },
  {
   "ids": {
+   "igdb": "star-freight",
+   "steam": "3192970"
+  },
+  "label_en": "Star Freight",
+  "wikidata": "Q135061482"
+ },
+ {
+  "ids": {
    "igdb": "elf-adventure-the-lost-castle",
    "mobygames": "245218",
    "steam": "3221110"
@@ -1168,6 +1201,14 @@
   },
   "label_en": "Pick Up Your Masks",
   "wikidata": "Q135078482"
+ },
+ {
+  "ids": {
+   "igdb": "idlequarium",
+   "steam": "3689560"
+  },
+  "label_en": "BossFish",
+  "wikidata": "Q135079482"
  },
  {
   "ids": {
@@ -1247,5 +1288,13 @@
   },
   "label_en": "Sakunaverse",
   "wikidata": "Q141814482"
+ },
+ {
+  "ids": {
+   "igdb": "stranded-with-you",
+   "steam": "4260270"
+  },
+  "label_en": "Stranded With You",
+  "wikidata": "Q142313482"
  }
 ]

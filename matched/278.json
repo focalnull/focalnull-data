@@ -302,7 +302,9 @@
   "wikidata": "Q27890278"
  },
  {
+  "enwiki": "PowerHouse (video game)",
   "ids": {
+   "igdb": "powerhouse",
    "mobygames": "2896"
   },
   "label_en": "Powerhouse",
@@ -969,6 +971,15 @@
  },
  {
   "ids": {
+   "gog": "game/kriophobia",
+   "igdb": "kriophobia",
+   "steam": "1604630"
+  },
+  "label_en": "Kriophobia",
+  "wikidata": "Q134994278"
+ },
+ {
+  "ids": {
    "igdb": "prediction-game",
    "steam": "2136800"
   },
@@ -1009,6 +1020,17 @@
  },
  {
   "ids": {
+   "epic": "the-green-light-b68358",
+   "gog": "game/the_green_light",
+   "igdb": "the-green-light",
+   "pcgamingwiki": "The_Green_Light",
+   "steam": "1962950"
+  },
+  "label_en": "The Green Light",
+  "wikidata": "Q135022278"
+ },
+ {
+  "ids": {
    "igdb": "snowrocket",
    "steam": "1777960"
   },
@@ -1022,6 +1044,14 @@
   },
   "label_en": "FIGHTING PUDDING",
   "wikidata": "Q135026278"
+ },
+ {
+  "ids": {
+   "igdb": "huaxia-warring-states",
+   "steam": "2389170"
+  },
+  "label_en": "Huaxia: Warring States",
+  "wikidata": "Q135030278"
  },
  {
   "ids": {
@@ -1159,6 +1189,14 @@
  },
  {
   "ids": {
+   "igdb": "unfair-rampage-knightfall",
+   "steam": "3187470"
+  },
+  "label_en": "Unfair Rampage: Knightfall",
+  "wikidata": "Q135061278"
+ },
+ {
+  "ids": {
    "igdb": "a-match-made-in-hell",
    "steam": "3248540"
   },
@@ -1198,6 +1236,14 @@
   },
   "label_en": "Path of Dao",
   "wikidata": "Q135074278"
+ },
+ {
+  "ids": {
+   "igdb": "bouncy-butt-castle",
+   "steam": "3512730"
+  },
+  "label_en": "Bouncy Butt Castle",
+  "wikidata": "Q135075278"
  },
  {
   "ids": {
@@ -1272,5 +1318,21 @@
   },
   "label_en": "Matelotes",
   "wikidata": "Q141559278"
+ },
+ {
+  "ids": {
+   "igdb": "agefield-high-rock-the-school",
+   "steam": "3562580"
+  },
+  "label_en": "Agefield High: Rock the School",
+  "wikidata": "Q142313278"
+ },
+ {
+  "ids": {
+   "igdb": "spread-the-love",
+   "steam": "3852520"
+  },
+  "label_en": "Spread The Love",
+  "wikidata": "Q142317278"
  }
 ]

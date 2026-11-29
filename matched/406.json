@@ -848,6 +848,14 @@
  },
  {
   "ids": {
+   "igdb": "buddies-in-a-ball",
+   "steam": "3208260"
+  },
+  "label_en": "Buddies in a Ball",
+  "wikidata": "Q134965406"
+ },
+ {
+  "ids": {
    "igdb": "stolen-rage",
    "steam": "1259330"
   },
@@ -957,6 +965,22 @@
  },
  {
   "ids": {
+   "igdb": "the-rpg",
+   "steam": "2429270"
+  },
+  "label_en": "The RPG",
+  "wikidata": "Q135031406"
+ },
+ {
+  "ids": {
+   "igdb": "wild-growth",
+   "steam": "2467850"
+  },
+  "label_en": "Wild Growth",
+  "wikidata": "Q135032406"
+ },
+ {
+  "ids": {
    "howlongtobeat": "160509",
    "igdb": "ion-shift",
    "steam": "2503950"
@@ -971,6 +995,14 @@
   },
   "label_en": "Tears of Adria",
   "wikidata": "Q135042406"
+ },
+ {
+  "ids": {
+   "igdb": "ashes-of-ambition",
+   "steam": "2644220"
+  },
+  "label_en": "Ashes of Ambition",
+  "wikidata": "Q135044406"
  },
  {
   "ids": {
@@ -1004,6 +1036,14 @@
   },
   "label_en": "Chicken Boy's Counterattack",
   "wikidata": "Q135050406"
+ },
+ {
+  "ids": {
+   "igdb": "panic-delivery",
+   "steam": "2887450"
+  },
+  "label_en": "Panic Delivery",
+  "wikidata": "Q135051406"
  },
  {
   "ids": {
@@ -1174,5 +1214,21 @@
   },
   "label_en": "World of Tanks 2.0",
   "wikidata": "Q141484406"
+ },
+ {
+  "ids": {
+   "igdb": "intravenous-3-borderline",
+   "steam": "4890770"
+  },
+  "label_en": "Intravenous 3: Borderline",
+  "wikidata": "Q142313406"
+ },
+ {
+  "ids": {
+   "igdb": "asura-girls",
+   "steam": "1284790"
+  },
+  "label_en": "Asura Girls",
+  "wikidata": "Q142317406"
  }
 ]

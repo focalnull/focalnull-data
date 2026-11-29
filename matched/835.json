@@ -977,6 +977,14 @@
  },
  {
   "ids": {
+   "igdb": "subsequence",
+   "steam": "1936530"
+  },
+  "label_en": "Subsequence",
+  "wikidata": "Q135021835"
+ },
+ {
+  "ids": {
    "igdb": "what-is-sleeping-in-my-room",
    "steam": "2269290"
   },
@@ -1035,11 +1043,27 @@
  },
  {
   "ids": {
+   "igdb": "ammossum",
+   "steam": "2659600"
+  },
+  "label_en": "Ammossum",
+  "wikidata": "Q135044835"
+ },
+ {
+  "ids": {
    "igdb": "warspawn",
    "steam": "2689920"
   },
   "label_en": "WarSpawn",
   "wikidata": "Q135045835"
+ },
+ {
+  "ids": {
+   "igdb": "twilight-parade-moonlit-mononoke",
+   "steam": "2726360"
+  },
+  "label_en": "Twilight Parade: Moonlit Mononoke",
+  "wikidata": "Q135046835"
  },
  {
   "ids": {
@@ -1204,6 +1228,14 @@
  },
  {
   "ids": {
+   "igdb": "quaso-studio-the-liven-collection",
+   "steam": "3708640"
+  },
+  "label_en": "Quaso Studio : The Liven Collection",
+  "wikidata": "Q135079835"
+ },
+ {
+  "ids": {
    "gog": "game/umineko_when_they_cry_question_arcs",
    "igdb": "umineko-when-they-cry-question-arcs",
    "mobygames": "102413",
@@ -1262,5 +1294,20 @@
   },
   "label_en": "Majestria: Incremental Survival",
   "wikidata": "Q141481835"
+ },
+ {
+  "ids": {
+   "mobygames": "231516"
+  },
+  "label_en": "Alien Destroyer",
+  "wikidata": "Q142272835"
+ },
+ {
+  "ids": {
+   "igdb": "beautys-target",
+   "steam": "3555150"
+  },
+  "label_en": "Beauty’s Target",
+  "wikidata": "Q142316835"
  }
 ]

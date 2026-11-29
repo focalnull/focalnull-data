@@ -890,6 +890,16 @@
  },
  {
   "ids": {
+   "igdb": "let-them-trade",
+   "mobygames": "244247",
+   "pcgamingwiki": "Let_Them_Trade",
+   "steam": "1313290"
+  },
+  "label_en": "Let Them Trade",
+  "wikidata": "Q134968970"
+ },
+ {
+  "ids": {
    "igdb": "viral-execution",
    "steam": "1333950"
   },
@@ -1107,6 +1117,14 @@
  },
  {
   "ids": {
+   "igdb": "time-for-bed",
+   "steam": "3090570"
+  },
+  "label_en": "Time for Bed",
+  "wikidata": "Q135057970"
+ },
+ {
+  "ids": {
    "igdb": "red-night--1",
    "steam": "3117810"
   },
@@ -1119,6 +1137,15 @@
   },
   "label_en": "ShapeRaid",
   "wikidata": "Q135059970"
+ },
+ {
+  "ids": {
+   "igdb": "second-stellar",
+   "pcgamingwiki": "Second_Stellar",
+   "steam": "3176850"
+  },
+  "label_en": "Second Stellar",
+  "wikidata": "Q135060970"
  },
  {
   "ids": {
@@ -1164,6 +1191,14 @@
   },
   "label_en": "Matchmania Donate",
   "wikidata": "Q135073970"
+ },
+ {
+  "ids": {
+   "igdb": "rice-and-rest",
+   "steam": "3501580"
+  },
+  "label_en": "Rice & Rest",
+  "wikidata": "Q135074970"
  },
  {
   "ids": {
@@ -1250,5 +1285,21 @@
  {
   "label_en": "Fantasma",
   "wikidata": "Q141981970"
+ },
+ {
+  "ids": {
+   "igdb": "hyper-chess",
+   "steam": "3830210"
+  },
+  "label_en": "Hyper Chess",
+  "wikidata": "Q142313970"
+ },
+ {
+  "ids": {
+   "igdb": "limitless-survivor",
+   "steam": "4438540"
+  },
+  "label_en": "Limitless Survivor",
+  "wikidata": "Q142315970"
  }
 ]

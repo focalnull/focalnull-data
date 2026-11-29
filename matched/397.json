@@ -1081,6 +1081,14 @@
  },
  {
   "ids": {
+   "igdb": "warrented-humanity",
+   "steam": "2821700"
+  },
+  "label_en": "Warranted Humanity",
+  "wikidata": "Q135049397"
+ },
+ {
+  "ids": {
    "igdb": "booeys-rip-in-the-rift",
    "steam": "2853300"
   },
@@ -1135,6 +1143,30 @@
   },
   "label_en": "Trade Conquest",
   "wikidata": "Q135060397"
+ },
+ {
+  "ids": {
+   "igdb": "beefarena",
+   "steam": "3217930"
+  },
+  "label_en": "BeefArena",
+  "wikidata": "Q135062397"
+ },
+ {
+  "ids": {
+   "igdb": "chalice-of-highland",
+   "steam": "3281550"
+  },
+  "label_en": "Chalice of Highland",
+  "wikidata": "Q135064397"
+ },
+ {
+  "ids": {
+   "igdb": "cosmic-fear",
+   "steam": "3306920"
+  },
+  "label_en": "Cosmic Fear",
+  "wikidata": "Q135065397"
  },
  {
   "ids": {
@@ -1212,6 +1244,14 @@
  },
  {
   "ids": {
+   "igdb": "emergent-magic",
+   "steam": "2277940"
+  },
+  "label_en": "Emergent Magic",
+  "wikidata": "Q135081397"
+ },
+ {
+  "ids": {
    "igdb": "strategy-battles",
    "steam": "2160090"
   },
@@ -1241,5 +1281,13 @@
   },
   "label_en": "Snaplt",
   "wikidata": "Q141480397"
+ },
+ {
+  "ids": {
+   "igdb": "backpack-dungeon",
+   "steam": "4478640"
+  },
+  "label_en": "Backpack Dungeon",
+  "wikidata": "Q142313397"
  }
 ]

@@ -1213,6 +1213,14 @@
  },
  {
   "ids": {
+   "igdb": "phobic-nightmares",
+   "steam": "3196740"
+  },
+  "label_en": "Phobic Nightmares",
+  "wikidata": "Q135061608"
+ },
+ {
+  "ids": {
    "igdb": "sparta-2035",
    "steam": "3225010"
   },
@@ -1267,6 +1275,22 @@
  },
  {
   "ids": {
+   "igdb": "mini-painter",
+   "steam": "3694840"
+  },
+  "label_en": "Mini Painter",
+  "wikidata": "Q135079608"
+ },
+ {
+  "ids": {
+   "igdb": "roguevive",
+   "steam": "721780"
+  },
+  "label_en": "Roguevive",
+  "wikidata": "Q135080608"
+ },
+ {
+  "ids": {
    "gog": "game/journey_to_kreisia",
    "igdb": "journey-to-kreisia--1",
    "metacritic": "journey-to-kreisia",
@@ -1309,5 +1333,29 @@
   },
   "label_en": "Spinochet",
   "wikidata": "Q141480608"
+ },
+ {
+  "ids": {
+   "gog": "game/focus_grove",
+   "igdb": "focus-grove",
+   "steam": "4030830"
+  },
+  "label_en": "Focus Grove",
+  "wikidata": "Q141488608"
+ },
+ {
+  "ids": {
+   "steam": "5626390"
+  },
+  "label_en": "Brennia",
+  "wikidata": "Q142271608"
+ },
+ {
+  "ids": {
+   "igdb": "breeze--1",
+   "steam": "2081460"
+  },
+  "label_en": "Breeze",
+  "wikidata": "Q142313608"
  }
 ]

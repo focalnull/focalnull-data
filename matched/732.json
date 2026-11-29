@@ -954,6 +954,14 @@
  },
  {
   "ids": {
+   "igdb": "kleopatra",
+   "steam": "1642440"
+  },
+  "label_en": "Kleopatra",
+  "wikidata": "Q134964732"
+ },
+ {
+  "ids": {
    "igdb": "building-block-heroes-rush-edition",
    "pcgamingwiki": "Building_Block_Heroes:_Rush_Edition",
    "steam": "857210"
@@ -1088,6 +1096,14 @@
  },
  {
   "ids": {
+   "igdb": "space-memory-tdg",
+   "steam": "2722930"
+  },
+  "label_en": "Space Memory TDG",
+  "wikidata": "Q135046732"
+ },
+ {
+  "ids": {
    "howlongtobeat": "144539",
    "steam": "2761970"
   },
@@ -1101,6 +1117,22 @@
   },
   "label_en": "Keep It Steady!",
   "wikidata": "Q135048732"
+ },
+ {
+  "ids": {
+   "igdb": "gravity-control--1",
+   "steam": "2833380"
+  },
+  "label_en": "Gravity Control",
+  "wikidata": "Q135049732"
+ },
+ {
+  "ids": {
+   "igdb": "distant-flux-system-initializing",
+   "steam": "2898910"
+  },
+  "label_en": "Distant Flux: System Initializing",
+  "wikidata": "Q135051732"
  },
  {
   "ids": {
@@ -1220,6 +1252,14 @@
  },
  {
   "ids": {
+   "igdb": "late-2-escape-chapter-one",
+   "steam": "3419560"
+  },
+  "label_en": "LATE 2 ESCAPE : Chapter One",
+  "wikidata": "Q135081732"
+ },
+ {
+  "ids": {
    "igdb": "ultreia",
    "steam": "1284870"
   },
@@ -1271,5 +1311,21 @@
   },
   "label_en": "DriveWave",
   "wikidata": "Q141480732"
+ },
+ {
+  "ids": {
+   "igdb": "500-finger-fillet",
+   "steam": "4602120"
+  },
+  "label_en": "500 Finger Fillet",
+  "wikidata": "Q142316732"
+ },
+ {
+  "ids": {
+   "igdb": "aquabike-rush",
+   "steam": "4163340"
+  },
+  "label_en": "Aquabike Rush",
+  "wikidata": "Q142317732"
  }
 ]

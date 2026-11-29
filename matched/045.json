@@ -1189,6 +1189,14 @@
  },
  {
   "ids": {
+   "igdb": "circle-empires-2",
+   "steam": "3093020"
+  },
+  "label_en": "Circle Empires 2",
+  "wikidata": "Q135058045"
+ },
+ {
+  "ids": {
    "igdb": "man-made",
    "steam": "3120210"
   },
@@ -1289,6 +1297,14 @@
  },
  {
   "ids": {
+   "igdb": "tower-command",
+   "steam": "3719660"
+  },
+  "label_en": "Tower Command",
+  "wikidata": "Q135080045"
+ },
+ {
+  "ids": {
    "igdb": "space-defender-frontier-squadron",
    "steam": "1731170"
   },
@@ -1356,5 +1372,21 @@
   },
   "label_en": "Evil Nun: Horror in the School",
   "wikidata": "Q141808045"
+ },
+ {
+  "ids": {
+   "igdb": "microlandia",
+   "steam": "4094120"
+  },
+  "label_en": "Microlandia",
+  "wikidata": "Q142314045"
+ },
+ {
+  "ids": {
+   "igdb": "trials-of-valor",
+   "steam": "3787340"
+  },
+  "label_en": "Trials of Valor",
+  "wikidata": "Q142317045"
  }
 ]

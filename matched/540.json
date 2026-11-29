@@ -1074,6 +1074,14 @@
  },
  {
   "ids": {
+   "igdb": "john-fox",
+   "steam": "2859080"
+  },
+  "label_en": "John Fox",
+  "wikidata": "Q135050540"
+ },
+ {
+  "ids": {
    "igdb": "dggware",
    "steam": "2891600"
   },
@@ -1105,6 +1113,14 @@
   },
   "label_en": "Fields of Asphodel",
   "wikidata": "Q135055540"
+ },
+ {
+  "ids": {
+   "igdb": "super-reaktor",
+   "steam": "3077190"
+  },
+  "label_en": "Super reaKtor",
+  "wikidata": "Q135057540"
  },
  {
   "ids": {
@@ -1161,6 +1177,14 @@
  },
  {
   "ids": {
+   "igdb": "tottos-magic-soup",
+   "steam": "3415840"
+  },
+  "label_en": "Totto's Magic Soup",
+  "wikidata": "Q135072540"
+ },
+ {
+  "ids": {
    "steam": "3446300"
   },
   "label_en": "Mountain Legends 5",
@@ -1176,6 +1200,14 @@
   },
   "label_en": "Cast n Chill",
   "wikidata": "Q135074540"
+ },
+ {
+  "ids": {
+   "igdb": "bugsquash",
+   "steam": "3522470"
+  },
+  "label_en": "BugSquash",
+  "wikidata": "Q135075540"
  },
  {
   "ids": {
@@ -1264,5 +1296,21 @@
   },
   "label_en": "CPU Invaders: Movie Attack",
   "wikidata": "Q141481540"
+ },
+ {
+  "ids": {
+   "igdb": "life-effect-survival",
+   "steam": "4474950"
+  },
+  "label_en": "Life Effect Survival",
+  "wikidata": "Q142313540"
+ },
+ {
+  "ids": {
+   "igdb": "only-faces-remain",
+   "steam": "4360200"
+  },
+  "label_en": "Only Faces Remain",
+  "wikidata": "Q142317540"
  }
 ]

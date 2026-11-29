@@ -1064,6 +1064,14 @@
  },
  {
   "ids": {
+   "igdb": "roots-devour",
+   "steam": "2612690"
+  },
+  "label_en": "Roots Devour",
+  "wikidata": "Q135043642"
+ },
+ {
+  "ids": {
    "igdb": "undergod",
    "steam": "2682600"
   },
@@ -1093,6 +1101,14 @@
   },
   "label_en": "Beater: Apocal Undone",
   "wikidata": "Q135048642"
+ },
+ {
+  "ids": {
+   "igdb": "deck-dash",
+   "steam": "2829750"
+  },
+  "label_en": "Deck Dash",
+  "wikidata": "Q135049642"
  },
  {
   "ids": {
@@ -1146,6 +1162,23 @@
  },
  {
   "ids": {
+   "igdb": "delivery-to-graveyard-manor",
+   "steam": "3138970"
+  },
+  "label_en": "Delivery to Graveyard Manor",
+  "wikidata": "Q135059642"
+ },
+ {
+  "ids": {
+   "gog": "game/ikarus_parkour",
+   "igdb": "ikarus-parkour",
+   "steam": "3167280"
+  },
+  "label_en": "Ikarus Parkour",
+  "wikidata": "Q135060642"
+ },
+ {
+  "ids": {
    "igdb": "street-grabbing-of-territory",
    "steam": "3197930"
   },
@@ -1159,6 +1192,14 @@
   },
   "label_en": "MOM",
   "wikidata": "Q135063642"
+ },
+ {
+  "ids": {
+   "igdb": "cosy-company-puzzle",
+   "steam": "3285260"
+  },
+  "label_en": "Cosy Company Puzzle",
+  "wikidata": "Q135064642"
  },
  {
   "ids": {
@@ -1210,6 +1251,14 @@
   "wikidata": "Q135076642"
  },
  {
+  "ids": {
+   "igdb": "pizza-deathlivery",
+   "steam": "3697560"
+  },
+  "label_en": "Pizza Deathlivery",
+  "wikidata": "Q135079642"
+ },
+ {
   "enwiki": "Shibuya Scramble Stories",
   "ids": {
    "igdb": "shibuya-scramble-stories"
@@ -1256,5 +1305,13 @@
  {
   "label_en": "Air Pear",
   "wikidata": "Q141680642"
+ },
+ {
+  "ids": {
+   "igdb": "lootborne",
+   "steam": "4335620"
+  },
+  "label_en": "Lootborne",
+  "wikidata": "Q142313642"
  }
 ]

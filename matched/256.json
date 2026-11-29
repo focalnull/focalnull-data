@@ -922,6 +922,14 @@
  },
  {
   "ids": {
+   "igdb": "fractured-core",
+   "steam": "1238990"
+  },
+  "label_en": "Fractured Core",
+  "wikidata": "Q134968256"
+ },
+ {
+  "ids": {
    "igdb": "end-war-rts-2",
    "mobygames": "187963",
    "steam": "1370980"
@@ -960,6 +968,14 @@
   },
   "label_en": "Last Night in Zombie Village",
   "wikidata": "Q135016256"
+ },
+ {
+  "ids": {
+   "igdb": "beat-the-markets",
+   "steam": "2095440"
+  },
+  "label_en": "Beat The Markets",
+  "wikidata": "Q135019256"
  },
  {
   "ids": {
@@ -1064,6 +1080,14 @@
  },
  {
   "ids": {
+   "igdb": "7821-akuji",
+   "steam": "2849820"
+  },
+  "label_en": "7821 Akuji",
+  "wikidata": "Q135050256"
+ },
+ {
+  "ids": {
    "igdb": "mountain-legends-3",
    "steam": "2882340"
   },
@@ -1087,6 +1111,16 @@
   },
   "label_en": "The Restless Sheep & The Lone Wolf -Woolly Eyes GAIDEN-",
   "wikidata": "Q135053256"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "164608",
+   "igdb": "hypogea",
+   "pcgamingwiki": "Hypogea",
+   "steam": "2980260"
+  },
+  "label_en": "Hypogea",
+  "wikidata": "Q135054256"
  },
  {
   "ids": {
@@ -1146,6 +1180,14 @@
  },
  {
   "ids": {
+   "igdb": "cosmos-point",
+   "steam": "3247720"
+  },
+  "label_en": "Cosmos point",
+  "wikidata": "Q135063256"
+ },
+ {
+  "ids": {
    "igdb": "myrmica",
    "steam": "3276840"
   },
@@ -1172,6 +1214,14 @@
  },
  {
   "ids": {
+   "igdb": "just-cube",
+   "steam": "3405420"
+  },
+  "label_en": "Just Cube",
+  "wikidata": "Q135072256"
+ },
+ {
+  "ids": {
    "igdb": "synthwave-smashers",
    "steam": "3438360"
   },
@@ -1193,6 +1243,14 @@
   },
   "label_en": "Neon Striker",
   "wikidata": "Q135077256"
+ },
+ {
+  "ids": {
+   "igdb": "factory-planner--1",
+   "steam": "3679930"
+  },
+  "label_en": "Factory Planner",
+  "wikidata": "Q135079256"
  },
  {
   "ids": {
@@ -1256,5 +1314,13 @@
  {
   "label_en": "Spatial Ops: Campaign Edition",
   "wikidata": "Q142228256"
+ },
+ {
+  "ids": {
+   "igdb": "winds-of-valen",
+   "steam": "4135880"
+  },
+  "label_en": "Winds of Valen",
+  "wikidata": "Q142313256"
  }
 ]

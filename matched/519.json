@@ -913,6 +913,14 @@
  },
  {
   "ids": {
+   "igdb": "my-royal-maid-r",
+   "steam": "1994060"
+  },
+  "label_en": "My Royal Maid R",
+  "wikidata": "Q135017519"
+ },
+ {
+  "ids": {
    "igdb": "guildford-castle-vr--1",
    "steam": "1862880"
   },
@@ -1102,6 +1110,14 @@
  },
  {
   "ids": {
+   "igdb": "calvar-the-darkest-gate",
+   "steam": "3194080"
+  },
+  "label_en": "Calvar - The Darkest Gate",
+  "wikidata": "Q135061519"
+ },
+ {
+  "ids": {
    "igdb": "macho-shot",
    "steam": "3222340"
   },
@@ -1155,6 +1171,14 @@
   },
   "label_en": "Picnic Penguin",
   "wikidata": "Q135074519"
+ },
+ {
+  "ids": {
+   "igdb": "afk-shift",
+   "steam": "3521880"
+  },
+  "label_en": "AFK Shift",
+  "wikidata": "Q135075519"
  },
  {
   "ids": {

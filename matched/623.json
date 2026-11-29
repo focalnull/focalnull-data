@@ -1076,6 +1076,14 @@
  },
  {
   "ids": {
+   "igdb": "green-again",
+   "steam": "2718320"
+  },
+  "label_en": "Green Again",
+  "wikidata": "Q135046623"
+ },
+ {
+  "ids": {
    "igdb": "chuno",
    "steam": "2758340"
   },
@@ -1181,6 +1189,14 @@
  },
  {
   "ids": {
+   "igdb": "tactical-annihilation",
+   "steam": "3345550"
+  },
+  "label_en": "Tactical Annihilation",
+  "wikidata": "Q135066623"
+ },
+ {
+  "ids": {
    "howlongtobeat": "170985",
    "igdb": "maze-mice",
    "pcgamingwiki": "Maze_Mice",
@@ -1245,6 +1261,16 @@
  {
   "label_en": "MiniCopter: Adventure Flight",
   "wikidata": "Q139791623"
+ },
+ {
+  "ids": {
+   "epic": "tennis-manager-26-4a0eee",
+   "gog": "game/tennis_manager_26",
+   "igdb": "tennis-manager-26",
+   "steam": "4216650"
+  },
+  "label_en": "Tennis Manager 26",
+  "wikidata": "Q141309623"
  },
  {
   "ids": {

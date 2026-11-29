@@ -1132,6 +1132,15 @@
  },
  {
   "ids": {
+   "igdb": "duel-corp",
+   "pcgamingwiki": "Duel_Corp.",
+   "steam": "1804470"
+  },
+  "label_en": "Duel Corp.",
+  "wikidata": "Q135024784"
+ },
+ {
+  "ids": {
    "igdb": "cosmic-holes",
    "steam": "2267070"
   },
@@ -1321,6 +1330,14 @@
  },
  {
   "ids": {
+   "igdb": "covid-29",
+   "steam": "3423860"
+  },
+  "label_en": "COVID-29",
+  "wikidata": "Q135072784"
+ },
+ {
+  "ids": {
    "igdb": "mirror-quest-dog-and-cat",
    "steam": "3534040"
   },
@@ -1341,6 +1358,14 @@
   },
   "label_en": "Simple Block",
   "wikidata": "Q135077784"
+ },
+ {
+  "ids": {
+   "igdb": "jampa-buggys",
+   "steam": "3704690"
+  },
+  "label_en": "Jampa Buggys",
+  "wikidata": "Q135079784"
  },
  {
   "ids": {
@@ -1394,5 +1419,21 @@
   },
   "label_en": "100 Underworld Cats",
   "wikidata": "Q141480784"
+ },
+ {
+  "ids": {
+   "igdb": "dark-december",
+   "steam": "3764460"
+  },
+  "label_en": "Dark December",
+  "wikidata": "Q142313784"
+ },
+ {
+  "ids": {
+   "igdb": "whack-a-monster--1",
+   "steam": "3364150"
+  },
+  "label_en": "Whack-A-Monster",
+  "wikidata": "Q142316784"
  }
 ]

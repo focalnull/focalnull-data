@@ -1070,11 +1070,27 @@
  },
  {
   "ids": {
+   "igdb": "swappy-world",
+   "steam": "2692740"
+  },
+  "label_en": "Swappy World",
+  "wikidata": "Q135045916"
+ },
+ {
+  "ids": {
    "igdb": "farm-debt-repay-life",
    "steam": "2730320"
   },
   "label_en": "Farm Debt Repay Life",
   "wikidata": "Q135046916"
+ },
+ {
+  "ids": {
+   "igdb": "apex-automata",
+   "steam": "2905920"
+  },
+  "label_en": "Apex Automata",
+  "wikidata": "Q135051916"
  },
  {
   "ids": {
@@ -1084,6 +1100,14 @@
   },
   "label_en": "Fairy Biography 6 : Revenge",
   "wikidata": "Q135052916"
+ },
+ {
+  "ids": {
+   "igdb": "ritual-static",
+   "steam": "3000370"
+  },
+  "label_en": "Ritual Static",
+  "wikidata": "Q135054916"
  },
  {
   "ids": {
@@ -1301,5 +1325,28 @@
   },
   "label_en": "The Sons of Bostan",
   "wikidata": "Q142214916"
+ },
+ {
+  "ids": {
+   "mobygames": "26289"
+  },
+  "label_en": "Virtual Chess",
+  "wikidata": "Q142293916"
+ },
+ {
+  "ids": {
+   "igdb": "neuronaut",
+   "steam": "1269350"
+  },
+  "label_en": "Neuronaut",
+  "wikidata": "Q142315916"
+ },
+ {
+  "ids": {
+   "igdb": "disk-y",
+   "steam": "5088960"
+  },
+  "label_en": "Disk-Y",
+  "wikidata": "Q142316916"
  }
 ]

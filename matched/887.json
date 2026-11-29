@@ -1134,11 +1134,27 @@
  },
  {
   "ids": {
+   "igdb": "nindo-guardian-of-the-starlit-shadow",
+   "steam": "3458600"
+  },
+  "label_en": "NINDO -Guardian of the Starlit Shadow-",
+  "wikidata": "Q135073887"
+ },
+ {
+  "ids": {
    "igdb": "alliance-peacefighter",
    "steam": "3538210"
   },
   "label_en": "Alliance Peacefighter",
   "wikidata": "Q135075887"
+ },
+ {
+  "ids": {
+   "igdb": "the-stairwell",
+   "steam": "3578120"
+  },
+  "label_en": "The Stairwell",
+  "wikidata": "Q135076887"
  },
  {
   "ids": {
@@ -1212,5 +1228,29 @@
   },
   "label_en": "Nexus Legacy",
   "wikidata": "Q141481887"
+ },
+ {
+  "ids": {
+   "igdb": "gargadusas-tower",
+   "steam": "4377370"
+  },
+  "label_en": "Gargadusa's Tower",
+  "wikidata": "Q142313887"
+ },
+ {
+  "ids": {
+   "igdb": "desktop-detective",
+   "steam": "4225890"
+  },
+  "label_en": "Desktop Detective",
+  "wikidata": "Q142315887"
+ },
+ {
+  "ids": {
+   "igdb": "martial-arts-god-of-war",
+   "steam": "2804200"
+  },
+  "label_en": "Martial Arts: God of War",
+  "wikidata": "Q142316887"
  }
 ]

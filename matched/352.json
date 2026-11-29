@@ -966,6 +966,14 @@
   "wikidata": "Q135042352"
  },
  {
+  "ids": {
+   "igdb": "hovergrease-2",
+   "steam": "2600960"
+  },
+  "label_en": "HoverGrease 2",
+  "wikidata": "Q135043352"
+ },
+ {
   "enwiki": "Wednesdays (video game)",
   "ids": {
    "gog": "game/wednesdays",
@@ -1094,6 +1102,14 @@
  },
  {
   "ids": {
+   "igdb": "slime-lab",
+   "steam": "3683570"
+  },
+  "label_en": "Slime Lab",
+  "wikidata": "Q135079352"
+ },
+ {
+  "ids": {
    "igdb": "classic-snake--1",
    "steam": "2109530"
   },
@@ -1124,5 +1140,21 @@
   },
   "label_en": "Slice the Crops!",
   "wikidata": "Q141481352"
+ },
+ {
+  "ids": {
+   "igdb": "trench-face",
+   "steam": "3894170"
+  },
+  "label_en": "Trench Face",
+  "wikidata": "Q142313352"
+ },
+ {
+  "ids": {
+   "igdb": "lazy-kickers",
+   "steam": "4613890"
+  },
+  "label_en": "Lazy Kickers",
+  "wikidata": "Q142317352"
  }
 ]

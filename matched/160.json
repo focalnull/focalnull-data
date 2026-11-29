@@ -405,6 +405,14 @@
  },
  {
   "ids": {
+   "igdb": "motordoom",
+   "steam": "1894720"
+  },
+  "label_en": "Motordoom",
+  "wikidata": "Q117748160"
+ },
+ {
+  "ids": {
    "howlongtobeat": "130457",
    "igdb": "silent-hope",
    "metacritic": "silent-hope",
@@ -972,6 +980,23 @@
  },
  {
   "ids": {
+   "igdb": "platformer-helmet",
+   "mobygames": "221838",
+   "steam": "2520240"
+  },
+  "label_en": "Platformer Helmet",
+  "wikidata": "Q135034160"
+ },
+ {
+  "ids": {
+   "igdb": "goodbye-seoul",
+   "steam": "2551550"
+  },
+  "label_en": "Goodbye Seoul",
+  "wikidata": "Q135042160"
+ },
+ {
+  "ids": {
    "igdb": "super-rps",
    "steam": "2634770"
   },
@@ -986,6 +1011,14 @@
   },
   "label_en": "THE MULLER-POWELL PRINCIPLE: Foreword",
   "wikidata": "Q135045160"
+ },
+ {
+  "ids": {
+   "igdb": "helhigan",
+   "steam": "2702040"
+  },
+  "label_en": "Helhigan",
+  "wikidata": "Q135046160"
  },
  {
   "ids": {
@@ -1118,6 +1151,14 @@
  },
  {
   "ids": {
+   "igdb": "coin-devotee",
+   "steam": "3468920"
+  },
+  "label_en": "Coin Devotee",
+  "wikidata": "Q135074160"
+ },
+ {
+  "ids": {
    "igdb": "the-last-camp",
    "steam": "3549740"
   },
@@ -1131,6 +1172,14 @@
   },
   "label_en": "Get'TRUMP`ed Trivia",
   "wikidata": "Q135077160"
+ },
+ {
+  "ids": {
+   "igdb": "explosive-odds",
+   "steam": "3674980"
+  },
+  "label_en": "Explosive Odds",
+  "wikidata": "Q135079160"
  },
  {
   "ids": {
@@ -1195,5 +1244,23 @@
   },
   "label_en": "Petlings: Merge & Battle",
   "wikidata": "Q142021160"
+ },
+ {
+  "ids": {
+   "epic": "grind-survivors-26a4fa",
+   "gog": "game/grind_survivors",
+   "igdb": "grind-survivors",
+   "steam": "3816930"
+  },
+  "label_en": "Grind Survivors",
+  "wikidata": "Q142313160"
+ },
+ {
+  "ids": {
+   "igdb": "fetish-locator-s-and-m-studio",
+   "steam": "3763690"
+  },
+  "label_en": "Fetish Locator: S&M Studio",
+  "wikidata": "Q142314160"
  }
 ]

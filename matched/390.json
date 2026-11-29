@@ -1269,6 +1269,14 @@
  },
  {
   "ids": {
+   "igdb": "midnight-looters",
+   "steam": "3190700"
+  },
+  "label_en": "Midnight Looters",
+  "wikidata": "Q135061390"
+ },
+ {
+  "ids": {
    "howlongtobeat": "168304",
    "igdb": "everlusting-life",
    "mobygames": "241757",
@@ -1276,6 +1284,24 @@
   },
   "label_en": "Everlusting Life",
   "wikidata": "Q135062390"
+ },
+ {
+  "ids": {
+   "igdb": "nelumbra",
+   "mobygames": "244738",
+   "steam": "3281380"
+  },
+  "label_en": "Nelumbra",
+  "wikidata": "Q135064390"
+ },
+ {
+  "ids": {
+   "epic": "go-to-sleep-913181",
+   "igdb": "go-to-sleep--1",
+   "steam": "3477720"
+  },
+  "label_en": "Go To Sleep",
+  "wikidata": "Q135074390"
  },
  {
   "ids": {
@@ -1366,5 +1392,13 @@
   },
   "label_en": "DERELIKT",
   "wikidata": "Q141982390"
+ },
+ {
+  "ids": {
+   "igdb": "heatwave-sams-stay",
+   "steam": "4103530"
+  },
+  "label_en": "Heatwave: Sam’s Stay",
+  "wikidata": "Q142313390"
  }
 ]

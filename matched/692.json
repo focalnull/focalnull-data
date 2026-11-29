@@ -238,6 +238,15 @@
   "wikidata": "Q29951692"
  },
  {
+  "ids": {
+   "igdb": "curve-fever",
+   "pcgamingwiki": "Curve_Fever",
+   "steam": "1133700"
+  },
+  "label_en": "Curve Fever",
+  "wikidata": "Q54366692"
+ },
+ {
   "enwiki": "Kingdoms and Castles",
   "ids": {
    "gog": "game/kingdoms_castles",
@@ -850,6 +859,14 @@
  },
  {
   "ids": {
+   "igdb": "toroa-skycall",
+   "steam": "2003490"
+  },
+  "label_en": "Toroa: Skycall",
+  "wikidata": "Q135017692"
+ },
+ {
+  "ids": {
    "igdb": "dance-hall-brawl",
    "steam": "1872250"
   },
@@ -911,6 +928,14 @@
  },
  {
   "ids": {
+   "igdb": "kamilia",
+   "steam": "2654030"
+  },
+  "label_en": "Kamilia",
+  "wikidata": "Q135044692"
+ },
+ {
+  "ids": {
    "igdb": "mutant-monster-invasion",
    "steam": "2721290"
   },
@@ -960,6 +985,14 @@
  },
  {
   "ids": {
+   "igdb": "7th-floor",
+   "steam": "3018430"
+  },
+  "label_en": "7th Floor",
+  "wikidata": "Q135055692"
+ },
+ {
+  "ids": {
    "igdb": "enchantment-2-suns-tear",
    "steam": "3049400"
   },
@@ -980,6 +1013,14 @@
   },
   "label_en": "Tanks Racing Sim",
   "wikidata": "Q135062692"
+ },
+ {
+  "ids": {
+   "igdb": "satelital",
+   "steam": "3256790"
+  },
+  "label_en": "Satelital",
+  "wikidata": "Q135063692"
  },
  {
   "ids": {
@@ -1014,11 +1055,37 @@
  },
  {
   "ids": {
+   "igdb": "mind-over-monarchy",
+   "steam": "3530170"
+  },
+  "label_en": "Mind Over Monarchy",
+  "wikidata": "Q135075692"
+ },
+ {
+  "ids": {
+   "gog": "game/the_ember_guardian",
+   "igdb": "the-ember-guardian",
+   "mobygames": "259602",
+   "steam": "3570060"
+  },
+  "label_en": "The Ember Guardian",
+  "wikidata": "Q135076692"
+ },
+ {
+  "ids": {
    "igdb": "assassins-arena",
    "steam": "3652570"
   },
   "label_en": "Assassins Arena",
   "wikidata": "Q135078692"
+ },
+ {
+  "ids": {
+   "igdb": "cotard",
+   "steam": "3700050"
+  },
+  "label_en": "Cotard",
+  "wikidata": "Q135079692"
  },
  {
   "ids": {
@@ -1074,5 +1141,21 @@
  {
   "label_en": "FreeCell Solitaire: Card Game+",
   "wikidata": "Q141926692"
+ },
+ {
+  "ids": {
+   "igdb": "whimsy-bake-and-craft",
+   "steam": "3713000"
+  },
+  "label_en": "Whimsy Bake ＆ Craft",
+  "wikidata": "Q142313692"
+ },
+ {
+  "ids": {
+   "igdb": "toyland-tussle",
+   "steam": "3838170"
+  },
+  "label_en": "Toyland Tussle",
+  "wikidata": "Q142316692"
  }
 ]

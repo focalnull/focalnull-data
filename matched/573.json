@@ -1234,6 +1234,14 @@
  },
  {
   "ids": {
+   "igdb": "isekai-mage",
+   "steam": "3447120"
+  },
+  "label_en": "Isekai Mage",
+  "wikidata": "Q135073573"
+ },
+ {
+  "ids": {
    "igdb": "starfield-battlegrounds",
    "steam": "3565720"
   },
@@ -1254,6 +1262,14 @@
   },
   "label_en": "Seraphonin",
   "wikidata": "Q135079573"
+ },
+ {
+  "ids": {
+   "igdb": "island-of-enchantment",
+   "steam": "2899680"
+  },
+  "label_en": "Island Of Enchantment",
+  "wikidata": "Q135081573"
  },
  {
   "ids": {
@@ -1306,5 +1322,21 @@
   },
   "label_en": "Doll Is Back",
   "wikidata": "Q141481573"
+ },
+ {
+  "ids": {
+   "igdb": "cup-and-counter-coffee-shop-simulator",
+   "steam": "4453300"
+  },
+  "label_en": "Cup and Counter: Coffee Shop Simulator",
+  "wikidata": "Q142314573"
+ },
+ {
+  "ids": {
+   "igdb": "speed-vortex",
+   "steam": "4164480"
+  },
+  "label_en": "Speed Vortex",
+  "wikidata": "Q142317573"
  }
 ]

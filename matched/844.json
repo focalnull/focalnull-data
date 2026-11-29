@@ -840,6 +840,14 @@
  },
  {
   "ids": {
+   "igdb": "bent-on-destruction",
+   "steam": "1691020"
+  },
+  "label_en": "Bent on Destruction",
+  "wikidata": "Q134965844"
+ },
+ {
+  "ids": {
    "igdb": "tiki-tiki-the-tropical-memory-game",
    "steam": "1300950"
   },
@@ -1009,6 +1017,15 @@
  },
  {
   "ids": {
+   "igdb": "spam",
+   "pcgamingwiki": "Spam",
+   "steam": "2902720"
+  },
+  "label_en": "SPAM",
+  "wikidata": "Q135051844"
+ },
+ {
+  "ids": {
    "igdb": "strawberry-park",
    "steam": "2966530"
   },
@@ -1029,6 +1046,14 @@
   },
   "label_en": "Korter 1996",
   "wikidata": "Q135057844"
+ },
+ {
+  "ids": {
+   "igdb": "tree-of-knowledge",
+   "steam": "3113600"
+  },
+  "label_en": "Tree of Knowledge",
+  "wikidata": "Q135058844"
  },
  {
   "ids": {
@@ -1069,6 +1094,14 @@
   },
   "label_en": "Rax Genesis",
   "wikidata": "Q135064844"
+ },
+ {
+  "ids": {
+   "igdb": "hypercoven",
+   "steam": "3321850"
+  },
+  "label_en": "HyperCoven",
+  "wikidata": "Q135065844"
  },
  {
   "ids": {
@@ -1113,6 +1146,14 @@
   },
   "label_en": "Time Guard - The Red Menace",
   "wikidata": "Q135075844"
+ },
+ {
+  "ids": {
+   "igdb": "gun-paradise",
+   "steam": "3575990"
+  },
+  "label_en": "Gun Paradise",
+  "wikidata": "Q135076844"
  },
  {
   "ids": {
@@ -1166,5 +1207,21 @@
   },
   "label_en": "Picross S Climax",
   "wikidata": "Q141493844"
+ },
+ {
+  "ids": {
+   "igdb": "asteris",
+   "steam": "5365410"
+  },
+  "label_en": "Asteris",
+  "wikidata": "Q142316844"
+ },
+ {
+  "ids": {
+   "igdb": "emudevz",
+   "steam": "4260720"
+  },
+  "label_en": "EmuDevz",
+  "wikidata": "Q142317844"
  }
 ]

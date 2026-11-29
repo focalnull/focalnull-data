@@ -386,6 +386,14 @@
  },
  {
   "ids": {
+   "igdb": "limbs",
+   "steam": "2306020"
+  },
+  "label_en": "Limbs",
+  "wikidata": "Q117748166"
+ },
+ {
+  "ids": {
    "igdb": "dandan-zhangmen-rizhi",
    "steam": "1567830"
   },
@@ -1069,6 +1077,22 @@
  },
  {
   "ids": {
+   "igdb": "lost-host",
+   "steam": "3273260"
+  },
+  "label_en": "Lost Host",
+  "wikidata": "Q135064166"
+ },
+ {
+  "ids": {
+   "igdb": "witches-hand",
+   "steam": "3300300"
+  },
+  "label_en": "Witches' Hand",
+  "wikidata": "Q135065166"
+ },
+ {
+  "ids": {
    "igdb": "brahmarakshas",
    "steam": "3331980"
   },
@@ -1124,6 +1148,14 @@
  },
  {
   "ids": {
+   "igdb": "monster--1",
+   "steam": "1894600"
+  },
+  "label_en": "Monster",
+  "wikidata": "Q135452166"
+ },
+ {
+  "ids": {
    "igdb": "preface-undiscovered-world",
    "steam": "2820060"
   },
@@ -1163,9 +1195,17 @@
  },
  {
   "ids": {
+   "igdb": "eternity-lost-mystery-of-aurum-collectors-edition",
+   "steam": "5095280"
+  },
+  "label_en": "Eternity Lost: Mystery of Aurum - Collector's Edition",
+  "wikidata": "Q141482166"
+ },
+ {
+  "ids": {
    "mobygames": "182052"
   },
-  "label_en": "Crayon Shin-chan - Puzzle dai maō no nazo",
+  "label_en": "Crayon Shin-chan - Puzzle daimaō no nazo",
   "wikidata": "Q141787166"
  },
  {
@@ -1174,5 +1214,21 @@
   },
   "label_en": "Big Dig",
   "wikidata": "Q141887166"
+ },
+ {
+  "ids": {
+   "igdb": "lost2",
+   "steam": "1930640"
+  },
+  "label_en": "Lost2",
+  "wikidata": "Q142313166"
+ },
+ {
+  "ids": {
+   "igdb": "the-lure",
+   "steam": "4852580"
+  },
+  "label_en": "The Lure",
+  "wikidata": "Q142317166"
  }
 ]

@@ -1002,6 +1002,14 @@
  },
  {
   "ids": {
+   "igdb": "cuckoo-mask",
+   "steam": "2301480"
+  },
+  "label_en": "Cuckoo Mask",
+  "wikidata": "Q135026566"
+ },
+ {
+  "ids": {
    "epic": "dream-of-echo-f5957c",
    "igdb": "dream-of-echo",
    "steam": "2395080"
@@ -1059,11 +1067,28 @@
  },
  {
   "ids": {
+   "igdb": "chickens-dont-fly",
+   "steam": "2826970"
+  },
+  "label_en": "Chickens Don't Fly",
+  "wikidata": "Q135049566"
+ },
+ {
+  "ids": {
    "igdb": "the-adventures-of-lily-and-leo",
    "steam": "2927290"
   },
   "label_en": "The Adventures of Lily & Leo",
   "wikidata": "Q135052566"
+ },
+ {
+  "ids": {
+   "igdb": "i-hate-my-waifu-streamer",
+   "mobygames": "248100",
+   "steam": "2988620"
+  },
+  "label_en": "I Hate My Waifu Streamer",
+  "wikidata": "Q135054566"
  },
  {
   "ids": {
@@ -1087,6 +1112,14 @@
   },
   "label_en": "Card Weapon Shop",
   "wikidata": "Q135060566"
+ },
+ {
+  "ids": {
+   "igdb": "lilys-world-xd",
+   "steam": "3195580"
+  },
+  "label_en": "lily's world XD",
+  "wikidata": "Q135061566"
  },
  {
   "ids": {
@@ -1184,5 +1217,21 @@
   },
   "label_en": "Wriggle Apple 4",
   "wikidata": "Q141481566"
+ },
+ {
+  "ids": {
+   "igdb": "lilim-wants-to-lv-up",
+   "steam": "2651570"
+  },
+  "label_en": "Lilim Wants to Lv Up",
+  "wikidata": "Q142314566"
+ },
+ {
+  "ids": {
+   "igdb": "the-land-of-exile",
+   "steam": "1123400"
+  },
+  "label_en": "The Land of Exile",
+  "wikidata": "Q142317566"
  }
 ]

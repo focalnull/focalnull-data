@@ -1013,6 +1013,17 @@
  },
  {
   "ids": {
+   "epic": "vlad-circus-curse-of-asmodeus-b42dae",
+   "gog": "game/vlad_circus_curse_of_asmodeus",
+   "igdb": "vlad-circus-curse-of-asmodeus",
+   "pcgamingwiki": "Vlad_Circus:_Curse_of_Asmodeus",
+   "steam": "1567530"
+  },
+  "label_en": "Vlad Circus: Curse of Asmodeus",
+  "wikidata": "Q134991671"
+ },
+ {
+  "ids": {
    "igdb": "exo-leviathan",
    "steam": "1633090"
   },
@@ -1034,6 +1045,14 @@
   },
   "label_en": "Drag Deal",
   "wikidata": "Q135019671"
+ },
+ {
+  "ids": {
+   "igdb": "blinding-oversight",
+   "steam": "1871110"
+  },
+  "label_en": "Blinding Oversight",
+  "wikidata": "Q135020671"
  },
  {
   "ids": {
@@ -1202,6 +1221,14 @@
  },
  {
   "ids": {
+   "igdb": "hymer-2000",
+   "steam": "3255860"
+  },
+  "label_en": "Hymer 2000",
+  "wikidata": "Q135063671"
+ },
+ {
+  "ids": {
    "igdb": "three-kingdoms-mushouden",
    "steam": "3285500"
   },
@@ -1226,6 +1253,14 @@
  },
  {
   "ids": {
+   "igdb": "loop-slash-slash-error",
+   "steam": "3489460"
+  },
+  "label_en": "Loop//Error",
+  "wikidata": "Q135074671"
+ },
+ {
+  "ids": {
    "howlongtobeat": "166147",
    "igdb": "rocket-delivery-space-wok",
    "steam": "3569400"
@@ -1239,6 +1274,14 @@
   },
   "label_en": "Bupsya",
   "wikidata": "Q135077671"
+ },
+ {
+  "ids": {
+   "igdb": "evil-egg",
+   "steam": "3651950"
+  },
+  "label_en": "Evil Egg",
+  "wikidata": "Q135078671"
  },
  {
   "ids": {
@@ -1295,5 +1338,13 @@
   },
   "label_en": "Koloboke: Sickness Simulator",
   "wikidata": "Q141480671"
+ },
+ {
+  "ids": {
+   "igdb": "max-manos-2",
+   "steam": "3956340"
+  },
+  "label_en": "Max Manos 2",
+  "wikidata": "Q142316671"
  }
 ]

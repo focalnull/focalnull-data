@@ -1099,6 +1099,14 @@
  },
  {
   "ids": {
+   "igdb": "seagull-kart-racing",
+   "steam": "2468210"
+  },
+  "label_en": "Seagull Kart Racing",
+  "wikidata": "Q135032411"
+ },
+ {
+  "ids": {
    "howlongtobeat": "165525",
    "igdb": "magical-girl-konoha",
    "mobygames": "238493",
@@ -1131,6 +1139,14 @@
   },
   "label_en": "Delverium",
   "wikidata": "Q135046411"
+ },
+ {
+  "ids": {
+   "igdb": "imaginytes--1",
+   "steam": "2749690"
+  },
+  "label_en": "Imaginytes",
+  "wikidata": "Q135047411"
  },
  {
   "ids": {
@@ -1223,6 +1239,14 @@
  },
  {
   "ids": {
+   "igdb": "tilebound",
+   "steam": "3442720"
+  },
+  "label_en": "Tilebound",
+  "wikidata": "Q135073411"
+ },
+ {
+  "ids": {
    "epic": "trilogy-of-the-moon-ec30f5",
    "howlongtobeat": "166991",
    "igdb": "trilogy-of-the-moon",
@@ -1231,6 +1255,14 @@
   },
   "label_en": "Trilogy of the Moon",
   "wikidata": "Q135074411"
+ },
+ {
+  "ids": {
+   "igdb": "murder-at-ironwood-inn",
+   "steam": "3641800"
+  },
+  "label_en": "Murder at Ironwood Inn",
+  "wikidata": "Q135078411"
  },
  {
   "ids": {
@@ -1285,5 +1317,13 @@
   },
   "label_en": "Fries Drive",
   "wikidata": "Q141481411"
+ },
+ {
+  "ids": {
+   "igdb": "chosen-garden",
+   "steam": "3923750"
+  },
+  "label_en": "Chosen Garden",
+  "wikidata": "Q142317411"
  }
 ]

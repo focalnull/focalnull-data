@@ -1006,6 +1006,14 @@
  },
  {
   "ids": {
+   "igdb": "abyss-manager-idle",
+   "steam": "2168080"
+  },
+  "label_en": "Abyss Manager Idle",
+  "wikidata": "Q135014882"
+ },
+ {
+  "ids": {
    "igdb": "a-slime-and-a-civil-war",
    "steam": "2216650"
   },
@@ -1147,6 +1155,15 @@
  },
  {
   "ids": {
+   "igdb": "dare-to-lucid-dream",
+   "mobygames": "244736",
+   "steam": "3055530"
+  },
+  "label_en": "Dare to Lucid Dream",
+  "wikidata": "Q135056882"
+ },
+ {
+  "ids": {
    "howlongtobeat": "157668",
    "igdb": "prison-alone",
    "mobygames": "231520",
@@ -1171,6 +1188,14 @@
   },
   "label_en": "Friday Fever",
   "wikidata": "Q135061882"
+ },
+ {
+  "ids": {
+   "igdb": "solo-tactics",
+   "steam": "3233940"
+  },
+  "label_en": "Solo Tactics",
+  "wikidata": "Q135062882"
  },
  {
   "ids": {
@@ -1199,10 +1224,42 @@
  },
  {
   "ids": {
+   "igdb": "cold-boot",
+   "steam": "3353900"
+  },
+  "label_en": "COLD BOOT",
+  "wikidata": "Q135066882"
+ },
+ {
+  "ids": {
    "steam": "3458090"
   },
   "label_en": "Broadcast Empire",
   "wikidata": "Q135073882"
+ },
+ {
+  "ids": {
+   "igdb": "fusion-skills",
+   "steam": "3497590"
+  },
+  "label_en": "Fusion Skills",
+  "wikidata": "Q135074882"
+ },
+ {
+  "ids": {
+   "igdb": "cleaning-simulator--1",
+   "steam": "3537950"
+  },
+  "label_en": "Cleaning Simulator",
+  "wikidata": "Q135075882"
+ },
+ {
+  "ids": {
+   "igdb": "shake-it-co",
+   "steam": "3578070"
+  },
+  "label_en": "Shake it Co!",
+  "wikidata": "Q135076882"
  },
  {
   "ids": {
@@ -1211,6 +1268,14 @@
   },
   "label_en": "Rogue Scum",
   "wikidata": "Q135078882"
+ },
+ {
+  "ids": {
+   "igdb": "cards-of-fortune",
+   "steam": "3710930"
+  },
+  "label_en": "Cards of Fortune",
+  "wikidata": "Q135079882"
  },
  {
   "ids": {
@@ -1243,5 +1308,21 @@
   },
   "label_en": "Monster Guardians",
   "wikidata": "Q135942882"
+ },
+ {
+  "ids": {
+   "igdb": "bad-lady",
+   "steam": "1254500"
+  },
+  "label_en": "Bad Lady",
+  "wikidata": "Q142315882"
+ },
+ {
+  "ids": {
+   "igdb": "nudge",
+   "steam": "4516490"
+  },
+  "label_en": "Nudge",
+  "wikidata": "Q142316882"
  }
 ]

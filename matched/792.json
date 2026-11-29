@@ -1110,6 +1110,14 @@
  },
  {
   "ids": {
+   "igdb": "legacy-of-evil",
+   "steam": "2657360"
+  },
+  "label_en": "Legacy Of Evil",
+  "wikidata": "Q135044792"
+ },
+ {
+  "ids": {
    "igdb": "oil-coin",
    "steam": "2724810"
   },
@@ -1132,6 +1140,14 @@
   },
   "label_en": "S.X.E. Slider",
   "wikidata": "Q135048792"
+ },
+ {
+  "ids": {
+   "igdb": "fear-and-hope",
+   "steam": "2835240"
+  },
+  "label_en": "Fear & Hope",
+  "wikidata": "Q135049792"
  },
  {
   "ids": {
@@ -1280,5 +1296,29 @@
   },
   "label_en": "ApePoint Extraction",
   "wikidata": "Q141481792"
+ },
+ {
+  "ids": {
+   "igdb": "the-dream-globe",
+   "steam": "3820130"
+  },
+  "label_en": "The Dream Globe",
+  "wikidata": "Q142313792"
+ },
+ {
+  "ids": {
+   "igdb": "thousand-hells-the-underworld-heists",
+   "steam": "3794210"
+  },
+  "label_en": "Thousand Hells: The Underworld Heists",
+  "wikidata": "Q142316792"
+ },
+ {
+  "ids": {
+   "igdb": "dawn-bell",
+   "steam": "4453680"
+  },
+  "label_en": "Dawn Bell",
+  "wikidata": "Q142317792"
  }
 ]

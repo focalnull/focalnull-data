@@ -280,7 +280,7 @@
    "igdb": "miracle-girls",
    "mobygames": "48239"
   },
-  "label_en": "Miracle Girls",
+  "label_en": "Miracle Girls - Tomomi to Mikage no Fushigi Sekai no Daibōken",
   "wikidata": "Q55849051"
  },
  {
@@ -1116,6 +1116,15 @@
  },
  {
   "ids": {
+   "epic": "kopi-ab3e4d",
+   "igdb": "kopi",
+   "steam": "2909960"
+  },
+  "label_en": "Kopi",
+  "wikidata": "Q135052051"
+ },
+ {
+  "ids": {
    "igdb": "interwoven-emotions",
    "steam": "2942130"
   },
@@ -1178,6 +1187,14 @@
   },
   "label_en": "Killing Floor - Toy Master",
   "wikidata": "Q135064051"
+ },
+ {
+  "ids": {
+   "igdb": "project-mnemosyne",
+   "steam": "3297210"
+  },
+  "label_en": "Project Mnemosyne",
+  "wikidata": "Q135065051"
  },
  {
   "ids": {
@@ -1294,5 +1311,21 @@
   },
   "label_en": "BattleStar",
   "wikidata": "Q141515051"
+ },
+ {
+  "ids": {
+   "igdb": "paradigm-island",
+   "steam": "2780990"
+  },
+  "label_en": "Paradigm Island",
+  "wikidata": "Q141913051"
+ },
+ {
+  "ids": {
+   "igdb": "sort-them-ducks",
+   "steam": "4992070"
+  },
+  "label_en": "Sort Them Ducks",
+  "wikidata": "Q142313051"
  }
 ]

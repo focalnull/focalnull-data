@@ -891,6 +891,16 @@
   "wikidata": "Q124075288"
  },
  {
+  "ids": {
+   "howlongtobeat": "105481",
+   "igdb": "kings-orders",
+   "metacritic": "kings-orders",
+   "steam": "1369690"
+  },
+  "label_en": "King’s Orders",
+  "wikidata": "Q124655288"
+ },
+ {
   "label_en": "Growth Gambit",
   "wikidata": "Q124663288"
  },
@@ -1123,6 +1133,14 @@
  },
  {
   "ids": {
+   "igdb": "sinking-the-boats",
+   "steam": "2818010"
+  },
+  "label_en": "Sinking The Boats",
+  "wikidata": "Q135049288"
+ },
+ {
+  "ids": {
    "igdb": "axyz",
    "steam": "2850490"
   },
@@ -1138,11 +1156,27 @@
  },
  {
   "ids": {
+   "igdb": "many-mini-typing-games",
+   "steam": "2918930"
+  },
+  "label_en": "Many Mini Typing Games",
+  "wikidata": "Q135052288"
+ },
+ {
+  "ids": {
    "igdb": "belladonna--1",
    "steam": "2949200"
   },
   "label_en": "Belladonna",
   "wikidata": "Q135053288"
+ },
+ {
+  "ids": {
+   "igdb": "arcane-trigger",
+   "steam": "2981070"
+  },
+  "label_en": "Arcane Trigger",
+  "wikidata": "Q135054288"
  },
  {
   "ids": {
@@ -1164,6 +1198,14 @@
  },
  {
   "ids": {
+   "igdb": "rogumon",
+   "steam": "3157550"
+  },
+  "label_en": "Rogumon",
+  "wikidata": "Q135060288"
+ },
+ {
+  "ids": {
    "steam": "3215840"
   },
   "label_en": "Player vs. Dealer Blackjack",
@@ -1179,11 +1221,35 @@
  },
  {
   "ids": {
+   "igdb": "technically-frogs-can-fly",
+   "steam": "3406840"
+  },
+  "label_en": "Technically Frogs Can Fly",
+  "wikidata": "Q135072288"
+ },
+ {
+  "ids": {
+   "igdb": "the-king-of-truancy",
+   "steam": "3439030"
+  },
+  "label_en": "The King Of Truancy",
+  "wikidata": "Q135073288"
+ },
+ {
+  "ids": {
    "igdb": "lex-talionis-a",
    "steam": "3512790"
   },
   "label_en": "Lex Talionis A",
   "wikidata": "Q135075288"
+ },
+ {
+  "ids": {
+   "igdb": "mistpaw-ravine",
+   "steam": "3735490"
+  },
+  "label_en": "Mistpaw Ravine",
+  "wikidata": "Q135080288"
  },
  {
   "ids": {
@@ -1223,5 +1289,13 @@
   },
   "label_en": "Come Out Guys",
   "wikidata": "Q141481288"
+ },
+ {
+  "ids": {
+   "igdb": "three-kingdoms-innovatory",
+   "steam": "2340500"
+  },
+  "label_en": "Three Kingdoms: Innovatory",
+  "wikidata": "Q142313288"
  }
 ]

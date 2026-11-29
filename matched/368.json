@@ -1001,6 +1001,14 @@
  },
  {
   "ids": {
+   "igdb": "a-tale-of-silent-depths",
+   "steam": "2820850"
+  },
+  "label_en": "A Tale of Silent Depths",
+  "wikidata": "Q135049368"
+ },
+ {
+  "ids": {
    "igdb": "fatal-falls",
    "steam": "2852590"
   },
@@ -1066,6 +1074,14 @@
  },
  {
   "ids": {
+   "igdb": "no-need-for-flowers",
+   "steam": "3337840"
+  },
+  "label_en": "No Need for Flowers",
+  "wikidata": "Q135066368"
+ },
+ {
+  "ids": {
    "igdb": "sloppy-fields",
    "mobygames": "243767",
    "steam": "3409760"
@@ -1075,11 +1091,43 @@
  },
  {
   "ids": {
+   "igdb": "gridiron-masters-98",
+   "steam": "3441240"
+  },
+  "label_en": "Gridiron Masters '98",
+  "wikidata": "Q135073368"
+ },
+ {
+  "ids": {
+   "igdb": "marksman-vr",
+   "steam": "3476510"
+  },
+  "label_en": "MARKSMAN VR",
+  "wikidata": "Q135074368"
+ },
+ {
+  "ids": {
    "igdb": "the-elevator-beyond-the-doors",
    "steam": "3515740"
   },
   "label_en": "The Elevator: Beyond the Doors",
   "wikidata": "Q135075368"
+ },
+ {
+  "ids": {
+   "igdb": "forsaken-valley",
+   "steam": "3597390"
+  },
+  "label_en": "Forsaken Valley",
+  "wikidata": "Q135077368"
+ },
+ {
+  "ids": {
+   "igdb": "rabbits-hop",
+   "steam": "3684370"
+  },
+  "label_en": "Rabbit's Hop",
+  "wikidata": "Q135079368"
  },
  {
   "ids": {
@@ -1124,5 +1172,22 @@
   },
   "label_en": "Demigod Islands: A Puzzle to Die For",
   "wikidata": "Q141481368"
+ },
+ {
+  "ids": {
+   "igdb": "duelist-idle-expedition",
+   "steam": "4282780"
+  },
+  "label_en": "Duelist: Idle Expedition",
+  "wikidata": "Q142313368"
+ },
+ {
+  "ids": {
+   "gog": "game/hustle_battle_card_gamers",
+   "igdb": "hustle-battle-card-gamers",
+   "steam": "4233940"
+  },
+  "label_en": "Hustle Battle: Card Gamers",
+  "wikidata": "Q142316368"
  }
 ]

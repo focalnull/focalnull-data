@@ -1066,6 +1066,14 @@
  },
  {
   "ids": {
+   "igdb": "humanica",
+   "steam": "2112740"
+  },
+  "label_en": "Humanica",
+  "wikidata": "Q135019672"
+ },
+ {
+  "ids": {
    "igdb": "bitcoin-chill",
    "steam": "1871230"
   },
@@ -1203,6 +1211,15 @@
  },
  {
   "ids": {
+   "epic": "wretch-divine-ascent-d9c46c",
+   "igdb": "wretch-divine-ascent",
+   "steam": "3081280"
+  },
+  "label_en": "Wretch: Divine Ascent",
+  "wikidata": "Q135057672"
+ },
+ {
+  "ids": {
    "steam": "3108900"
   },
   "label_en": "Dungeon Divers Prologue",
@@ -1224,6 +1241,14 @@
   },
   "label_en": "Investigation",
   "wikidata": "Q135060672"
+ },
+ {
+  "ids": {
+   "igdb": "beastly-tactics",
+   "steam": "3226740"
+  },
+  "label_en": "Beastly Tactics: Rock Paper Scissors",
+  "wikidata": "Q135062672"
  },
  {
   "ids": {
@@ -1265,6 +1290,22 @@
   },
   "label_en": "Going for Nuts",
   "wikidata": "Q135074672"
+ },
+ {
+  "ids": {
+   "igdb": "spacesheep",
+   "steam": "3528930"
+  },
+  "label_en": "SPACESHEEP",
+  "wikidata": "Q135075672"
+ },
+ {
+  "ids": {
+   "igdb": "hero-slayers",
+   "steam": "3609100"
+  },
+  "label_en": "Hero Slayers",
+  "wikidata": "Q135077672"
  },
  {
   "ids": {
@@ -1350,5 +1391,21 @@
   },
   "label_en": "The Morlov Affair",
   "wikidata": "Q142215672"
+ },
+ {
+  "ids": {
+   "igdb": "love-confessions-on-the-adventure",
+   "steam": "3633750"
+  },
+  "label_en": "Love Confessions on the Adventure",
+  "wikidata": "Q142313672"
+ },
+ {
+  "ids": {
+   "igdb": "hot-property",
+   "steam": "3960410"
+  },
+  "label_en": "Hot Property",
+  "wikidata": "Q142316672"
  }
 ]

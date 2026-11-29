@@ -916,6 +916,14 @@
  },
  {
   "ids": {
+   "igdb": "jinis-potion-shop",
+   "steam": "3043950"
+  },
+  "label_en": "Jini's Potion Shop",
+  "wikidata": "Q135056525"
+ },
+ {
+  "ids": {
    "mobygames": "232488",
    "steam": "3076490"
   },
@@ -949,6 +957,22 @@
  },
  {
   "ids": {
+   "igdb": "lottery-vs-aliens",
+   "steam": "3342870"
+  },
+  "label_en": "Lottery vs Aliens",
+  "wikidata": "Q135066525"
+ },
+ {
+  "ids": {
+   "igdb": "echoes-of-myth",
+   "steam": "3383100"
+  },
+  "label_en": "Echoes of Myth",
+  "wikidata": "Q135071525"
+ },
+ {
+  "ids": {
    "steam": "3415150"
   },
   "label_en": "Robot Run",
@@ -962,6 +986,14 @@
   },
   "label_en": "Chat is Real",
   "wikidata": "Q135073525"
+ },
+ {
+  "ids": {
+   "igdb": "find-oann",
+   "steam": "3521990"
+  },
+  "label_en": "Find Oann",
+  "wikidata": "Q135075525"
  },
  {
   "ids": {
@@ -1032,5 +1064,21 @@
   },
   "label_en": "Hentai Magic Academy",
   "wikidata": "Q141480525"
+ },
+ {
+  "ids": {
+   "igdb": "lustquake-legion",
+   "steam": "3966480"
+  },
+  "label_en": "Lustquake Legion",
+  "wikidata": "Q142313525"
+ },
+ {
+  "ids": {
+   "igdb": "black-and-white-lite",
+   "steam": "2461240"
+  },
+  "label_en": "Black & White Lite",
+  "wikidata": "Q142317525"
  }
 ]

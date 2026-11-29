@@ -1025,6 +1025,14 @@
  },
  {
   "ids": {
+   "igdb": "alien-strike-blasting-the-intruders",
+   "steam": "2876150"
+  },
+  "label_en": "Alien Strike: Blasting the Intruders",
+  "wikidata": "Q135051082"
+ },
+ {
+  "ids": {
    "howlongtobeat": "161646",
    "igdb": "master-of-love",
    "mobygames": "231334",
@@ -1102,6 +1110,14 @@
  },
  {
   "ids": {
+   "igdb": "fear-academy",
+   "steam": "3297940"
+  },
+  "label_en": "Fear Academy",
+  "wikidata": "Q135065082"
+ },
+ {
+  "ids": {
    "steam": "3329610"
   },
   "label_en": "Jet Fighters with Friends 5",
@@ -1113,6 +1129,14 @@
   },
   "label_en": "Cards Battle Royale",
   "wikidata": "Q135071082"
+ },
+ {
+  "ids": {
+   "igdb": "flashes-of-chaos",
+   "steam": "3399100"
+  },
+  "label_en": "Flashes of Chaos",
+  "wikidata": "Q135072082"
  },
  {
   "ids": {
@@ -1132,12 +1156,36 @@
  },
  {
   "ids": {
+   "igdb": "soul-gather",
+   "steam": "3585480"
+  },
+  "label_en": "Soul Gather",
+  "wikidata": "Q135077082"
+ },
+ {
+  "ids": {
    "howlongtobeat": "167094",
    "igdb": "sayonalaika",
    "steam": "3627340"
   },
   "label_en": "SAYONALAIKA",
   "wikidata": "Q135078082"
+ },
+ {
+  "ids": {
+   "igdb": "restore--1",
+   "steam": "3670820"
+  },
+  "label_en": "Restore",
+  "wikidata": "Q135079082"
+ },
+ {
+  "ids": {
+   "igdb": "yollen",
+   "steam": "3721490"
+  },
+  "label_en": "Yollen",
+  "wikidata": "Q135080082"
  },
  {
   "ids": {

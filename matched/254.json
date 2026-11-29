@@ -1143,6 +1143,15 @@
  },
  {
   "ids": {
+   "igdb": "crow--1",
+   "mobygames": "129363",
+   "steam": "3067620"
+  },
+  "label_en": "CROW",
+  "wikidata": "Q135057254"
+ },
+ {
+  "ids": {
    "steam": "3186640"
   },
   "label_en": "Geometry Jump: Impossible Game",
@@ -1155,6 +1164,14 @@
   },
   "label_en": "Backrooms: Found Footage",
   "wikidata": "Q135062254"
+ },
+ {
+  "ids": {
+   "igdb": "philodeka",
+   "steam": "3248110"
+  },
+  "label_en": "PhiloDeka",
+  "wikidata": "Q135063254"
  },
  {
   "ids": {
@@ -1190,6 +1207,14 @@
  },
  {
   "ids": {
+   "igdb": "tumble-egg",
+   "steam": "3438340"
+  },
+  "label_en": "Tumble Egg",
+  "wikidata": "Q135073254"
+ },
+ {
+  "ids": {
    "howlongtobeat": "167790",
    "igdb": "sexstellar",
    "mobygames": "241186",
@@ -1197,6 +1222,14 @@
   },
   "label_en": "SEXSTELLAR",
   "wikidata": "Q135074254"
+ },
+ {
+  "ids": {
+   "igdb": "fallen-hunter",
+   "steam": "3679520"
+  },
+  "label_en": "Fallen Hunter",
+  "wikidata": "Q135079254"
  },
  {
   "ids": {
@@ -1269,5 +1302,21 @@
   },
   "label_en": "Bruneian Dominatrixes Are the Best",
   "wikidata": "Q141481254"
+ },
+ {
+  "ids": {
+   "igdb": "terpenie",
+   "steam": "4028600"
+  },
+  "label_en": "Terpenie",
+  "wikidata": "Q142313254"
+ },
+ {
+  "ids": {
+   "igdb": "hentai-honeys-slider",
+   "steam": "1134440"
+  },
+  "label_en": "Hentai Honeys Slider",
+  "wikidata": "Q142316254"
  }
 ]

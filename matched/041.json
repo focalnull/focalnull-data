@@ -1010,6 +1010,14 @@
  },
  {
   "ids": {
+   "igdb": "air-hares",
+   "steam": "3544390"
+  },
+  "label_en": "Air Hares",
+  "wikidata": "Q135076041"
+ },
+ {
+  "ids": {
    "igdb": "total-driftin-touge-dreams",
    "steam": "3719540"
   },
@@ -1084,5 +1092,13 @@
   },
   "label_en": "Hentai World Town",
   "wikidata": "Q141481041"
+ },
+ {
+  "ids": {
+   "igdb": "nightmare-knock",
+   "steam": "2059280"
+  },
+  "label_en": "Nightmare Knock",
+  "wikidata": "Q142314041"
  }
 ]

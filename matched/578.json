@@ -1118,10 +1118,26 @@
  },
  {
   "ids": {
+   "igdb": "jack-street",
+   "steam": "3344270"
+  },
+  "label_en": "Jack Street",
+  "wikidata": "Q135066578"
+ },
+ {
+  "ids": {
    "steam": "3524090"
   },
   "label_en": "Cute Fruit Game",
   "wikidata": "Q135075578"
+ },
+ {
+  "ids": {
+   "igdb": "bannerbound",
+   "steam": "3565740"
+  },
+  "label_en": "BannerBound",
+  "wikidata": "Q135076578"
  },
  {
   "ids": {
@@ -1133,11 +1149,27 @@
  },
  {
   "ids": {
+   "igdb": "avalones-adventurers-my-parents-were-assassinated-so-ive-started-an-adventuring-party-to-avoid-a-political-marriage",
+   "steam": "3693190"
+  },
+  "label_en": "Avalone's Adventurers: My Parents were Assassinated so I've Started an Adventuring Party to Avoid a Political Marriage",
+  "wikidata": "Q135079578"
+ },
+ {
+  "ids": {
    "igdb": "zombie-raid-no-one-survives",
    "steam": "688540"
   },
   "label_en": "ZOMBIE RAID: No One Survives",
   "wikidata": "Q135080578"
+ },
+ {
+  "ids": {
+   "igdb": "truth-universally-acknowledged",
+   "steam": "2920880"
+  },
+  "label_en": "Truth Universally Acknowledged",
+  "wikidata": "Q135081578"
  },
  {
   "ids": {
@@ -1176,5 +1208,21 @@
   },
   "label_en": "101 Cats in Florence",
   "wikidata": "Q141481578"
+ },
+ {
+  "ids": {
+   "igdb": "inferno-protocol",
+   "steam": "3908940"
+  },
+  "label_en": "Inferno Protocol",
+  "wikidata": "Q142314578"
+ },
+ {
+  "ids": {
+   "igdb": "rent-due",
+   "steam": "4923090"
+  },
+  "label_en": "Rent Due",
+  "wikidata": "Q142317578"
  }
 ]

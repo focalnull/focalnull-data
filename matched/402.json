@@ -999,6 +999,14 @@
  },
  {
   "ids": {
+   "igdb": "rust-and-resolve",
+   "steam": "2142570"
+  },
+  "label_en": "Rust and Resolve",
+  "wikidata": "Q135014402"
+ },
+ {
+  "ids": {
    "howlongtobeat": "158293",
    "igdb": "studio-system-guardian-angel",
    "mobygames": "237003",
@@ -1146,6 +1154,14 @@
  },
  {
   "ids": {
+   "igdb": "eternal-bonds",
+   "steam": "3039320"
+  },
+  "label_en": "Eternal Bonds",
+  "wikidata": "Q135056402"
+ },
+ {
+  "ids": {
    "howlongtobeat": "161802",
    "igdb": "guidus-zero",
    "pcgamingwiki": "Guidus_Zero",
@@ -1210,6 +1226,14 @@
   },
   "label_en": "Poop on RED",
   "wikidata": "Q135071402"
+ },
+ {
+  "ids": {
+   "igdb": "dawn-of-irkalla--1",
+   "steam": "3517330"
+  },
+  "label_en": "Veilwalkers",
+  "wikidata": "Q135075402"
  },
  {
   "ids": {
@@ -1302,5 +1326,21 @@
   },
   "label_en": "Flash and Die",
   "wikidata": "Q141481402"
+ },
+ {
+  "ids": {
+   "igdb": "death-at-fleming-manor",
+   "steam": "3758950"
+  },
+  "label_en": "Death at Fleming Manor",
+  "wikidata": "Q142313402"
+ },
+ {
+  "ids": {
+   "igdb": "ball-scratch-simulator",
+   "steam": "4951590"
+  },
+  "label_en": "Ball Scratch Simulator",
+  "wikidata": "Q142317402"
  }
 ]

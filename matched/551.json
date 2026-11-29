@@ -1107,6 +1107,14 @@
  },
  {
   "ids": {
+   "igdb": "luctus",
+   "steam": "2567380"
+  },
+  "label_en": "Luctus",
+  "wikidata": "Q135042551"
+ },
+ {
+  "ids": {
    "igdb": "deepcut",
    "steam": "2649520"
   },
@@ -1143,6 +1151,14 @@
   },
   "label_en": "Split Personality Doctor: Prologue",
   "wikidata": "Q135050551"
+ },
+ {
+  "ids": {
+   "igdb": "the-shadowed-rune",
+   "steam": "2892040"
+  },
+  "label_en": "The Shadowed Rune",
+  "wikidata": "Q135051551"
  },
  {
   "ids": {
@@ -1234,6 +1250,14 @@
  },
  {
   "ids": {
+   "igdb": "roguejack21",
+   "steam": "3446840"
+  },
+  "label_en": "RogueJack21",
+  "wikidata": "Q135073551"
+ },
+ {
+  "ids": {
    "steam": "3522780"
   },
   "label_en": "Strange Dream",
@@ -1254,6 +1278,14 @@
   },
   "label_en": "Anime Dream Match: Girls 2",
   "wikidata": "Q135078551"
+ },
+ {
+  "ids": {
+   "igdb": "journey-of-the-garden-rose",
+   "steam": "3692110"
+  },
+  "label_en": "Journey of the Garden Rose",
+  "wikidata": "Q135079551"
  },
  {
   "ids": {
@@ -1327,5 +1359,25 @@
   },
   "label_en": "B-Line",
   "wikidata": "Q141480551"
+ },
+ {
+  "label_en": "Sotsugyō Vacation",
+  "wikidata": "Q142269551"
+ },
+ {
+  "ids": {
+   "igdb": "beercrush",
+   "steam": "3912370"
+  },
+  "label_en": "Beercrush",
+  "wikidata": "Q142314551"
+ },
+ {
+  "ids": {
+   "igdb": "atomic-girls",
+   "steam": "1462730"
+  },
+  "label_en": "Atomic Girls",
+  "wikidata": "Q142317551"
  }
 ]

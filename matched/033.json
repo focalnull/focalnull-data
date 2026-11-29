@@ -67,6 +67,7 @@
    "mobygames": "7550",
    "pcgamingwiki": "J-Bird"
   },
+  "label_en": "J-Bird",
   "wikidata": "Q2529033"
  },
  {
@@ -923,6 +924,14 @@
  },
  {
   "ids": {
+   "igdb": "a-call-from-under-the-house",
+   "steam": "2365410"
+  },
+  "label_en": "A Call From Under the House",
+  "wikidata": "Q135029033"
+ },
+ {
+  "ids": {
    "igdb": "american-isekai-legends-of-nipponia",
    "steam": "2589290"
   },
@@ -976,6 +985,14 @@
   },
   "label_en": "Sidereal Wanderer",
   "wikidata": "Q135050033"
+ },
+ {
+  "ids": {
+   "igdb": "psycho-kin",
+   "steam": "2875000"
+  },
+  "label_en": "Psycho-Kin",
+  "wikidata": "Q135051033"
  },
  {
   "ids": {
@@ -1061,6 +1078,22 @@
  },
  {
   "ids": {
+   "igdb": "dead-oil",
+   "steam": "3669370"
+  },
+  "label_en": "Dead Oil",
+  "wikidata": "Q135079033"
+ },
+ {
+  "ids": {
+   "igdb": "tiris",
+   "steam": "3719100"
+  },
+  "label_en": "Tiris",
+  "wikidata": "Q135080033"
+ },
+ {
+  "ids": {
    "igdb": "epicure",
    "steam": "1291060"
   },
@@ -1125,5 +1158,29 @@
   },
   "label_en": "RobBred: Funny Chat",
   "wikidata": "Q141482033"
+ },
+ {
+  "ids": {
+   "igdb": "horsey-game",
+   "steam": "3602570"
+  },
+  "label_en": "Horsey Game",
+  "wikidata": "Q142313033"
+ },
+ {
+  "ids": {
+   "igdb": "works-motorsport-factory",
+   "steam": "5119400"
+  },
+  "label_en": "WORKS: Motorsport Factory",
+  "wikidata": "Q142314033"
+ },
+ {
+  "ids": {
+   "igdb": "the-holiday-story",
+   "steam": "4119830"
+  },
+  "label_en": "The Holiday Story",
+  "wikidata": "Q142317033"
  }
 ]

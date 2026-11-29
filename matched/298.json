@@ -1008,6 +1008,14 @@
  },
  {
   "ids": {
+   "igdb": "shards-of-the-past",
+   "steam": "2425720"
+  },
+  "label_en": "Shards of the Past",
+  "wikidata": "Q135031298"
+ },
+ {
+  "ids": {
    "igdb": "thors-ascension-nine-realms",
    "steam": "2462570"
   },
@@ -1264,5 +1272,13 @@
   },
   "label_en": "Hillthorn",
   "wikidata": "Q141559298"
+ },
+ {
+  "ids": {
+   "igdb": "desire-empire",
+   "steam": "4651940"
+  },
+  "label_en": "Desire Empire",
+  "wikidata": "Q142313298"
  }
 ]

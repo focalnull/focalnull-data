@@ -889,6 +889,14 @@
  },
  {
   "ids": {
+   "igdb": "help-bipboop",
+   "steam": "1948300"
+  },
+  "label_en": "Help Bipboop",
+  "wikidata": "Q135022038"
+ },
+ {
+  "ids": {
    "igdb": "smash-maga-trump-zombie-apocalypse",
    "steam": "1698000"
   },
@@ -1004,6 +1012,14 @@
  },
  {
   "ids": {
+   "igdb": "valor-and-blade",
+   "steam": "2941900"
+  },
+  "label_en": "Valor & Blade",
+  "wikidata": "Q135053038"
+ },
+ {
+  "ids": {
    "igdb": "number-stomper",
    "steam": "3029260"
   },
@@ -1017,6 +1033,14 @@
   },
   "label_en": "ChatTDT: Tower Defense Twitch",
   "wikidata": "Q135057038"
+ },
+ {
+  "ids": {
+   "igdb": "super-alloy-crush",
+   "steam": "3092360"
+  },
+  "label_en": "Super Alloy Crush",
+  "wikidata": "Q135058038"
  },
  {
   "ids": {
@@ -1094,6 +1118,30 @@
  },
  {
   "ids": {
+   "igdb": "soul-chained",
+   "steam": "3544130"
+  },
+  "label_en": "Soul Chained",
+  "wikidata": "Q135076038"
+ },
+ {
+  "ids": {
+   "igdb": "virtual-skate",
+   "steam": "3583790"
+  },
+  "label_en": "Virtual Skate",
+  "wikidata": "Q135077038"
+ },
+ {
+  "ids": {
+   "igdb": "polar-star--1",
+   "steam": "3625390"
+  },
+  "label_en": "Polar Star",
+  "wikidata": "Q135078038"
+ },
+ {
+  "ids": {
    "igdb": "coded-black",
    "steam": "3669540"
   },
@@ -1165,7 +1213,44 @@
   "wikidata": "Q141481038"
  },
  {
+  "ids": {
+   "igdb": "capy-of-gods",
+   "steam": "4955600"
+  },
+  "label_en": "Capy of Gods",
+  "wikidata": "Q141482038"
+ },
+ {
   "label_en": "SurfByte",
   "wikidata": "Q141739038"
+ },
+ {
+  "label_en": "Knights of Valour: The Seven Spirits",
+  "wikidata": "Q142249038"
+ },
+ {
+  "ids": {
+   "gog": "game/chef_knight",
+   "igdb": "chef-knight",
+   "steam": "4304930"
+  },
+  "label_en": "Chef Knight",
+  "wikidata": "Q142313038"
+ },
+ {
+  "ids": {
+   "igdb": "road-diner-simulator-prologue",
+   "steam": "3199870"
+  },
+  "label_en": "Road Diner Simulator: Prologue",
+  "wikidata": "Q142314038"
+ },
+ {
+  "ids": {
+   "igdb": "post-office-tidy-up--1",
+   "steam": "5166890"
+  },
+  "label_en": "Post Office: Tidy Up!",
+  "wikidata": "Q142317038"
  }
 ]

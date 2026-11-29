@@ -1005,6 +1005,14 @@
  },
  {
   "ids": {
+   "igdb": "fantasy-shop",
+   "steam": "2306840"
+  },
+  "label_en": "Fantasy Shop",
+  "wikidata": "Q135026693"
+ },
+ {
+  "ids": {
    "igdb": "robot-lawn-mower",
    "steam": "2360700"
   },
@@ -1086,6 +1094,22 @@
  },
  {
   "ids": {
+   "igdb": "furball-blitz",
+   "steam": "2897520"
+  },
+  "label_en": "Furball Blitz!",
+  "wikidata": "Q135051693"
+ },
+ {
+  "ids": {
+   "igdb": "recursive-riftfall",
+   "steam": "2962260"
+  },
+  "label_en": "Recursive Riftfall",
+  "wikidata": "Q135053693"
+ },
+ {
+  "ids": {
    "igdb": "laruaville-15",
    "steam": "2992730"
   },
@@ -1153,6 +1177,15 @@
  },
  {
   "ids": {
+   "epic": "ghost-hunter-simulator-a5fee2",
+   "igdb": "ghost-hunter-simulator",
+   "steam": "3256780"
+  },
+  "label_en": "Ghost Hunter Simulator",
+  "wikidata": "Q135063693"
+ },
+ {
+  "ids": {
    "howlongtobeat": "160913",
    "igdb": "i-am-going-for-a-beer",
    "steam": "3317520"
@@ -1205,6 +1238,14 @@
   },
   "label_en": "Sumin's Tower:Session No.5",
   "wikidata": "Q135079693"
+ },
+ {
+  "ids": {
+   "igdb": "teddy-knight",
+   "steam": "3325200"
+  },
+  "label_en": "Teddy Knight",
+  "wikidata": "Q135081693"
  },
  {
   "ids": {
@@ -1277,10 +1318,26 @@
  },
  {
   "ids": {
+   "igdb": "varthos-heir-to-the-throne",
+   "steam": "3065870"
+  },
+  "label_en": "Varthos: Heir to the Throne",
+  "wikidata": "Q141892693"
+ },
+ {
+  "ids": {
    "igdb": "galactic-tycoons",
    "mobygames": "248294"
   },
   "label_en": "Galactic Tycoons",
   "wikidata": "Q142149693"
+ },
+ {
+  "ids": {
+   "igdb": "low-poly-mouse-game",
+   "steam": "4149620"
+  },
+  "label_en": "Low Poly Mouse Game",
+  "wikidata": "Q142316693"
  }
 ]

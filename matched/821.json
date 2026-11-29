@@ -1151,6 +1151,14 @@
  },
  {
   "ids": {
+   "igdb": "flower-in-us",
+   "steam": "2482920"
+  },
+  "label_en": "Flower in Us",
+  "wikidata": "Q135032821"
+ },
+ {
+  "ids": {
    "mobygames": "210456",
    "steam": "2579580"
   },
@@ -1167,6 +1175,14 @@
  },
  {
   "ids": {
+   "igdb": "celestial-descends",
+   "steam": "2765320"
+  },
+  "label_en": "Celestial Descends",
+  "wikidata": "Q135047821"
+ },
+ {
+  "ids": {
    "igdb": "assassins-unleashed-the-apocalypse",
    "steam": "2803130"
   },
@@ -1180,6 +1196,14 @@
   },
   "label_en": "Jumping Orb",
   "wikidata": "Q135049821"
+ },
+ {
+  "ids": {
+   "igdb": "sery-into-the-world-of-myths",
+   "steam": "2868720"
+  },
+  "label_en": "Sery: Into the World of Myths",
+  "wikidata": "Q135050821"
  },
  {
   "ids": {
@@ -1250,6 +1274,14 @@
  },
  {
   "ids": {
+   "igdb": "the-bleakest-keep",
+   "steam": "3231520"
+  },
+  "label_en": "The Bleakest Keep",
+  "wikidata": "Q135062821"
+ },
+ {
+  "ids": {
    "steam": "3261600"
   },
   "label_en": "Mythos Mission: Sunken Kingdom",
@@ -1278,6 +1310,22 @@
   },
   "label_en": "Assemblands",
   "wikidata": "Q135074821"
+ },
+ {
+  "ids": {
+   "igdb": "circus-of-pain",
+   "steam": "3535530"
+  },
+  "label_en": "Circus of Pain",
+  "wikidata": "Q135075821"
+ },
+ {
+  "ids": {
+   "igdb": "sunset-sprout",
+   "steam": "3615490"
+  },
+  "label_en": "Sunset Sprout",
+  "wikidata": "Q135077821"
  },
  {
   "ids": {
@@ -1354,5 +1402,29 @@
   },
   "label_en": "Moon Garden",
   "wikidata": "Q141481821"
+ },
+ {
+  "ids": {
+   "igdb": "with-the-devilish-her-dot-dot-dot",
+   "steam": "4321510"
+  },
+  "label_en": "With the Devilish Her…",
+  "wikidata": "Q142313821"
+ },
+ {
+  "ids": {
+   "igdb": "maze-creep",
+   "steam": "4014040"
+  },
+  "label_en": "Maze Creep!!",
+  "wikidata": "Q142316821"
+ },
+ {
+  "ids": {
+   "igdb": "numeral-strike",
+   "steam": "3708620"
+  },
+  "label_en": "Numeral Strike",
+  "wikidata": "Q142317821"
  }
 ]

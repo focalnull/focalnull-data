@@ -1040,6 +1040,25 @@
  },
  {
   "ids": {
+   "gog": "game/creature_kitchen",
+   "igdb": "creature-kitchen",
+   "mobygames": "255149",
+   "steam": "3097300"
+  },
+  "label_en": "Creature Kitchen",
+  "wikidata": "Q135058236"
+ },
+ {
+  "ids": {
+   "igdb": "rainbow-cloud-a-gay-rpg",
+   "mobygames": "245344",
+   "steam": "3214400"
+  },
+  "label_en": "Rainbow Cloud: A GAY RPG",
+  "wikidata": "Q135062236"
+ },
+ {
+  "ids": {
    "steam": "3302090"
   },
   "label_en": "Rust Bucket",
@@ -1069,12 +1088,28 @@
  },
  {
   "ids": {
+   "igdb": "bird-coloring",
+   "steam": "3591970"
+  },
+  "label_en": "Bird Coloring",
+  "wikidata": "Q135077236"
+ },
+ {
+  "ids": {
    "epic": "attack-on-inirea-f32f26",
    "igdb": "attack-on-inirea",
    "steam": "3633790"
   },
   "label_en": "Attack on Inirea",
   "wikidata": "Q135078236"
+ },
+ {
+  "ids": {
+   "igdb": "armed-animals-rpg",
+   "steam": "3678930"
+  },
+  "label_en": "Armed Animals RPG",
+  "wikidata": "Q135079236"
  },
  {
   "ids": {
@@ -1113,6 +1148,14 @@
  },
  {
   "ids": {
+   "igdb": "cat-mail-co",
+   "steam": "4380490"
+  },
+  "label_en": "Cat Mail Co.",
+  "wikidata": "Q141432236"
+ },
+ {
+  "ids": {
    "igdb": "hentai-age-servant",
    "steam": "4279990"
   },
@@ -1127,5 +1170,21 @@
   },
   "label_en": "FusionFall Heroes",
   "wikidata": "Q141667236"
+ },
+ {
+  "ids": {
+   "igdb": "daybreak-online",
+   "steam": "314860"
+  },
+  "label_en": "DayBreak Online",
+  "wikidata": "Q142314236"
+ },
+ {
+  "ids": {
+   "igdb": "humanbloodsandwich",
+   "steam": "1234060"
+  },
+  "label_en": "HumanBloodSandwich",
+  "wikidata": "Q142317236"
  }
 ]

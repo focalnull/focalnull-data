@@ -1049,6 +1049,15 @@
  },
  {
   "ids": {
+   "igdb": "whelm",
+   "pcgamingwiki": "Whelm",
+   "steam": "2906320"
+  },
+  "label_en": "Whelm",
+  "wikidata": "Q135051933"
+ },
+ {
+  "ids": {
    "igdb": "family-bible-quest",
    "steam": "2938830"
   },
@@ -1170,5 +1179,29 @@
   },
   "label_en": "Wriggle Apple 3",
   "wikidata": "Q141481933"
+ },
+ {
+  "ids": {
+   "igdb": "dear-magical-girls",
+   "steam": "4914610"
+  },
+  "label_en": "Dear Magical Girls",
+  "wikidata": "Q142313933"
+ },
+ {
+  "ids": {
+   "igdb": "dangerous-mountain-together",
+   "steam": "3955660"
+  },
+  "label_en": "Dangerous Mountain Together",
+  "wikidata": "Q142315933"
+ },
+ {
+  "ids": {
+   "igdb": "grounded-sim",
+   "steam": "2304130"
+  },
+  "label_en": "Grounded Sim",
+  "wikidata": "Q142316933"
  }
 ]

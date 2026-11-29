@@ -1086,6 +1086,14 @@
  },
  {
   "ids": {
+   "igdb": "trailer-park-tycoon-raccoon-ranch",
+   "steam": "3189790"
+  },
+  "label_en": "Trailer Park Tycoon: Raccoon Ranch",
+  "wikidata": "Q135081652"
+ },
+ {
+  "ids": {
    "igdb": "fabled-style",
    "steam": "2373180"
   },
@@ -1126,5 +1134,13 @@
   },
   "label_en": "Catx11",
   "wikidata": "Q141481652"
+ },
+ {
+  "ids": {
+   "igdb": "better-days--1",
+   "steam": "4046590"
+  },
+  "label_en": "Better Days",
+  "wikidata": "Q142313652"
  }
 ]

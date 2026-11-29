@@ -859,6 +859,14 @@
  },
  {
   "ids": {
+   "igdb": "professional-fishing-2",
+   "steam": "1232220"
+  },
+  "label_en": "Professional Fishing 2",
+  "wikidata": "Q134968222"
+ },
+ {
+  "ids": {
    "steam": "1414930"
   },
   "label_en": "Tenami",
@@ -984,11 +992,27 @@
  },
  {
   "ids": {
+   "igdb": "solateria",
+   "steam": "2947280"
+  },
+  "label_en": "Solateria",
+  "wikidata": "Q135053222"
+ },
+ {
+  "ids": {
    "igdb": "armadillo-assault",
    "steam": "2979300"
   },
   "label_en": "Armadillo Assault",
   "wikidata": "Q135054222"
+ },
+ {
+  "ids": {
+   "igdb": "zilar-empire-of-the-underground",
+   "steam": "3034530"
+  },
+  "label_en": "Zilar: Empire Of The Underground",
+  "wikidata": "Q135056222"
  },
  {
   "ids": {
@@ -1040,6 +1064,15 @@
   },
   "label_en": "No Space For All",
   "wikidata": "Q135066222"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "169689",
+   "igdb": "scavland",
+   "steam": "3373500"
+  },
+  "label_en": "Scavland",
+  "wikidata": "Q135071222"
  },
  {
   "ids": {
@@ -1104,5 +1137,21 @@
   },
   "label_en": "100 Camp Cats",
   "wikidata": "Q141480222"
+ },
+ {
+  "ids": {
+   "igdb": "7-jobs-at-the-same-time",
+   "steam": "3767700"
+  },
+  "label_en": "7 Jobs at the Same Time",
+  "wikidata": "Q142314222"
+ },
+ {
+  "ids": {
+   "igdb": "beer-machine",
+   "steam": "4016300"
+  },
+  "label_en": "Beer Machine",
+  "wikidata": "Q142317222"
  }
 ]

@@ -1024,6 +1024,14 @@
  },
  {
   "ids": {
+   "igdb": "crafty-racer",
+   "steam": "2637080"
+  },
+  "label_en": "Crafty Racer",
+  "wikidata": "Q135044213"
+ },
+ {
+  "ids": {
    "igdb": "marzia-lost-in-space",
    "steam": "2815210"
   },
@@ -1054,6 +1062,14 @@
   },
   "label_en": "Ells Tales: Chicken",
   "wikidata": "Q135057213"
+ },
+ {
+  "ids": {
+   "igdb": "aetheria-whispers-of-the-forest-moon",
+   "steam": "3096710"
+  },
+  "label_en": "Aetheria: Whispers of the Forest Moon",
+  "wikidata": "Q135058213"
  },
  {
   "ids": {
@@ -1095,10 +1111,34 @@
  },
  {
   "ids": {
+   "igdb": "ashgard-infinity-mask",
+   "steam": "3372950"
+  },
+  "label_en": "ASHGARD: Infinity Mask",
+  "wikidata": "Q135071213"
+ },
+ {
+  "ids": {
    "steam": "3404010"
   },
   "label_en": "Fear deeps",
   "wikidata": "Q135072213"
+ },
+ {
+  "ids": {
+   "igdb": "broken-pact",
+   "steam": "3436870"
+  },
+  "label_en": "Broken Pact",
+  "wikidata": "Q135073213"
+ },
+ {
+  "ids": {
+   "igdb": "little-betty-gold-rush",
+   "steam": "3470940"
+  },
+  "label_en": "Little Betty: Gold Rush",
+  "wikidata": "Q135074213"
  },
  {
   "ids": {
@@ -1190,5 +1230,29 @@
   },
   "label_en": "Butcherman",
   "wikidata": "Q141481213"
+ },
+ {
+  "ids": {
+   "igdb": "hospital-rhapsody",
+   "steam": "5129280"
+  },
+  "label_en": "Hospital Rhapsody",
+  "wikidata": "Q142314213"
+ },
+ {
+  "ids": {
+   "igdb": "silent-wounds-the-doll",
+   "steam": "4251070"
+  },
+  "label_en": "Silent Wounds: The Doll",
+  "wikidata": "Q142316213"
+ },
+ {
+  "ids": {
+   "igdb": "mork-borg-heresy-supreme",
+   "steam": "3216800"
+  },
+  "label_en": "Mörk Borg Heresy Supreme",
+  "wikidata": "Q142317213"
  }
 ]

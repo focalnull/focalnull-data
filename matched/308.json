@@ -1103,6 +1103,14 @@
  },
  {
   "ids": {
+   "igdb": "delivery-and-beyond",
+   "steam": "3376480"
+  },
+  "label_en": "Delivery & Beyond",
+  "wikidata": "Q135071308"
+ },
+ {
+  "ids": {
    "igdb": "gravity-flip-x",
    "steam": "3513590"
   },
@@ -1111,11 +1119,35 @@
  },
  {
   "ids": {
+   "igdb": "vmx",
+   "steam": "3554630"
+  },
+  "label_en": "VMX",
+  "wikidata": "Q135076308"
+ },
+ {
+  "ids": {
    "igdb": "golden-rails-the-heart-of-the-state",
    "steam": "3637060"
   },
   "label_en": "Golden Rails: The heart of the state",
   "wikidata": "Q135078308"
+ },
+ {
+  "ids": {
+   "igdb": "winmon",
+   "steam": "3681780"
+  },
+  "label_en": "Tiny Gunmon",
+  "wikidata": "Q135079308"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-delivery-man-on-earth",
+   "steam": "3736240"
+  },
+  "label_en": "The Last Delivery Man On Earth",
+  "wikidata": "Q135080308"
  },
  {
   "ids": {

@@ -1188,6 +1188,14 @@
  },
  {
   "ids": {
+   "igdb": "phasmonauts",
+   "steam": "2654210"
+  },
+  "label_en": "Phasmonauts",
+  "wikidata": "Q135044707"
+ },
+ {
+  "ids": {
    "igdb": "star-lone-wolf",
    "steam": "2684410"
   },
@@ -1217,6 +1225,14 @@
   },
   "label_en": "World in fire",
   "wikidata": "Q135048707"
+ },
+ {
+  "ids": {
+   "igdb": "murder-at-the-birch-tree-theater",
+   "steam": "2864590"
+  },
+  "label_en": "Murder at the Birch Tree Theater",
+  "wikidata": "Q135050707"
  },
  {
   "ids": {
@@ -1308,11 +1324,35 @@
  },
  {
   "ids": {
+   "igdb": "cute-broke-and-dungeon-bound",
+   "steam": "3490890"
+  },
+  "label_en": "Cute, Broke, and Dungeon Bound",
+  "wikidata": "Q135074707"
+ },
+ {
+  "ids": {
    "igdb": "cube-guardian-tower-defender",
    "steam": "3530780"
   },
   "label_en": "Cube Guardian : Tower Defender",
   "wikidata": "Q135075707"
+ },
+ {
+  "ids": {
+   "igdb": "monster-shop-simulator",
+   "steam": "3611450"
+  },
+  "label_en": "Monster Shop Simulator",
+  "wikidata": "Q135077707"
+ },
+ {
+  "ids": {
+   "igdb": "bubble--4",
+   "steam": "3700890"
+  },
+  "label_en": "bubble",
+  "wikidata": "Q135079707"
  },
  {
   "ids": {
@@ -1366,5 +1406,29 @@
   },
   "label_en": "Fleet Hunters",
   "wikidata": "Q141481707"
+ },
+ {
+  "ids": {
+   "igdb": "reign-of-legends",
+   "steam": "3892760"
+  },
+  "label_en": "Reign of Legends",
+  "wikidata": "Q142313707"
+ },
+ {
+  "ids": {
+   "igdb": "doomspire",
+   "steam": "3621050"
+  },
+  "label_en": "Doomspire",
+  "wikidata": "Q142316707"
+ },
+ {
+  "ids": {
+   "igdb": "restless-dreams--1",
+   "steam": "4018210"
+  },
+  "label_en": "Restless Dreams",
+  "wikidata": "Q142317707"
  }
 ]

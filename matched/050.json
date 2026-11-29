@@ -880,6 +880,14 @@
  },
  {
   "ids": {
+   "igdb": "coffee-quest-vr",
+   "steam": "3063420"
+  },
+  "label_en": "Coffee Quest VR",
+  "wikidata": "Q130558050"
+ },
+ {
+  "ids": {
    "epic": "preserve-34d1f7",
    "igdb": "preserve",
    "mobygames": "229321",
@@ -887,6 +895,14 @@
   },
   "label_en": "Preserve",
   "wikidata": "Q134347050"
+ },
+ {
+  "ids": {
+   "igdb": "drift-island--1",
+   "steam": "2353690"
+  },
+  "label_en": "DRIFT ISLAND",
+  "wikidata": "Q134965050"
  },
  {
   "ids": {
@@ -1005,6 +1021,14 @@
  },
  {
   "ids": {
+   "igdb": "the-cave-diver",
+   "steam": "3004390"
+  },
+  "label_en": "The Cave Diver",
+  "wikidata": "Q135055050"
+ },
+ {
+  "ids": {
    "steam": "3061470"
   },
   "label_en": "Beyond the Field",
@@ -1051,6 +1075,14 @@
  },
  {
   "ids": {
+   "igdb": "run-the-backrooms",
+   "steam": "3360220"
+  },
+  "label_en": "Run the Backrooms",
+  "wikidata": "Q135067050"
+ },
+ {
+  "ids": {
    "igdb": "parallhex",
    "steam": "3367700"
   },
@@ -1064,6 +1096,22 @@
   },
   "label_en": "Quail Crossing",
   "wikidata": "Q135072050"
+ },
+ {
+  "ids": {
+   "igdb": "top-check",
+   "steam": "3432200"
+  },
+  "label_en": "Top Check",
+  "wikidata": "Q135073050"
+ },
+ {
+  "ids": {
+   "igdb": "frogrammer",
+   "steam": "3584240"
+  },
+  "label_en": "Frogrammer",
+  "wikidata": "Q135077050"
  },
  {
   "ids": {
@@ -1150,5 +1198,21 @@
  {
   "label_en": "Prince of Persia: The Lost Crown+",
   "wikidata": "Q142111050"
+ },
+ {
+  "ids": {
+   "igdb": "folie-fatale",
+   "steam": "2734450"
+  },
+  "label_en": "Folie Fatale",
+  "wikidata": "Q142313050"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-survivors-harem",
+   "steam": "4192600"
+  },
+  "label_en": "The Last Survivors Harem",
+  "wikidata": "Q142314050"
  }
 ]

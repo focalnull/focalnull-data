@@ -988,6 +988,22 @@
  },
  {
   "ids": {
+   "igdb": "land-drifters",
+   "steam": "2294720"
+  },
+  "label_en": "Land Drifters",
+  "wikidata": "Q135026418"
+ },
+ {
+  "ids": {
+   "igdb": "primal-fray",
+   "steam": "2357350"
+  },
+  "label_en": "Primal Fray",
+  "wikidata": "Q135028418"
+ },
+ {
+  "ids": {
    "igdb": "binding-of-elements",
    "steam": "2391640"
   },
@@ -1211,5 +1227,13 @@
   },
   "label_en": "Backrooms: No Level",
   "wikidata": "Q141480418"
+ },
+ {
+  "ids": {
+   "igdb": "chernobyl-simulator",
+   "steam": "2702630"
+  },
+  "label_en": "Chernobyl: Simulator",
+  "wikidata": "Q142317418"
  }
 ]

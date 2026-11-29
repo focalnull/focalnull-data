@@ -958,6 +958,14 @@
  },
  {
   "ids": {
+   "igdb": "codename-cure-ii",
+   "steam": "2810210"
+  },
+  "label_en": "Codename CURE II",
+  "wikidata": "Q135049078"
+ },
+ {
+  "ids": {
    "igdb": "super-battle-polycars",
    "steam": "2844320"
   },
@@ -1050,6 +1058,14 @@
  },
  {
   "ids": {
+   "igdb": "legacy-of-ancestors",
+   "steam": "3585420"
+  },
+  "label_en": "Legacy of Ancestors",
+  "wikidata": "Q135077078"
+ },
+ {
+  "ids": {
    "igdb": "dragons-of-1066",
    "steam": "3627380"
   },
@@ -1063,6 +1079,14 @@
   },
   "label_en": "Afterglow-The fifth ending",
   "wikidata": "Q135079078"
+ },
+ {
+  "ids": {
+   "igdb": "vasilisa-the-beautiful",
+   "steam": "3721250"
+  },
+  "label_en": "Vasilisa the Beautiful",
+  "wikidata": "Q135080078"
  },
  {
   "ids": {
@@ -1135,5 +1159,21 @@
   },
   "label_en": "Monster Girls Onsen",
   "wikidata": "Q141481078"
+ },
+ {
+  "ids": {
+   "igdb": "vigil--2",
+   "steam": "3817090"
+  },
+  "label_en": "Vigil",
+  "wikidata": "Q142313078"
+ },
+ {
+  "ids": {
+   "igdb": "biokept",
+   "steam": "2919510"
+  },
+  "label_en": "BioKept",
+  "wikidata": "Q142317078"
  }
 ]

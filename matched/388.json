@@ -1034,6 +1034,14 @@
  },
  {
   "ids": {
+   "igdb": "backrooms-lost-runners",
+   "steam": "3072120"
+  },
+  "label_en": "Backrooms Lost Runners",
+  "wikidata": "Q135057388"
+ },
+ {
+  "ids": {
    "epic": "boxville-2-c39ce8",
    "gog": "game/boxville_2",
    "howlongtobeat": "170030",
@@ -1111,6 +1119,14 @@
  },
  {
   "ids": {
+   "igdb": "intelroach",
+   "steam": "3516940"
+  },
+  "label_en": "IntelRoach",
+  "wikidata": "Q135075388"
+ },
+ {
+  "ids": {
    "igdb": "maze-quest--1",
    "steam": "3558370"
   },
@@ -1124,6 +1140,14 @@
   },
   "label_en": "SpeedCoins",
   "wikidata": "Q135079388"
+ },
+ {
+  "ids": {
+   "igdb": "dracs-after-dusk",
+   "steam": "3745060"
+  },
+  "label_en": "Dracs After Dusk",
+  "wikidata": "Q135080388"
  },
  {
   "ids": {
@@ -1194,5 +1218,21 @@
   },
   "label_en": "Bahast",
   "wikidata": "Q141916388"
+ },
+ {
+  "ids": {
+   "igdb": "ludus-magnatus-gladiator-manager-simulator",
+   "steam": "4088670"
+  },
+  "label_en": "Ludus Magnatus: Gladiator Manager Simulator",
+  "wikidata": "Q142313388"
+ },
+ {
+  "ids": {
+   "igdb": "scp-reenter",
+   "steam": "4088120"
+  },
+  "label_en": "SCP: ReEnter",
+  "wikidata": "Q142316388"
  }
 ]

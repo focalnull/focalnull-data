@@ -1050,6 +1050,14 @@
  },
  {
   "ids": {
+   "igdb": "pink-noise",
+   "steam": "2885810"
+  },
+  "label_en": "Pink Noise",
+  "wikidata": "Q135051360"
+ },
+ {
+  "ids": {
    "igdb": "mortuar",
    "steam": "2921000"
   },
@@ -1108,6 +1116,14 @@
  },
  {
   "ids": {
+   "igdb": "paper-wars",
+   "steam": "3280650"
+  },
+  "label_en": "Paper Wars",
+  "wikidata": "Q135064360"
+ },
+ {
+  "ids": {
    "igdb": "a-night-duty",
    "steam": "3305540"
   },
@@ -1140,6 +1156,14 @@
  },
  {
   "ids": {
+   "igdb": "berghotel-heist",
+   "steam": "3476240"
+  },
+  "label_en": "Berghotel Heist",
+  "wikidata": "Q135074360"
+ },
+ {
+  "ids": {
    "igdb": "invisible-wall",
    "steam": "3515690"
   },
@@ -1156,10 +1180,35 @@
  },
  {
   "ids": {
+   "igdb": "defracted",
+   "steam": "3596780"
+  },
+  "label_en": "Defracted",
+  "wikidata": "Q135077360"
+ },
+ {
+  "ids": {
+   "igdb": "escape-mall",
+   "steam": "3639220"
+  },
+  "label_en": "Escape: Mall",
+  "wikidata": "Q135078360"
+ },
+ {
+  "ids": {
    "steam": "3684040"
   },
   "label_en": "SUPER STRIPE",
   "wikidata": "Q135079360"
+ },
+ {
+  "ids": {
+   "igdb": "lia-hacking-destiny",
+   "mobygames": "258506",
+   "steam": "3740360"
+  },
+  "label_en": "Lia: Hacking Destiny",
+  "wikidata": "Q135080360"
  },
  {
   "ids": {
@@ -1211,5 +1260,13 @@
   },
   "label_en": "Final Signature",
   "wikidata": "Q141480360"
+ },
+ {
+  "ids": {
+   "igdb": "maids-of-storm",
+   "steam": "4020880"
+  },
+  "label_en": "Maids of Storm",
+  "wikidata": "Q142316360"
  }
 ]

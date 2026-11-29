@@ -905,12 +905,28 @@
  },
  {
   "ids": {
+   "igdb": "lady-godiva-naked-eye",
+   "steam": "2927430"
+  },
+  "label_en": "Lady Godiva",
+  "wikidata": "Q135052572"
+ },
+ {
+  "ids": {
    "epic": "poultrygeist-6ab305",
    "igdb": "troma-presents-poultrygeist",
    "steam": "2958420"
   },
   "label_en": "Troma Presents Poultrygeist",
   "wikidata": "Q135053572"
+ },
+ {
+  "ids": {
+   "igdb": "forest-construction-vr",
+   "steam": "2989140"
+  },
+  "label_en": "Forest Construction VR",
+  "wikidata": "Q135054572"
  },
  {
   "ids": {
@@ -935,6 +951,22 @@
   },
   "label_en": "Kafkaesque: The Nightmare Trial",
   "wikidata": "Q135059572"
+ },
+ {
+  "ids": {
+   "igdb": "outclaw",
+   "steam": "3165050"
+  },
+  "label_en": "OUTCLAW",
+  "wikidata": "Q135060572"
+ },
+ {
+  "ids": {
+   "igdb": "geometry-shooter-pro",
+   "steam": "3195710"
+  },
+  "label_en": "Geometry Shooter Pro",
+  "wikidata": "Q135061572"
  },
  {
   "ids": {
@@ -995,6 +1027,14 @@
  },
  {
   "ids": {
+   "igdb": "roofgrown-life",
+   "steam": "3648150"
+  },
+  "label_en": "Roofgrown Life",
+  "wikidata": "Q135078572"
+ },
+ {
+  "ids": {
    "igdb": "hot-pussy-college-2",
    "steam": "2316400"
   },
@@ -1031,5 +1071,21 @@
   },
   "label_en": "Ghost in the Feed",
   "wikidata": "Q141481572"
+ },
+ {
+  "ids": {
+   "igdb": "this-winter-of-ours",
+   "steam": "3813140"
+  },
+  "label_en": "This Winter of Ours",
+  "wikidata": "Q142314572"
+ },
+ {
+  "ids": {
+   "igdb": "turbojoy",
+   "steam": "4162770"
+  },
+  "label_en": "TurboJoy",
+  "wikidata": "Q142317572"
  }
 ]

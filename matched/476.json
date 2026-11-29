@@ -1042,6 +1042,22 @@
  },
  {
   "ids": {
+   "igdb": "project-autumn",
+   "steam": "3042040"
+  },
+  "label_en": "Project: Autumn",
+  "wikidata": "Q135056476"
+ },
+ {
+  "ids": {
+   "igdb": "escape-gaia-departure",
+   "steam": "3103960"
+  },
+  "label_en": "Escape Gaia:Departure",
+  "wikidata": "Q135058476"
+ },
+ {
+  "ids": {
    "igdb": "superducks",
    "steam": "3134690"
   },
@@ -1054,6 +1070,14 @@
   },
   "label_en": "Drive Thru Miami Prologue",
   "wikidata": "Q135060476"
+ },
+ {
+  "ids": {
+   "igdb": "onto-maizilind-unto-infinity",
+   "steam": "3192840"
+  },
+  "label_en": "Onto Maizilind Unto Infinity",
+  "wikidata": "Q135061476"
  },
  {
   "ids": {
@@ -1077,6 +1101,15 @@
   },
   "label_en": "Super Silent Sensei",
   "wikidata": "Q135071476"
+ },
+ {
+  "ids": {
+   "igdb": "there-are-no-orcs",
+   "pcgamingwiki": "There_Are_No_Orcs",
+   "steam": "3480990"
+  },
+  "label_en": "There Are No Orcs",
+  "wikidata": "Q135074476"
  },
  {
   "ids": {
@@ -1158,5 +1191,21 @@
   "enwiki": "Samurai Warriors: Xtreme Legends",
   "label_en": "Samurai Warriors: Xtreme Legends",
   "wikidata": "Q141564476"
+ },
+ {
+  "ids": {
+   "igdb": "the-legend-of-heroes-sen-no-kiseki-i-kai-thors-military-academy-1204",
+   "steam": "1450120"
+  },
+  "label_en": "The Legend of Heroes: Sen no Kiseki I KAI - Thors Military Academy 1204",
+  "wikidata": "Q142313476"
+ },
+ {
+  "ids": {
+   "igdb": "deflate",
+   "steam": "3921360"
+  },
+  "label_en": "Deflate",
+  "wikidata": "Q142316476"
  }
 ]

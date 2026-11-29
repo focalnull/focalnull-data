@@ -965,6 +965,14 @@
  },
  {
   "ids": {
+   "igdb": "meco-rocket-simulator",
+   "steam": "1583540"
+  },
+  "label_en": "Meco Rocket Simulator",
+  "wikidata": "Q134992080"
+ },
+ {
+  "ids": {
    "igdb": "wilhelm-gustloffs-death",
    "steam": "1487420"
   },
@@ -1085,6 +1093,14 @@
  },
  {
   "ids": {
+   "igdb": "ironsand",
+   "steam": "2454600"
+  },
+  "label_en": "Ironsand",
+  "wikidata": "Q135032080"
+ },
+ {
+  "ids": {
    "igdb": "pixels-with-comics",
    "steam": "2517210"
   },
@@ -1199,6 +1215,14 @@
  },
  {
   "ids": {
+   "igdb": "a-la-card",
+   "steam": "3180680"
+  },
+  "label_en": "A la Card",
+  "wikidata": "Q135061080"
+ },
+ {
+  "ids": {
    "igdb": "asylum-of-the-forsaken",
    "steam": "3209280"
   },
@@ -1255,6 +1279,14 @@
  },
  {
   "ids": {
+   "igdb": "galactic-vault",
+   "steam": "3585460"
+  },
+  "label_en": "Galactic Vault",
+  "wikidata": "Q135077080"
+ },
+ {
+  "ids": {
    "steam": "3627590"
   },
   "label_en": "Exilus Viper",
@@ -1308,5 +1340,25 @@
   },
   "label_en": "Pussy Master: The Wet Pussy Pit",
   "wikidata": "Q141481080"
+ },
+ {
+  "ids": {
+   "igdb": "touhou-dystopian",
+   "steam": "3265060"
+  },
+  "label_en": "Touhou Dystopian",
+  "wikidata": "Q142313080"
+ },
+ {
+  "ids": {
+   "igdb": "dread-chess",
+   "steam": "3582640"
+  },
+  "label_en": "Dread Chess",
+  "wikidata": "Q142317080"
+ },
+ {
+  "label_en": "Bible Minis",
+  "wikidata": "Q142327080"
  }
 ]

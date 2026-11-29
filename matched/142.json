@@ -944,6 +944,14 @@
  },
  {
   "ids": {
+   "igdb": "drops-of-death",
+   "steam": "1404300"
+  },
+  "label_en": "Drops of Death",
+  "wikidata": "Q134990142"
+ },
+ {
+  "ids": {
    "igdb": "farm-dungeons",
    "steam": "1534590"
   },
@@ -1092,11 +1100,27 @@
  },
  {
   "ids": {
+   "igdb": "toward-the-ice",
+   "steam": "2878110"
+  },
+  "label_en": "Toward The Ice",
+  "wikidata": "Q135051142"
+ },
+ {
+  "ids": {
    "igdb": "lower-higher",
    "steam": "2913660"
   },
   "label_en": "Lower? Higher!",
   "wikidata": "Q135052142"
+ },
+ {
+  "ids": {
+   "igdb": "a-snails-tale",
+   "steam": "2944770"
+  },
+  "label_en": "A Snail's Tale",
+  "wikidata": "Q135053142"
  },
  {
   "ids": {
@@ -1296,5 +1320,21 @@
   },
   "label_en": "Just a Stupid Room",
   "wikidata": "Q141482142"
+ },
+ {
+  "ids": {
+   "igdb": "photomaly",
+   "steam": "4286120"
+  },
+  "label_en": "Photomaly",
+  "wikidata": "Q142313142"
+ },
+ {
+  "ids": {
+   "igdb": "only-farms",
+   "steam": "4657600"
+  },
+  "label_en": "Only Farms",
+  "wikidata": "Q142317142"
  }
 ]

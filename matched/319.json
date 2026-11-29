@@ -1100,6 +1100,22 @@
  },
  {
   "ids": {
+   "igdb": "traveler-of-light",
+   "steam": "3099680"
+  },
+  "label_en": "Traveler Of Light",
+  "wikidata": "Q135058319"
+ },
+ {
+  "ids": {
+   "igdb": "light-night-street",
+   "steam": "3128270"
+  },
+  "label_en": "Light Night Street",
+  "wikidata": "Q135059319"
+ },
+ {
+  "ids": {
    "igdb": "rental-store-simulator",
    "steam": "3217050"
   },
@@ -1125,6 +1141,14 @@
  },
  {
   "ids": {
+   "igdb": "invisible-ascent",
+   "steam": "3513850"
+  },
+  "label_en": "Invisible Ascent",
+  "wikidata": "Q135075319"
+ },
+ {
+  "ids": {
    "igdb": "dwarf-miner",
    "steam": "3555490"
   },
@@ -1144,6 +1168,14 @@
   },
   "label_en": "Three Kingdoms Cities",
   "wikidata": "Q135078319"
+ },
+ {
+  "ids": {
+   "igdb": "spin-royale",
+   "steam": "3737550"
+  },
+  "label_en": "Spin Royale",
+  "wikidata": "Q135080319"
  },
  {
   "ids": {
@@ -1189,5 +1221,28 @@
   },
   "label_en": "Puzzly",
   "wikidata": "Q141480319"
+ },
+ {
+  "ids": {
+   "steam": "3695350"
+  },
+  "label_en": "Hounded",
+  "wikidata": "Q142294319"
+ },
+ {
+  "ids": {
+   "igdb": "bomb-farm",
+   "steam": "4892010"
+  },
+  "label_en": "Bomb Farm",
+  "wikidata": "Q142313319"
+ },
+ {
+  "ids": {
+   "igdb": "can-i-get-an-iced-coffee-with-breastmilk",
+   "steam": "4158970"
+  },
+  "label_en": "Can I Get an Iced Coffee with Breastmilk!?",
+  "wikidata": "Q142314319"
  }
 ]

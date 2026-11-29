@@ -1012,6 +1012,14 @@
  },
  {
   "ids": {
+   "igdb": "plague-lords-witch-hunt",
+   "steam": "1827240"
+  },
+  "label_en": "Plague Lords: Witch Hunt",
+  "wikidata": "Q135019913"
+ },
+ {
+  "ids": {
    "igdb": "forensic-edusim",
    "steam": "1690580"
   },
@@ -1074,6 +1082,14 @@
   },
   "label_en": "Tile Cities 2",
   "wikidata": "Q135049913"
+ },
+ {
+  "ids": {
+   "igdb": "shadows-of-betrayal",
+   "steam": "2871350"
+  },
+  "label_en": "Shadows of Betrayal",
+  "wikidata": "Q135050913"
  },
  {
   "ids": {
@@ -1152,11 +1168,27 @@
  },
  {
   "ids": {
+   "igdb": "kats-trigger",
+   "steam": "3324650"
+  },
+  "label_en": "Judenki Kashite",
+  "wikidata": "Q135065913"
+ },
+ {
+  "ids": {
    "igdb": "teach-kids-games",
    "steam": "3355240"
   },
   "label_en": "Teach Kids Games",
   "wikidata": "Q135066913"
+ },
+ {
+  "ids": {
+   "igdb": "steel-judgment",
+   "steam": "3394690"
+  },
+  "label_en": "Steel Judgment",
+  "wikidata": "Q135071913"
  },
  {
   "ids": {
@@ -1175,6 +1207,14 @@
   },
   "label_en": "Steam Slug",
   "wikidata": "Q135074913"
+ },
+ {
+  "ids": {
+   "igdb": "crownbound-fantasy-kingdom-sim",
+   "steam": "3539200"
+  },
+  "label_en": "Crownbound - Fantasy Kingdom Sim",
+  "wikidata": "Q135075913"
  },
  {
   "ids": {
@@ -1208,6 +1248,14 @@
   },
   "label_en": "Satori Sounds VR",
   "wikidata": "Q135081913"
+ },
+ {
+  "ids": {
+   "igdb": "rogue-pinatas-vrmageddon",
+   "steam": "2700990"
+  },
+  "label_en": "Rogue Piñatas: VRmageddon",
+  "wikidata": "Q135442913"
  },
  {
   "ids": {
@@ -1277,5 +1325,21 @@
   },
   "label_en": "Book Nook",
   "wikidata": "Q142207913"
+ },
+ {
+  "ids": {
+   "igdb": "synergism--1",
+   "steam": "3552310"
+  },
+  "label_en": "Synergism",
+  "wikidata": "Q142313913"
+ },
+ {
+  "ids": {
+   "igdb": "survivor-girls-sanctuary",
+   "steam": "4215010"
+  },
+  "label_en": "Survivor Girls Sanctuary",
+  "wikidata": "Q142315913"
  }
 ]

@@ -37,6 +37,7 @@
  {
   "enwiki": "Mortal Kombat: Deception",
   "ids": {
+   "howlongtobeat": "6213",
    "igdb": "mortal-kombat-deception",
    "metacritic": "mortal-kombat-deception",
    "mobygames": "16715"
@@ -1097,11 +1098,29 @@
  },
  {
   "ids": {
+   "howlongtobeat": "161394",
+   "igdb": "animal-shelter-2",
+   "steam": "2658510"
+  },
+  "label_en": "Animal Shelter 2",
+  "wikidata": "Q135044811"
+ },
+ {
+  "ids": {
    "igdb": "descent-from-arkovs-tower",
    "steam": "2688600"
   },
   "label_en": "Descent from Arkov's tower Prologue",
   "wikidata": "Q135045811"
+ },
+ {
+  "ids": {
+   "gog": "game/the_prisoning_fletchers_quest",
+   "igdb": "the-prisoning-fletchers-quest",
+   "steam": "2725470"
+  },
+  "label_en": "The Prisoning: Fletcher's Quest",
+  "wikidata": "Q135046811"
  },
  {
   "ids": {
@@ -1154,6 +1173,14 @@
  },
  {
   "ids": {
+   "igdb": "dungeon-train",
+   "steam": "3231190"
+  },
+  "label_en": "Dungeon Train",
+  "wikidata": "Q135062811"
+ },
+ {
+  "ids": {
    "igdb": "the-carnival-killer",
    "steam": "3261510"
   },
@@ -1170,12 +1197,28 @@
  },
  {
   "ids": {
+   "igdb": "motemancer",
+   "steam": "3320980"
+  },
+  "label_en": "MoteMancer",
+  "wikidata": "Q135065811"
+ },
+ {
+  "ids": {
    "igdb": "alien-grounds",
    "pcgamingwiki": "Alien_Grounds",
    "steam": "3351550"
   },
   "label_en": "Alien Grounds",
   "wikidata": "Q135066811"
+ },
+ {
+  "ids": {
+   "igdb": "tome-of-the-damned",
+   "steam": "3424930"
+  },
+  "label_en": "Conjured Through Death",
+  "wikidata": "Q135072811"
  },
  {
   "ids": {
@@ -1192,6 +1235,14 @@
   },
   "label_en": "To find her",
   "wikidata": "Q135075811"
+ },
+ {
+  "ids": {
+   "igdb": "neon-overdrive--1",
+   "steam": "3575030"
+  },
+  "label_en": "Neon Overdrive",
+  "wikidata": "Q135076811"
  },
  {
   "ids": {
@@ -1266,5 +1317,20 @@
   },
   "label_en": "Dead of Darkness 2",
   "wikidata": "Q141694811"
+ },
+ {
+  "ids": {
+   "mobygames": "231514"
+  },
+  "label_en": "Smashero.io: Hack n slash RPG",
+  "wikidata": "Q142272811"
+ },
+ {
+  "ids": {
+   "igdb": "living-dead-outbreak",
+   "steam": "4278170"
+  },
+  "label_en": "Living Dead Outbreak",
+  "wikidata": "Q142317811"
  }
 ]

@@ -1282,6 +1282,14 @@
  },
  {
   "ids": {
+   "igdb": "asteroidia",
+   "steam": "3434460"
+  },
+  "label_en": "Asteroidia",
+  "wikidata": "Q135073138"
+ },
+ {
+  "ids": {
    "igdb": "yeonkyung",
    "steam": "3467700"
   },
@@ -1351,5 +1359,29 @@
   },
   "label_en": "Mini Heroes: Squad Online",
   "wikidata": "Q141482138"
+ },
+ {
+  "ids": {
+   "igdb": "dis-the-game",
+   "steam": "1028470"
+  },
+  "label_en": "Dis: The Game",
+  "wikidata": "Q142313138"
+ },
+ {
+  "ids": {
+   "igdb": "grenouilles-3d",
+   "steam": "3645100"
+  },
+  "label_en": "Grenouilles 3D",
+  "wikidata": "Q142314138"
+ },
+ {
+  "ids": {
+   "igdb": "astra-ardent-show",
+   "steam": "3970070"
+  },
+  "label_en": "Astra: Ardent Show",
+  "wikidata": "Q142317138"
  }
 ]

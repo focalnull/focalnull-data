@@ -809,6 +809,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "130016",
+   "igdb": "stampede-racing-royale",
+   "pcgamingwiki": "Stampede:_Racing_Royale",
+   "steam": "1851350"
+  },
+  "label_en": "Stampede: Racing Royale",
+  "wikidata": "Q125709232"
+ },
+ {
+  "ids": {
    "howlongtobeat": "15369",
    "igdb": "atelier-meruru-the-apprentice-of-arland-dx",
    "mobygames": "118175",
@@ -859,6 +869,10 @@
   "wikidata": "Q127517232"
  },
  {
+  "ids": {
+   "igdb": "bloody-painter-dating-sim",
+   "steam": "3214880"
+  },
   "label_en": "Bloody Painter Dating Sim",
   "wikidata": "Q130723232"
  },
@@ -1072,6 +1086,14 @@
  },
  {
   "ids": {
+   "igdb": "my-fair-damnation",
+   "steam": "2881170"
+  },
+  "label_en": "What remains of my sins",
+  "wikidata": "Q135051232"
+ },
+ {
+  "ids": {
    "igdb": "spaceman-wakes-up-in-a-new-world-the-government-has-been-experimenting-on-people-on-the-moon-and-created-crazy-vine-monsters",
    "steam": "2979620"
   },
@@ -1085,6 +1107,14 @@
   },
   "label_en": "BattleCards Saga",
   "wikidata": "Q135056232"
+ },
+ {
+  "ids": {
+   "igdb": "universal-weirdness",
+   "steam": "3097240"
+  },
+  "label_en": "UNIVERSAL WEIRDNESS",
+  "wikidata": "Q135058232"
  },
  {
   "ids": {
@@ -1177,6 +1207,14 @@
  },
  {
   "ids": {
+   "igdb": "void-stalkers",
+   "steam": "3633530"
+  },
+  "label_en": "Void Stalkers",
+  "wikidata": "Q135078232"
+ },
+ {
+  "ids": {
    "igdb": "void-protocol--1",
    "steam": "3678770"
   },
@@ -1247,5 +1285,21 @@
   },
   "label_en": "100 Cats Lost In World 2 Find & Color",
   "wikidata": "Q141480232"
+ },
+ {
+  "ids": {
+   "igdb": "wild-west-miner-simulator",
+   "steam": "3967130"
+  },
+  "label_en": "Wild West Miner Simulator",
+  "wikidata": "Q142314232"
+ },
+ {
+  "ids": {
+   "igdb": "lustpunk-69",
+   "steam": "4934050"
+  },
+  "label_en": "Lustpunk 69",
+  "wikidata": "Q142317232"
  }
 ]

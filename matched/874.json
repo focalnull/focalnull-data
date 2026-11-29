@@ -199,6 +199,7 @@
   "ids": {
    "howlongtobeat": "8917",
    "igdb": "spellcasting-301-spring-break",
+   "metacritic": "spellcasting-301-spring-break",
    "mobygames": "1028",
    "pcgamingwiki": "Spellcasting_301:_Spring_Break"
   },
@@ -1103,6 +1104,14 @@
  },
  {
   "ids": {
+   "igdb": "glitch-party",
+   "steam": "2270230"
+  },
+  "label_en": "Glitch Party",
+  "wikidata": "Q135025874"
+ },
+ {
+  "ids": {
    "igdb": "alpaca-sprint",
    "steam": "2316020"
   },
@@ -1276,10 +1285,27 @@
  },
  {
   "ids": {
+   "igdb": "funkyheart",
+   "steam": "3457940"
+  },
+  "label_en": "FUNKYHEART",
+  "wikidata": "Q135073874"
+ },
+ {
+  "ids": {
    "steam": "3497260"
   },
   "label_en": "Supermarket Simulator Holidays 2025",
   "wikidata": "Q135074874"
+ },
+ {
+  "ids": {
+   "igdb": "the-book-of-plagues",
+   "metacritic": "the-book-of-plagues",
+   "steam": "3538250"
+  },
+  "label_en": "The Book of Plagues",
+  "wikidata": "Q135075874"
  },
  {
   "ids": {
@@ -1288,6 +1314,14 @@
   },
   "label_en": "Another Game About Digging A Hole",
   "wikidata": "Q135076874"
+ },
+ {
+  "ids": {
+   "igdb": "tale-of-the-bullet-knight",
+   "steam": "3709990"
+  },
+  "label_en": "Tale of the Bullet Knight",
+  "wikidata": "Q135079874"
  },
  {
   "ids": {
@@ -1328,5 +1362,17 @@
   },
   "label_en": "101 Dogs Hidden in Vienna",
   "wikidata": "Q141481874"
+ },
+ {
+  "label_en": "Cozee",
+  "wikidata": "Q142282874"
+ },
+ {
+  "ids": {
+   "igdb": "one-more-floor--1",
+   "steam": "5190490"
+  },
+  "label_en": "One More Floor",
+  "wikidata": "Q142315874"
  }
 ]

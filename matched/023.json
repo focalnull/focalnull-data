@@ -1109,6 +1109,14 @@
  },
  {
   "ids": {
+   "igdb": "bubbles-in-the-air",
+   "steam": "3239220"
+  },
+  "label_en": "Bubbles in the Air",
+  "wikidata": "Q135063023"
+ },
+ {
+  "ids": {
    "igdb": "milos-dream",
    "steam": "3268600"
   },
@@ -1153,11 +1161,28 @@
  },
  {
   "ids": {
+   "igdb": "letters-of-longing",
+   "steam": "3503720"
+  },
+  "label_en": "Letters of longing",
+  "wikidata": "Q135075023"
+ },
+ {
+  "ids": {
    "igdb": "mortal-cultivation-biography",
    "steam": "3543640"
   },
   "label_en": "Mortal Cultivation Biography",
   "wikidata": "Q135076023"
+ },
+ {
+  "ids": {
+   "igdb": "medetashi-medetashi",
+   "mobygames": "259424",
+   "steam": "3624330"
+  },
+  "label_en": "Medetashi Medetashi",
+  "wikidata": "Q135078023"
  },
  {
   "ids": {
@@ -1237,5 +1262,29 @@
   },
   "label_en": "Hentai Milfs",
   "wikidata": "Q141481023"
+ },
+ {
+  "ids": {
+   "igdb": "content-king",
+   "steam": "3632890"
+  },
+  "label_en": "Content King",
+  "wikidata": "Q142314023"
+ },
+ {
+  "ids": {
+   "igdb": "monk-took-book--1",
+   "steam": "4022090"
+  },
+  "label_en": "Monk Took Book",
+  "wikidata": "Q142316023"
+ },
+ {
+  "ids": {
+   "igdb": "blood-night--1",
+   "steam": "4229460"
+  },
+  "label_en": "Blood Night",
+  "wikidata": "Q142317023"
  }
 ]

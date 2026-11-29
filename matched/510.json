@@ -998,6 +998,14 @@
  },
  {
   "ids": {
+   "igdb": "bounce-it--1",
+   "steam": "3482000"
+  },
+  "label_en": "Bounce IT",
+  "wikidata": "Q134965510"
+ },
+ {
+  "ids": {
    "igdb": "simple-fear",
    "steam": "1075960"
   },
@@ -1058,6 +1066,14 @@
   },
   "label_en": "Wormventures - Barrier 51",
   "wikidata": "Q135020510"
+ },
+ {
+  "ids": {
+   "igdb": "dimensional-shift-awakening",
+   "steam": "1918690"
+  },
+  "label_en": "Dimensional Shift Awakening",
+  "wikidata": "Q135021510"
  },
  {
   "ids": {
@@ -1132,6 +1148,14 @@
  },
  {
   "ids": {
+   "igdb": "eco-balance",
+   "steam": "2648210"
+  },
+  "label_en": "Eco Balance",
+  "wikidata": "Q135044510"
+ },
+ {
+  "ids": {
    "igdb": "pleasure-thieves",
    "steam": "2714170"
   },
@@ -1166,6 +1190,14 @@
  },
  {
   "ids": {
+   "igdb": "matreshka",
+   "steam": "2890910"
+  },
+  "label_en": "MATRESHKA",
+  "wikidata": "Q135051510"
+ },
+ {
+  "ids": {
    "igdb": "atomic-exile",
    "steam": "2956440"
   },
@@ -1182,10 +1214,35 @@
  },
  {
   "ids": {
+   "igdb": "mage-food-truck",
+   "mobygames": "248350",
+   "steam": "3043320"
+  },
+  "label_en": "Mage Food Truck",
+  "wikidata": "Q135056510"
+ },
+ {
+  "ids": {
+   "igdb": "launderley",
+   "steam": "3104810"
+  },
+  "label_en": "Launderley",
+  "wikidata": "Q135058510"
+ },
+ {
+  "ids": {
    "steam": "3135400"
   },
   "label_en": "The Robots Hope",
   "wikidata": "Q135059510"
+ },
+ {
+  "ids": {
+   "igdb": "mindweaver-chronicles",
+   "steam": "3163770"
+  },
+  "label_en": "Mindweaver Chronicles",
+  "wikidata": "Q135060510"
  },
  {
   "ids": {
@@ -1218,6 +1275,14 @@
   },
   "label_en": "Stealth Strike",
   "wikidata": "Q135071510"
+ },
+ {
+  "ids": {
+   "igdb": "lobsterpunk",
+   "steam": "3414920"
+  },
+  "label_en": "Lobsterpunk",
+  "wikidata": "Q135072510"
  },
  {
   "ids": {
@@ -1285,5 +1350,9 @@
   },
   "label_en": "Euro 3v3",
   "wikidata": "Q141481510"
+ },
+ {
+  "label_en": "Beyond Chaos: The Card Game",
+  "wikidata": "Q142262510"
  }
 ]

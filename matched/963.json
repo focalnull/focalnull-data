@@ -1077,6 +1077,22 @@
  },
  {
   "ids": {
+   "igdb": "kathana",
+   "steam": "2081880"
+  },
+  "label_en": "Kathana",
+  "wikidata": "Q135018963"
+ },
+ {
+  "ids": {
+   "igdb": "aluna-rift",
+   "steam": "1829920"
+  },
+  "label_en": "Aluna Rift",
+  "wikidata": "Q135019963"
+ },
+ {
+  "ids": {
    "steam": "1944020"
   },
   "label_en": "Object Ward. ~April Fools' Collection~",
@@ -1390,5 +1406,21 @@
  {
   "label_en": "Invaders Storm",
   "wikidata": "Q141981963"
+ },
+ {
+  "ids": {
+   "igdb": "shelldiver",
+   "steam": "3862670"
+  },
+  "label_en": "Shelldiver",
+  "wikidata": "Q142311963"
+ },
+ {
+  "ids": {
+   "igdb": "my-holiday",
+   "steam": "904320"
+  },
+  "label_en": "My Holiday",
+  "wikidata": "Q142315963"
  }
 ]

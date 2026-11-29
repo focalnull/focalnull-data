@@ -1016,6 +1016,14 @@
  },
  {
   "ids": {
+   "igdb": "foreign-sun--1",
+   "steam": "2387560"
+  },
+  "label_en": "The Meridian Gate",
+  "wikidata": "Q135030191"
+ },
+ {
+  "ids": {
    "howlongtobeat": "153065",
    "igdb": "summer-clover",
    "mobygames": "226917",
@@ -1149,10 +1157,34 @@
  },
  {
   "ids": {
+   "igdb": "idle-boss-rush",
+   "steam": "3436030"
+  },
+  "label_en": "IDLE BOSS RUSH",
+  "wikidata": "Q135073191"
+ },
+ {
+  "ids": {
    "steam": "3470070"
   },
   "label_en": "Kimbow Escape",
   "wikidata": "Q135074191"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-salvage-squad",
+   "steam": "3551190"
+  },
+  "label_en": "The Last Salvage Squad",
+  "wikidata": "Q135076191"
+ },
+ {
+  "ids": {
+   "igdb": "robot-hospice",
+   "steam": "3590010"
+  },
+  "label_en": "Robot Hospice",
+  "wikidata": "Q135077191"
  },
  {
   "ids": {
@@ -1226,5 +1258,13 @@
   },
   "label_en": "My Waifu's Stream Is Going Viral",
   "wikidata": "Q141482191"
+ },
+ {
+  "ids": {
+   "igdb": "candle-flame-in-the-wind",
+   "steam": "1293040"
+  },
+  "label_en": "Candle Flame in the Wind",
+  "wikidata": "Q142314191"
  }
 ]

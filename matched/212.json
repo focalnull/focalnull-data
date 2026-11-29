@@ -880,6 +880,14 @@
  },
  {
   "ids": {
+   "igdb": "project-microchip",
+   "steam": "1526550"
+  },
+  "label_en": "Project Microchip",
+  "wikidata": "Q134995212"
+ },
+ {
+  "ids": {
    "igdb": "mimetic-love",
    "steam": "2133580"
   },
@@ -1041,6 +1049,14 @@
  },
  {
   "ids": {
+   "igdb": "sauna-simulator",
+   "steam": "2978940"
+  },
+  "label_en": "Sauna Simulator",
+  "wikidata": "Q135054212"
+ },
+ {
+  "ids": {
    "igdb": "split-spirit",
    "steam": "3034160"
   },
@@ -1081,6 +1097,23 @@
  },
  {
   "ids": {
+   "igdb": "oldish-stuff",
+   "steam": "3185100"
+  },
+  "label_en": "Oldish Stuff",
+  "wikidata": "Q135061212"
+ },
+ {
+  "ids": {
+   "igdb": "red-pistol",
+   "mobygames": "245048",
+   "steam": "3213790"
+  },
+  "label_en": "Red Pistol",
+  "wikidata": "Q135062212"
+ },
+ {
+  "ids": {
    "igdb": "my-rose",
    "steam": "3246640"
   },
@@ -1094,6 +1127,14 @@
   },
   "label_en": "Bike Park Simulator: BMX, Dirt Jump & MTB",
   "wikidata": "Q135064212"
+ },
+ {
+  "ids": {
+   "igdb": "back-in-the-swamp",
+   "steam": "3301420"
+  },
+  "label_en": "Back in the Swamp",
+  "wikidata": "Q135065212"
  },
  {
   "ids": {
@@ -1133,6 +1174,14 @@
   },
   "label_en": "Hellbrella",
   "wikidata": "Q135075212"
+ },
+ {
+  "ids": {
+   "igdb": "bloodright",
+   "steam": "3590790"
+  },
+  "label_en": "Bloodright",
+  "wikidata": "Q135077212"
  },
  {
   "ids": {
@@ -1186,5 +1235,21 @@
  {
   "label_en": "POUCRAFT Infinite Jump",
   "wikidata": "Q141807212"
+ },
+ {
+  "ids": {
+   "igdb": "2d-dawg-2",
+   "steam": "2220170"
+  },
+  "label_en": "2D Dawg 2",
+  "wikidata": "Q142314212"
+ },
+ {
+  "ids": {
+   "igdb": "moon-oriented-autonomous-biological-model",
+   "steam": "2780850"
+  },
+  "label_en": "Moon-Oriented Autonomous Biological Model",
+  "wikidata": "Q142317212"
  }
 ]

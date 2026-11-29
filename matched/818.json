@@ -980,6 +980,14 @@
  },
  {
   "ids": {
+   "igdb": "on-the-wire",
+   "steam": "1645050"
+  },
+  "label_en": "OnTheWire",
+  "wikidata": "Q134994818"
+ },
+ {
+  "ids": {
    "steam": "2164810"
   },
   "label_en": "XYZ",
@@ -1055,6 +1063,14 @@
   },
   "label_en": "Flipshot",
   "wikidata": "Q135031818"
+ },
+ {
+  "ids": {
+   "igdb": "mukke",
+   "steam": "2579440"
+  },
+  "label_en": "MUKKE",
+  "wikidata": "Q135042818"
  },
  {
   "ids": {
@@ -1209,11 +1225,35 @@
  },
  {
   "ids": {
+   "igdb": "snowman-mo",
+   "steam": "3391200"
+  },
+  "label_en": "Snowman Mo",
+  "wikidata": "Q135071818"
+ },
+ {
+  "ids": {
    "igdb": "frisson-dt",
    "steam": "3424820"
   },
   "label_en": "Frisson DT",
   "wikidata": "Q135072818"
+ },
+ {
+  "ids": {
+   "igdb": "100-dubai-cats",
+   "steam": "3495040"
+  },
+  "label_en": "100 Dubai Cats",
+  "wikidata": "Q135074818"
+ },
+ {
+  "ids": {
+   "igdb": "build-a-bot",
+   "steam": "3575280"
+  },
+  "label_en": "Build A Bot",
+  "wikidata": "Q135076818"
  },
  {
   "ids": {
@@ -1326,5 +1366,13 @@
   },
   "label_en": "Playable Archive",
   "wikidata": "Q142065818"
+ },
+ {
+  "ids": {
+   "igdb": "viet-quoc-truyen-ky",
+   "steam": "3534830"
+  },
+  "label_en": "Viet Quoc Truyen Ky",
+  "wikidata": "Q142316818"
  }
 ]

@@ -1168,6 +1168,14 @@
  },
  {
   "ids": {
+   "igdb": "cozycat-simulator",
+   "steam": "2771310"
+  },
+  "label_en": "CozyCat Simulator",
+  "wikidata": "Q135047984"
+ },
+ {
+  "ids": {
    "igdb": "below-surface",
    "steam": "2841000"
   },
@@ -1272,6 +1280,14 @@
  },
  {
   "ids": {
+   "igdb": "geojet",
+   "steam": "3295220"
+  },
+  "label_en": "GeoJet",
+  "wikidata": "Q135064984"
+ },
+ {
+  "ids": {
    "steam": "3326960"
   },
   "label_en": "Beach Boys: Zodiac date",
@@ -1287,6 +1303,14 @@
  },
  {
   "ids": {
+   "igdb": "secret-paws-cozy-apartments",
+   "steam": "3396640"
+  },
+  "label_en": "Secret Paws - Cozy Apartments",
+  "wikidata": "Q135071984"
+ },
+ {
+  "ids": {
    "igdb": "running-through-backrooms",
    "steam": "3429990"
   },
@@ -1295,10 +1319,34 @@
  },
  {
   "ids": {
+   "igdb": "bug-bait",
+   "steam": "3461510"
+  },
+  "label_en": "Bug Bait",
+  "wikidata": "Q135073984"
+ },
+ {
+  "ids": {
    "steam": "3501890"
   },
   "label_en": "Cute Robot Time",
   "wikidata": "Q135074984"
+ },
+ {
+  "ids": {
+   "igdb": "arcadie-ii-cold-lands",
+   "steam": "3541590"
+  },
+  "label_en": "Arcadie II: Cold Lands",
+  "wikidata": "Q135075984"
+ },
+ {
+  "ids": {
+   "igdb": "dillos-dilemma",
+   "steam": "3667070"
+  },
+  "label_en": "Dillo's Dilemma",
+  "wikidata": "Q135078984"
  },
  {
   "ids": {
@@ -1338,10 +1386,33 @@
  },
  {
   "ids": {
-   "igdb": "maneki-mania",
-   "steam": "4931850"
+   "igdb": "chinese-online-game",
+   "steam": "1416920"
   },
-  "label_en": "Maneki Mania",
-  "wikidata": "Q141481984"
+  "label_en": "Chinese Online Game",
+  "wikidata": "Q142312984"
+ },
+ {
+  "ids": {
+   "igdb": "babel-legacy",
+   "steam": "4699770"
+  },
+  "label_en": "Babel Legacy",
+  "wikidata": "Q142313984"
+ },
+ {
+  "ids": {
+   "igdb": "pitchside-empire",
+   "steam": "5099380"
+  },
+  "label_en": "Pitchside Empire",
+  "wikidata": "Q142316984"
+ },
+ {
+  "ids": {
+   "steam": "5571470"
+  },
+  "label_en": "Blokkan: Secret of the Walking City",
+  "wikidata": "Q142329984"
  }
 ]

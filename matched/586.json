@@ -853,6 +853,14 @@
  },
  {
   "ids": {
+   "igdb": "basket-bots",
+   "steam": "3725900"
+  },
+  "label_en": "Basket Bots",
+  "wikidata": "Q134965586"
+ },
+ {
+  "ids": {
    "igdb": "afterm-dot-a-t-dot-h",
    "steam": "1092610"
   },
@@ -1074,6 +1082,14 @@
  },
  {
   "ids": {
+   "igdb": "age-of-enchantment",
+   "steam": "3046020"
+  },
+  "label_en": "Age of Enchantment",
+  "wikidata": "Q135056586"
+ },
+ {
+  "ids": {
    "igdb": "gensei-suikoden-plus",
    "mobygames": "231568",
    "steam": "3078590"
@@ -1114,10 +1130,26 @@
  },
  {
   "ids": {
+   "igdb": "street-soccer-online",
+   "steam": "3344400"
+  },
+  "label_en": "Street Soccer Online",
+  "wikidata": "Q135066586"
+ },
+ {
+  "ids": {
    "steam": "3417370"
   },
   "label_en": "Parallel Past",
   "wikidata": "Q135072586"
+ },
+ {
+  "ids": {
+   "igdb": "village-tale",
+   "steam": "3447510"
+  },
+  "label_en": "Village Tale",
+  "wikidata": "Q135073586"
  },
  {
   "ids": {
@@ -1126,6 +1158,22 @@
   },
   "label_en": "Why?",
   "wikidata": "Q135076586"
+ },
+ {
+  "ids": {
+   "igdb": "your-magic-hook",
+   "steam": "3648550"
+  },
+  "label_en": "Your Magic Hook",
+  "wikidata": "Q135078586"
+ },
+ {
+  "ids": {
+   "igdb": "legends-of-gems",
+   "steam": "3693590"
+  },
+  "label_en": "Gem Legends",
+  "wikidata": "Q135079586"
  },
  {
   "ids": {
@@ -1186,9 +1234,18 @@
  },
  {
   "ids": {
-   "igdb": "pigeons-away"
+   "igdb": "intlovert-game-club",
+   "steam": "2795280"
   },
-  "label_en": "Pigeons Away",
-  "wikidata": "Q141779586"
+  "label_en": "Intlovert Game Club",
+  "wikidata": "Q142314586"
+ },
+ {
+  "ids": {
+   "igdb": "5-nights-at-timokha-5-island",
+   "steam": "3892030"
+  },
+  "label_en": "5 Nights at Timokha 5: Island",
+  "wikidata": "Q142317586"
  }
 ]

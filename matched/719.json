@@ -1148,11 +1148,44 @@
  },
  {
   "ids": {
+   "igdb": "the-state-of-nowhere",
+   "steam": "2799170"
+  },
+  "label_en": "The State of Nowhere",
+  "wikidata": "Q135048719"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "167327",
+   "igdb": "dungeon-gals",
+   "steam": "2864880"
+  },
+  "label_en": "Dungeon Gals",
+  "wikidata": "Q135050719"
+ },
+ {
+  "ids": {
    "igdb": "mystery-escape",
    "steam": "2898240"
   },
   "label_en": "Mystery Escape",
   "wikidata": "Q135051719"
+ },
+ {
+  "ids": {
+   "igdb": "ruins-of-endoth",
+   "steam": "2963220"
+  },
+  "label_en": "Ruins of Endoth",
+  "wikidata": "Q135053719"
+ },
+ {
+  "ids": {
+   "igdb": "ritter-and-rotwein",
+   "steam": "2994200"
+  },
+  "label_en": "Ritter & Rotwein",
+  "wikidata": "Q135054719"
  },
  {
   "ids": {
@@ -1216,6 +1249,22 @@
  },
  {
   "ids": {
+   "igdb": "arcade-shop-simulator",
+   "steam": "3421710"
+  },
+  "label_en": "Arcade Shop Simulator",
+  "wikidata": "Q135072719"
+ },
+ {
+  "ids": {
+   "igdb": "pc-store-simulator",
+   "steam": "3451560"
+  },
+  "label_en": "PC Store Simulator",
+  "wikidata": "Q135073719"
+ },
+ {
+  "ids": {
    "steam": "3491200"
   },
   "label_en": "Dictators War: Strategy Battle",
@@ -1236,6 +1285,14 @@
   },
   "label_en": "Channel Surfing",
   "wikidata": "Q135076719"
+ },
+ {
+  "ids": {
+   "igdb": "cat-home",
+   "steam": "3653810"
+  },
+  "label_en": "Cat Home",
+  "wikidata": "Q135078719"
  },
  {
   "ids": {
@@ -1289,5 +1346,29 @@
   "enwiki": "Tazz-Mania",
   "label_en": "Tazz-Mania",
   "wikidata": "Q141531719"
+ },
+ {
+  "ids": {
+   "igdb": "the-canon-of-balls--1",
+   "steam": "3962460"
+  },
+  "label_en": "The Canon of Balls",
+  "wikidata": "Q142313719"
+ },
+ {
+  "ids": {
+   "igdb": "cd-market",
+   "steam": "4622330"
+  },
+  "label_en": "CD Market",
+  "wikidata": "Q142316719"
+ },
+ {
+  "ids": {
+   "igdb": "zen-trails",
+   "steam": "1418570"
+  },
+  "label_en": "Zen Trails",
+  "wikidata": "Q142317719"
  }
 ]

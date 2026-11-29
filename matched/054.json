@@ -929,6 +929,14 @@
  },
  {
   "ids": {
+   "igdb": "heatwave--1",
+   "steam": "2980420"
+  },
+  "label_en": "Heatwave",
+  "wikidata": "Q130732054"
+ },
+ {
+  "ids": {
    "igdb": "apocalypse-party",
    "steam": "2351560"
   },
@@ -966,11 +974,27 @@
  },
  {
   "ids": {
+   "igdb": "evolution-adventure",
+   "steam": "1344730"
+  },
+  "label_en": "Evolution adventure",
+  "wikidata": "Q134981054"
+ },
+ {
+  "ids": {
    "igdb": "a-midnight-village-story",
    "steam": "1395480"
   },
   "label_en": "A Midnight Village Story",
   "wikidata": "Q134990054"
+ },
+ {
+  "ids": {
+   "igdb": "sns",
+   "steam": "1525920"
+  },
+  "label_en": "SNS",
+  "wikidata": "Q134991054"
  },
  {
   "ids": {
@@ -1128,12 +1152,36 @@
  },
  {
   "ids": {
+   "igdb": "skibidi",
+   "steam": "3061560"
+  },
+  "label_en": "SKIBIDI",
+  "wikidata": "Q135057054"
+ },
+ {
+  "ids": {
    "howlongtobeat": "162384",
    "igdb": "3d-puzzle-courtyard",
    "steam": "3120290"
   },
   "label_en": "3D PUZZLE - Courtyard",
   "wikidata": "Q135059054"
+ },
+ {
+  "ids": {
+   "igdb": "lazy-writer",
+   "steam": "3150530"
+  },
+  "label_en": "Lazy Writer",
+  "wikidata": "Q135060054"
+ },
+ {
+  "ids": {
+   "igdb": "trainatic",
+   "steam": "3208560"
+  },
+  "label_en": "Trainatic",
+  "wikidata": "Q135062054"
  },
  {
   "ids": {
@@ -1162,6 +1210,14 @@
  },
  {
   "ids": {
+   "igdb": "dough-or-die",
+   "steam": "3398560"
+  },
+  "label_en": "Slice & Dice: Pizza Shop Simulator",
+  "wikidata": "Q135072054"
+ },
+ {
+  "ids": {
    "igdb": "the-void-corridors",
    "steam": "3504960"
   },
@@ -1175,6 +1231,22 @@
   },
   "label_en": "Obscured Stories: The Resentment",
   "wikidata": "Q135076054"
+ },
+ {
+  "ids": {
+   "igdb": "war-untold",
+   "steam": "3584360"
+  },
+  "label_en": "War Untold",
+  "wikidata": "Q135077054"
+ },
+ {
+  "ids": {
+   "igdb": "overwork-empire",
+   "steam": "3720470"
+  },
+  "label_en": "Overwork Empire",
+  "wikidata": "Q135080054"
  },
  {
   "ids": {

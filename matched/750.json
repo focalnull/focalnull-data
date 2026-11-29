@@ -950,6 +950,14 @@
  },
  {
   "ids": {
+   "igdb": "sigma-world-online",
+   "steam": "1690980"
+  },
+  "label_en": "Sigma World Online",
+  "wikidata": "Q134964750"
+ },
+ {
+  "ids": {
    "igdb": "double-invasion",
    "pcgamingwiki": "DOUBLE_INVASION!!",
    "steam": "1128680"
@@ -1174,6 +1182,14 @@
  },
  {
   "ids": {
+   "igdb": "brebeman",
+   "steam": "3349980"
+  },
+  "label_en": "BrebeMan",
+  "wikidata": "Q135066750"
+ },
+ {
+  "ids": {
    "igdb": "jailbreak-assault",
    "steam": "3389120"
   },
@@ -1186,6 +1202,14 @@
   },
   "label_en": "Chicken Maze",
   "wikidata": "Q135072750"
+ },
+ {
+  "ids": {
+   "igdb": "legion-was-here",
+   "steam": "3492120"
+  },
+  "label_en": "Legion Was Here",
+  "wikidata": "Q135074750"
  },
  {
   "ids": {
@@ -1276,5 +1300,13 @@
   },
   "label_en": "Clankers!",
   "wikidata": "Q141480750"
+ },
+ {
+  "ids": {
+   "igdb": "breeding-village",
+   "steam": "1061490"
+  },
+  "label_en": "Breeding Village",
+  "wikidata": "Q142316750"
  }
 ]

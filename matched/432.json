@@ -887,11 +887,28 @@
  },
  {
   "ids": {
+   "igdb": "he-who-watches",
+   "pcgamingwiki": "He_Who_Watches",
+   "steam": "1070500"
+  },
+  "label_en": "He Who Watches",
+  "wikidata": "Q134964432"
+ },
+ {
+  "ids": {
    "igdb": "santa-soccer",
    "steam": "1617200"
   },
   "label_en": "Santa Soccer",
   "wikidata": "Q134994432"
+ },
+ {
+  "ids": {
+   "igdb": "her-name",
+   "steam": "2143760"
+  },
+  "label_en": "Her Name",
+  "wikidata": "Q135014432"
  },
  {
   "ids": {
@@ -951,6 +968,15 @@
   },
   "label_en": "Uncle Kenny The Game",
   "wikidata": "Q135027432"
+ },
+ {
+  "ids": {
+   "epic": "hidden-pass-c54045",
+   "igdb": "hidden-pass",
+   "steam": "2430170"
+  },
+  "label_en": "Hidden Pass",
+  "wikidata": "Q135031432"
  },
  {
   "ids": {
@@ -1038,6 +1064,14 @@
   },
   "label_en": "BuildWorld",
   "wikidata": "Q135053432"
+ },
+ {
+  "ids": {
+   "igdb": "hyperspace-striker",
+   "steam": "2984810"
+  },
+  "label_en": "Hyperspace Striker",
+  "wikidata": "Q135054432"
  },
  {
   "ids": {
@@ -1154,6 +1188,14 @@
  },
  {
   "ids": {
+   "igdb": "boom-ascent",
+   "steam": "3642650"
+  },
+  "label_en": "Boom Ascent",
+  "wikidata": "Q135078432"
+ },
+ {
+  "ids": {
    "igdb": "leximorph-word-merge-game",
    "steam": "3687720"
   },
@@ -1203,5 +1245,29 @@
   },
   "label_en": "Hentai Dgirls",
   "wikidata": "Q141480432"
+ },
+ {
+  "ids": {
+   "igdb": "spy-alliance",
+   "steam": "2757350"
+  },
+  "label_en": "Spy Alliance",
+  "wikidata": "Q142313432"
+ },
+ {
+  "ids": {
+   "igdb": "heartbeat-house-hong-kong",
+   "steam": "4131900"
+  },
+  "label_en": "Heartbeat House: Hong Kong",
+  "wikidata": "Q142316432"
+ },
+ {
+  "ids": {
+   "igdb": "the-dawn-is-inevitable",
+   "steam": "2069920"
+  },
+  "label_en": "The Dawn is Inevitable",
+  "wikidata": "Q142317432"
  }
 ]

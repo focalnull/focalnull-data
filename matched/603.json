@@ -859,6 +859,15 @@
  },
  {
   "ids": {
+   "epic": "macabre-1c4bc6",
+   "igdb": "macabre--1",
+   "steam": "1794830"
+  },
+  "label_en": "Macabre",
+  "wikidata": "Q135024603"
+ },
+ {
+  "ids": {
    "igdb": "elfboarders",
    "steam": "2260350"
   },
@@ -1002,6 +1011,14 @@
  },
  {
   "ids": {
+   "igdb": "baking-bad",
+   "steam": "3107310"
+  },
+  "label_en": "Baking Bad",
+  "wikidata": "Q135058603"
+ },
+ {
+  "ids": {
    "igdb": "mystical-riddles-haunted-portraits-collectors-edition",
    "steam": "3137820"
   },
@@ -1027,6 +1044,14 @@
  },
  {
   "ids": {
+   "igdb": "shapeland",
+   "steam": "3314600"
+  },
+  "label_en": "SHAPELAND",
+  "wikidata": "Q135065603"
+ },
+ {
+  "ids": {
    "igdb": "castle-xenon",
    "steam": "3344820"
   },
@@ -1043,11 +1068,27 @@
  },
  {
   "ids": {
+   "igdb": "mechanoid",
+   "steam": "3486490"
+  },
+  "label_en": "Mechanoid",
+  "wikidata": "Q135074603"
+ },
+ {
+  "ids": {
    "igdb": "the-stepfather-remake",
    "steam": "3525020"
   },
   "label_en": "The Stepfather Remake",
   "wikidata": "Q135075603"
+ },
+ {
+  "ids": {
+   "igdb": "the-dark-rites-of-arkham",
+   "steam": "3566870"
+  },
+  "label_en": "The Dark Rites of Arkham",
+  "wikidata": "Q135076603"
  },
  {
   "ids": {
@@ -1116,5 +1157,21 @@
   },
   "label_en": "Idle Deepcore",
   "wikidata": "Q141481603"
+ },
+ {
+  "ids": {
+   "igdb": "oriko-days",
+   "steam": "4149450"
+  },
+  "label_en": "Oriko Days",
+  "wikidata": "Q142314603"
+ },
+ {
+  "ids": {
+   "igdb": "speedway-challenge-2023",
+   "steam": "2422150"
+  },
+  "label_en": "Speedway Challenge 2023",
+  "wikidata": "Q142317603"
  }
 ]

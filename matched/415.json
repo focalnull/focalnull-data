@@ -920,6 +920,15 @@
  },
  {
   "ids": {
+   "igdb": "demon-hunt",
+   "pcgamingwiki": "Demon_Hunt",
+   "steam": "3039910"
+  },
+  "label_en": "Demon Hunt",
+  "wikidata": "Q135056415"
+ },
+ {
+  "ids": {
    "igdb": "village-cult",
    "steam": "3072870"
   },
@@ -954,6 +963,23 @@
  },
  {
   "ids": {
+   "gog": "game/secrets_of_blackrock_manor_escape_room",
+   "igdb": "secrets-of-blackrock-manor-escape-room",
+   "steam": "3517980"
+  },
+  "label_en": "Secrets of Blackrock Manor - Escape Room",
+  "wikidata": "Q135075415"
+ },
+ {
+  "ids": {
+   "igdb": "forsworn",
+   "steam": "3560360"
+  },
+  "label_en": "Forsworn",
+  "wikidata": "Q135076415"
+ },
+ {
+  "ids": {
    "igdb": "room-808",
    "steam": "3641740"
   },
@@ -968,6 +994,14 @@
   },
   "label_en": "Dark Origins",
   "wikidata": "Q135079415"
+ },
+ {
+  "ids": {
+   "igdb": "orbital-arena",
+   "steam": "3747530"
+  },
+  "label_en": "Orbital Arena",
+  "wikidata": "Q135080415"
  },
  {
   "ids": {

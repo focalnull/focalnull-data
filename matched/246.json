@@ -1036,6 +1036,14 @@
  },
  {
   "ids": {
+   "igdb": "bounty-brawl-most-wanted",
+   "steam": "3097510"
+  },
+  "label_en": "Bounty Brawl: Most Wanted",
+  "wikidata": "Q135058246"
+ },
+ {
+  "ids": {
    "igdb": "bad-granny-little-thief",
    "steam": "3214680"
   },
@@ -1055,6 +1063,14 @@
   },
   "label_en": "Train your slayer",
   "wikidata": "Q135072246"
+ },
+ {
+  "ids": {
+   "igdb": "market-garden",
+   "steam": "3471890"
+  },
+  "label_en": "MARKET GARDEN",
+  "wikidata": "Q135074246"
  },
  {
   "ids": {
@@ -1099,5 +1115,29 @@
   },
   "label_en": "Hentai House",
   "wikidata": "Q141481246"
+ },
+ {
+  "ids": {
+   "igdb": "nazi-zombies",
+   "steam": "3044350"
+  },
+  "label_en": "Nazi Zombies",
+  "wikidata": "Q142313246"
+ },
+ {
+  "ids": {
+   "igdb": "potential-man",
+   "steam": "4629600"
+  },
+  "label_en": "Potential Man",
+  "wikidata": "Q142314246"
+ },
+ {
+  "ids": {
+   "igdb": "drone-academy",
+   "steam": "3453500"
+  },
+  "label_en": "Drone Academy",
+  "wikidata": "Q142317246"
  }
 ]

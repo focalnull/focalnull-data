@@ -1233,10 +1233,35 @@
  },
  {
   "ids": {
+   "igdb": "ichigos-study-sessions",
+   "steam": "3466670"
+  },
+  "label_en": "Ichigo's Study Sessions",
+  "wikidata": "Q135074124"
+ },
+ {
+  "ids": {
    "steam": "3506850"
   },
   "label_en": "MidSpring",
   "wikidata": "Q135075124"
+ },
+ {
+  "ids": {
+   "igdb": "dig--4",
+   "steam": "3548510"
+  },
+  "label_en": "Dig",
+  "wikidata": "Q135076124"
+ },
+ {
+  "ids": {
+   "igdb": "sanity-loops",
+   "mobygames": "259512",
+   "steam": "3629360"
+  },
+  "label_en": "Sanity Loops",
+  "wikidata": "Q135078124"
  },
  {
   "ids": {
@@ -1336,5 +1361,29 @@
   },
   "label_en": "My Ransomware Can't Be This Cute?!",
   "wikidata": "Q142145124"
+ },
+ {
+  "ids": {
+   "igdb": "cut",
+   "steam": "1850480"
+  },
+  "label_en": "Cut",
+  "wikidata": "Q142313124"
+ },
+ {
+  "ids": {
+   "igdb": "clicky-islands",
+   "steam": "4178790"
+  },
+  "label_en": "Clicky Islands",
+  "wikidata": "Q142314124"
+ },
+ {
+  "ids": {
+   "igdb": "the-island-of-doctor-morose",
+   "steam": "3788120"
+  },
+  "label_en": "The Island of Doctor Morose",
+  "wikidata": "Q142317124"
  }
 ]

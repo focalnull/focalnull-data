@@ -878,6 +878,14 @@
  },
  {
   "ids": {
+   "igdb": "you-are-speed",
+   "steam": "2330060"
+  },
+  "label_en": "Kill The Puppeteer",
+  "wikidata": "Q135027271"
+ },
+ {
+  "ids": {
    "steam": "2424660"
   },
   "label_en": "Game Of Evolution - Season 1",
@@ -1085,5 +1093,37 @@
   },
   "label_en": "Really Illegal Golf",
   "wikidata": "Q141581271"
+ },
+ {
+  "ids": {
+   "igdb": "stiff-neck",
+   "steam": "4000090"
+  },
+  "label_en": "Stiff Neck",
+  "wikidata": "Q142313271"
+ },
+ {
+  "ids": {
+   "igdb": "lovepical-poppy",
+   "steam": "4041240"
+  },
+  "label_en": "Lovepical-Poppy!",
+  "wikidata": "Q142314271"
+ },
+ {
+  "ids": {
+   "igdb": "metro-anomaly",
+   "steam": "4612650"
+  },
+  "label_en": "Metro Anomaly",
+  "wikidata": "Q142316271"
+ },
+ {
+  "ids": {
+   "igdb": "songs-of-yummy",
+   "steam": "3479050"
+  },
+  "label_en": "Songs of Yummy",
+  "wikidata": "Q142317271"
  }
 ]

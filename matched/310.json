@@ -1015,6 +1015,14 @@
  },
  {
   "ids": {
+   "igdb": "lone-fungus-melody-of-spores",
+   "steam": "2463220"
+  },
+  "label_en": "Lone Fungus: Melody of Spores",
+  "wikidata": "Q135032310"
+ },
+ {
+  "ids": {
    "igdb": "traders-and-tricksters",
    "steam": "2640800"
   },
@@ -1036,6 +1044,14 @@
   },
   "label_en": "Just Drive",
   "wikidata": "Q135047310"
+ },
+ {
+  "ids": {
+   "igdb": "grid-warriors-battles--1",
+   "steam": "2783460"
+  },
+  "label_en": "Grid Warriors: Battles",
+  "wikidata": "Q135048310"
  },
  {
   "ids": {
@@ -1064,6 +1080,14 @@
   },
   "label_en": "Shift 87",
   "wikidata": "Q135054310"
+ },
+ {
+  "ids": {
+   "igdb": "seconds-till-destruction",
+   "steam": "3008800"
+  },
+  "label_en": "Seconds Till Destruction",
+  "wikidata": "Q135055310"
  },
  {
   "ids": {
@@ -1140,6 +1164,15 @@
  },
  {
   "ids": {
+   "igdb": "life-of-a-dispatch-english-teacher-in-japan",
+   "mobygames": "245269",
+   "steam": "3554600"
+  },
+  "label_en": "Life of a Dispatch English Teacher in Japan",
+  "wikidata": "Q135076310"
+ },
+ {
+  "ids": {
    "igdb": "farkle-with-friends",
    "steam": "3595000"
   },
@@ -1212,5 +1245,13 @@
  {
   "label_en": "Home Run Demolition",
   "wikidata": "Q142092310"
+ },
+ {
+  "ids": {
+   "igdb": "the-forgotten-concluder",
+   "steam": "2159730"
+  },
+  "label_en": "The Forgotten Concluder",
+  "wikidata": "Q142313310"
  }
 ]

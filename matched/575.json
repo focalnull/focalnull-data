@@ -887,6 +887,14 @@
  },
  {
   "ids": {
+   "igdb": "blossom-voyage",
+   "steam": "3676850"
+  },
+  "label_en": "Blossom Voyage",
+  "wikidata": "Q134965575"
+ },
+ {
+  "ids": {
    "mobygames": "134554",
    "steam": "1087320"
   },
@@ -983,6 +991,14 @@
  },
  {
   "ids": {
+   "igdb": "unit-down-charge",
+   "steam": "2509660"
+  },
+  "label_en": "Unit Down Charge",
+  "wikidata": "Q135033575"
+ },
+ {
+  "ids": {
    "igdb": "invaders-360",
    "steam": "2568610"
   },
@@ -1015,6 +1031,14 @@
   },
   "label_en": "Drone Break",
   "wikidata": "Q135048575"
+ },
+ {
+  "ids": {
+   "igdb": "demon-kingdom",
+   "steam": "2860130"
+  },
+  "label_en": "Demon Kingdom",
+  "wikidata": "Q135050575"
  },
  {
   "ids": {
@@ -1092,6 +1116,14 @@
  },
  {
   "ids": {
+   "igdb": "familiar-stranger",
+   "steam": "3384230"
+  },
+  "label_en": "Familiar Stranger",
+  "wikidata": "Q135071575"
+ },
+ {
+  "ids": {
    "igdb": "sweet-vtuber-shooter",
    "mobygames": "237742",
    "steam": "3417210"
@@ -1107,6 +1139,22 @@
   },
   "label_en": "Crazy Golf Party",
   "wikidata": "Q135075575"
+ },
+ {
+  "ids": {
+   "igdb": "the-stalked-3",
+   "steam": "3565980"
+  },
+  "label_en": "The Stalked 3",
+  "wikidata": "Q135076575"
+ },
+ {
+  "ids": {
+   "igdb": "think-and-choice",
+   "steam": "3648430"
+  },
+  "label_en": "Think and Choice",
+  "wikidata": "Q135078575"
  },
  {
   "ids": {
@@ -1176,5 +1224,21 @@
   },
   "label_en": "Naxat Stadium",
   "wikidata": "Q141662575"
+ },
+ {
+  "ids": {
+   "igdb": "vellum-raid-night-study-hall",
+   "steam": "4285470"
+  },
+  "label_en": "Vellum: Raid Night Study Hall",
+  "wikidata": "Q142314575"
+ },
+ {
+  "ids": {
+   "igdb": "house-call--1",
+   "steam": "4348980"
+  },
+  "label_en": "House Call",
+  "wikidata": "Q142317575"
  }
 ]

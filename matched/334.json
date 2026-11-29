@@ -884,6 +884,23 @@
  },
  {
   "ids": {
+   "igdb": "desolus",
+   "pcgamingwiki": "Desolus",
+   "steam": "1003460"
+  },
+  "label_en": "DESOLUS",
+  "wikidata": "Q134967334"
+ },
+ {
+  "ids": {
+   "igdb": "the-gold-river-project",
+   "steam": "1253220"
+  },
+  "label_en": "The Gold River Project",
+  "wikidata": "Q134968334"
+ },
+ {
+  "ids": {
    "igdb": "mystical-mayhem",
    "steam": "1379050"
   },
@@ -994,6 +1011,14 @@
   },
   "label_en": "Backrooms:Run For Your Life!",
   "wikidata": "Q135042334"
+ },
+ {
+  "ids": {
+   "igdb": "reborn-a-zombie-2-entwined-hearts",
+   "steam": "2641800"
+  },
+  "label_en": "Reborn a Zombie 2: Entwined Hearts",
+  "wikidata": "Q135044334"
  },
  {
   "ids": {
@@ -1195,5 +1220,22 @@
   },
   "label_en": "Stellar Industrialist",
   "wikidata": "Q141481334"
+ },
+ {
+  "ids": {
+   "igdb": "fakebook",
+   "steam": "3072450"
+  },
+  "label_en": "Fakebook",
+  "wikidata": "Q142313334"
+ },
+ {
+  "ids": {
+   "epic": "moonfrost-0eee55",
+   "igdb": "moonfrost--5",
+   "steam": "2561630"
+  },
+  "label_en": "Moonfrost",
+  "wikidata": "Q142317334"
  }
 ]

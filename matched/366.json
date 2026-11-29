@@ -945,6 +945,16 @@
  },
  {
   "ids": {
+   "gog": "game/fallen_city_brawl",
+   "igdb": "fallen-city-brawl",
+   "pcgamingwiki": "Fallen_City_Brawl",
+   "steam": "1717190"
+  },
+  "label_en": "Fallen City Brawl",
+  "wikidata": "Q135023366"
+ },
+ {
+  "ids": {
    "igdb": "grundheim",
    "steam": "2292400"
   },
@@ -987,6 +997,16 @@
  },
  {
   "ids": {
+   "igdb": "becoming-saint",
+   "mobygames": "244286",
+   "pcgamingwiki": "Becoming_Saint",
+   "steam": "2643010"
+  },
+  "label_en": "Becoming Saint",
+  "wikidata": "Q135044366"
+ },
+ {
+  "ids": {
    "igdb": "butanooo-simulator",
    "steam": "2785170"
   },
@@ -1020,6 +1040,14 @@
  },
  {
   "ids": {
+   "igdb": "yvy",
+   "steam": "2952190"
+  },
+  "label_en": "YVY",
+  "wikidata": "Q135053366"
+ },
+ {
+  "ids": {
    "igdb": "chaos-caster",
    "steam": "3037940"
   },
@@ -1033,6 +1061,14 @@
   },
   "label_en": "Tokyo Train 4",
   "wikidata": "Q135057366"
+ },
+ {
+  "ids": {
+   "igdb": "ai-love",
+   "steam": "3160030"
+  },
+  "label_en": "Ai Love",
+  "wikidata": "Q135060366"
  },
  {
   "ids": {
@@ -1067,6 +1103,14 @@
  },
  {
   "ids": {
+   "igdb": "spinning-scarecrow",
+   "steam": "3409660"
+  },
+  "label_en": "Spinning Scarecrow",
+  "wikidata": "Q135072366"
+ },
+ {
+  "ids": {
    "igdb": "battle-airforce",
    "steam": "3476490"
   },
@@ -1075,11 +1119,27 @@
  },
  {
   "ids": {
+   "igdb": "bug-cleaners",
+   "steam": "3557530"
+  },
+  "label_en": "Bug Cleaners",
+  "wikidata": "Q135076366"
+ },
+ {
+  "ids": {
    "igdb": "midnight-date-unleashed",
    "steam": "3639250"
   },
   "label_en": "Midnight Date Unleashed",
   "wikidata": "Q135078366"
+ },
+ {
+  "ids": {
+   "igdb": "clutter-18-joes-ultimate-challenge-collectors-edition",
+   "steam": "3684320"
+  },
+  "label_en": "Clutter 18: Joe's Ultimate Challenge - Collector's Edition",
+  "wikidata": "Q135079366"
  },
  {
   "ids": {

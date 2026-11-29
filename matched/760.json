@@ -1058,6 +1058,14 @@
  },
  {
   "ids": {
+   "igdb": "finding-fern",
+   "steam": "2310230"
+  },
+  "label_en": "Finding Fern",
+  "wikidata": "Q135026760"
+ },
+ {
+  "ids": {
    "howlongtobeat": "150593",
    "igdb": "settlements-rising",
    "mobygames": "236166",
@@ -1141,6 +1149,14 @@
   },
   "label_en": "Cyber commander: Zombie Revenge",
   "wikidata": "Q135050760"
+ },
+ {
+  "ids": {
+   "igdb": "fantasy-world-simulator",
+   "steam": "2964260"
+  },
+  "label_en": "Fantasy World Simulator",
+  "wikidata": "Q135053760"
  },
  {
   "ids": {
@@ -1264,6 +1280,14 @@
  },
  {
   "ids": {
+   "igdb": "dino-might",
+   "steam": "3613070"
+  },
+  "label_en": "Dino-Might",
+  "wikidata": "Q135077760"
+ },
+ {
+  "ids": {
    "igdb": "101-cats-in-taiwan",
    "mobygames": "242713",
    "steam": "3655240"
@@ -1344,5 +1368,13 @@
   },
   "label_en": "Hentai Foot Fetish",
   "wikidata": "Q141481760"
+ },
+ {
+  "ids": {
+   "igdb": "kaelaverse-pemascape",
+   "steam": "3831350"
+  },
+  "label_en": "Kaelaverse: Pemascape",
+  "wikidata": "Q142313760"
  }
 ]

@@ -948,12 +948,29 @@
  },
  {
   "ids": {
+   "howlongtobeat": "147529",
+   "igdb": "the-girl-from-arkanya",
+   "steam": "1447820"
+  },
+  "label_en": "The Girl from Arkanya",
+  "wikidata": "Q134990481"
+ },
+ {
+  "ids": {
    "howlongtobeat": "117607",
    "mobygames": "194895",
    "steam": "1558840"
   },
   "label_en": "Path of Kami: Journey Begins",
   "wikidata": "Q134991481"
+ },
+ {
+  "ids": {
+   "igdb": "spooky-milk-life",
+   "steam": "1621540"
+  },
+  "label_en": "Spooky Milk Life",
+  "wikidata": "Q134994481"
  },
  {
   "ids": {
@@ -1264,5 +1281,21 @@
   },
   "label_en": "Shoot! Is done",
   "wikidata": "Q141481481"
+ },
+ {
+  "ids": {
+   "igdb": "loot-tycoon",
+   "steam": "4165310"
+  },
+  "label_en": "Loot Tycoon",
+  "wikidata": "Q142313481"
+ },
+ {
+  "ids": {
+   "igdb": "hellfurnace",
+   "steam": "2298330"
+  },
+  "label_en": "HellFurnace",
+  "wikidata": "Q142317481"
  }
 ]

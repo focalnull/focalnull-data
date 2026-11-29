@@ -1054,6 +1054,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "151868",
+   "igdb": "tom-the-postgirl",
+   "steam": "2257440"
+  },
+  "label_en": "Tom the postgirl",
+  "wikidata": "Q135025550"
+ },
+ {
+  "ids": {
    "gog": "game/succubus_prison",
    "howlongtobeat": "96193",
    "igdb": "succubus-prison",
@@ -1196,6 +1205,14 @@
  },
  {
   "ids": {
+   "igdb": "the-funnel",
+   "steam": "3164380"
+  },
+  "label_en": "The Funnel",
+  "wikidata": "Q135060550"
+ },
+ {
+  "ids": {
    "igdb": "dreadful-delivery",
    "steam": "3194940"
   },
@@ -1228,6 +1245,14 @@
  },
  {
   "ids": {
+   "igdb": "bait-soul",
+   "steam": "3484100"
+  },
+  "label_en": "Bait Soul",
+  "wikidata": "Q135074550"
+ },
+ {
+  "ids": {
    "howlongtobeat": "169705",
    "igdb": "trucker-horror",
    "mobygames": "241449",
@@ -1243,6 +1268,14 @@
   },
   "label_en": "Little Tank",
   "wikidata": "Q135077550"
+ },
+ {
+  "ids": {
+   "igdb": "solo-chess",
+   "steam": "3691940"
+  },
+  "label_en": "Pokerii",
+  "wikidata": "Q135079550"
  },
  {
   "ids": {
@@ -1308,5 +1341,29 @@
  {
   "label_en": "Project XI",
   "wikidata": "Q142184550"
+ },
+ {
+  "ids": {
+   "igdb": "bakerydiary",
+   "steam": "3755320"
+  },
+  "label_en": "BakeryDiary",
+  "wikidata": "Q142313550"
+ },
+ {
+  "ids": {
+   "igdb": "revolution-young-mao",
+   "steam": "4683470"
+  },
+  "label_en": "Revolution: Young Mao",
+  "wikidata": "Q142314550"
+ },
+ {
+  "ids": {
+   "igdb": "add-anomaly-detection-department",
+   "steam": "4914590"
+  },
+  "label_en": "A.D.D. (Anomaly Detection Department)",
+  "wikidata": "Q142317550"
  }
 ]

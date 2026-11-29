@@ -814,6 +814,14 @@
  },
  {
   "ids": {
+   "igdb": "purr-fect-chef-cats-can-cook",
+   "steam": "3510590"
+  },
+  "label_en": "Purr-fect Chef: Cats Can Cook",
+  "wikidata": "Q134965517"
+ },
+ {
+  "ids": {
    "epic": "unleaving-9d452e",
    "howlongtobeat": "147851",
    "igdb": "unleaving",
@@ -969,6 +977,14 @@
   },
   "label_en": "Dwarven Realm",
   "wikidata": "Q135051517"
+ },
+ {
+  "ids": {
+   "igdb": "game-with-friends",
+   "steam": "2956640"
+  },
+  "label_en": "Game with Friends",
+  "wikidata": "Q135053517"
  },
  {
   "ids": {
@@ -1134,5 +1150,21 @@
   },
   "label_en": "Zumba: Galactic Marble Blast",
   "wikidata": "Q141481517"
+ },
+ {
+  "ids": {
+   "igdb": "seek-girl-viii",
+   "steam": "1509090"
+  },
+  "label_en": "Seek Girl VIII",
+  "wikidata": "Q142313517"
+ },
+ {
+  "ids": {
+   "igdb": "traffic-architect",
+   "steam": "5028050"
+  },
+  "label_en": "Traffic Architect",
+  "wikidata": "Q142314517"
  }
 ]

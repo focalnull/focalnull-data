@@ -1144,6 +1144,14 @@
  },
  {
   "ids": {
+   "igdb": "mahjong-realms",
+   "steam": "3284780"
+  },
+  "label_en": "Mahjong Realms",
+  "wikidata": "Q135064616"
+ },
+ {
+  "ids": {
    "igdb": "streamer-mini-games-collection",
    "steam": "3345270"
   },
@@ -1174,6 +1182,22 @@
   },
   "label_en": "Echoes of the Night",
   "wikidata": "Q135076616"
+ },
+ {
+  "ids": {
+   "igdb": "harvest-reaper",
+   "steam": "3606340"
+  },
+  "label_en": "Harvest Reaper",
+  "wikidata": "Q135077616"
+ },
+ {
+  "ids": {
+   "igdb": "bside",
+   "steam": "3649950"
+  },
+  "label_en": "Bside",
+  "wikidata": "Q135078616"
  },
  {
   "ids": {
@@ -1240,6 +1264,25 @@
  },
  {
   "ids": {
+   "igdb": "we-are-football-2027",
+   "steam": "4328570"
+  },
+  "label_en": "WE ARE FOOTBALL 2027",
+  "wikidata": "Q139039616"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "103347",
+   "igdb": "warhammer-age-of-sigmar-tempestfall",
+   "metacritic": "warhammer-age-of-sigmar-tempestfall",
+   "pcgamingwiki": "Warhammer_Age_of_Sigmar:_Tempestfall",
+   "steam": "1337100"
+  },
+  "label_en": "Warhammer Age of Sigmar: Tempestfall",
+  "wikidata": "Q141277616"
+ },
+ {
+  "ids": {
    "igdb": "fap-simulator-2020"
   },
   "label_en": "Fap Simulator 2020",
@@ -1268,5 +1311,21 @@
   },
   "label_en": "Roomy",
   "wikidata": "Q141990616"
+ },
+ {
+  "ids": {
+   "igdb": "agrivore",
+   "steam": "4045540"
+  },
+  "label_en": "Agrivore",
+  "wikidata": "Q142313616"
+ },
+ {
+  "ids": {
+   "igdb": "snap-the-cat",
+   "steam": "4539530"
+  },
+  "label_en": "Snap the Cat",
+  "wikidata": "Q142314616"
  }
 ]

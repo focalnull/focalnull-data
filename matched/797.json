@@ -888,6 +888,14 @@
  },
  {
   "ids": {
+   "igdb": "untamed-kingdom",
+   "steam": "2481980"
+  },
+  "label_en": "Untamed Kingdom",
+  "wikidata": "Q135032797"
+ },
+ {
+  "ids": {
    "igdb": "butterfly-again",
    "mobygames": "222685",
    "steam": "2536730"
@@ -995,6 +1003,14 @@
  },
  {
   "ids": {
+   "igdb": "prize-pact",
+   "steam": "3022290"
+  },
+  "label_en": "Prize Pact",
+  "wikidata": "Q135055797"
+ },
+ {
+  "ids": {
    "igdb": "the-way-down--1",
    "steam": "3053370"
   },
@@ -1069,6 +1085,14 @@
  },
  {
   "ids": {
+   "igdb": "echoes-in-the-storm",
+   "steam": "3705460"
+  },
+  "label_en": "Echoes in the Storm",
+  "wikidata": "Q135079797"
+ },
+ {
+  "ids": {
    "howlongtobeat": "107565",
    "igdb": "areaz",
    "pcgamingwiki": "AreaZ",
@@ -1114,6 +1138,16 @@
  },
  {
   "ids": {
+   "igdb": "call-to-arms-panzer-elite",
+   "mobygames": "243575",
+   "pcgamingwiki": "Call_to_Arms:_Panzer_Elite",
+   "steam": "1343070"
+  },
+  "label_en": "Call to Arms: Panzer Elite",
+  "wikidata": "Q140469797"
+ },
+ {
+  "ids": {
    "igdb": "search-and-rescue-snowman-from-outer-space",
    "steam": "2931140"
   },
@@ -1140,5 +1174,39 @@
  {
   "label_en": "Old Towers",
   "wikidata": "Q141539797"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "59978",
+   "igdb": "shikhondo-soul-eater",
+   "mobygames": "103333",
+   "steam": "720150"
+  },
+  "label_en": "Shikhondo: Soul Eater",
+  "wikidata": "Q141663797"
+ },
+ {
+  "ids": {
+   "igdb": "ignoble",
+   "steam": "4216180"
+  },
+  "label_en": "Ignoble",
+  "wikidata": "Q142313797"
+ },
+ {
+  "ids": {
+   "igdb": "outpost4",
+   "steam": "4271680"
+  },
+  "label_en": "Outpost4",
+  "wikidata": "Q142316797"
+ },
+ {
+  "ids": {
+   "igdb": "xemo-robot-sim",
+   "steam": "542210"
+  },
+  "label_en": "Xemo: Robot Sim",
+  "wikidata": "Q142317797"
  }
 ]

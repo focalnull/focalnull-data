@@ -1109,6 +1109,14 @@
  },
  {
   "ids": {
+   "igdb": "little-droid-2-escape",
+   "steam": "3120410"
+  },
+  "label_en": "Little Droid 2: Escape",
+  "wikidata": "Q135059064"
+ },
+ {
+  "ids": {
    "igdb": "homam-an-inventors-fist",
    "steam": "3150690"
   },
@@ -1167,12 +1175,36 @@
  },
  {
   "ids": {
+   "igdb": "lucha-chess",
+   "steam": "3584870"
+  },
+  "label_en": "Lucha Chess",
+  "wikidata": "Q135077064"
+ },
+ {
+  "ids": {
+   "igdb": "letter-from-heart-antique-shop",
+   "steam": "3627030"
+  },
+  "label_en": "Letter from Heart Antique Shop",
+  "wikidata": "Q135078064"
+ },
+ {
+  "ids": {
    "igdb": "the-others--2",
    "mobygames": "206988",
    "steam": "3670010"
   },
   "label_en": "The Others",
   "wikidata": "Q135079064"
+ },
+ {
+  "ids": {
+   "igdb": "zenvader",
+   "steam": "3720960"
+  },
+  "label_en": "Zenvader",
+  "wikidata": "Q135080064"
  },
  {
   "ids": {
@@ -1268,5 +1300,21 @@
   },
   "label_en": "Xeno Girlfriend 3",
   "wikidata": "Q141481064"
+ },
+ {
+  "ids": {
+   "igdb": "war-of-dots",
+   "steam": "3902430"
+  },
+  "label_en": "War of Dots",
+  "wikidata": "Q142312064"
+ },
+ {
+  "ids": {
+   "igdb": "night-shift-nightmare",
+   "steam": "4150570"
+  },
+  "label_en": "Night Shift Nightmare",
+  "wikidata": "Q142316064"
  }
 ]

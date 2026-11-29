@@ -922,6 +922,15 @@
  },
  {
   "ids": {
+   "igdb": "respark",
+   "pcgamingwiki": "Respark",
+   "steam": "2124480"
+  },
+  "label_en": "Respark",
+  "wikidata": "Q135014036"
+ },
+ {
+  "ids": {
    "igdb": "nemesis-island",
    "steam": "2175120"
   },
@@ -945,11 +954,31 @@
  },
  {
   "ids": {
+   "epic": "the-last-citadel-d18ed9",
+   "igdb": "the-last-citadel",
+   "mobygames": "255460",
+   "steam": "1892090"
+  },
+  "label_en": "The Last Citadel",
+  "wikidata": "Q135021036"
+ },
+ {
+  "ids": {
    "igdb": "intraquartz",
    "steam": "1948220"
   },
   "label_en": "Intraquartz",
   "wikidata": "Q135022036"
+ },
+ {
+  "ids": {
+   "igdb": "crown-of-greed--1",
+   "mobygames": "258342",
+   "pcgamingwiki": "Crown_of_Greed",
+   "steam": "1697870"
+  },
+  "label_en": "Crown of Greed",
+  "wikidata": "Q135023036"
  },
  {
   "ids": {
@@ -1086,6 +1115,14 @@
  },
  {
   "ids": {
+   "igdb": "backpack-boy--1",
+   "steam": "2875150"
+  },
+  "label_en": "Backpack Boy",
+  "wikidata": "Q135051036"
+ },
+ {
+  "ids": {
    "igdb": "wish-you-happiness",
    "steam": "2909390"
   },
@@ -1158,6 +1195,14 @@
  },
  {
   "ids": {
+   "igdb": "desires-burgers",
+   "steam": "3431760"
+  },
+  "label_en": "Desire's Burgers",
+  "wikidata": "Q135073036"
+ },
+ {
+  "ids": {
    "igdb": "hidden-tomatoes-farm-frenzy",
    "steam": "3463470"
   },
@@ -1171,6 +1216,38 @@
   },
   "label_en": "Wizards and Knights",
   "wikidata": "Q135076036"
+ },
+ {
+  "ids": {
+   "igdb": "earth-space-defenders",
+   "steam": "3583760"
+  },
+  "label_en": "Earth Space Defenders",
+  "wikidata": "Q135077036"
+ },
+ {
+  "ids": {
+   "igdb": "loafing-town",
+   "steam": "3625210"
+  },
+  "label_en": "Loafing Town",
+  "wikidata": "Q135078036"
+ },
+ {
+  "ids": {
+   "igdb": "bound-by-bones",
+   "steam": "3669640"
+  },
+  "label_en": "Bound by Bones",
+  "wikidata": "Q135079036"
+ },
+ {
+  "ids": {
+   "igdb": "the-solitary-existence-of-a-little-universe",
+   "steam": "3719550"
+  },
+  "label_en": "The Solitary Existence of a Little Universe",
+  "wikidata": "Q135080036"
  },
  {
   "ids": {
@@ -1238,5 +1315,29 @@
   },
   "label_en": "Desk Top Racer",
   "wikidata": "Q141482036"
+ },
+ {
+  "ids": {
+   "igdb": "bowling-alley-simulator",
+   "steam": "4465600"
+  },
+  "label_en": "Bowling Alley Simulator",
+  "wikidata": "Q142314036"
+ },
+ {
+  "ids": {
+   "igdb": "meme-exam-2025",
+   "steam": "4348920"
+  },
+  "label_en": "Meme Exam 2025",
+  "wikidata": "Q142316036"
+ },
+ {
+  "ids": {
+   "igdb": "the-rebirth-tale-of-broken-horn-demon-lord-alice",
+   "steam": "4282710"
+  },
+  "label_en": "The Rebirth Tale of Broken Horn Demon Lord Alice",
+  "wikidata": "Q142317036"
  }
 ]

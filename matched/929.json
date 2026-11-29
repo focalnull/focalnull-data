@@ -327,14 +327,6 @@
   "wikidata": "Q48910929"
  },
  {
-  "enwiki": "PowerHouse (video game)",
-  "ids": {
-   "igdb": "powerhouse"
-  },
-  "label_en": "Powerhouse",
-  "wikidata": "Q56274929"
- },
- {
   "ids": {
    "howlongtobeat": "28629",
    "igdb": "to-be-or-not-to-be",
@@ -547,7 +539,7 @@
   "wikidata": "Q115786929"
  },
  {
-  "label_en": "Hard Puncher Hajime no Ippo 2: The Challenge to Champion",
+  "label_en": "Hard Puncher - Hajime no Ippo 2: Ōja e no chōsen",
   "wikidata": "Q116161929"
  },
  {
@@ -1082,6 +1074,15 @@
  },
  {
   "ids": {
+   "igdb": "celestial-empire",
+   "pcgamingwiki": "Celestial_Empire",
+   "steam": "1330430"
+  },
+  "label_en": "Celestial Empire",
+  "wikidata": "Q134980929"
+ },
+ {
+  "ids": {
    "igdb": "clockwork-pussy",
    "mobygames": "218746",
    "steam": "1576500"
@@ -1104,12 +1105,28 @@
  },
  {
   "ids": {
+   "igdb": "misery",
+   "steam": "2119830"
+  },
+  "label_en": "MISERY",
+  "wikidata": "Q135013929"
+ },
+ {
+  "ids": {
    "howlongtobeat": "143296",
    "mobygames": "208979",
    "steam": "1965370"
   },
   "label_en": "MAGICAL ANGEL FAIRY HEART",
   "wikidata": "Q135016929"
+ },
+ {
+  "ids": {
+   "igdb": "gem-venture",
+   "steam": "2080890"
+  },
+  "label_en": "Gem Venture",
+  "wikidata": "Q135018929"
  },
  {
   "ids": {
@@ -1230,6 +1247,14 @@
  },
  {
   "ids": {
+   "igdb": "esports-team-manager",
+   "steam": "3026430"
+  },
+  "label_en": "Esports Team Manager",
+  "wikidata": "Q135055929"
+ },
+ {
+  "ids": {
    "igdb": "rabbit-in-dungeon",
    "steam": "3088890"
   },
@@ -1298,6 +1323,14 @@
  },
  {
   "ids": {
+   "igdb": "super-smiling-dungeon",
+   "steam": "3539970"
+  },
+  "label_en": "Super Smiling Dungeon",
+  "wikidata": "Q135075929"
+ },
+ {
+  "ids": {
    "steam": "3620360"
   },
   "label_en": "The Dark Story: Starving Child",
@@ -1310,6 +1343,15 @@
   },
   "label_en": "Rat Run",
   "wikidata": "Q135079929"
+ },
+ {
+  "ids": {
+   "igdb": "dark-moon",
+   "pcgamingwiki": "Dark_Moon",
+   "steam": "1105330"
+  },
+  "label_en": "Dark Moon",
+  "wikidata": "Q135080929"
  },
  {
   "ids": {
@@ -1380,6 +1422,14 @@
  },
  {
   "ids": {
+   "igdb": "when-the-embers-wake",
+   "steam": "3986340"
+  },
+  "label_en": "When the Embers Wake",
+  "wikidata": "Q141480929"
+ },
+ {
+  "ids": {
    "igdb": "carpet-cleaning-master",
    "steam": "3902040"
   },
@@ -1389,5 +1439,29 @@
  {
   "label_en": "Midnight Casebook",
   "wikidata": "Q141915929"
+ },
+ {
+  "ids": {
+   "igdb": "godsarena-online",
+   "steam": "3754990"
+  },
+  "label_en": "GodsArena Online",
+  "wikidata": "Q142313929"
+ },
+ {
+  "ids": {
+   "igdb": "pussy-3",
+   "steam": "1067020"
+  },
+  "label_en": "Pussy 3",
+  "wikidata": "Q142315929"
+ },
+ {
+  "ids": {
+   "igdb": "rogue-realm-guardian-grids",
+   "steam": "4645200"
+  },
+  "label_en": "Rogue Realm: Guardian Grids",
+  "wikidata": "Q142316929"
  }
 ]

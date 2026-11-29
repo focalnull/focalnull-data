@@ -1217,6 +1217,14 @@
  },
  {
   "ids": {
+   "igdb": "palpus-x-annihilation",
+   "steam": "2968860"
+  },
+  "label_en": "Palpus X Annihilation",
+  "wikidata": "Q135053938"
+ },
+ {
+  "ids": {
    "igdb": "treepury",
    "steam": "3001310"
   },
@@ -1253,6 +1261,14 @@
   },
   "label_en": "Ojol The Game",
   "wikidata": "Q135059938"
+ },
+ {
+  "ids": {
+   "igdb": "shrouded-aspect",
+   "steam": "3206020"
+  },
+  "label_en": "Shrouded Aspect",
+  "wikidata": "Q135061938"
  },
  {
   "ids": {
@@ -1302,6 +1318,30 @@
   },
   "label_en": "loopmayor",
   "wikidata": "Q135075938"
+ },
+ {
+  "ids": {
+   "igdb": "within--3",
+   "steam": "3580070"
+  },
+  "label_en": "Within",
+  "wikidata": "Q135076938"
+ },
+ {
+  "ids": {
+   "igdb": "buckle-up--1",
+   "steam": "3620720"
+  },
+  "label_en": "Buckle Up!",
+  "wikidata": "Q135077938"
+ },
+ {
+  "ids": {
+   "igdb": "dogpunk",
+   "steam": "3665510"
+  },
+  "label_en": "DogPunk",
+  "wikidata": "Q135078938"
  },
  {
   "ids": {
@@ -1389,5 +1429,29 @@
  {
   "label_en": "Mike & Moko",
   "wikidata": "Q141967938"
+ },
+ {
+  "ids": {
+   "igdb": "task-bar-of-ragnalis",
+   "steam": "4830880"
+  },
+  "label_en": "Task Bar of Ragnalis",
+  "wikidata": "Q142313938"
+ },
+ {
+  "ids": {
+   "igdb": "tour-de-france-2025",
+   "steam": "2511320"
+  },
+  "label_en": "Tour de France 2025",
+  "wikidata": "Q142315938"
+ },
+ {
+  "ids": {
+   "igdb": "scribble-bots",
+   "steam": "3904960"
+  },
+  "label_en": "Scribble Bots",
+  "wikidata": "Q142316938"
  }
 ]

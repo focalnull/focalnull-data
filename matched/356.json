@@ -991,11 +991,27 @@
  },
  {
   "ids": {
+   "igdb": "temporal-titans",
+   "steam": "3037800"
+  },
+  "label_en": "Temporal Titans",
+  "wikidata": "Q135056356"
+ },
+ {
+  "ids": {
    "igdb": "emily",
    "steam": "3100780"
   },
   "label_en": "Emily_",
   "wikidata": "Q135058356"
+ },
+ {
+  "ids": {
+   "igdb": "pocket-legend",
+   "steam": "3129790"
+  },
+  "label_en": "Pocket Legend : Inventory Roguelike Deckbuilder",
+  "wikidata": "Q135059356"
  },
  {
   "ids": {

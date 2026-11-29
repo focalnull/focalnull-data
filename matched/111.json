@@ -1065,6 +1065,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "107894",
+   "igdb": "underling-uprising",
+   "steam": "1896760"
+  },
+  "label_en": "Underling Uprising",
+  "wikidata": "Q135021111"
+ },
+ {
+  "ids": {
    "igdb": "restaurant-simulator",
    "steam": "1952950"
   },
@@ -1101,6 +1110,15 @@
   },
   "label_en": "Save The World",
   "wikidata": "Q135033111"
+ },
+ {
+  "ids": {
+   "gog": "game/dataminers",
+   "igdb": "dataminers",
+   "steam": "2518490"
+  },
+  "label_en": "Dataminers",
+  "wikidata": "Q135034111"
  },
  {
   "ids": {
@@ -1254,6 +1272,30 @@
  },
  {
   "ids": {
+   "igdb": "crabby-fishes",
+   "steam": "3547760"
+  },
+  "label_en": "Crabby Fishes",
+  "wikidata": "Q135076111"
+ },
+ {
+  "ids": {
+   "igdb": "iron-core-mech-survivor",
+   "steam": "3586420"
+  },
+  "label_en": "Iron Core: Mech Survivor",
+  "wikidata": "Q135077111"
+ },
+ {
+  "ids": {
+   "igdb": "moving-forward-with-cat",
+   "steam": "3672320"
+  },
+  "label_en": "Moving Forward with Cat",
+  "wikidata": "Q135079111"
+ },
+ {
+  "ids": {
    "igdb": "oathbound",
    "steam": "3723150"
   },
@@ -1308,5 +1350,29 @@
   },
   "label_en": "RGB: Execution",
   "wikidata": "Q142145111"
+ },
+ {
+  "ids": {
+   "igdb": "this-aint-even-poker-ya-joker",
+   "steam": "4038320"
+  },
+  "label_en": "This Ain’t Even Poker, Ya Joker",
+  "wikidata": "Q142313111"
+ },
+ {
+  "ids": {
+   "igdb": "midnight-hoops",
+   "steam": "4095020"
+  },
+  "label_en": "Midnight Hoops",
+  "wikidata": "Q142314111"
+ },
+ {
+  "ids": {
+   "igdb": "pachinko-farm",
+   "steam": "3598690"
+  },
+  "label_en": "Pachinko Farm",
+  "wikidata": "Q142317111"
  }
 ]

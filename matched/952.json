@@ -1134,6 +1134,14 @@
  },
  {
   "ids": {
+   "igdb": "banshee-bash",
+   "steam": "3395730"
+  },
+  "label_en": "Banshee Bash",
+  "wikidata": "Q135071952"
+ },
+ {
+  "ids": {
    "igdb": "forsaken-island",
    "steam": "3460530"
   },
@@ -1194,9 +1202,59 @@
  },
  {
   "ids": {
+   "igdb": "the-lantern-of-the-laughless-saint",
+   "pcgamingwiki": "The_Lantern_of_the_Laughless_Saint",
+   "steam": "3849000"
+  },
+  "label_en": "The Lantern of the Laughless Saint",
+  "wikidata": "Q139888952"
+ },
+ {
+  "ids": {
+   "igdb": "100-goldmine-cats",
+   "steam": "4118420"
+  },
+  "label_en": "100 Goldmine Cats",
+  "wikidata": "Q141480952"
+ },
+ {
+  "ids": {
+   "igdb": "bonki-d-bonk",
+   "steam": "4596250"
+  },
+  "label_en": "Bonki D Bonk",
+  "wikidata": "Q141481952"
+ },
+ {
+  "ids": {
    "steam": "2899240"
   },
   "label_en": "Buzz or Die",
   "wikidata": "Q141761952"
+ },
+ {
+  "ids": {
+   "igdb": "dig-dig-die",
+   "steam": "4074010"
+  },
+  "label_en": "Dig, Dig, Die",
+  "wikidata": "Q142313952"
+ },
+ {
+  "ids": {
+   "gog": "game/heroines_through_my_lens",
+   "igdb": "heroines-through-my-lens",
+   "steam": "4057050"
+  },
+  "label_en": "Heroines Through My Lens",
+  "wikidata": "Q142315952"
+ },
+ {
+  "ids": {
+   "igdb": "gagged-love",
+   "steam": "3610840"
+  },
+  "label_en": "Gagged Love",
+  "wikidata": "Q142316952"
  }
 ]

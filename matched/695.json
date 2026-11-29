@@ -978,6 +978,14 @@
  },
  {
   "ids": {
+   "igdb": "heartspell-horizon-academy",
+   "steam": "2113350"
+  },
+  "label_en": "Heartspell: Horizon Academy",
+  "wikidata": "Q135019695"
+ },
+ {
+  "ids": {
    "igdb": "star-math-interstellar-rogue-2",
    "steam": "1928850"
   },
@@ -1015,6 +1023,14 @@
   },
   "label_en": "Parcel Problems",
   "wikidata": "Q135026695"
+ },
+ {
+  "ids": {
+   "igdb": "the-chronicles-of-eleos-the-hall-of-azaron",
+   "steam": "2342870"
+  },
+  "label_en": "The Chronicles of Eleos: The Hall of Azaron",
+  "wikidata": "Q135027695"
  },
  {
   "ids": {
@@ -1106,6 +1122,15 @@
  },
  {
   "ids": {
+   "igdb": "super-loco-world",
+   "mobygames": "245101",
+   "steam": "3109280"
+  },
+  "label_en": "Super Loco World",
+  "wikidata": "Q135058695"
+ },
+ {
+  "ids": {
    "mobygames": "235972",
    "steam": "3140550"
   },
@@ -1137,6 +1162,30 @@
   },
   "label_en": "Guitar Fretter",
   "wikidata": "Q135063695"
+ },
+ {
+  "ids": {
+   "igdb": "hittube",
+   "steam": "3347830"
+  },
+  "label_en": "HitTube",
+  "wikidata": "Q135066695"
+ },
+ {
+  "ids": {
+   "igdb": "keepers-of-the-keep",
+   "steam": "3421050"
+  },
+  "label_en": "Keepers of the Keep",
+  "wikidata": "Q135072695"
+ },
+ {
+  "ids": {
+   "igdb": "spider-canyon",
+   "steam": "3451200"
+  },
+  "label_en": "Spider Canyon",
+  "wikidata": "Q135073695"
  },
  {
   "ids": {
@@ -1229,5 +1278,21 @@
   },
   "label_en": "CPU Invaders: 3i Atlas",
   "wikidata": "Q141481695"
+ },
+ {
+  "ids": {
+   "igdb": "callus",
+   "steam": "4258330"
+  },
+  "label_en": "Callus",
+  "wikidata": "Q142313695"
+ },
+ {
+  "ids": {
+   "igdb": "smashing-bottles--1",
+   "steam": "4637870"
+  },
+  "label_en": "Smashing Bottles",
+  "wikidata": "Q142316695"
  }
 ]

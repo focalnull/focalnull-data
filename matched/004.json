@@ -860,6 +860,14 @@
  },
  {
   "ids": {
+   "igdb": "bat-to-bed",
+   "steam": "2021390"
+  },
+  "label_en": "Bat to Bed",
+  "wikidata": "Q135018004"
+ },
+ {
+  "ids": {
    "igdb": "only-society-arena",
    "steam": "1831770"
   },
@@ -874,6 +882,15 @@
   },
   "label_en": "Fleshport",
   "wikidata": "Q135024004"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "153671",
+   "igdb": "froggonit",
+   "steam": "2276040"
+  },
+  "label_en": "FROGGONIT",
+  "wikidata": "Q135026004"
  },
  {
   "ids": {
@@ -952,6 +969,14 @@
  },
  {
   "ids": {
+   "igdb": "trash-can-tactics",
+   "steam": "2972250"
+  },
+  "label_en": "Trash Can Tactics",
+  "wikidata": "Q135054004"
+ },
+ {
+  "ids": {
    "igdb": "jaro-adventures",
    "steam": "3003280"
   },
@@ -974,6 +999,14 @@
   },
   "label_en": "Ashes of the Union",
   "wikidata": "Q135058004"
+ },
+ {
+  "ids": {
+   "igdb": "reality-breach--1",
+   "steam": "3118910"
+  },
+  "label_en": "Reality Breach",
+  "wikidata": "Q135059004"
  },
  {
   "ids": {
@@ -1113,5 +1146,29 @@
   },
   "label_en": "You're Mine!",
   "wikidata": "Q141480004"
+ },
+ {
+  "ids": {
+   "igdb": "dragn-wash",
+   "steam": "4739660"
+  },
+  "label_en": "Drag'n Wash",
+  "wikidata": "Q142313004"
+ },
+ {
+  "ids": {
+   "igdb": "goblin-company",
+   "steam": "3864450"
+  },
+  "label_en": "Goblin Company",
+  "wikidata": "Q142314004"
+ },
+ {
+  "ids": {
+   "igdb": "babulya",
+   "steam": "4246830"
+  },
+  "label_en": "Babulya",
+  "wikidata": "Q142317004"
  }
 ]

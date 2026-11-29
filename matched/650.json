@@ -893,6 +893,15 @@
  },
  {
   "ids": {
+   "gog": "game/schrodingers_cat_burglar",
+   "igdb": "schrodingers-cat-burglar",
+   "steam": "2111550"
+  },
+  "label_en": "Schrodinger's Cat Burglar",
+  "wikidata": "Q135019650"
+ },
+ {
+  "ids": {
    "igdb": "secrets-of-orion-sword-of-destiny",
    "steam": "1869830"
   },
@@ -1037,6 +1046,14 @@
  },
  {
   "ids": {
+   "igdb": "trash-wars--1",
+   "steam": "3139380"
+  },
+  "label_en": "Trash Wars",
+  "wikidata": "Q135059650"
+ },
+ {
+  "ids": {
    "igdb": "being-john-gogh",
    "steam": "3167690"
   },
@@ -1141,6 +1158,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "105455",
+   "igdb": "broken-delusion",
+   "pcgamingwiki": "Broken_Delusion",
+   "steam": "1108320"
+  },
+  "label_en": "Broken Delusion",
+  "wikidata": "Q140403650"
+ },
+ {
+  "ids": {
    "igdb": "memo-rip",
    "steam": "4697170"
   },
@@ -1155,5 +1182,13 @@
   },
   "label_en": "The Night Shift",
   "wikidata": "Q141946650"
+ },
+ {
+  "ids": {
+   "igdb": "soul-academy",
+   "steam": "2311260"
+  },
+  "label_en": "Soul Academy",
+  "wikidata": "Q142313650"
  }
 ]

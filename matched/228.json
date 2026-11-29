@@ -200,6 +200,9 @@
   "wikidata": "Q7642228"
  },
  {
+  "ids": {
+   "mobygames": "260047"
+  },
   "label_en": "Doko e Iku no, Ano Hi",
   "wikidata": "Q11385228"
  },
@@ -1102,6 +1105,14 @@
  },
  {
   "ids": {
+   "igdb": "celestial-return",
+   "steam": "2704090"
+  },
+  "label_en": "Celestial Return",
+  "wikidata": "Q135046228"
+ },
+ {
+  "ids": {
    "igdb": "melting-passion",
    "steam": "2743020"
   },
@@ -1142,6 +1153,24 @@
   },
   "label_en": "Kevurah Horror Tale",
   "wikidata": "Q135053228"
+ },
+ {
+  "ids": {
+   "epic": "dunebound-tactics-a975dd",
+   "gog": "game/dunebound_tactics",
+   "igdb": "dunebound-tactics",
+   "steam": "3034660"
+  },
+  "label_en": "Dunebound Tactics",
+  "wikidata": "Q135056228"
+ },
+ {
+  "ids": {
+   "igdb": "ruinsstory",
+   "steam": "3155590"
+  },
+  "label_en": "RuinsStory",
+  "wikidata": "Q135060228"
  },
  {
   "ids": {
@@ -1201,6 +1230,15 @@
   },
   "label_en": "The Sisyphus journey",
   "wikidata": "Q135075228"
+ },
+ {
+  "ids": {
+   "igdb": "bad-bitch-blasters",
+   "mobygames": "259131",
+   "steam": "3591360"
+  },
+  "label_en": "Bad Bitch Blasters",
+  "wikidata": "Q135077228"
  },
  {
   "ids": {
@@ -1278,5 +1316,20 @@
   },
   "label_en": "Zumba World: The Crazy Marble Dimension",
   "wikidata": "Q141481228"
+ },
+ {
+  "ids": {
+   "steam": "5605730"
+  },
+  "label_en": "Modan's Book of Myths: The Nameless Knight",
+  "wikidata": "Q142313228"
+ },
+ {
+  "ids": {
+   "igdb": "abandoned-stories-inherited-silence",
+   "steam": "4478760"
+  },
+  "label_en": "Abandoned Stories: Inherited Silence",
+  "wikidata": "Q142317228"
  }
 ]

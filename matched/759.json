@@ -1027,6 +1027,15 @@
  },
  {
   "ids": {
+   "igdb": "endalor",
+   "mobygames": "258285",
+   "steam": "2265990"
+  },
+  "label_en": "ENDALOR",
+  "wikidata": "Q135025759"
+ },
+ {
+  "ids": {
    "igdb": "stripem-iii",
    "mobygames": "220561",
    "steam": "2344950"
@@ -1059,6 +1068,14 @@
   },
   "label_en": "Gravity Cab",
   "wikidata": "Q135042759"
+ },
+ {
+  "ids": {
+   "igdb": "legends-of-starkadia",
+   "steam": "2618160"
+  },
+  "label_en": "Legends of Starkadia",
+  "wikidata": "Q135043759"
  },
  {
   "ids": {
@@ -1197,6 +1214,14 @@
  },
  {
   "ids": {
+   "igdb": "sog-vietnam",
+   "steam": "3288050"
+  },
+  "label_en": "SOG: Vietnam",
+  "wikidata": "Q135064759"
+ },
+ {
+  "ids": {
    "igdb": "holiday-in-europe-wonders-of-germany-collectors-edition",
    "steam": "3350040"
   },
@@ -1221,6 +1246,14 @@
  },
  {
   "ids": {
+   "igdb": "turnbreak",
+   "steam": "3532720"
+  },
+  "label_en": "TurnBreak",
+  "wikidata": "Q135075759"
+ },
+ {
+  "ids": {
    "igdb": "toy-smash-kaboom",
    "mobygames": "251333",
    "steam": "3573070"
@@ -1235,6 +1268,22 @@
   },
   "label_en": "Block Plop",
   "wikidata": "Q135077759"
+ },
+ {
+  "ids": {
+   "igdb": "toy-escape",
+   "steam": "3654580"
+  },
+  "label_en": "Toy Escape",
+  "wikidata": "Q135078759"
+ },
+ {
+  "ids": {
+   "igdb": "actuator-overt-abnormality",
+   "steam": "3703440"
+  },
+  "label_en": "Actuator : Overt Abnormality",
+  "wikidata": "Q135079759"
  },
  {
   "ids": {
@@ -1284,6 +1333,14 @@
  },
  {
   "ids": {
+   "igdb": "bros-survivors",
+   "steam": "3164070"
+  },
+  "label_en": "Bros Survivors",
+  "wikidata": "Q141481759"
+ },
+ {
+  "ids": {
    "igdb": "bonogurashi",
    "mobygames": "181977"
   },
@@ -1296,5 +1353,13 @@
   },
   "label_en": "Rance 03: The Fall of Leazas",
   "wikidata": "Q142182759"
+ },
+ {
+  "ids": {
+   "igdb": "tidal-therapy",
+   "steam": "2635530"
+  },
+  "label_en": "Tidal Therapy",
+  "wikidata": "Q142316759"
  }
 ]

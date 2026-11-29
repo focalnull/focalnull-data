@@ -852,6 +852,14 @@
  },
  {
   "ids": {
+   "igdb": "black-stigma",
+   "steam": "1277530"
+  },
+  "label_en": "BLACK STIGMA",
+  "wikidata": "Q134968601"
+ },
+ {
+  "ids": {
    "howlongtobeat": "125786",
    "mobygames": "257041",
    "pcgamingwiki": "My_Futanari_Stepmom_Impregnated_Me",
@@ -900,6 +908,14 @@
   },
   "label_en": "Golf For Fun",
   "wikidata": "Q135022601"
+ },
+ {
+  "ids": {
+   "igdb": "final-forge",
+   "steam": "2260170"
+  },
+  "label_en": "Final Forge",
+  "wikidata": "Q135025601"
  },
  {
   "ids": {
@@ -1005,6 +1021,14 @@
  },
  {
   "ids": {
+   "igdb": "vacation-cafe-simulator",
+   "steam": "3196440"
+  },
+  "label_en": "Vacation Cafe Simulator",
+  "wikidata": "Q135061601"
+ },
+ {
+  "ids": {
    "igdb": "egg-raiders",
    "steam": "3253440"
   },
@@ -1025,6 +1049,14 @@
   },
   "label_en": "MORPH",
   "wikidata": "Q135065601"
+ },
+ {
+  "ids": {
+   "igdb": "axe-and-bow-land",
+   "steam": "3344770"
+  },
+  "label_en": "Axe & Bow Land",
+  "wikidata": "Q135066601"
  },
  {
   "ids": {
@@ -1148,5 +1180,29 @@
  {
   "label_en": "17CF Quest",
   "wikidata": "Q141682601"
+ },
+ {
+  "ids": {
+   "igdb": "soul-land-awakening-world",
+   "steam": "4584110"
+  },
+  "label_en": "Soul Land: Awakening World",
+  "wikidata": "Q142313601"
+ },
+ {
+  "ids": {
+   "igdb": "toy-shop-tidy-up",
+   "steam": "4914830"
+  },
+  "label_en": "Toy Shop: Tidy Up",
+  "wikidata": "Q142314601"
+ },
+ {
+  "ids": {
+   "igdb": "olympus-2249",
+   "steam": "5094490"
+  },
+  "label_en": "Olympus 2249",
+  "wikidata": "Q142317601"
  }
 ]

@@ -1067,6 +1067,22 @@
  },
  {
   "ids": {
+   "igdb": "final-district",
+   "steam": "3557550"
+  },
+  "label_en": "Final District",
+  "wikidata": "Q135076364"
+ },
+ {
+  "ids": {
+   "igdb": "halftime-adventures",
+   "steam": "3597150"
+  },
+  "label_en": "Halftime Adventures",
+  "wikidata": "Q135077364"
+ },
+ {
+  "ids": {
    "igdb": "no-customers-left",
    "steam": "3639100"
   },
@@ -1120,5 +1136,21 @@
   },
   "label_en": "Bubbler",
   "wikidata": "Q141480364"
+ },
+ {
+  "ids": {
+   "igdb": "bones-and-coins",
+   "steam": "4134650"
+  },
+  "label_en": "Bones and Coins",
+  "wikidata": "Q142313364"
+ },
+ {
+  "ids": {
+   "igdb": "haunted-heist",
+   "steam": "4024440"
+  },
+  "label_en": "Haunted Heist",
+  "wikidata": "Q142316364"
  }
 ]

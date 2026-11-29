@@ -997,6 +997,23 @@
  },
  {
   "ids": {
+   "igdb": "remorses",
+   "pcgamingwiki": "Remorses",
+   "steam": "2292160"
+  },
+  "label_en": "Remorses",
+  "wikidata": "Q135026361"
+ },
+ {
+  "ids": {
+   "igdb": "neocars",
+   "steam": "2390490"
+  },
+  "label_en": "NeoCars",
+  "wikidata": "Q135030361"
+ },
+ {
+  "ids": {
    "igdb": "burger-cooking-simulator",
    "steam": "2427770"
   },
@@ -1019,6 +1036,14 @@
   },
   "label_en": "Gloom - System Breach",
   "wikidata": "Q135034361"
+ },
+ {
+  "ids": {
+   "igdb": "red-dawn",
+   "steam": "2559960"
+  },
+  "label_en": "RED DAWN",
+  "wikidata": "Q135042361"
  },
  {
   "ids": {
@@ -1125,6 +1150,14 @@
   },
   "label_en": "Echoes of Madness - The Hawthorne Case",
   "wikidata": "Q135065361"
+ },
+ {
+  "ids": {
+   "igdb": "cosmotiles",
+   "steam": "3337660"
+  },
+  "label_en": "Cosmotiles",
+  "wikidata": "Q135066361"
  },
  {
   "ids": {
@@ -1247,5 +1280,13 @@
   },
   "label_en": "Halloween Mystery: 100 Hidden Object Fruits",
   "wikidata": "Q141481361"
+ },
+ {
+  "ids": {
+   "igdb": "seven-lovers-in-the-house",
+   "steam": "2774830"
+  },
+  "label_en": "Seven Lovers in the House",
+  "wikidata": "Q142313361"
  }
 ]

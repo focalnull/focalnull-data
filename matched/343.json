@@ -974,6 +974,15 @@
  },
  {
   "ids": {
+   "igdb": "abyss-new-dawn",
+   "mobygames": "255414",
+   "steam": "2747280"
+  },
+  "label_en": "Abyss: New Dawn",
+  "wikidata": "Q135047343"
+ },
+ {
+  "ids": {
    "igdb": "buck-swash-and-the-idol-of-takmahud",
    "steam": "2784550"
   },
@@ -1040,6 +1049,14 @@
  },
  {
   "ids": {
+   "igdb": "super-chillers-the-chat-room",
+   "steam": "3129150"
+  },
+  "label_en": "Super Chillers: The Chat Room",
+  "wikidata": "Q135059343"
+ },
+ {
+  "ids": {
    "igdb": "dungeon-ceo",
    "steam": "3189680"
   },
@@ -1070,6 +1087,14 @@
  },
  {
   "ids": {
+   "igdb": "drunkard-simulator",
+   "steam": "3440390"
+  },
+  "label_en": "Drunkard Simulator",
+  "wikidata": "Q135073343"
+ },
+ {
+  "ids": {
    "igdb": "opollo",
    "steam": "3475580"
   },
@@ -1083,6 +1108,14 @@
   },
   "label_en": "Wasteland Rangers",
   "wikidata": "Q135075343"
+ },
+ {
+  "ids": {
+   "igdb": "a-game-about-cutting-a-tree",
+   "steam": "3556760"
+  },
+  "label_en": "A Game About Cutting A Tree",
+  "wikidata": "Q135076343"
  },
  {
   "ids": {
@@ -1173,5 +1206,21 @@
   },
   "label_en": "Little Fiefdom: Medieval",
   "wikidata": "Q141481343"
+ },
+ {
+  "ids": {
+   "igdb": "cursed-words",
+   "steam": "3856460"
+  },
+  "label_en": "Cursed Words",
+  "wikidata": "Q142313343"
+ },
+ {
+  "ids": {
+   "igdb": "keines-expanding-class",
+   "steam": "3894520"
+  },
+  "label_en": "Keine's Expanding Class!",
+  "wikidata": "Q142316343"
  }
 ]

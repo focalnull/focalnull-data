@@ -1057,6 +1057,14 @@
  },
  {
   "ids": {
+   "igdb": "adrift--1",
+   "steam": "2903570"
+  },
+  "label_en": "ADRIFT",
+  "wikidata": "Q135051862"
+ },
+ {
+  "ids": {
    "igdb": "escape-from-the-cannibal-family",
    "steam": "2936370"
   },
@@ -1128,11 +1136,27 @@
  },
  {
   "ids": {
+   "igdb": "strong-crab",
+   "steam": "3426500"
+  },
+  "label_en": "Strong Crab",
+  "wikidata": "Q135072862"
+ },
+ {
+  "ids": {
    "igdb": "brews-and-blood-origin",
    "steam": "3496780"
   },
   "label_en": "Brews & Blood: Origin",
   "wikidata": "Q135074862"
+ },
+ {
+  "ids": {
+   "igdb": "sticker-slash-ball",
+   "steam": "3537690"
+  },
+  "label_en": "Balls, Dice & Stickers",
+  "wikidata": "Q135075862"
  },
  {
   "ids": {
@@ -1224,5 +1248,21 @@
   },
   "label_en": "Database Detective: Minor Crimes Division",
   "wikidata": "Q141363862"
+ },
+ {
+  "ids": {
+   "igdb": "whiteclothes",
+   "steam": "1495940"
+  },
+  "label_en": "WhiteClothes",
+  "wikidata": "Q142315862"
+ },
+ {
+  "ids": {
+   "igdb": "the-session",
+   "steam": "4133970"
+  },
+  "label_en": "The Session",
+  "wikidata": "Q142317862"
  }
 ]

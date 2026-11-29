@@ -1009,6 +1009,15 @@
  },
  {
   "ids": {
+   "epic": "genkai-primal-awakening-06774d",
+   "igdb": "genkai-primal-awakening",
+   "steam": "2650340"
+  },
+  "label_en": "Genkai: Primal Awakening",
+  "wikidata": "Q135044574"
+ },
+ {
+  "ids": {
    "igdb": "grapple-tanks",
    "steam": "2679340"
   },
@@ -1049,11 +1058,38 @@
  },
  {
   "ids": {
+   "igdb": "sis-and-bro-the-cyborg-siblings",
+   "steam": "2860040"
+  },
+  "label_en": "SIS and BRO: The Cyborg Siblings",
+  "wikidata": "Q135050574"
+ },
+ {
+  "ids": {
    "igdb": "five-elements-ghosts-delivery",
    "steam": "2892600"
   },
   "label_en": "Five Elements: Ghosts Delivery",
   "wikidata": "Q135051574"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "137431",
+   "igdb": "kilaflow",
+   "mobygames": "261387",
+   "pcgamingwiki": "KilaFlow",
+   "steam": "2927510"
+  },
+  "label_en": "KilaFlow",
+  "wikidata": "Q135052574"
+ },
+ {
+  "ids": {
+   "igdb": "rise-of-the-newborns",
+   "steam": "2958410"
+  },
+  "label_en": "Rise of The Newborns",
+  "wikidata": "Q135053574"
  },
  {
   "ids": {
@@ -1115,11 +1151,27 @@
  },
  {
   "ids": {
+   "igdb": "dragon-gate-tournament",
+   "steam": "3283730"
+  },
+  "label_en": "Dragon Gate: Tournament",
+  "wikidata": "Q135064574"
+ },
+ {
+  "ids": {
    "igdb": "falco-xolon",
    "steam": "3313560"
   },
   "label_en": "Falco Xolon",
   "wikidata": "Q135065574"
+ },
+ {
+  "ids": {
+   "igdb": "sword-sanctuary",
+   "steam": "3344250"
+  },
+  "label_en": "Sword Sanctuary",
+  "wikidata": "Q135066574"
  },
  {
   "ids": {
@@ -1151,6 +1203,15 @@
   },
   "label_en": "Dark Jump: Endless Ascent",
   "wikidata": "Q135075574"
+ },
+ {
+  "ids": {
+   "igdb": "decrypto-project",
+   "pcgamingwiki": "Decrypto_Project",
+   "steam": "3565680"
+  },
+  "label_en": "DECRYPTO Project",
+  "wikidata": "Q135076574"
  },
  {
   "ids": {
@@ -1217,5 +1278,13 @@
   },
   "label_en": "Which Sausage, Mate?",
   "wikidata": "Q141481574"
+ },
+ {
+  "ids": {
+   "igdb": "youve-got-a-package",
+   "steam": "4018200"
+  },
+  "label_en": "You've Got a Package",
+  "wikidata": "Q142314574"
  }
 ]

@@ -1074,6 +1074,16 @@
   "wikidata": "Q135029944"
  },
  {
+  "enwiki": "Underkeep",
+  "ids": {
+   "gog": "game/underkeep",
+   "igdb": "underkeep",
+   "steam": "2411200"
+  },
+  "label_en": "Underkeep",
+  "wikidata": "Q135030944"
+ },
+ {
   "ids": {
    "igdb": "clonizer",
    "mobygames": "240563",
@@ -1278,6 +1288,14 @@
  },
  {
   "ids": {
+   "igdb": "clicker-climber-pachinko",
+   "steam": "3665640"
+  },
+  "label_en": "BALLSHAKERZ: A Climbing Game.",
+  "wikidata": "Q135078944"
+ },
+ {
+  "ids": {
    "igdb": "helicopter-simulator",
    "steam": "1133330"
   },
@@ -1374,5 +1392,29 @@
   },
   "label_en": "ICONOLOGY",
   "wikidata": "Q141602944"
+ },
+ {
+  "ids": {
+   "igdb": "ahegal-seasons",
+   "steam": "1106860"
+  },
+  "label_en": "Ahegal Seasons",
+  "wikidata": "Q142313944"
+ },
+ {
+  "ids": {
+   "igdb": "waifu-curator",
+   "steam": "5182720"
+  },
+  "label_en": "Waifu Curator",
+  "wikidata": "Q142315944"
+ },
+ {
+  "ids": {
+   "igdb": "flashpoint-campaigns-cold-war",
+   "steam": "3170350"
+  },
+  "label_en": "Flashpoint Campaigns: Cold War",
+  "wikidata": "Q142316944"
  }
 ]

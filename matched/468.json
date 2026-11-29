@@ -876,12 +876,31 @@
  },
  {
   "ids": {
+   "igdb": "workshop-simulator-vr",
+   "steam": "2655120"
+  },
+  "label_en": "Workshop Simulator VR",
+  "wikidata": "Q133477468"
+ },
+ {
+  "ids": {
    "igdb": "asylum-of-the-dead",
    "pcgamingwiki": "Asylum_of_the_Dead",
    "steam": "1139790"
   },
   "label_en": "Asylum of the Dead",
   "wikidata": "Q134964468"
+ },
+ {
+  "ids": {
+   "epic": "pax-autocratica-4160ec",
+   "howlongtobeat": "85056",
+   "igdb": "pax-autocratica",
+   "pcgamingwiki": "Earth_From_Another_Sun",
+   "steam": "1067360"
+  },
+  "label_en": "Pax Autocratica",
+  "wikidata": "Q134967468"
  },
  {
   "ids": {
@@ -951,6 +970,14 @@
  },
  {
   "ids": {
+   "igdb": "number-wars",
+   "steam": "1916220"
+  },
+  "label_en": "Number Wars",
+  "wikidata": "Q135021468"
+ },
+ {
+  "ids": {
    "igdb": "home-office",
    "steam": "1662450"
   },
@@ -976,6 +1003,14 @@
  },
  {
   "ids": {
+   "igdb": "starship-crafter",
+   "steam": "2431590"
+  },
+  "label_en": "Starship Crafter",
+  "wikidata": "Q135031468"
+ },
+ {
+  "ids": {
    "howlongtobeat": "143883",
    "igdb": "brick-exorcist--1",
    "steam": "2470290"
@@ -990,6 +1025,22 @@
   },
   "label_en": "Dyin To Live",
   "wikidata": "Q135033468"
+ },
+ {
+  "ids": {
+   "igdb": "bird-watching-simulator",
+   "steam": "2531420"
+  },
+  "label_en": "Bird Watching Simulator",
+  "wikidata": "Q135034468"
+ },
+ {
+  "ids": {
+   "igdb": "dragon-shelter",
+   "steam": "2712590"
+  },
+  "label_en": "Dragon Shelter",
+  "wikidata": "Q135046468"
  },
  {
   "ids": {
@@ -1008,6 +1059,14 @@
   },
   "label_en": "Escape from Ever After: Onboarding",
   "wikidata": "Q135048468"
+ },
+ {
+  "ids": {
+   "igdb": "casino-management-simulator",
+   "steam": "2823790"
+  },
+  "label_en": "Casino Management Simulator",
+  "wikidata": "Q135049468"
  },
  {
   "ids": {
@@ -1050,6 +1109,14 @@
   },
   "label_en": "Team Of Titans",
   "wikidata": "Q135054468"
+ },
+ {
+  "ids": {
+   "igdb": "hot-wax--1",
+   "steam": "3041750"
+  },
+  "label_en": "Hot Wax",
+  "wikidata": "Q135056468"
  },
  {
   "ids": {
@@ -1101,6 +1168,14 @@
  },
  {
   "ids": {
+   "igdb": "omexyan",
+   "steam": "3413260"
+  },
+  "label_en": "OMEXYAN",
+  "wikidata": "Q135072468"
+ },
+ {
+  "ids": {
    "igdb": "astro-maze",
    "steam": "3444370"
   },
@@ -1117,6 +1192,14 @@
  },
  {
   "ids": {
+   "igdb": "100-cats-india",
+   "steam": "3561790"
+  },
+  "label_en": "100 Cats India",
+  "wikidata": "Q135076468"
+ },
+ {
+  "ids": {
    "igdb": "paragon-of-time",
    "steam": "3600970"
   },
@@ -1129,6 +1212,14 @@
   },
   "label_en": "Minook and the Brainbots: Collector Card Battle",
   "wikidata": "Q135078468"
+ },
+ {
+  "ids": {
+   "igdb": "heart-idler",
+   "steam": "3688630"
+  },
+  "label_en": "Heart Idler",
+  "wikidata": "Q135079468"
  },
  {
   "ids": {
@@ -1174,5 +1265,13 @@
   },
   "label_en": "Dragon Arena",
   "wikidata": "Q141481468"
+ },
+ {
+  "ids": {
+   "igdb": "indecent-desires",
+   "steam": "1153830"
+  },
+  "label_en": "Indecent Desires",
+  "wikidata": "Q142316468"
  }
 ]

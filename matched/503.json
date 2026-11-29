@@ -955,6 +955,14 @@
  },
  {
   "ids": {
+   "igdb": "dragon-sleuth-brittany",
+   "steam": "1918480"
+  },
+  "label_en": "Dragon Sleuth Brittany",
+  "wikidata": "Q135021503"
+ },
+ {
+  "ids": {
    "igdb": "peters-adventures-in-english",
    "steam": "1726360"
   },
@@ -984,6 +992,14 @@
   },
   "label_en": "The Abyss",
   "wikidata": "Q135026503"
+ },
+ {
+  "ids": {
+   "igdb": "monochrome-heights",
+   "steam": "2336210"
+  },
+  "label_en": "Monochrome Heights",
+  "wikidata": "Q135027503"
  },
  {
   "ids": {
@@ -1055,6 +1071,14 @@
  },
  {
   "ids": {
+   "igdb": "exitus",
+   "steam": "2754480"
+  },
+  "label_en": "Exitus",
+  "wikidata": "Q135047503"
+ },
+ {
+  "ids": {
    "igdb": "pineapple-a-bittersweet-revenge",
    "mobygames": "233602",
    "steam": "2791360"
@@ -1121,6 +1145,14 @@
  },
  {
   "ids": {
+   "igdb": "foos",
+   "steam": "3163660"
+  },
+  "label_en": "FOOS",
+  "wikidata": "Q135060503"
+ },
+ {
+  "ids": {
    "steam": "3193640"
   },
   "label_en": "HOTEL WAZUMA",
@@ -1167,6 +1199,14 @@
   },
   "label_en": "Full Spectrum Gradient",
   "wikidata": "Q135073503"
+ },
+ {
+  "ids": {
+   "igdb": "cats-and-cups",
+   "steam": "3521410"
+  },
+  "label_en": "Cats & Cups",
+  "wikidata": "Q135075503"
  },
  {
   "ids": {
@@ -1255,5 +1295,21 @@
   },
   "label_en": "Mini Magic Match",
   "wikidata": "Q141481503"
+ },
+ {
+  "ids": {
+   "igdb": "realm-of-taiwu",
+   "steam": "3452720"
+  },
+  "label_en": "Realm of Taiwu",
+  "wikidata": "Q142313503"
+ },
+ {
+  "ids": {
+   "igdb": "living-on-plain-pasta",
+   "steam": "4903800"
+  },
+  "label_en": "Living on Plain Pasta",
+  "wikidata": "Q142317503"
  }
 ]

@@ -1043,6 +1043,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "128367",
+   "igdb": "death-in-abyss",
+   "steam": "2076520"
+  },
+  "label_en": "Death In Abyss",
+  "wikidata": "Q135018706"
+ },
+ {
+  "ids": {
    "igdb": "billion-bastard-bots",
    "steam": "2113810"
   },
@@ -1135,6 +1144,14 @@
  },
  {
   "ids": {
+   "igdb": "brave-glin-in-fairyaria",
+   "steam": "2832300"
+  },
+  "label_en": "Brave Glin in Fairyaria",
+  "wikidata": "Q135049706"
+ },
+ {
+  "ids": {
    "igdb": "college-gay-sex-episode-2",
    "mobygames": "230804",
    "steam": "2864510"
@@ -1157,6 +1174,14 @@
   },
   "label_en": "The Adventures of Emoji 4: Fly High Mouse Remastered",
   "wikidata": "Q135052706"
+ },
+ {
+  "ids": {
+   "igdb": "caution-ahead-part-2",
+   "steam": "3018940"
+  },
+  "label_en": "Caution Ahead: Part 2",
+  "wikidata": "Q135055706"
  },
  {
   "ids": {
@@ -1225,6 +1250,14 @@
  },
  {
   "ids": {
+   "igdb": "spiritbound-the-goddesss-quest",
+   "steam": "3421410"
+  },
+  "label_en": "Spiritbound: The Goddess's Quest",
+  "wikidata": "Q135072706"
+ },
+ {
+  "ids": {
    "igdb": "cyber-art",
    "steam": "3490740"
   },
@@ -1246,6 +1279,14 @@
   },
   "label_en": "Upfall",
   "wikidata": "Q135076706"
+ },
+ {
+  "ids": {
+   "igdb": "d-dot-p-s-weapons-testing-facility-2",
+   "steam": "3610530"
+  },
+  "label_en": "D.P.S: Weapons Testing Facility 2",
+  "wikidata": "Q135077706"
  },
  {
   "ids": {
@@ -1314,5 +1355,30 @@
   },
   "label_en": "Animaly Bar: No Humanity!",
   "wikidata": "Q141481706"
+ },
+ {
+  "ids": {
+   "igdb": "wishful-journey-love-across-time",
+   "steam": "2867510"
+  },
+  "label_en": "Wishful Journey: Love Across Time",
+  "wikidata": "Q142313706"
+ },
+ {
+  "ids": {
+   "igdb": "u-dot-f-f-dot-c-ultra-fuckin-fuckable-championship",
+   "steam": "3436220"
+  },
+  "label_en": "U.F.F.C: Ultra Fuckin' Fuckable Championship",
+  "wikidata": "Q142316706"
+ },
+ {
+  "ids": {
+   "epic": "tour-de-france-2026-efbe51",
+   "igdb": "tour-de-france-2026",
+   "steam": "3936520"
+  },
+  "label_en": "Tour de France 2026",
+  "wikidata": "Q142317706"
  }
 ]

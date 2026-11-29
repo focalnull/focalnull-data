@@ -1160,6 +1160,14 @@
  },
  {
   "ids": {
+   "igdb": "cursed-profit",
+   "steam": "2948120"
+  },
+  "label_en": "Shadows Of Despair",
+  "wikidata": "Q135053250"
+ },
+ {
+  "ids": {
    "igdb": "bot-beats",
    "steam": "2980220"
   },
@@ -1336,5 +1344,21 @@
   },
   "label_en": "Reloadian",
   "wikidata": "Q141481250"
+ },
+ {
+  "ids": {
+   "igdb": "returns-outlet-simulator",
+   "steam": "3589510"
+  },
+  "label_en": "Returns Outlet Simulator",
+  "wikidata": "Q142313250"
+ },
+ {
+  "ids": {
+   "igdb": "poem-of-the-starherd",
+   "steam": "3975500"
+  },
+  "label_en": "Poem of the Starherd",
+  "wikidata": "Q142317250"
  }
 ]

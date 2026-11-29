@@ -1092,6 +1092,14 @@
  },
  {
   "ids": {
+   "igdb": "sobosuba",
+   "steam": "1946560"
+  },
+  "label_en": "sobosuba",
+  "wikidata": "Q135022006"
+ },
+ {
+  "ids": {
    "igdb": "miraculo-island",
    "steam": "1760140"
   },
@@ -1203,6 +1211,14 @@
  },
  {
   "ids": {
+   "igdb": "linear-calamity",
+   "steam": "2874220"
+  },
+  "label_en": "Linear Calamity",
+  "wikidata": "Q135051006"
+ },
+ {
+  "ids": {
    "igdb": "space-station-escape--1",
    "mobygames": "222516",
    "steam": "2908190"
@@ -1229,6 +1245,14 @@
  },
  {
   "ids": {
+   "igdb": "bang-bang-barrage",
+   "steam": "3003460"
+  },
+  "label_en": "Bang Bang Barrage",
+  "wikidata": "Q135055006"
+ },
+ {
+  "ids": {
    "howlongtobeat": "152932",
    "igdb": "secret-cats-pirates",
    "mobygames": "227462",
@@ -1236,6 +1260,14 @@
   },
   "label_en": "Hidden Cats - Pirates",
   "wikidata": "Q135056006"
+ },
+ {
+  "ids": {
+   "igdb": "yellow-trouble",
+   "steam": "3091520"
+  },
+  "label_en": "Yellow Trouble",
+  "wikidata": "Q135058006"
  },
  {
   "ids": {
@@ -1287,6 +1319,14 @@
  },
  {
   "ids": {
+   "igdb": "samurai-conqueror",
+   "steam": "3430910"
+  },
+  "label_en": "Samurai Conqueror",
+  "wikidata": "Q135073006"
+ },
+ {
+  "ids": {
    "igdb": "duckstruck",
    "steam": "3503020"
   },
@@ -1308,6 +1348,14 @@
   },
   "label_en": "Mama Nyah's House of Tarot",
   "wikidata": "Q135077006"
+ },
+ {
+  "ids": {
+   "igdb": "flipto",
+   "steam": "3623480"
+  },
+  "label_en": "Flipto",
+  "wikidata": "Q135078006"
  },
  {
   "ids": {
@@ -1333,6 +1381,14 @@
   },
   "label_en": "Get Good",
   "wikidata": "Q135081006"
+ },
+ {
+  "ids": {
+   "igdb": "bridge-hunter",
+   "steam": "2522290"
+  },
+  "label_en": "Bridge Hunter",
+  "wikidata": "Q135082006"
  },
  {
   "ids": {
@@ -1372,5 +1428,29 @@
   },
   "label_en": "Rushfall",
   "wikidata": "Q141482006"
+ },
+ {
+  "ids": {
+   "igdb": "fortune-mill",
+   "steam": "4731620"
+  },
+  "label_en": "Fortune Mill",
+  "wikidata": "Q142313006"
+ },
+ {
+  "ids": {
+   "igdb": "battleplan--2",
+   "steam": "3743140"
+  },
+  "label_en": "Battleplan",
+  "wikidata": "Q142314006"
+ },
+ {
+  "ids": {
+   "igdb": "echo-isle",
+   "steam": "4290470"
+  },
+  "label_en": "Echo Isle",
+  "wikidata": "Q142317006"
  }
 ]

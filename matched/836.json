@@ -1056,6 +1056,14 @@
  },
  {
   "ids": {
+   "igdb": "mattami-restaurant-and-cafe-tycoon",
+   "steam": "2836500"
+  },
+  "label_en": "Mattami Restaurant & Cafe Tycoon",
+  "wikidata": "Q135049836"
+ },
+ {
+  "ids": {
    "igdb": "scarquest",
    "steam": "2869050"
   },
@@ -1210,11 +1218,27 @@
  },
  {
   "ids": {
+   "igdb": "pick-your-poison--1",
+   "steam": "3575810"
+  },
+  "label_en": "Pick Your Poison",
+  "wikidata": "Q135076836"
+ },
+ {
+  "ids": {
    "igdb": "glyphs",
    "steam": "3616230"
   },
   "label_en": "GLYPHS",
   "wikidata": "Q135077836"
+ },
+ {
+  "ids": {
+   "igdb": "doctor-viscera",
+   "steam": "3708660"
+  },
+  "label_en": "DOCTOR VISCERA",
+  "wikidata": "Q135079836"
  },
  {
   "ids": {
@@ -1254,5 +1278,32 @@
   },
   "label_en": "Late Order",
   "wikidata": "Q141481836"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "60561",
+   "igdb": "magic-scroll-tactics",
+   "mobygames": "115417",
+   "pcgamingwiki": "Magic_Scroll_Tactics",
+   "steam": "840100"
+  },
+  "label_en": "Magic Scroll Tactics",
+  "wikidata": "Q142212836"
+ },
+ {
+  "ids": {
+   "igdb": "sunbreak-war",
+   "steam": "3648260"
+  },
+  "label_en": "Sunbreak War",
+  "wikidata": "Q142316836"
+ },
+ {
+  "ids": {
+   "igdb": "bastion-frontier",
+   "steam": "3860230"
+  },
+  "label_en": "Bastion Frontier",
+  "wikidata": "Q142317836"
  }
 ]

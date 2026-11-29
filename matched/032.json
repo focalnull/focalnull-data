@@ -1116,6 +1116,14 @@
  },
  {
   "ids": {
+   "igdb": "cloud-cats-land",
+   "steam": "3239500"
+  },
+  "label_en": "Cloud Cats` Land",
+  "wikidata": "Q135063032"
+ },
+ {
+  "ids": {
    "howlongtobeat": "164644",
    "igdb": "kaiju-control-force",
    "mobygames": "235963",
@@ -1147,6 +1155,15 @@
   },
   "label_en": "ROT",
   "wikidata": "Q135072032"
+ },
+ {
+  "ids": {
+   "igdb": "where-the-forest-ends",
+   "pcgamingwiki": "Where_the_Forest_Ends",
+   "steam": "3583670"
+  },
+  "label_en": "Where the forest ends",
+  "wikidata": "Q135077032"
  },
  {
   "ids": {
@@ -1230,5 +1247,29 @@
  {
   "label_en": "Chronicles of Denzar",
   "wikidata": "Q141735032"
+ },
+ {
+  "ids": {
+   "igdb": "ticy-adventure-club",
+   "steam": "2135690"
+  },
+  "label_en": "Ticy Adventure Club",
+  "wikidata": "Q142313032"
+ },
+ {
+  "ids": {
+   "igdb": "team-principal-a-racing-manager",
+   "steam": "4340600"
+  },
+  "label_en": "Team Principal: A Racing Manager",
+  "wikidata": "Q142316032"
+ },
+ {
+  "ids": {
+   "igdb": "ham-the-game",
+   "steam": "4019090"
+  },
+  "label_en": "Ham: The Game",
+  "wikidata": "Q142317032"
  }
 ]

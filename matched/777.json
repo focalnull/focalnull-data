@@ -1118,6 +1118,14 @@
  },
  {
   "ids": {
+   "igdb": "rose--1",
+   "steam": "2657160"
+  },
+  "label_en": "ROSE",
+  "wikidata": "Q135044777"
+ },
+ {
+  "ids": {
    "igdb": "aculeata",
    "steam": "2687130"
   },
@@ -1158,11 +1166,35 @@
  },
  {
   "ids": {
+   "igdb": "day-off-moonriver-incident",
+   "steam": "2964690"
+  },
+  "label_en": "DayOff: Moonriver incident",
+  "wikidata": "Q135053777"
+ },
+ {
+  "ids": {
+   "igdb": "cloud-crashers",
+   "steam": "2995940"
+  },
+  "label_en": "Cloud Crashers",
+  "wikidata": "Q135054777"
+ },
+ {
+  "ids": {
    "igdb": "astrostrike",
    "steam": "3021700"
   },
   "label_en": "Astrostrike",
   "wikidata": "Q135055777"
+ },
+ {
+  "ids": {
+   "igdb": "oceaneers",
+   "steam": "3052510"
+  },
+  "label_en": "Oceaneers",
+  "wikidata": "Q135056777"
  },
  {
   "ids": {
@@ -1172,6 +1204,14 @@
   },
   "label_en": "Asylum Revenge",
   "wikidata": "Q135057777"
+ },
+ {
+  "ids": {
+   "igdb": "my-sleeper",
+   "steam": "3143490"
+  },
+  "label_en": "My Sleeper",
+  "wikidata": "Q135059777"
  },
  {
   "ids": {
@@ -1190,10 +1230,26 @@
  },
  {
   "ids": {
+   "igdb": "where-is-my-hat",
+   "steam": "3453680"
+  },
+  "label_en": "Where is my hat?",
+  "wikidata": "Q135073777"
+ },
+ {
+  "ids": {
    "steam": "3492940"
   },
   "label_en": "If only",
   "wikidata": "Q135074777"
+ },
+ {
+  "ids": {
+   "igdb": "isekai-adventurer-guild",
+   "steam": "3614160"
+  },
+  "label_en": "Isekai Adventurer Guild",
+  "wikidata": "Q135077777"
  },
  {
   "ids": {
@@ -1202,6 +1258,14 @@
   },
   "label_en": "ClickShot",
   "wikidata": "Q135078777"
+ },
+ {
+  "ids": {
+   "igdb": "my-favorite-coworker",
+   "steam": "3704130"
+  },
+  "label_en": "My Favorite Coworker",
+  "wikidata": "Q135079777"
  },
  {
   "ids": {
@@ -1251,5 +1315,21 @@
   },
   "label_en": "Xterium",
   "wikidata": "Q140249777"
+ },
+ {
+  "ids": {
+   "igdb": "last-man-sitting",
+   "steam": "774291"
+  },
+  "label_en": "Last Man Sitting",
+  "wikidata": "Q142313777"
+ },
+ {
+  "ids": {
+   "igdb": "step-lightly",
+   "steam": "4764810"
+  },
+  "label_en": "Step Lightly",
+  "wikidata": "Q142316777"
  }
 ]

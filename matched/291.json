@@ -877,6 +877,22 @@
  },
  {
   "ids": {
+   "igdb": "beyond-the-threshold--1",
+   "steam": "2862460"
+  },
+  "label_en": "Beyond The Threshold",
+  "wikidata": "Q134965291"
+ },
+ {
+  "ids": {
+   "igdb": "serial-lover",
+   "steam": "1245220"
+  },
+  "label_en": "Serial Lover",
+  "wikidata": "Q134968291"
+ },
+ {
+  "ids": {
    "igdb": "curious-alice",
    "steam": "1424190"
   },
@@ -1114,6 +1130,14 @@
  },
  {
   "ids": {
+   "igdb": "tears-of-the-maker",
+   "steam": "3249470"
+  },
+  "label_en": "Tears of the Maker",
+  "wikidata": "Q135063291"
+ },
+ {
+  "ids": {
    "igdb": "the-time-traveling-toxicologist",
    "steam": "3277660"
   },
@@ -1279,5 +1303,36 @@
   },
   "label_en": "ROGUEFLITE Extraction",
   "wikidata": "Q141488291"
+ },
+ {
+  "ids": {
+   "steam": "4733890"
+  },
+  "label_en": "My Life: Safari Vet",
+  "wikidata": "Q142311291"
+ },
+ {
+  "ids": {
+   "igdb": "it-takes-a-war",
+   "steam": "3919530"
+  },
+  "label_en": "It Takes a War",
+  "wikidata": "Q142313291"
+ },
+ {
+  "ids": {
+   "igdb": "snow-x-hime",
+   "steam": "3771570"
+  },
+  "label_en": "Snow x Hime",
+  "wikidata": "Q142314291"
+ },
+ {
+  "ids": {
+   "igdb": "puzzle-girls-alexa",
+   "steam": "1255830"
+  },
+  "label_en": "Puzzle Girls: Alexa",
+  "wikidata": "Q142317291"
  }
 ]

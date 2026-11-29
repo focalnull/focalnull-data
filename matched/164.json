@@ -537,6 +537,18 @@
  },
  {
   "ids": {
+   "epic": "tavernacle-010ae5",
+   "gog": "game/tavernacle",
+   "howlongtobeat": "137851",
+   "igdb": "tavernacle",
+   "mobygames": "209600",
+   "steam": "1937820"
+  },
+  "label_en": "Tavernacle!",
+  "wikidata": "Q117748164"
+ },
+ {
+  "ids": {
    "igdb": "puzzle-art-horses",
    "steam": "1786260"
   },
@@ -1000,6 +1012,14 @@
  },
  {
   "ids": {
+   "igdb": "hexical",
+   "steam": "2283110"
+  },
+  "label_en": "Hexical",
+  "wikidata": "Q135026164"
+ },
+ {
+  "ids": {
    "igdb": "gearhead-karting",
    "steam": "2325800"
   },
@@ -1073,6 +1093,14 @@
  },
  {
   "ids": {
+   "igdb": "meowphoria",
+   "steam": "2740020"
+  },
+  "label_en": "Meowphoria",
+  "wikidata": "Q135047164"
+ },
+ {
+  "ids": {
    "howlongtobeat": "159130",
    "igdb": "human-fall-flat-vr",
    "mobygames": "233754",
@@ -1096,6 +1124,14 @@
   },
   "label_en": "NOOO! MY BODY!",
   "wikidata": "Q135050164"
+ },
+ {
+  "ids": {
+   "igdb": "key-fairy",
+   "steam": "2878580"
+  },
+  "label_en": "Key Fairy",
+  "wikidata": "Q135051164"
  },
  {
   "ids": {
@@ -1123,6 +1159,14 @@
   },
   "label_en": "Musician Simulator",
   "wikidata": "Q135055164"
+ },
+ {
+  "ids": {
+   "igdb": "fangs-and-faith-solitaire",
+   "steam": "3032430"
+  },
+  "label_en": "Fangs & Faith Solitaire",
+  "wikidata": "Q135056164"
  },
  {
   "ids": {
@@ -1191,6 +1235,14 @@
   },
   "label_en": "Tea House Simulator",
   "wikidata": "Q135071164"
+ },
+ {
+  "ids": {
+   "igdb": "ella-stars",
+   "steam": "3401870"
+  },
+  "label_en": "Ella Stars",
+  "wikidata": "Q135072164"
  },
  {
   "ids": {
@@ -1315,5 +1367,21 @@
  {
   "label_en": "Gem Jam",
   "wikidata": "Q141780164"
+ },
+ {
+  "ids": {
+   "igdb": "wheelchair-wizards",
+   "steam": "3832630"
+  },
+  "label_en": "Wheelchair Wizards",
+  "wikidata": "Q142313164"
+ },
+ {
+  "ids": {
+   "igdb": "idle-hacking-an-inaction-rpg",
+   "steam": "4453290"
+  },
+  "label_en": "Idle Hacking: An Inaction RPG",
+  "wikidata": "Q142314164"
  }
 ]

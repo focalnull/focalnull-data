@@ -850,6 +850,14 @@
  },
  {
   "ids": {
+   "igdb": "you-are-not-bunnygirl",
+   "steam": "1848490"
+  },
+  "label_en": "You Are NOT Bunnygirl",
+  "wikidata": "Q135020306"
+ },
+ {
+  "ids": {
    "igdb": "block-dropper",
    "steam": "1908600"
   },
@@ -915,6 +923,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "158306",
+   "igdb": "dead-wells-the-devil-fragment",
+   "steam": "2525660"
+  },
+  "label_en": "Dead Wells: The Devil Fragment",
+  "wikidata": "Q135034306"
+ },
+ {
+  "ids": {
    "mobygames": "221072",
    "steam": "2558520"
   },
@@ -969,6 +986,14 @@
   },
   "label_en": "Night Town",
   "wikidata": "Q135052306"
+ },
+ {
+  "ids": {
+   "igdb": "eagle-knight-paradox",
+   "steam": "3008700"
+  },
+  "label_en": "Eagle Knight Paradox",
+  "wikidata": "Q135055306"
  },
  {
   "ids": {
@@ -1036,6 +1061,22 @@
  },
  {
   "ids": {
+   "igdb": "super-muscle-knight",
+   "steam": "3554900"
+  },
+  "label_en": "Super Muscle Knight",
+  "wikidata": "Q135076306"
+ },
+ {
+  "ids": {
+   "igdb": "seedovia",
+   "steam": "3636730"
+  },
+  "label_en": "Seedovia",
+  "wikidata": "Q135078306"
+ },
+ {
+  "ids": {
    "igdb": "hopeless--2",
    "mobygames": "196006",
    "steam": "1995280"
@@ -1062,6 +1103,15 @@
  },
  {
   "ids": {
+   "igdb": "pro-cycling-manager-25",
+   "mobygames": "243168",
+   "steam": "2511310"
+  },
+  "label_en": "Pro Cycling Manager 25",
+  "wikidata": "Q140378306"
+ },
+ {
+  "ids": {
    "igdb": "tiki-solitaire-tripeaks"
   },
   "label_en": "Tiki Solitaire TriPeaks",
@@ -1074,5 +1124,29 @@
   },
   "label_en": "Yandere Goth Delinquent Trouble 3",
   "wikidata": "Q141481306"
+ },
+ {
+  "ids": {
+   "igdb": "farm-and-feast",
+   "steam": "4521650"
+  },
+  "label_en": "Farm & Feast",
+  "wikidata": "Q142313306"
+ },
+ {
+  "ids": {
+   "igdb": "idle-chapel",
+   "steam": "4102010"
+  },
+  "label_en": "Idle Chapel",
+  "wikidata": "Q142314306"
+ },
+ {
+  "ids": {
+   "igdb": "typing-break",
+   "steam": "3959590"
+  },
+  "label_en": "Typing Break",
+  "wikidata": "Q142317306"
  }
 ]

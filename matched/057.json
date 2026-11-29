@@ -219,7 +219,10 @@
   "wikidata": "Q18391057"
  },
  {
-  "label_en": "Ass Hunter",
+  "ids": {
+   "mobygames": "164393"
+  },
+  "label_en": "Watch out behind you hunter!",
   "wikidata": "Q18754057"
  },
  {
@@ -951,6 +954,14 @@
   },
   "label_en": "Air Offense Command",
   "wikidata": "Q135032057"
+ },
+ {
+  "ids": {
+   "igdb": "evolit",
+   "steam": "2547320"
+  },
+  "label_en": "Evolit",
+  "wikidata": "Q135042057"
  },
  {
   "ids": {

@@ -973,6 +973,14 @@
  },
  {
   "ids": {
+   "igdb": "spiritus-astrum",
+   "steam": "2076540"
+  },
+  "label_en": "Spiritus Astrum",
+  "wikidata": "Q135018709"
+ },
+ {
+  "ids": {
    "igdb": "logik",
    "steam": "1929500"
   },
@@ -1046,6 +1054,14 @@
   },
   "label_en": "Lloyd the Monkey 3: Judgement Day",
   "wikidata": "Q135043709"
+ },
+ {
+  "ids": {
+   "igdb": "3paths",
+   "steam": "2654640"
+  },
+  "label_en": "3Paths",
+  "wikidata": "Q135044709"
  },
  {
   "ids": {
@@ -1185,6 +1201,14 @@
  },
  {
   "ids": {
+   "igdb": "under-the-disco-lights-80-s-bar-simulator",
+   "steam": "3700950"
+  },
+  "label_en": "Under the Disco Lights",
+  "wikidata": "Q135079709"
+ },
+ {
+  "ids": {
    "igdb": "cyberemo-2007",
    "steam": "848530"
   },
@@ -1260,5 +1284,29 @@
   },
   "label_en": "Catto Pew Pew!",
   "wikidata": "Q141480709"
+ },
+ {
+  "ids": {
+   "igdb": "terraformental",
+   "steam": "3762790"
+  },
+  "label_en": "Terraformental",
+  "wikidata": "Q142313709"
+ },
+ {
+  "ids": {
+   "igdb": "novel-haven",
+   "steam": "3894570"
+  },
+  "label_en": "Novel Haven",
+  "wikidata": "Q142316709"
+ },
+ {
+  "ids": {
+   "igdb": "jenny-the-witch",
+   "steam": "4180990"
+  },
+  "label_en": "Jenny the Witch",
+  "wikidata": "Q142317709"
  }
 ]

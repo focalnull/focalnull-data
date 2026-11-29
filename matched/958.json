@@ -1169,6 +1169,15 @@
  },
  {
   "ids": {
+   "igdb": "aftershock-coastline",
+   "pcgamingwiki": "Aftershock:_Coastline",
+   "steam": "2450040"
+  },
+  "label_en": "Aftershock: Coastline",
+  "wikidata": "Q135031958"
+ },
+ {
+  "ids": {
    "igdb": "project-tag",
    "steam": "2543310"
   },
@@ -1199,6 +1208,14 @@
   },
   "label_en": "Bureau of Contacts",
   "wikidata": "Q135049958"
+ },
+ {
+  "ids": {
+   "igdb": "watchword",
+   "steam": "2906730"
+  },
+  "label_en": "Watchword",
+  "wikidata": "Q135051958"
  },
  {
   "ids": {
@@ -1324,6 +1341,14 @@
  },
  {
   "ids": {
+   "igdb": "solitaire-of-stygian-shadows",
+   "steam": "3666180"
+  },
+  "label_en": "Solitaire of Stygian Shadows",
+  "wikidata": "Q135078958"
+ },
+ {
+  "ids": {
    "igdb": "pity-this-busy-monster",
    "steam": "3714740"
   },
@@ -1374,5 +1399,29 @@
  {
   "label_en": "Klimax",
   "wikidata": "Q141981958"
+ },
+ {
+  "ids": {
+   "igdb": "better-minesweeper",
+   "steam": "3898970"
+  },
+  "label_en": "Better Minesweeper",
+  "wikidata": "Q142313958"
+ },
+ {
+  "ids": {
+   "igdb": "project-homecoming-haven",
+   "steam": "4096580"
+  },
+  "label_en": "Project Homecoming Haven",
+  "wikidata": "Q142315958"
+ },
+ {
+  "ids": {
+   "igdb": "click-her",
+   "steam": "3994640"
+  },
+  "label_en": "Click-Her",
+  "wikidata": "Q142316958"
  }
 ]

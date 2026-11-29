@@ -402,6 +402,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "135367",
+   "igdb": "aestik",
+   "steam": "2199330"
+  },
+  "label_en": "Aestik",
+  "wikidata": "Q117748189"
+ },
+ {
+  "ids": {
    "howlongtobeat": "45866",
    "igdb": "ino",
    "pcgamingwiki": "Ino",
@@ -971,6 +980,14 @@
  },
  {
   "ids": {
+   "igdb": "along-came-a-dragonfly",
+   "steam": "2636110"
+  },
+  "label_en": "Along Came a Dragonfly",
+  "wikidata": "Q135044189"
+ },
+ {
+  "ids": {
    "igdb": "versebound",
    "steam": "2672520"
   },
@@ -1051,6 +1068,14 @@
  },
  {
   "ids": {
+   "igdb": "moon-and-away",
+   "steam": "3124200"
+  },
+  "label_en": "Moon and Away",
+  "wikidata": "Q135059189"
+ },
+ {
+  "ids": {
    "epic": "creamare-the-game-4a9c93",
    "igdb": "creamare-the-game",
    "steam": "3154190"
@@ -1081,6 +1106,14 @@
   },
   "label_en": "Hentai Tales: Futanari x Monster Girl",
   "wikidata": "Q135066189"
+ },
+ {
+  "ids": {
+   "igdb": "weed-store-simulator",
+   "steam": "3363830"
+  },
+  "label_en": "Weed Store Simulator",
+  "wikidata": "Q135067189"
  },
  {
   "ids": {
@@ -1194,5 +1227,21 @@
   },
   "label_en": "Deadline Day",
   "wikidata": "Q141775189"
+ },
+ {
+  "ids": {
+   "igdb": "your-big-cute-monster-farm",
+   "steam": "3659410"
+  },
+  "label_en": "Your Big, Cute Monster Farm",
+  "wikidata": "Q142313189"
+ },
+ {
+  "ids": {
+   "igdb": "old-market-restored",
+   "steam": "4986890"
+  },
+  "label_en": "Old Market Restored",
+  "wikidata": "Q142314189"
  }
 ]

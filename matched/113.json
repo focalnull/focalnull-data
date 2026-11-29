@@ -910,6 +910,14 @@
  },
  {
   "ids": {
+   "igdb": "the-maker-way",
+   "steam": "1532270"
+  },
+  "label_en": "The Maker Way",
+  "wikidata": "Q134991113"
+ },
+ {
+  "ids": {
    "igdb": "the-cryptologist-room",
    "mobygames": "167771",
    "steam": "1585120"
@@ -1027,6 +1035,14 @@
  },
  {
   "ids": {
+   "igdb": "crystal-journey-lums-adventure",
+   "steam": "2591930"
+  },
+  "label_en": "Crystal Journey - Lum's Adventure",
+  "wikidata": "Q135043113"
+ },
+ {
+  "ids": {
    "igdb": "necrophoresis",
    "steam": "2669540"
   },
@@ -1135,6 +1151,31 @@
  },
  {
   "ids": {
+   "igdb": "ad-nauseam",
+   "steam": "3330380"
+  },
+  "label_en": "Ad Nauseam - The Wrong Side",
+  "wikidata": "Q135066113"
+ },
+ {
+  "ids": {
+   "epic": "metabrawl-cb909d",
+   "igdb": "metabrawl",
+   "steam": "3361760"
+  },
+  "label_en": "Metabrawl",
+  "wikidata": "Q135067113"
+ },
+ {
+  "ids": {
+   "igdb": "medieval-startup",
+   "steam": "3400050"
+  },
+  "label_en": "Medieval StartUp",
+  "wikidata": "Q135072113"
+ },
+ {
+  "ids": {
    "igdb": "red-supreme",
    "steam": "3466180"
   },
@@ -1147,6 +1188,16 @@
   },
   "label_en": "Confection Combat",
   "wikidata": "Q135075113"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "126609",
+   "igdb": "word-play",
+   "pcgamingwiki": "Word_Play",
+   "steam": "3586660"
+  },
+  "label_en": "Word Play",
+  "wikidata": "Q135077113"
  },
  {
   "ids": {
@@ -1226,7 +1277,23 @@
   "wikidata": "Q141481113"
  },
  {
+  "ids": {
+   "igdb": "cable-arrange",
+   "steam": "5026130"
+  },
+  "label_en": "Cable Arrange",
+  "wikidata": "Q141482113"
+ },
+ {
   "label_en": "Nangoku Shōnen Papuwa-kun",
   "wikidata": "Q142204113"
+ },
+ {
+  "ids": {
+   "igdb": "cucina-stellata",
+   "steam": "3976340"
+  },
+  "label_en": "Cucina Stellata",
+  "wikidata": "Q142313113"
  }
 ]

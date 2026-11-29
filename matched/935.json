@@ -986,6 +986,14 @@
  },
  {
   "ids": {
+   "igdb": "plastic-tactics-online",
+   "steam": "2449030"
+  },
+  "label_en": "Plastic Tactics Online",
+  "wikidata": "Q135031935"
+ },
+ {
+  "ids": {
    "epic": "galaxy-trek-c165da",
    "igdb": "galaxy-trek--2",
    "steam": "2693810"
@@ -1042,6 +1050,14 @@
   },
   "label_en": "Big City Dreaming",
   "wikidata": "Q135058935"
+ },
+ {
+  "ids": {
+   "igdb": "alfons-world",
+   "steam": "3147560"
+  },
+  "label_en": "Alfons World",
+  "wikidata": "Q135059935"
  },
  {
   "ids": {
@@ -1160,5 +1176,21 @@
   },
   "label_en": "Porters",
   "wikidata": "Q141480935"
+ },
+ {
+  "ids": {
+   "igdb": "the-warrior--1",
+   "steam": "2411250"
+  },
+  "label_en": "The Warrior",
+  "wikidata": "Q142313935"
+ },
+ {
+  "ids": {
+   "igdb": "doomed-otaku",
+   "steam": "3318210"
+  },
+  "label_en": "Doomed Otaku",
+  "wikidata": "Q142315935"
  }
 ]

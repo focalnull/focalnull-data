@@ -1059,6 +1059,23 @@
  },
  {
   "ids": {
+   "igdb": "nauts",
+   "steam": "2845520"
+  },
+  "label_en": "Nauts",
+  "wikidata": "Q135050123"
+ },
+ {
+  "ids": {
+   "igdb": "asili-forest",
+   "metacritic": "ori-and-the-blind-forest-definitive-edition",
+   "steam": "2944200"
+  },
+  "label_en": "Asili Forest",
+  "wikidata": "Q135053123"
+ },
+ {
+  "ids": {
    "igdb": "yark-survivors",
    "steam": "2976160"
   },
@@ -1091,6 +1108,14 @@
  },
  {
   "ids": {
+   "igdb": "drop-dimensions",
+   "steam": "3182370"
+  },
+  "label_en": "Drop Dimensions",
+  "wikidata": "Q135061123"
+ },
+ {
+  "ids": {
    "igdb": "harvest-village",
    "steam": "3210720"
   },
@@ -1104,6 +1129,14 @@
   },
   "label_en": "Presidential Beatdown",
   "wikidata": "Q135063123"
+ },
+ {
+  "ids": {
+   "igdb": "null-transit",
+   "steam": "3299100"
+  },
+  "label_en": "Null Transit",
+  "wikidata": "Q135065123"
  },
  {
   "ids": {
@@ -1159,6 +1192,14 @@
   },
   "label_en": "Retro Adventurer",
   "wikidata": "Q135075123"
+ },
+ {
+  "ids": {
+   "igdb": "the-lost-song",
+   "steam": "3548050"
+  },
+  "label_en": "The Lost Song",
+  "wikidata": "Q135076123"
  },
  {
   "ids": {
@@ -1232,5 +1273,21 @@
   },
   "label_en": "Shoot! & Ahhhhh",
   "wikidata": "Q141481123"
+ },
+ {
+  "ids": {
+   "igdb": "ark-re-code",
+   "steam": "3587140"
+  },
+  "label_en": "Ark Re:Code",
+  "wikidata": "Q142313123"
+ },
+ {
+  "ids": {
+   "igdb": "how-i-flex-with-ai",
+   "steam": "3902830"
+  },
+  "label_en": "How I Flex With AI",
+  "wikidata": "Q142314123"
  }
 ]

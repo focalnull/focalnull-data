@@ -1255,6 +1255,14 @@
  },
  {
   "ids": {
+   "igdb": "graphic-tower-defense",
+   "steam": "3650100"
+  },
+  "label_en": "Graphic Tower Defense",
+  "wikidata": "Q135078627"
+ },
+ {
+  "ids": {
    "steam": "3696160"
   },
   "label_en": "The Goblin Game",
@@ -1340,5 +1348,21 @@
   },
   "label_en": "Drova II: Torn Lands",
   "wikidata": "Q141800627"
+ },
+ {
+  "ids": {
+   "igdb": "the-vig",
+   "steam": "4181110"
+  },
+  "label_en": "The Vig",
+  "wikidata": "Q142313627"
+ },
+ {
+  "ids": {
+   "igdb": "general-tactics-an-shi-rebellion",
+   "steam": "3929570"
+  },
+  "label_en": "General Tactics: An Shi Rebellion",
+  "wikidata": "Q142316627"
  }
 ]

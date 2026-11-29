@@ -241,6 +241,7 @@
   "wikidata": "Q99670614"
  },
  {
+  "enwiki": "Family Feud (1991 video game)",
   "ids": {
    "mobygames": "43864"
   },
@@ -966,6 +967,15 @@
  },
  {
   "ids": {
+   "igdb": "deep-sleep-labyrinth-of-the-forsaken",
+   "pcgamingwiki": "Deep_Sleep:_Labyrinth_of_the_Forsaken",
+   "steam": "1868360"
+  },
+  "label_en": "Deep Sleep: Labyrinth of the Forsaken",
+  "wikidata": "Q135020614"
+ },
+ {
+  "ids": {
    "igdb": "kungfu-football-captain",
    "steam": "1672680"
   },
@@ -1057,6 +1067,23 @@
  },
  {
   "ids": {
+   "igdb": "gemwielders",
+   "steam": "2928460"
+  },
+  "label_en": "Gemwielders",
+  "wikidata": "Q135052614"
+ },
+ {
+  "ids": {
+   "epic": "clawpunk-5dab09",
+   "igdb": "clawpunk",
+   "steam": "2990370"
+  },
+  "label_en": "CLAWPUNK",
+  "wikidata": "Q135054614"
+ },
+ {
+  "ids": {
    "igdb": "drumguy",
    "steam": "3046780"
   },
@@ -1070,6 +1097,14 @@
   },
   "label_en": "Puzzle Summit: Solve & Rise",
   "wikidata": "Q135057614"
+ },
+ {
+  "ids": {
+   "igdb": "lap-of-the-gods--1",
+   "steam": "3138230"
+  },
+  "label_en": "Lap of the Gods: A Visual Novel",
+  "wikidata": "Q135059614"
  },
  {
   "ids": {
@@ -1119,6 +1154,14 @@
  },
  {
   "ids": {
+   "igdb": "survive-the-cards",
+   "steam": "3606580"
+  },
+  "label_en": "Survive The Cards",
+  "wikidata": "Q135077614"
+ },
+ {
+  "ids": {
    "igdb": "radley-ravencrofts-spy-web-mystery",
    "steam": "3649760"
   },
@@ -1139,6 +1182,14 @@
   },
   "label_en": "Idle Stellar",
   "wikidata": "Q135080614"
+ },
+ {
+  "ids": {
+   "igdb": "here-comes-the-swarm",
+   "steam": "3052730"
+  },
+  "label_en": "Here Comes The Swarm",
+  "wikidata": "Q135081614"
  },
  {
   "ids": {
@@ -1180,5 +1231,21 @@
   },
   "label_en": "Yandere Goth BDSM",
   "wikidata": "Q141480614"
+ },
+ {
+  "ids": {
+   "igdb": "vending-machine-co",
+   "steam": "3622640"
+  },
+  "label_en": "Vending Machine Co.",
+  "wikidata": "Q142313614"
+ },
+ {
+  "ids": {
+   "igdb": "one-potion-please",
+   "steam": "3932130"
+  },
+  "label_en": "One Potion Please",
+  "wikidata": "Q142314614"
  }
 ]

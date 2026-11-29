@@ -911,6 +911,15 @@
  },
  {
   "ids": {
+   "igdb": "the-third-shift",
+   "mobygames": "259689",
+   "steam": "2079480"
+  },
+  "label_en": "The Third Shift",
+  "wikidata": "Q135018872"
+ },
+ {
+  "ids": {
    "igdb": "maroon-berets-2030",
    "steam": "1825380"
   },
@@ -1020,6 +1029,22 @@
  },
  {
   "ids": {
+   "igdb": "cupigs-key-collectathon",
+   "steam": "2999220"
+  },
+  "label_en": "Cupig's Key Collectathon",
+  "wikidata": "Q135054872"
+ },
+ {
+  "ids": {
+   "igdb": "nebuleet",
+   "steam": "3024370"
+  },
+  "label_en": "NebuLeet",
+  "wikidata": "Q135055872"
+ },
+ {
+  "ids": {
    "igdb": "fruit-chain-effect",
    "steam": "3055420"
   },
@@ -1048,6 +1073,14 @@
   },
   "label_en": "Across Icaria",
   "wikidata": "Q135059872"
+ },
+ {
+  "ids": {
+   "igdb": "wild-script-nature",
+   "steam": "3173970"
+  },
+  "label_en": "Wild Script: Nature",
+  "wikidata": "Q135060872"
  },
  {
   "ids": {
@@ -1091,11 +1124,27 @@
  },
  {
   "ids": {
+   "igdb": "drill-beat",
+   "steam": "3537890"
+  },
+  "label_en": "Drill Beat",
+  "wikidata": "Q135075872"
+ },
+ {
+  "ids": {
    "igdb": "frenzy-islands",
    "steam": "3577420"
   },
   "label_en": "Frenzy Islands",
   "wikidata": "Q135076872"
+ },
+ {
+  "ids": {
+   "igdb": "knowmad",
+   "steam": "3617600"
+  },
+  "label_en": "Knowmad",
+  "wikidata": "Q135077872"
  },
  {
   "ids": {
@@ -1163,5 +1212,21 @@
   },
   "label_en": "Hell Loop",
   "wikidata": "Q141480872"
+ },
+ {
+  "ids": {
+   "igdb": "project-killdance",
+   "steam": "4096600"
+  },
+  "label_en": "Project Killdance",
+  "wikidata": "Q142315872"
+ },
+ {
+  "ids": {
+   "igdb": "kings-lynn-leisure-farm",
+   "steam": "4056300"
+  },
+  "label_en": "King's Lynn Leisure Farm",
+  "wikidata": "Q142316872"
  }
 ]

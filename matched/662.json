@@ -970,6 +970,14 @@
  },
  {
   "ids": {
+   "igdb": "particle-hearts",
+   "steam": "2074740"
+  },
+  "label_en": "Particle Hearts",
+  "wikidata": "Q135018662"
+ },
+ {
+  "ids": {
    "igdb": "epileptic-seizure-battle-ball-challenge",
    "steam": "2112330"
   },
@@ -1047,6 +1055,14 @@
   },
   "label_en": "Imprisoned Hyperion 2",
   "wikidata": "Q135030662"
+ },
+ {
+  "ids": {
+   "igdb": "do-you-even-forklift",
+   "steam": "2476650"
+  },
+  "label_en": "Do You even Forklift?",
+  "wikidata": "Q135032662"
  },
  {
   "ids": {
@@ -1154,6 +1170,23 @@
  },
  {
   "ids": {
+   "igdb": "tactical-pulse",
+   "steam": "3139610"
+  },
+  "label_en": "Tactical Pulse",
+  "wikidata": "Q135059662"
+ },
+ {
+  "ids": {
+   "igdb": "low-budget-repairs",
+   "pcgamingwiki": "Low-Budget_Repairs",
+   "steam": "3167920"
+  },
+  "label_en": "Low-Budget Repairs",
+  "wikidata": "Q135060662"
+ },
+ {
+  "ids": {
    "howlongtobeat": "162273",
    "igdb": "willies-nightfall",
    "steam": "3198320"
@@ -1180,6 +1213,31 @@
  },
  {
   "ids": {
+   "igdb": "lateral-thinking-together",
+   "steam": "3386650"
+  },
+  "label_en": "Lateral Thinking Together",
+  "wikidata": "Q135071662"
+ },
+ {
+  "ids": {
+   "epic": "abyss-born-09fc41",
+   "igdb": "abyss-born",
+   "steam": "3420020"
+  },
+  "label_en": "Abyss Born",
+  "wikidata": "Q135072662"
+ },
+ {
+  "ids": {
+   "igdb": "insomnia--5",
+   "steam": "3450300"
+  },
+  "label_en": "Insomnia",
+  "wikidata": "Q135073662"
+ },
+ {
+  "ids": {
    "igdb": "kiloton",
    "steam": "3488900"
   },
@@ -1193,6 +1251,23 @@
   },
   "label_en": "ScaleBox",
   "wikidata": "Q135075662"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "151817",
+   "igdb": "rogue-eclipse",
+   "steam": "782260"
+  },
+  "label_en": "Rogue Eclipse",
+  "wikidata": "Q135080662"
+ },
+ {
+  "ids": {
+   "igdb": "voidface",
+   "steam": "3224540"
+  },
+  "label_en": "VOIDFACE",
+  "wikidata": "Q135081662"
  },
  {
   "label_en": "Demons' Night Fever",
@@ -1252,5 +1327,13 @@
   },
   "label_en": "Halfdrawn",
   "wikidata": "Q142212662"
+ },
+ {
+  "ids": {
+   "igdb": "7-nights-with-vroombi--1",
+   "steam": "3992580"
+  },
+  "label_en": "7 Nights with Vroombi",
+  "wikidata": "Q142316662"
  }
 ]

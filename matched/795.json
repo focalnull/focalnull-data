@@ -1105,6 +1105,14 @@
  },
  {
   "ids": {
+   "igdb": "one-and-done",
+   "steam": "3424220"
+  },
+  "label_en": "One & Done",
+  "wikidata": "Q135072795"
+ },
+ {
+  "ids": {
    "igdb": "west-escape",
    "steam": "3454300"
   },
@@ -1170,5 +1178,29 @@
   },
   "label_en": "My Young Boyfriend Part 1",
   "wikidata": "Q141479795"
+ },
+ {
+  "ids": {
+   "igdb": "only-fans",
+   "steam": "3839910"
+  },
+  "label_en": "Only Fans",
+  "wikidata": "Q141480795"
+ },
+ {
+  "ids": {
+   "igdb": "the-filfth-of-us",
+   "steam": "2079950"
+  },
+  "label_en": "The Filfth of Us",
+  "wikidata": "Q142313795"
+ },
+ {
+  "ids": {
+   "igdb": "echoes-in-darkness",
+   "steam": "4945790"
+  },
+  "label_en": "Echoes in Darkness",
+  "wikidata": "Q142317795"
  }
 ]

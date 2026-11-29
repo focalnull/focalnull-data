@@ -1201,6 +1201,30 @@
  },
  {
   "ids": {
+   "igdb": "parking-together",
+   "steam": "3623330"
+  },
+  "label_en": "Parking Together!",
+  "wikidata": "Q135077995"
+ },
+ {
+  "ids": {
+   "igdb": "console-store-simulator",
+   "steam": "3667730"
+  },
+  "label_en": "Console Store Simulator",
+  "wikidata": "Q135078995"
+ },
+ {
+  "ids": {
+   "igdb": "thiefs-riddles",
+   "steam": "3716670"
+  },
+  "label_en": "Thief Simulator: Robin Hood",
+  "wikidata": "Q135079995"
+ },
+ {
+  "ids": {
    "igdb": "oshirabu-waifus-over-husbandos-love-or-die",
    "mobygames": "177629",
    "steam": "1644150"
@@ -1254,5 +1278,21 @@
   },
   "label_en": "Reflex Rush",
   "wikidata": "Q141481995"
+ },
+ {
+  "ids": {
+   "igdb": "treasure-beach",
+   "steam": "3939700"
+  },
+  "label_en": "Treasure Beach",
+  "wikidata": "Q142313995"
+ },
+ {
+  "ids": {
+   "igdb": "the-bird-of-the-north",
+   "steam": "4655600"
+  },
+  "label_en": "The Bird of the North",
+  "wikidata": "Q142316995"
  }
 ]

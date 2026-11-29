@@ -946,6 +946,15 @@
  },
  {
   "ids": {
+   "igdb": "guild-and-gals",
+   "mobygames": "248314",
+   "steam": "1653230"
+  },
+  "label_en": "Guild & Gals",
+  "wikidata": "Q135022357"
+ },
+ {
+  "ids": {
    "igdb": "cardboard-fish",
    "steam": "2248270"
   },
@@ -994,6 +1003,14 @@
  },
  {
   "ids": {
+   "igdb": "hollow-mine",
+   "steam": "2465060"
+  },
+  "label_en": "Hollow Mine",
+  "wikidata": "Q135032357"
+ },
+ {
+  "ids": {
    "igdb": "a-walk-in-the-park--1",
    "steam": "2560020"
   },
@@ -1008,6 +1025,14 @@
   },
   "label_en": "CheckOut",
   "wikidata": "Q135043357"
+ },
+ {
+  "ids": {
+   "igdb": "back-to-hearth",
+   "steam": "2642760"
+  },
+  "label_en": "Back to Hearth",
+  "wikidata": "Q135044357"
  },
  {
   "ids": {
@@ -1158,5 +1183,21 @@
   },
   "label_en": "Total Loss",
   "wikidata": "Q142096357"
+ },
+ {
+  "ids": {
+   "igdb": "the-cabin-game",
+   "steam": "4406280"
+  },
+  "label_en": "The Cabin Game",
+  "wikidata": "Q142313357"
+ },
+ {
+  "ids": {
+   "igdb": "mesorift-survival",
+   "steam": "3790650"
+  },
+  "label_en": "Mesorift Survival",
+  "wikidata": "Q142316357"
  }
 ]

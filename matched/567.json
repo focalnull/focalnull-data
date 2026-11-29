@@ -734,6 +734,14 @@
  },
  {
   "ids": {
+   "igdb": "kaporanga--1",
+   "steam": "3665430"
+  },
+  "label_en": "Kaporanga",
+  "wikidata": "Q134965567"
+ },
+ {
+  "ids": {
    "igdb": "yume-puzzle",
    "mobygames": "130005",
    "pcgamingwiki": "Yume_Puzzle",
@@ -774,6 +782,15 @@
   },
   "label_en": "Runes of Pandemonium",
   "wikidata": "Q135020567"
+ },
+ {
+  "ids": {
+   "epic": "brew-075709",
+   "igdb": "brew",
+   "steam": "1793330"
+  },
+  "label_en": "Brew",
+  "wikidata": "Q135024567"
  },
  {
   "ids": {
@@ -875,6 +892,14 @@
  },
  {
   "ids": {
+   "igdb": "terminal--4",
+   "steam": "3078010"
+  },
+  "label_en": "Terminal",
+  "wikidata": "Q135057567"
+ },
+ {
+  "ids": {
    "igdb": "westilds-law",
    "mobygames": "235261",
    "pcgamingwiki": "Westild's_Law",
@@ -898,6 +923,14 @@
   },
   "label_en": "Bureau of Contacts: Mansion",
   "wikidata": "Q135060567"
+ },
+ {
+  "ids": {
+   "igdb": "crony-corp",
+   "steam": "3195450"
+  },
+  "label_en": "Crony Corp",
+  "wikidata": "Q135061567"
  },
  {
   "ids": {
@@ -942,6 +975,14 @@
  },
  {
   "ids": {
+   "igdb": "under-kingdom-scam-centre-simulator",
+   "steam": "3484850"
+  },
+  "label_en": "Under Kingdom: Scam Centre Simulator",
+  "wikidata": "Q135074567"
+ },
+ {
+  "ids": {
    "igdb": "down-with-the-ship",
    "steam": "3523750"
   },
@@ -955,6 +996,14 @@
   },
   "label_en": "Tales of Isenberg",
   "wikidata": "Q135076567"
+ },
+ {
+  "ids": {
+   "igdb": "pixel-frontier-tactics",
+   "steam": "3604500"
+  },
+  "label_en": "Pixel Frontier: Tactics",
+  "wikidata": "Q135077567"
  },
  {
   "ids": {
@@ -994,5 +1043,21 @@
   },
   "label_en": "Lovely Anime Puzzle: Autumn",
   "wikidata": "Q141481567"
+ },
+ {
+  "ids": {
+   "igdb": "meowgic",
+   "steam": "4252290"
+  },
+  "label_en": "Meowgic",
+  "wikidata": "Q142313567"
+ },
+ {
+  "ids": {
+   "igdb": "parking-garage-simulator",
+   "steam": "3846650"
+  },
+  "label_en": "Parking Garage Simulator",
+  "wikidata": "Q142314567"
  }
 ]

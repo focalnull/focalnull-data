@@ -1157,6 +1157,14 @@
  },
  {
   "ids": {
+   "igdb": "phantom--3",
+   "steam": "2462440"
+  },
+  "label_en": "PHANTOM",
+  "wikidata": "Q135032289"
+ },
+ {
+  "ids": {
    "igdb": "yarashii-hotel",
    "mobygames": "207385",
    "steam": "2525110"
@@ -1232,6 +1240,14 @@
  },
  {
   "ids": {
+   "igdb": "chuck-bonesteel-and-the-alien-apocalypse",
+   "steam": "3098780"
+  },
+  "label_en": "Chuck Bonesteel & The Alien Apocalpyse",
+  "wikidata": "Q135058289"
+ },
+ {
+  "ids": {
    "igdb": "tiny-duck-hunt-3d",
    "steam": "3127290"
   },
@@ -1278,6 +1294,15 @@
   },
   "label_en": "Aura Kingdom - Impact",
   "wikidata": "Q135074289"
+ },
+ {
+  "ids": {
+   "igdb": "monterey-jack",
+   "pcgamingwiki": "Monterey_Jack",
+   "steam": "3512950"
+  },
+  "label_en": "Monterey Jack",
+  "wikidata": "Q135075289"
  },
  {
   "ids": {
@@ -1346,5 +1371,21 @@
  {
   "label_en": "Tempered: Tower Auto Battler",
   "wikidata": "Q142092289"
+ },
+ {
+  "ids": {
+   "igdb": "ballshit",
+   "steam": "3516580"
+  },
+  "label_en": "Ballshit",
+  "wikidata": "Q142314289"
+ },
+ {
+  "ids": {
+   "igdb": "homicide-desk",
+   "steam": "4935210"
+  },
+  "label_en": "Homicide Desk",
+  "wikidata": "Q142317289"
  }
 ]

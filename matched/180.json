@@ -997,11 +997,28 @@
  },
  {
   "ids": {
+   "igdb": "moves-of-the-diamond-hand",
+   "mobygames": "259169",
+   "steam": "2778210"
+  },
+  "label_en": "Moves Of The Diamond Hand",
+  "wikidata": "Q135048180"
+ },
+ {
+  "ids": {
    "igdb": "bedtime-turn-off-the-life",
    "steam": "2847310"
   },
   "label_en": "Bedtime:turn off the life",
   "wikidata": "Q135050180"
+ },
+ {
+  "ids": {
+   "igdb": "end-them-soldier",
+   "steam": "2879200"
+  },
+  "label_en": "End Them, Soldier!",
+  "wikidata": "Q135051180"
  },
  {
   "ids": {
@@ -1079,6 +1096,14 @@
  },
  {
   "ids": {
+   "igdb": "rally-evolution-2025",
+   "steam": "3273700"
+  },
+  "label_en": "Rally Evolution 2025",
+  "wikidata": "Q135064180"
+ },
+ {
+  "ids": {
    "igdb": "bonds-of-ecstasy",
    "mobygames": "234023",
    "steam": "3300620"
@@ -1135,6 +1160,14 @@
   },
   "label_en": "Infinite Einstein Tiles",
   "wikidata": "Q135076180"
+ },
+ {
+  "ids": {
+   "igdb": "hollowdeep",
+   "steam": "3631260"
+  },
+  "label_en": "The Sunken City",
+  "wikidata": "Q135078180"
  },
  {
   "ids": {
@@ -1198,5 +1231,21 @@
   },
   "label_en": "Casper",
   "wikidata": "Q142111180"
+ },
+ {
+  "ids": {
+   "igdb": "night-patrol-rules",
+   "steam": "3689660"
+  },
+  "label_en": "Night Patrol Rules",
+  "wikidata": "Q142314180"
+ },
+ {
+  "ids": {
+   "igdb": "haunted-house-2",
+   "steam": "2865220"
+  },
+  "label_en": "Haunted House 2",
+  "wikidata": "Q142316180"
  }
 ]

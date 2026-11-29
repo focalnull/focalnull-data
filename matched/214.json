@@ -916,6 +916,14 @@
  },
  {
   "ids": {
+   "igdb": "snacktorio--1",
+   "steam": "1902940"
+  },
+  "label_en": "Snacktorio",
+  "wikidata": "Q135021214"
+ },
+ {
+  "ids": {
    "igdb": "power-pushout",
    "steam": "1773990"
   },
@@ -937,6 +945,14 @@
   },
   "label_en": "Mech Mastery",
   "wikidata": "Q135030214"
+ },
+ {
+  "ids": {
+   "igdb": "gunman-contracts-stand-alone",
+   "steam": "2421750"
+  },
+  "label_en": "Gunman Contracts - Stand Alone",
+  "wikidata": "Q135031214"
  },
  {
   "ids": {
@@ -1014,6 +1030,14 @@
  },
  {
   "ids": {
+   "igdb": "solar-voltage",
+   "steam": "3066680"
+  },
+  "label_en": "Solar Voltage",
+  "wikidata": "Q135057214"
+ },
+ {
+  "ids": {
    "steam": "3096620"
   },
   "label_en": "Legacy of Defense - Prologue",
@@ -1027,6 +1051,14 @@
   },
   "label_en": "D.O.T. Defence",
   "wikidata": "Q135059214"
+ },
+ {
+  "ids": {
+   "igdb": "the-occult-detective--1",
+   "steam": "3184990"
+  },
+  "label_en": "Cthulhu Detective",
+  "wikidata": "Q135061214"
  },
  {
   "ids": {
@@ -1062,6 +1094,14 @@
  },
  {
   "ids": {
+   "igdb": "holes",
+   "steam": "3333310"
+  },
+  "label_en": "HOLES",
+  "wikidata": "Q135066214"
+ },
+ {
+  "ids": {
    "howlongtobeat": "161314",
    "igdb": "secret-cats-snow",
    "steam": "3373390"
@@ -1071,11 +1111,27 @@
  },
  {
   "ids": {
+   "igdb": "bloodface",
+   "steam": "3403870"
+  },
+  "label_en": "Bloodface",
+  "wikidata": "Q135072214"
+ },
+ {
+  "ids": {
    "igdb": "town-market-simulator-2025",
    "steam": "3470980"
   },
   "label_en": "Town Market Simulator 2025",
   "wikidata": "Q135074214"
+ },
+ {
+  "ids": {
+   "igdb": "dimwood",
+   "steam": "3590770"
+  },
+  "label_en": "Dimwood",
+  "wikidata": "Q135077214"
  },
  {
   "ids": {
@@ -1126,5 +1182,21 @@
   },
   "label_en": "101 Cats in Medina",
   "wikidata": "Q141480214"
+ },
+ {
+  "ids": {
+   "igdb": "exs1-ethnologysister-cultural-functionalism",
+   "steam": "1630570"
+  },
+  "label_en": "EXS1 EthnologySister: Cultural functionalism",
+  "wikidata": "Q142314214"
+ },
+ {
+  "ids": {
+   "igdb": "cosmic-drift",
+   "steam": "3601890"
+  },
+  "label_en": "Cosmic Drift",
+  "wikidata": "Q142317214"
  }
 ]

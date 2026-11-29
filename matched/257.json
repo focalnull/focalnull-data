@@ -923,6 +923,15 @@
  },
  {
   "ids": {
+   "igdb": "genokids",
+   "pcgamingwiki": "Genokids",
+   "steam": "1239360"
+  },
+  "label_en": "Genokids",
+  "wikidata": "Q134968257"
+ },
+ {
+  "ids": {
    "igdb": "anotherone",
    "steam": "1371000"
   },
@@ -1035,6 +1044,14 @@
  },
  {
   "ids": {
+   "igdb": "lessaria-fantasy-kingdom-sim",
+   "steam": "2461280"
+  },
+  "label_en": "Lessaria: Fantasy Kingdom Sim",
+  "wikidata": "Q135032257"
+ },
+ {
+  "ids": {
    "steam": "2499770"
   },
   "label_en": "Goblin Adventurer Hunting",
@@ -1088,6 +1105,14 @@
   },
   "label_en": "Survive In Strange World",
   "wikidata": "Q135048257"
+ },
+ {
+  "ids": {
+   "igdb": "augurium-mortis",
+   "steam": "2816740"
+  },
+  "label_en": "Augurium Mortis",
+  "wikidata": "Q135049257"
  },
  {
   "ids": {
@@ -1149,6 +1174,23 @@
  },
  {
   "ids": {
+   "igdb": "witchpop",
+   "steam": "3248200"
+  },
+  "label_en": "Witchpop",
+  "wikidata": "Q135063257"
+ },
+ {
+  "ids": {
+   "igdb": "sorcery-slam",
+   "mobygames": "251432",
+   "steam": "3276960"
+  },
+  "label_en": "Sorcery Slam",
+  "wikidata": "Q135064257"
+ },
+ {
+  "ids": {
    "igdb": "crestfall",
    "steam": "3366590"
   },
@@ -1181,6 +1223,14 @@
  },
  {
   "ids": {
+   "igdb": "the-artifactory",
+   "steam": "3511520"
+  },
+  "label_en": "The Artifactory",
+  "wikidata": "Q135075257"
+ },
+ {
+  "ids": {
    "steam": "3553500"
   },
   "label_en": "SIGame",
@@ -1200,6 +1250,14 @@
   },
   "label_en": "Flappy Harpy Daddy",
   "wikidata": "Q135079257"
+ },
+ {
+  "ids": {
+   "igdb": "unwanted-dungeon",
+   "steam": "3733160"
+  },
+  "label_en": "Unwanted Dungeon",
+  "wikidata": "Q135080257"
  },
  {
   "ids": {
@@ -1241,10 +1299,26 @@
  },
  {
   "ids": {
+   "igdb": "tama-in-between",
+   "steam": "3769030"
+  },
+  "label_en": "Tama In-Between",
+  "wikidata": "Q141480257"
+ },
+ {
+  "ids": {
    "igdb": "the-strange-lights",
    "steam": "3823950"
   },
   "label_en": "The Strange Lights",
   "wikidata": "Q141481257"
+ },
+ {
+  "ids": {
+   "igdb": "pc-fish-taskbar-aquarium",
+   "steam": "4842670"
+  },
+  "label_en": "PC Fish: Taskbar Aquarium",
+  "wikidata": "Q142313257"
  }
 ]

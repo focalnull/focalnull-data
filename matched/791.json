@@ -1092,6 +1092,22 @@
  },
  {
   "ids": {
+   "igdb": "city-supermarket-simulator--1",
+   "steam": "3614600"
+  },
+  "label_en": "City Supermarket Simulator",
+  "wikidata": "Q135077791"
+ },
+ {
+  "ids": {
+   "igdb": "blood-country",
+   "steam": "3655790"
+  },
+  "label_en": "Blood Country",
+  "wikidata": "Q135078791"
+ },
+ {
+  "ids": {
    "igdb": "rento-fortune-vr",
    "mobygames": "187715",
    "pcgamingwiki": "Rento_Fortune_VR",
@@ -1099,6 +1115,15 @@
   },
   "label_en": "Rento Fortune VR",
   "wikidata": "Q135080791"
+ },
+ {
+  "ids": {
+   "igdb": "letter-lost",
+   "pcgamingwiki": "Letter_Lost",
+   "steam": "3624790"
+  },
+  "label_en": "Letter Lost",
+  "wikidata": "Q135081791"
  },
  {
   "ids": {
@@ -1174,5 +1199,21 @@
   },
   "label_en": "The Others Will Join Shortly",
   "wikidata": "Q141481791"
+ },
+ {
+  "ids": {
+   "igdb": "stackmon",
+   "steam": "3729550"
+  },
+  "label_en": "Stackmon",
+  "wikidata": "Q142313791"
+ },
+ {
+  "ids": {
+   "igdb": "asiakingdom",
+   "steam": "2995480"
+  },
+  "label_en": "AsiaKingdom",
+  "wikidata": "Q142316791"
  }
 ]

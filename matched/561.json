@@ -273,6 +273,9 @@
  },
  {
   "enwiki": "Kiko World Football",
+  "ids": {
+   "mobygames": "84492"
+  },
   "label_en": "Kiko World Football",
   "wikidata": "Q9017561"
  },
@@ -1029,6 +1032,15 @@
  },
  {
   "ids": {
+   "igdb": "1000-hidden-snails",
+   "mobygames": "244415",
+   "steam": "1730520"
+  },
+  "label_en": "1000 hidden snails",
+  "wikidata": "Q135023561"
+ },
+ {
+  "ids": {
    "igdb": "gravv-between-two-worlds",
    "steam": "1793040"
   },
@@ -1042,6 +1054,14 @@
   },
   "label_en": "A Legend of Wisdom Part I",
   "wikidata": "Q135025561"
+ },
+ {
+  "ids": {
+   "igdb": "bravest-chicken",
+   "steam": "2359270"
+  },
+  "label_en": "Bravest Chicken",
+  "wikidata": "Q135028561"
  },
  {
   "ids": {
@@ -1105,6 +1125,15 @@
  },
  {
   "ids": {
+   "igdb": "cybertaxi-lunatic-nights",
+   "pcgamingwiki": "CyberTaxi:_Lunatic_Nights",
+   "steam": "2927000"
+  },
+  "label_en": "CyberTaxi: Lunatic Nights",
+  "wikidata": "Q135052561"
+ },
+ {
+  "ids": {
    "igdb": "undefined-game-pack",
    "steam": "2957890"
   },
@@ -1118,6 +1147,15 @@
   },
   "label_en": "Alpha Rooms",
   "wikidata": "Q135055561"
+ },
+ {
+  "ids": {
+   "epic": "tiny-terraces-c9e178",
+   "igdb": "tiny-terraces",
+   "steam": "3136330"
+  },
+  "label_en": "Tiny Terraces",
+  "wikidata": "Q135059561"
  },
  {
   "ids": {
@@ -1146,6 +1184,14 @@
  },
  {
   "ids": {
+   "igdb": "plastic-battlegrounds",
+   "steam": "3384090"
+  },
+  "label_en": "Plastic Battlegrounds",
+  "wikidata": "Q135071561"
+ },
+ {
+  "ids": {
    "steam": "3416650"
   },
   "label_en": "Night Painting of Atti",
@@ -1167,6 +1213,14 @@
   },
   "label_en": "Deer Hunting Camp",
   "wikidata": "Q135079561"
+ },
+ {
+  "ids": {
+   "igdb": "diecast",
+   "steam": "2443590"
+  },
+  "label_en": "Diecast",
+  "wikidata": "Q135080561"
  },
  {
   "ids": {
@@ -1229,5 +1283,21 @@
   },
   "label_en": "Code Tycoon",
   "wikidata": "Q141481561"
+ },
+ {
+  "ids": {
+   "igdb": "kumasama",
+   "steam": "4220370"
+  },
+  "label_en": "Kumasama",
+  "wikidata": "Q142314561"
+ },
+ {
+  "ids": {
+   "igdb": "blackjack-descent",
+   "steam": "4277790"
+  },
+  "label_en": "Blackjack Descent",
+  "wikidata": "Q142317561"
  }
 ]

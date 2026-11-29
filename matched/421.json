@@ -962,6 +962,14 @@
  },
  {
   "ids": {
+   "igdb": "magic-inn",
+   "steam": "2468630"
+  },
+  "label_en": "Magic Inn",
+  "wikidata": "Q135032421"
+ },
+ {
+  "ids": {
    "mobygames": "219806",
    "steam": "2529810"
   },
@@ -975,6 +983,14 @@
   },
   "label_en": "moci over it",
   "wikidata": "Q135044421"
+ },
+ {
+  "ids": {
+   "igdb": "rug-cleaning-simulator",
+   "steam": "2710530"
+  },
+  "label_en": "Rug Cleaning Simulator",
+  "wikidata": "Q135046421"
  },
  {
   "ids": {
@@ -1000,6 +1016,14 @@
   },
   "label_en": "Ostallian Core",
   "wikidata": "Q135051421"
+ },
+ {
+  "ids": {
+   "igdb": "extinction-rifts",
+   "steam": "2923200"
+  },
+  "label_en": "Extinction Rifts",
+  "wikidata": "Q135052421"
  },
  {
   "ids": {
@@ -1050,6 +1074,14 @@
  },
  {
   "ids": {
+   "igdb": "the-scouring",
+   "steam": "3338950"
+  },
+  "label_en": "The Scouring",
+  "wikidata": "Q135066421"
+ },
+ {
+  "ids": {
    "igdb": "gangs-of-neo-tokyo",
    "steam": "3380090"
   },
@@ -1063,6 +1095,14 @@
   },
   "label_en": "3 bullets",
   "wikidata": "Q135073421"
+ },
+ {
+  "ids": {
+   "igdb": "hold-dot-for-dot-humans",
+   "steam": "3478760"
+  },
+  "label_en": "HOLD.FOR.HUMANS",
+  "wikidata": "Q135074421"
  },
  {
   "ids": {
@@ -1159,5 +1199,21 @@
   },
   "label_en": "Swing of the Valkyries",
   "wikidata": "Q141481421"
+ },
+ {
+  "ids": {
+   "igdb": "the-fame-game-ii-la-heartbreaker",
+   "steam": "4870960"
+  },
+  "label_en": "The Fame Game II: L.A. Heartbreaker",
+  "wikidata": "Q142313421"
+ },
+ {
+  "ids": {
+   "igdb": "incident-mahjong",
+   "steam": "3205000"
+  },
+  "label_en": "Incident Mahjong",
+  "wikidata": "Q142317421"
  }
 ]

@@ -1212,10 +1212,34 @@
  },
  {
   "ids": {
+   "igdb": "new-face-on-the-block",
+   "steam": "3461060"
+  },
+  "label_en": "New Face On The Block",
+  "wikidata": "Q135073965"
+ },
+ {
+  "ids": {
    "steam": "3541050"
   },
   "label_en": "Draw in the tray 2",
   "wikidata": "Q135075965"
+ },
+ {
+  "ids": {
+   "igdb": "cosmic-tails",
+   "steam": "3621680"
+  },
+  "label_en": "Cosmic Tails",
+  "wikidata": "Q135077965"
+ },
+ {
+  "ids": {
+   "igdb": "napoleon-rule-of-iron",
+   "steam": "3715460"
+  },
+  "label_en": "NAPOLEON: RULE OF IRON",
+  "wikidata": "Q135079965"
  },
  {
   "ids": {
@@ -1263,5 +1287,37 @@
   },
   "label_en": "The Apothecary of Trubiz",
   "wikidata": "Q141817965"
+ },
+ {
+  "ids": {
+   "igdb": "notes-of-soul",
+   "steam": "991780"
+  },
+  "label_en": "Notes of Soul",
+  "wikidata": "Q142311965"
+ },
+ {
+  "ids": {
+   "igdb": "legends-of-wasteland",
+   "steam": "4007300"
+  },
+  "label_en": "Legends of Wasteland",
+  "wikidata": "Q142313965"
+ },
+ {
+  "ids": {
+   "igdb": "bastionos",
+   "steam": "4090270"
+  },
+  "label_en": "BastionOS",
+  "wikidata": "Q142315965"
+ },
+ {
+  "ids": {
+   "igdb": "sisters-curriculum",
+   "steam": "2865590"
+  },
+  "label_en": "Sister's Curriculum",
+  "wikidata": "Q142316965"
  }
 ]

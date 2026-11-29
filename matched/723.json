@@ -967,6 +967,14 @@
  },
  {
   "ids": {
+   "igdb": "christmas-smash",
+   "steam": "2308050"
+  },
+  "label_en": "Christmas Smash",
+  "wikidata": "Q135026723"
+ },
+ {
+  "ids": {
    "igdb": "the-last-explorer",
    "mobygames": "251512",
    "steam": "2378130"
@@ -1087,6 +1095,25 @@
  },
  {
   "ids": {
+   "igdb": "red-rogue-sea",
+   "steam": "3200220"
+  },
+  "label_en": "Red Rogue Sea",
+  "wikidata": "Q135061723"
+ },
+ {
+  "ids": {
+   "epic": "bee-simulator-the-hive-d5f48e",
+   "gog": "game/bee_simulator_the_hive",
+   "igdb": "bee-simulator-the-hive",
+   "mobygames": "248604",
+   "steam": "3348910"
+  },
+  "label_en": "Bee Simulator: The Hive",
+  "wikidata": "Q135066723"
+ },
+ {
+  "ids": {
    "igdb": "laundromat-manager-simulator",
    "steam": "3388340"
   },
@@ -1130,6 +1157,14 @@
   },
   "label_en": "Hurley The Hyrax",
   "wikidata": "Q135077723"
+ },
+ {
+  "ids": {
+   "igdb": "antyavan",
+   "steam": "3653870"
+  },
+  "label_en": "ANTYAVAN",
+  "wikidata": "Q135078723"
  },
  {
   "ids": {
@@ -1211,5 +1246,22 @@
   },
   "label_en": "Between Us: Reckoning",
   "wikidata": "Q141800723"
+ },
+ {
+  "ids": {
+   "epic": "everrail-2567bc",
+   "igdb": "everrail",
+   "steam": "4134600"
+  },
+  "label_en": "EverRail",
+  "wikidata": "Q142313723"
+ },
+ {
+  "ids": {
+   "igdb": "airport-antiterror",
+   "steam": "2992200"
+  },
+  "label_en": "Airport Antiterror",
+  "wikidata": "Q142316723"
  }
 ]

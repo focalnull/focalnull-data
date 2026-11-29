@@ -1175,6 +1175,14 @@
  },
  {
   "ids": {
+   "igdb": "golden-swirl",
+   "steam": "3353800"
+  },
+  "label_en": "Golden Swirl",
+  "wikidata": "Q135066877"
+ },
+ {
+  "ids": {
    "igdb": "moorhuhn-vr-blast",
    "steam": "3393370"
   },
@@ -1250,9 +1258,25 @@
  },
  {
   "ids": {
+   "igdb": "the-last-flight",
+   "steam": "3906460"
+  },
+  "label_en": "The Last Flight",
+  "wikidata": "Q141481877"
+ },
+ {
+  "ids": {
    "mobygames": "160004"
   },
   "label_en": "LEGO Fun to Build",
   "wikidata": "Q141571877"
+ },
+ {
+  "ids": {
+   "igdb": "sneaky-doggie",
+   "steam": "1446920"
+  },
+  "label_en": "Sneaky Doggie",
+  "wikidata": "Q142315877"
  }
 ]

@@ -1259,6 +1259,22 @@
  },
  {
   "ids": {
+   "igdb": "pestilence--1",
+   "steam": "3525940"
+  },
+  "label_en": "Pestilence",
+  "wikidata": "Q135075620"
+ },
+ {
+  "ids": {
+   "igdb": "icoptic-journey",
+   "steam": "3567600"
+  },
+  "label_en": "Icoptic Journey",
+  "wikidata": "Q135076620"
+ },
+ {
+  "ids": {
    "igdb": "putin-jigsaw",
    "steam": "3649990"
   },
@@ -1354,5 +1370,21 @@
   },
   "label_en": "Find Kittens 11: Dollhouse",
   "wikidata": "Q141481620"
+ },
+ {
+  "ids": {
+   "igdb": "leann-sins",
+   "steam": "3538880"
+  },
+  "label_en": "Leann sins",
+  "wikidata": "Q142313620"
+ },
+ {
+  "ids": {
+   "igdb": "winter-war-1939",
+   "steam": "1352680"
+  },
+  "label_en": "Winter War 1939",
+  "wikidata": "Q142316620"
  }
 ]

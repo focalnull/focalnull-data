@@ -1029,6 +1029,16 @@
  },
  {
   "ids": {
+   "igdb": "red-chaos-the-strict-order",
+   "mobygames": "248338",
+   "pcgamingwiki": "Red_Chaos:_The_Strict_Order",
+   "steam": "1934720"
+  },
+  "label_en": "Red Chaos - The Strict Order",
+  "wikidata": "Q135021804"
+ },
+ {
+  "ids": {
    "igdb": "bomberpet",
    "mobygames": "206681",
    "steam": "1747430"
@@ -1169,6 +1179,14 @@
  },
  {
   "ids": {
+   "igdb": "captured-2",
+   "steam": "3390880"
+  },
+  "label_en": "CAPTURED 2",
+  "wikidata": "Q135071804"
+ },
+ {
+  "ids": {
    "igdb": "bean-busy",
    "steam": "3424430"
   },
@@ -1188,6 +1206,14 @@
   },
   "label_en": "Your StepSister",
   "wikidata": "Q135077804"
+ },
+ {
+  "ids": {
+   "igdb": "gold-and-graves",
+   "steam": "3656680"
+  },
+  "label_en": "Gold and Graves",
+  "wikidata": "Q135078804"
  },
  {
   "ids": {
@@ -1246,5 +1272,29 @@
   },
   "label_en": "Zombocity",
   "wikidata": "Q141480804"
+ },
+ {
+  "ids": {
+   "igdb": "miseria--1",
+   "steam": "4563870"
+  },
+  "label_en": "Miseria",
+  "wikidata": "Q142313804"
+ },
+ {
+  "ids": {
+   "igdb": "dead-alliance",
+   "steam": "626200"
+  },
+  "label_en": "Dead Alliance",
+  "wikidata": "Q142316804"
+ },
+ {
+  "ids": {
+   "igdb": "neoditronix",
+   "steam": "3782120"
+  },
+  "label_en": "Neoditronix",
+  "wikidata": "Q142317804"
  }
 ]

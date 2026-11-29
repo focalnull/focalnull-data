@@ -1012,6 +1012,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "139307",
+   "igdb": "barbarian-saga-the-beastmaster",
+   "steam": "2459840"
+  },
+  "label_en": "Barbarian Saga: The Beastmaster",
+  "wikidata": "Q135032215"
+ },
+ {
+  "ids": {
    "igdb": "medieval-thief-vr",
    "steam": "2498170"
   },
@@ -1085,6 +1094,14 @@
  },
  {
   "ids": {
+   "igdb": "core-descent",
+   "steam": "2947110"
+  },
+  "label_en": "Core Descent",
+  "wikidata": "Q135053215"
+ },
+ {
+  "ids": {
    "igdb": "shadow-of-the-school",
    "steam": "2979110"
   },
@@ -1132,6 +1149,14 @@
   },
   "label_en": "Eldritch Survivors",
   "wikidata": "Q135063215"
+ },
+ {
+  "ids": {
+   "igdb": "silent-howl",
+   "steam": "3275000"
+  },
+  "label_en": "Silent Howl",
+  "wikidata": "Q135064215"
  },
  {
   "ids": {
@@ -1236,5 +1261,21 @@
   },
   "label_en": "Wanted",
   "wikidata": "Q141633215"
+ },
+ {
+  "ids": {
+   "igdb": "chipmatic",
+   "steam": "3780950"
+  },
+  "label_en": "Chipmatic",
+  "wikidata": "Q142316215"
+ },
+ {
+  "ids": {
+   "igdb": "wavecrashers",
+   "steam": "3664090"
+  },
+  "label_en": "Wavecrashers",
+  "wikidata": "Q142317215"
  }
 ]

@@ -792,6 +792,14 @@
  },
  {
   "ids": {
+   "igdb": "renown",
+   "steam": "1488310"
+  },
+  "label_en": "Renown",
+  "wikidata": "Q134995094"
+ },
+ {
+  "ids": {
    "igdb": "hexcross--1",
    "steam": "2127720"
   },
@@ -1243,5 +1251,21 @@
   },
   "label_en": "War Land TD",
   "wikidata": "Q141482094"
+ },
+ {
+  "ids": {
+   "igdb": "keep-on-mining-worlds",
+   "steam": "4286550"
+  },
+  "label_en": "Keep on Mining!: Worlds",
+  "wikidata": "Q142313094"
+ },
+ {
+  "ids": {
+   "igdb": "nympho-trainer",
+   "steam": "978720"
+  },
+  "label_en": "Nympho Trainer",
+  "wikidata": "Q142317094"
  }
 ]

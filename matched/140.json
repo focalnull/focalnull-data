@@ -868,6 +868,14 @@
  },
  {
   "ids": {
+   "igdb": "dyer-expedition",
+   "steam": "2179390"
+  },
+  "label_en": "Dyer Expedition",
+  "wikidata": "Q135015140"
+ },
+ {
+  "ids": {
    "igdb": "christmas-cats",
    "steam": "2228980"
   },
@@ -987,6 +995,15 @@
  },
  {
   "ids": {
+   "gog": "game/what_awaits_aleksey",
+   "igdb": "what-awaits-aleksey",
+   "steam": "2913610"
+  },
+  "label_en": "What Awaits, Aleksey?",
+  "wikidata": "Q135052140"
+ },
+ {
+  "ids": {
    "igdb": "dna-episode-5",
    "mobygames": "223215",
    "steam": "2944640"
@@ -1067,6 +1084,14 @@
  },
  {
   "ids": {
+   "igdb": "crypt-robbery",
+   "steam": "3362670"
+  },
+  "label_en": "Crypt Robbery",
+  "wikidata": "Q135067140"
+ },
+ {
+  "ids": {
    "steam": "3370510"
   },
   "label_en": "Artillery Tycoon",
@@ -1082,12 +1107,36 @@
  },
  {
   "ids": {
+   "igdb": "ghost-shock",
+   "steam": "3434300"
+  },
+  "label_en": "Ghost Shock",
+  "wikidata": "Q135073140"
+ },
+ {
+  "ids": {
    "howlongtobeat": "167859",
    "igdb": "triage--1",
    "steam": "3507500"
   },
   "label_en": "Triage",
   "wikidata": "Q135075140"
+ },
+ {
+  "ids": {
+   "igdb": "triumvora",
+   "steam": "3549120"
+  },
+  "label_en": "Triumvora",
+  "wikidata": "Q135076140"
+ },
+ {
+  "ids": {
+   "igdb": "america-against-ants",
+   "steam": "3629860"
+  },
+  "label_en": "America Against Ants",
+  "wikidata": "Q135078140"
  },
  {
   "ids": {
@@ -1119,6 +1168,15 @@
  },
  {
   "ids": {
+   "gog": "game/alphadia_iii",
+   "igdb": "alphadia-iii",
+   "steam": "3818380"
+  },
+  "label_en": "Alphadia III",
+  "wikidata": "Q141304140"
+ },
+ {
+  "ids": {
    "igdb": "the-carcass",
    "steam": "4315550"
   },
@@ -1139,5 +1197,29 @@
   },
   "label_en": "Ryn: And the Thread of Life",
   "wikidata": "Q142145140"
+ },
+ {
+  "ids": {
+   "igdb": "frenzy-retribution",
+   "steam": "1108560"
+  },
+  "label_en": "Frenzy Retribution",
+  "wikidata": "Q142313140"
+ },
+ {
+  "ids": {
+   "igdb": "pound-for-pound--1",
+   "steam": "4289560"
+  },
+  "label_en": "Pound for Pound",
+  "wikidata": "Q142316140"
+ },
+ {
+  "ids": {
+   "igdb": "pop-pachinko",
+   "steam": "4437370"
+  },
+  "label_en": "Pop! Pachinko",
+  "wikidata": "Q142317140"
  }
 ]

@@ -965,6 +965,14 @@
  },
  {
   "ids": {
+   "igdb": "the-bearer-and-the-last-flame",
+   "steam": "2566510"
+  },
+  "label_en": "The Bearer & The Last Flame",
+  "wikidata": "Q135042528"
+ },
+ {
+  "ids": {
    "igdb": "vtuber-manager",
    "steam": "2755230"
   },
@@ -1092,6 +1100,22 @@
  },
  {
   "ids": {
+   "igdb": "screen-boy",
+   "steam": "3690980"
+  },
+  "label_en": "Screen Boy",
+  "wikidata": "Q135079528"
+ },
+ {
+  "ids": {
+   "igdb": "zix",
+   "steam": "635700"
+  },
+  "label_en": "ZIX",
+  "wikidata": "Q135080528"
+ },
+ {
+  "ids": {
    "igdb": "pierrot-a-la-mode",
    "steam": "3074380"
   },
@@ -1131,5 +1155,21 @@
   },
   "label_en": "Zwamman",
   "wikidata": "Q141481528"
+ },
+ {
+  "ids": {
+   "igdb": "2025-mosaic-retrospective",
+   "steam": "4266120"
+  },
+  "label_en": "2025: Mosaic Retrospective",
+  "wikidata": "Q142313528"
+ },
+ {
+  "ids": {
+   "igdb": "idle-fairy-fantasy",
+   "steam": "2875090"
+  },
+  "label_en": "Idle Fairy Fantasy",
+  "wikidata": "Q142317528"
  }
 ]

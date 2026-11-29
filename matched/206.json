@@ -901,6 +901,14 @@
  },
  {
   "ids": {
+   "igdb": "dreadmist",
+   "steam": "2285190"
+  },
+  "label_en": "DreadMist",
+  "wikidata": "Q135026206"
+ },
+ {
+  "ids": {
    "igdb": "mortanis-prisoners",
    "steam": "2354120"
   },
@@ -1087,6 +1095,14 @@
  },
  {
   "ids": {
+   "igdb": "the-18th-attic",
+   "steam": "3403660"
+  },
+  "label_en": "The 18th Attic - Paranormal Anomaly Hunting Game",
+  "wikidata": "Q135072206"
+ },
+ {
+  "ids": {
    "igdb": "expedition-chronicles",
    "steam": "3470250"
   },
@@ -1162,5 +1178,21 @@
   },
   "label_en": "Fearwoods",
   "wikidata": "Q141481206"
+ },
+ {
+  "ids": {
+   "igdb": "red-masked-ronin-desires-and-shadows",
+   "steam": "3906260"
+  },
+  "label_en": "Red Masked Ronin: Desires and Shadows",
+  "wikidata": "Q142314206"
+ },
+ {
+  "ids": {
+   "igdb": "magebuster-amorous-augury",
+   "steam": "956600"
+  },
+  "label_en": "Magebuster: Amorous Augury",
+  "wikidata": "Q142317206"
  }
 ]

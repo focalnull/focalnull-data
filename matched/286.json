@@ -831,6 +831,14 @@
  },
  {
   "ids": {
+   "igdb": "tatari",
+   "steam": "1847420"
+  },
+  "label_en": "Tatari",
+  "wikidata": "Q135020286"
+ },
+ {
+  "ids": {
    "igdb": "half-built-casino",
    "steam": "1907990"
   },
@@ -852,6 +860,14 @@
   },
   "label_en": "Wastelan Wars",
   "wikidata": "Q135026286"
+ },
+ {
+  "ids": {
+   "igdb": "blind-bullet",
+   "steam": "2425320"
+  },
+  "label_en": "Blind Bullet",
+  "wikidata": "Q135031286"
  },
  {
   "ids": {
@@ -949,6 +965,14 @@
   },
   "label_en": "Lalli",
   "wikidata": "Q135056286"
+ },
+ {
+  "ids": {
+   "igdb": "rip-party",
+   "steam": "3069360"
+  },
+  "label_en": "RIP Party",
+  "wikidata": "Q135057286"
  },
  {
   "ids": {
@@ -1167,5 +1191,21 @@
   },
   "label_en": "Vexcell",
   "wikidata": "Q141480286"
+ },
+ {
+  "ids": {
+   "igdb": "farm-to-table",
+   "steam": "3582250"
+  },
+  "label_en": "Farm to Table",
+  "wikidata": "Q142313286"
+ },
+ {
+  "ids": {
+   "igdb": "dealers-dice",
+   "steam": "4843710"
+  },
+  "label_en": "Dealer's Dice",
+  "wikidata": "Q142317286"
  }
 ]

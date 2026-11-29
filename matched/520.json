@@ -790,6 +790,14 @@
  },
  {
   "ids": {
+   "igdb": "captain-soda",
+   "steam": "1862950"
+  },
+  "label_en": "Captain Soda",
+  "wikidata": "Q135020520"
+ },
+ {
+  "ids": {
    "howlongtobeat": "140215",
    "igdb": "coral-cove",
    "mobygames": "208015",
@@ -830,6 +838,14 @@
   },
   "label_en": "The Shaman's Ark",
   "wikidata": "Q135031520"
+ },
+ {
+  "ids": {
+   "igdb": "neon-runner",
+   "steam": "2471910"
+  },
+  "label_en": "Neon Runner",
+  "wikidata": "Q135032520"
  },
  {
   "ids": {
@@ -971,10 +987,35 @@
  },
  {
   "ids": {
+   "igdb": "gravity-storm-first-mission",
+   "steam": "3482870"
+  },
+  "label_en": "Gravity Storm - First Mission",
+  "wikidata": "Q135074520"
+ },
+ {
+  "ids": {
    "steam": "3521930"
   },
   "label_en": "Dream Cleaners",
   "wikidata": "Q135075520"
+ },
+ {
+  "ids": {
+   "igdb": "junkyard-fury-3",
+   "steam": "3646210"
+  },
+  "label_en": "Junkyard Fury 3",
+  "wikidata": "Q135078520"
+ },
+ {
+  "ids": {
+   "igdb": "warped-reality",
+   "pcgamingwiki": "Warped_Reality",
+   "steam": "604030"
+  },
+  "label_en": "Warped Reality",
+  "wikidata": "Q135080520"
  },
  {
   "ids": {
@@ -1057,5 +1098,13 @@
   },
   "label_en": "Jono",
   "wikidata": "Q141979520"
+ },
+ {
+  "ids": {
+   "igdb": "dancing-girl",
+   "steam": "1100970"
+  },
+  "label_en": "Dancing Girl",
+  "wikidata": "Q142313520"
  }
 ]

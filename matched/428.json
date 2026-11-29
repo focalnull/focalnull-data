@@ -1180,6 +1180,22 @@
  },
  {
   "ids": {
+   "igdb": "red-rocket-defencism",
+   "steam": "2854440"
+  },
+  "label_en": "Red Rocket Defencism",
+  "wikidata": "Q135050428"
+ },
+ {
+  "ids": {
+   "igdb": "burden-of-truth",
+   "steam": "2923050"
+  },
+  "label_en": "Burden of Truth",
+  "wikidata": "Q135052428"
+ },
+ {
+  "ids": {
    "howlongtobeat": "161628",
    "igdb": "sodablood",
    "steam": "2954030"
@@ -1205,6 +1221,14 @@
  },
  {
   "ids": {
+   "igdb": "signs-of-life--1",
+   "steam": "3102740"
+  },
+  "label_en": "Signs Of Life - Part One",
+  "wikidata": "Q135058428"
+ },
+ {
+  "ids": {
    "igdb": "pocket-garden",
    "steam": "3161430"
   },
@@ -1221,11 +1245,35 @@
  },
  {
   "ids": {
+   "igdb": "spark-quest",
+   "steam": "3443330"
+  },
+  "label_en": "Spark Quest",
+  "wikidata": "Q135073428"
+ },
+ {
+  "ids": {
+   "igdb": "holy-hoop",
+   "steam": "3479160"
+  },
+  "label_en": "Holy Hoop",
+  "wikidata": "Q135074428"
+ },
+ {
+  "ids": {
    "igdb": "dad-left-me-in-the-car",
    "steam": "3687450"
   },
   "label_en": "Dad left me in the car",
   "wikidata": "Q135079428"
+ },
+ {
+  "ids": {
+   "igdb": "tower-tactics-ii",
+   "steam": "3749130"
+  },
+  "label_en": "Tower Tactics 2",
+  "wikidata": "Q135080428"
  },
  {
   "ids": {
@@ -1254,5 +1302,13 @@
   },
   "label_en": "Cats and Seek: Zoo",
   "wikidata": "Q141480428"
+ },
+ {
+  "ids": {
+   "igdb": "priceless-return",
+   "steam": "4357350"
+  },
+  "label_en": "Priceless Return",
+  "wikidata": "Q142317428"
  }
 ]

@@ -1013,6 +1013,14 @@
  },
  {
   "ids": {
+   "igdb": "vs-rage",
+   "steam": "2167530"
+  },
+  "label_en": "V's Rage",
+  "wikidata": "Q135014868"
+ },
+ {
+  "ids": {
    "igdb": "efpiyes",
    "steam": "2215460"
   },
@@ -1116,6 +1124,32 @@
  },
  {
   "ids": {
+   "epic": "seafarer-the-ship-sim-bbbc39",
+   "igdb": "seafarer-the-ship-sim",
+   "pcgamingwiki": "Seafarer:_The_Ship_Sim",
+   "steam": "2582140"
+  },
+  "label_en": "Seafarer: The Ship Sim",
+  "wikidata": "Q135042868"
+ },
+ {
+  "ids": {
+   "igdb": "the-eastern-sacrifice",
+   "steam": "2660330"
+  },
+  "label_en": "The Eastern Sacrifice",
+  "wikidata": "Q135044868"
+ },
+ {
+  "ids": {
+   "igdb": "dr-albs-prodigy",
+   "steam": "2727890"
+  },
+  "label_en": "Dr. Alb's Prodigy",
+  "wikidata": "Q135046868"
+ },
+ {
+  "ids": {
    "igdb": "chicago-project",
    "steam": "2766650"
   },
@@ -1138,6 +1172,15 @@
   },
   "label_en": "Milky Way TD SURVIVORS AUTOBATTLER RTS",
   "wikidata": "Q135049868"
+ },
+ {
+  "ids": {
+   "igdb": "decktamer",
+   "pcgamingwiki": "Decktamer",
+   "steam": "2870340"
+  },
+  "label_en": "Decktamer",
+  "wikidata": "Q135050868"
  },
  {
   "ids": {
@@ -1206,6 +1249,14 @@
  },
  {
   "ids": {
+   "igdb": "vaca-bullet",
+   "steam": "3262990"
+  },
+  "label_en": "Vaca Bullet",
+  "wikidata": "Q135063868"
+ },
+ {
+  "ids": {
    "howlongtobeat": "163860",
    "igdb": "legends-bmx",
    "mobygames": "235694",
@@ -1260,6 +1311,22 @@
   },
   "label_en": "YUKOMON",
   "wikidata": "Q135075868"
+ },
+ {
+  "ids": {
+   "igdb": "clean-start",
+   "steam": "3577020"
+  },
+  "label_en": "Poof! Cleaning Services",
+  "wikidata": "Q135076868"
+ },
+ {
+  "ids": {
+   "igdb": "my-card-is-better-than-your-card",
+   "steam": "3617620"
+  },
+  "label_en": "My Card Is Better Than Your Card!",
+  "wikidata": "Q135077868"
  },
  {
   "ids": {
@@ -1329,5 +1396,21 @@
   },
   "label_en": "101 Dogs Hidden in New Delhi",
   "wikidata": "Q141481868"
+ },
+ {
+  "ids": {
+   "igdb": "photos",
+   "steam": "1204560"
+  },
+  "label_en": "Photos",
+  "wikidata": "Q142315868"
+ },
+ {
+  "ids": {
+   "igdb": "bright-tracer",
+   "steam": "2253460"
+  },
+  "label_en": "Bright Tracer",
+  "wikidata": "Q142316868"
  }
 ]

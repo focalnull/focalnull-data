@@ -858,6 +858,14 @@
  },
  {
   "ids": {
+   "igdb": "escape-from-mental-hospital",
+   "steam": "3577140"
+  },
+  "label_en": "Escape from Mental Hospital",
+  "wikidata": "Q134965537"
+ },
+ {
+  "ids": {
    "igdb": "madcowballs2",
    "pcgamingwiki": "MadCowBalls2",
    "steam": "1077680"
@@ -998,6 +1006,14 @@
  },
  {
   "ids": {
+   "igdb": "gaze-of-dread",
+   "steam": "2678330"
+  },
+  "label_en": "Gaze of Dread",
+  "wikidata": "Q135045537"
+ },
+ {
+  "ids": {
    "igdb": "autobus-park-sim",
    "steam": "2715640"
   },
@@ -1037,6 +1053,14 @@
   },
   "label_en": "Rock Boshers DX: Directors Cut",
   "wikidata": "Q135054537"
+ },
+ {
+  "ids": {
+   "igdb": "bunny-space-odyssey-flophop",
+   "steam": "3013500"
+  },
+  "label_en": "Bunny Space Odyssey: FlopHop",
+  "wikidata": "Q135055537"
  },
  {
   "ids": {
@@ -1097,6 +1121,14 @@
  },
  {
   "ids": {
+   "igdb": "repeater",
+   "steam": "3283860"
+  },
+  "label_en": "REPEATER",
+  "wikidata": "Q135064537"
+ },
+ {
+  "ids": {
    "igdb": "maskared",
    "steam": "3312300"
   },
@@ -1128,6 +1160,14 @@
  },
  {
   "ids": {
+   "igdb": "goth-clicker",
+   "steam": "3446310"
+  },
+  "label_en": "Goth Clicker",
+  "wikidata": "Q135073537"
+ },
+ {
+  "ids": {
    "igdb": "ultra-bravo-rpg",
    "steam": "3522290"
   },
@@ -1141,6 +1181,14 @@
   },
   "label_en": "We Bowling?!",
   "wikidata": "Q135076537"
+ },
+ {
+  "ids": {
+   "igdb": "dungeon-with-girl",
+   "steam": "3603530"
+  },
+  "label_en": "Dungeon with Girl",
+  "wikidata": "Q135077537"
  },
  {
   "ids": {
@@ -1206,5 +1254,21 @@
   },
   "label_en": "Fading Five",
   "wikidata": "Q141481537"
+ },
+ {
+  "ids": {
+   "igdb": "logic-bombs",
+   "steam": "3816700"
+  },
+  "label_en": "Logic Bombs",
+  "wikidata": "Q142313537"
+ },
+ {
+  "ids": {
+   "igdb": "poolscape",
+   "steam": "4189480"
+  },
+  "label_en": "Poolscape",
+  "wikidata": "Q142317537"
  }
 ]

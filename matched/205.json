@@ -1063,6 +1063,14 @@
  },
  {
   "ids": {
+   "igdb": "queen-of-the-hill",
+   "steam": "2946810"
+  },
+  "label_en": "Queen Of The Hill",
+  "wikidata": "Q135053205"
+ },
+ {
+  "ids": {
    "igdb": "the-lodge--1",
    "mobygames": "224566",
    "steam": "2978740"
@@ -1135,11 +1143,35 @@
  },
  {
   "ids": {
+   "igdb": "the-backrooms-liminalphobia",
+   "steam": "3372990"
+  },
+  "label_en": "The Backrooms: Liminalphobia",
+  "wikidata": "Q135071205"
+ },
+ {
+  "ids": {
    "igdb": "the-stick-figure-game",
    "steam": "3403780"
   },
   "label_en": "The Stick Figure Game",
   "wikidata": "Q135072205"
+ },
+ {
+  "ids": {
+   "igdb": "no-other-alchemists-here",
+   "steam": "3436650"
+  },
+  "label_en": "No Other Alchemists Here",
+  "wikidata": "Q135073205"
+ },
+ {
+  "ids": {
+   "igdb": "rainbow-legends",
+   "steam": "3470370"
+  },
+  "label_en": "PixelHero: Rainbow Legend",
+  "wikidata": "Q135074205"
  },
  {
   "ids": {
@@ -1164,6 +1196,30 @@
   },
   "label_en": "DVD Store Simulator",
   "wikidata": "Q135077205"
+ },
+ {
+  "ids": {
+   "igdb": "mechaconda",
+   "steam": "3632670"
+  },
+  "label_en": "Mechaconda",
+  "wikidata": "Q135078205"
+ },
+ {
+  "ids": {
+   "igdb": "mark-of-cain",
+   "steam": "3677070"
+  },
+  "label_en": "Mark of Cain",
+  "wikidata": "Q135079205"
+ },
+ {
+  "ids": {
+   "igdb": "the-high-tower",
+   "steam": "3728540"
+  },
+  "label_en": "The High Tower",
+  "wikidata": "Q135080205"
  },
  {
   "ids": {
@@ -1202,5 +1258,13 @@
  },
  {
   "wikidata": "Q140935205"
+ },
+ {
+  "ids": {
+   "igdb": "luckyest",
+   "steam": "3803930"
+  },
+  "label_en": "Luckyest",
+  "wikidata": "Q142314205"
  }
 ]

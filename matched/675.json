@@ -907,6 +907,14 @@
  },
  {
   "ids": {
+   "igdb": "territory-control-2",
+   "steam": "690290"
+  },
+  "label_en": "Territory Control 2",
+  "wikidata": "Q134965675"
+ },
+ {
+  "ids": {
    "igdb": "project-rtd-random-tower-defense-vr",
    "mobygames": "218375",
    "steam": "1286370"
@@ -1007,6 +1015,15 @@
  },
  {
   "ids": {
+   "igdb": "fallen-down",
+   "pcgamingwiki": "Fallen_Down",
+   "steam": "2614280"
+  },
+  "label_en": "Fallen Down",
+  "wikidata": "Q135043675"
+ },
+ {
+  "ids": {
    "igdb": "karos-classic",
    "steam": "2720700"
   },
@@ -1089,6 +1106,14 @@
  },
  {
   "ids": {
+   "igdb": "cat-gladiator",
+   "steam": "3347200"
+  },
+  "label_en": "Cat Gladiator",
+  "wikidata": "Q135066675"
+ },
+ {
+  "ids": {
    "igdb": "jumping-henry",
    "steam": "3387150"
   },
@@ -1112,6 +1137,15 @@
   },
   "label_en": "King's Legacy: A Crown Divided Collector's Edition",
   "wikidata": "Q135073675"
+ },
+ {
+  "ids": {
+   "epic": "unmourned-7c2b7d",
+   "igdb": "unmourned",
+   "steam": "3528970"
+  },
+  "label_en": "Unmourned",
+  "wikidata": "Q135075675"
  },
  {
   "ids": {
@@ -1221,5 +1255,21 @@
  {
   "label_en": "Nailball Goal",
   "wikidata": "Q141918675"
+ },
+ {
+  "ids": {
+   "igdb": "tailor-simulator",
+   "steam": "3484750"
+  },
+  "label_en": "Tailor Simulator",
+  "wikidata": "Q142313675"
+ },
+ {
+  "ids": {
+   "igdb": "cozy-farm-tidy-up",
+   "steam": "5220090"
+  },
+  "label_en": "Cozy Farm: Tidy Up!",
+  "wikidata": "Q142316675"
  }
 ]

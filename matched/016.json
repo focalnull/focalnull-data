@@ -1023,6 +1023,22 @@
  },
  {
   "ids": {
+   "igdb": "desolation-seed",
+   "steam": "1818470"
+  },
+  "label_en": "Desolation Seed",
+  "wikidata": "Q135025016"
+ },
+ {
+  "ids": {
+   "igdb": "junktok-paranormal-investigators-challenge",
+   "steam": "2276810"
+  },
+  "label_en": "Paranormal Investigators",
+  "wikidata": "Q135026016"
+ },
+ {
+  "ids": {
    "igdb": "daydreamy",
    "steam": "2350770"
   },
@@ -1097,6 +1113,14 @@
   },
   "label_en": "Rockhopper",
   "wikidata": "Q135050016"
+ },
+ {
+  "ids": {
+   "igdb": "rusted-awakening",
+   "steam": "2874490"
+  },
+  "label_en": "Rusted Awakening",
+  "wikidata": "Q135051016"
  },
  {
   "ids": {
@@ -1207,6 +1231,14 @@
  },
  {
   "ids": {
+   "igdb": "heir-to-the-queen",
+   "steam": "3543440"
+  },
+  "label_en": "Heir to the Queen",
+  "wikidata": "Q135076016"
+ },
+ {
+  "ids": {
    "igdb": "versetender",
    "steam": "3583120"
   },
@@ -1219,6 +1251,14 @@
   },
   "label_en": "The Runics",
   "wikidata": "Q135078016"
+ },
+ {
+  "ids": {
+   "igdb": "rgb-glitchgazer",
+   "steam": "3668550"
+  },
+  "label_en": "RGB GlitchGazer",
+  "wikidata": "Q135079016"
  },
  {
   "ids": {
@@ -1267,6 +1307,14 @@
   },
   "label_en": "Under a Tree with Cherry Blossoms: Love with One's Back",
   "wikidata": "Q141480016"
+ },
+ {
+  "ids": {
+   "igdb": "im-a-wizard-but-i-dig",
+   "steam": "3471290"
+  },
+  "label_en": "I’m a Wizard, But I Dig",
+  "wikidata": "Q141481016"
  },
  {
   "label_en": "Tokimeki Card Paradise: Koi no Royal Straight Flush",

@@ -407,6 +407,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "139314",
+   "igdb": "reknum-fantasy-of-dreams",
+   "mobygames": "191565",
+   "steam": "1582760"
+  },
+  "label_en": "Reknum Fantasy of Dreams",
+  "wikidata": "Q115275043"
+ },
+ {
+  "ids": {
    "howlongtobeat": "142425",
    "igdb": "the-end-is-nahual-if-i-may-say-so",
    "steam": "2161110"
@@ -1045,6 +1055,14 @@
  },
  {
   "ids": {
+   "igdb": "norberts-diary",
+   "steam": "3092640"
+  },
+  "label_en": "Norbert's Diary",
+  "wikidata": "Q135058043"
+ },
+ {
+  "ids": {
    "igdb": "the-end-of-gameplay",
    "steam": "3120040"
   },
@@ -1223,5 +1241,21 @@
   },
   "label_en": "Hotel Empire: Check Inn",
   "wikidata": "Q141482043"
+ },
+ {
+  "ids": {
+   "igdb": "proud-to-love",
+   "steam": "2744150"
+  },
+  "label_en": "Proud To Love",
+  "wikidata": "Q142314043"
+ },
+ {
+  "ids": {
+   "igdb": "randomice",
+   "steam": "2835650"
+  },
+  "label_en": "Randomice",
+  "wikidata": "Q142317043"
  }
 ]

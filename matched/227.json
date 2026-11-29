@@ -783,6 +783,14 @@
  },
  {
   "ids": {
+   "igdb": "dixotomia",
+   "steam": "1367710"
+  },
+  "label_en": "Dixotomia",
+  "wikidata": "Q134981227"
+ },
+ {
+  "ids": {
    "igdb": "stringtropy",
    "steam": "1415840"
   },
@@ -986,11 +994,27 @@
  },
  {
   "ids": {
+   "igdb": "this-be-mutiny",
+   "steam": "3067160"
+  },
+  "label_en": "This Be Mutiny",
+  "wikidata": "Q135057227"
+ },
+ {
+  "ids": {
    "igdb": "voidstepper",
    "steam": "3096950"
   },
   "label_en": "Voidstepper",
   "wikidata": "Q135058227"
+ },
+ {
+  "ids": {
+   "igdb": "quest-of-the-hero",
+   "steam": "3185230"
+  },
+  "label_en": "Quest of the Hero",
+  "wikidata": "Q135061227"
  },
  {
   "ids": {
@@ -1002,10 +1026,26 @@
  },
  {
   "ids": {
+   "igdb": "five-mysterious-murders",
+   "steam": "3275460"
+  },
+  "label_en": "Five Mysterious Murders - Part 2",
+  "wikidata": "Q135064227"
+ },
+ {
+  "ids": {
    "steam": "3334190"
   },
   "label_en": "Thinking Inside The Box",
   "wikidata": "Q135066227"
+ },
+ {
+  "ids": {
+   "igdb": "cosmic-star-lounge",
+   "steam": "3365420"
+  },
+  "label_en": "Cosmic Star Lounge",
+  "wikidata": "Q135067227"
  },
  {
   "ids": {
@@ -1031,6 +1071,14 @@
   },
   "label_en": "The Storied Sword",
   "wikidata": "Q135074227"
+ },
+ {
+  "ids": {
+   "igdb": "momochans-brain-is-so-crazy",
+   "steam": "3552600"
+  },
+  "label_en": "Momochan's brain is so crazy!",
+  "wikidata": "Q135076227"
  },
  {
   "ids": {
@@ -1075,6 +1123,15 @@
  },
  {
   "ids": {
+   "igdb": "chained-wheels",
+   "metacritic": "chained-wheels",
+   "steam": "4243690"
+  },
+  "label_en": "Chained Wheels",
+  "wikidata": "Q138609227"
+ },
+ {
+  "ids": {
    "igdb": "core-licht"
   },
   "label_en": "Core: Licht",
@@ -1103,5 +1160,29 @@
   },
   "label_en": "Banana Nababa",
   "wikidata": "Q141547227"
+ },
+ {
+  "ids": {
+   "igdb": "evolve-or-die",
+   "steam": "3683850"
+  },
+  "label_en": "Evolve or Die",
+  "wikidata": "Q142314227"
+ },
+ {
+  "ids": {
+   "igdb": "hypnophobia-from-your-shadow",
+   "steam": "4458830"
+  },
+  "label_en": "Hypnophobia; From Your Shadow",
+  "wikidata": "Q142316227"
+ },
+ {
+  "ids": {
+   "igdb": "flick",
+   "steam": "4450660"
+  },
+  "label_en": "Flick",
+  "wikidata": "Q142317227"
  }
 ]

@@ -811,6 +811,16 @@
  },
  {
   "ids": {
+   "igdb": "in-the-black",
+   "mobygames": "85948",
+   "pcgamingwiki": "In_The_Black",
+   "steam": "380110"
+  },
+  "label_en": "In The Black",
+  "wikidata": "Q134967200"
+ },
+ {
+  "ids": {
    "epic": "saviors-of-sapphire-wings-and-strangers-of-sword-city-revisited",
    "howlongtobeat": "81771",
    "igdb": "saviors-of-sapphire-wings-slash-stranger-of-sword-city-revisited",
@@ -922,6 +932,14 @@
   },
   "label_en": "Earth's Greatest Defender",
   "wikidata": "Q135027200"
+ },
+ {
+  "ids": {
+   "igdb": "sublime-element",
+   "steam": "2421020"
+  },
+  "label_en": "Sublime element",
+  "wikidata": "Q135031200"
  },
  {
   "ids": {
@@ -1041,6 +1059,14 @@
  },
  {
   "ids": {
+   "igdb": "unbound-eternity",
+   "steam": "3274090"
+  },
+  "label_en": "Unbound Eternity",
+  "wikidata": "Q135064200"
+ },
+ {
+  "ids": {
    "igdb": "maid-for-my-master",
    "mobygames": "243854",
    "steam": "3364490"
@@ -1068,6 +1094,14 @@
   },
   "label_en": "SauteorFaute",
   "wikidata": "Q135077200"
+ },
+ {
+  "ids": {
+   "igdb": "i-commissioned-some-snails-5",
+   "steam": "3728040"
+  },
+  "label_en": "I commissioned some snails 5",
+  "wikidata": "Q135080200"
  },
  {
   "ids": {

@@ -934,6 +934,15 @@
  },
  {
   "ids": {
+   "epic": "entropic-decay-e91078",
+   "igdb": "entropic-decay",
+   "steam": "1786720"
+  },
+  "label_en": "Entropic Decay",
+  "wikidata": "Q135024446"
+ },
+ {
+  "ids": {
    "steam": "2252190"
   },
   "label_en": "KoreanWarMemorial",
@@ -990,11 +999,35 @@
  },
  {
   "ids": {
+   "igdb": "adventurers-gambit-dungeons-of-fortune",
+   "steam": "2603930"
+  },
+  "label_en": "Adventurer's Gambit: Dungeons of Fortune",
+  "wikidata": "Q135043446"
+ },
+ {
+  "ids": {
    "igdb": "quirkbound",
    "steam": "2711300"
   },
   "label_en": "Quirkbound",
   "wikidata": "Q135046446"
+ },
+ {
+  "ids": {
+   "igdb": "arsonate",
+   "steam": "2822980"
+  },
+  "label_en": "ARSONATE",
+  "wikidata": "Q135049446"
+ },
+ {
+  "ids": {
+   "igdb": "echoes-in-the-deep-a-fateforge-tale",
+   "steam": "2855390"
+  },
+  "label_en": "Echoes in the Deep - A Fateforge Tale",
+  "wikidata": "Q135050446"
  },
  {
   "ids": {
@@ -1046,6 +1079,14 @@
  },
  {
   "ids": {
+   "igdb": "shoestrings-story",
+   "steam": "3380620"
+  },
+  "label_en": "Shoestrings Story",
+  "wikidata": "Q135071446"
+ },
+ {
+  "ids": {
    "igdb": "metal-savior-black",
    "steam": "3412530"
   },
@@ -1054,11 +1095,35 @@
  },
  {
   "ids": {
+   "igdb": "isekai-mining-defense",
+   "steam": "3518990"
+  },
+  "label_en": "NAD",
+  "wikidata": "Q135075446"
+ },
+ {
+  "ids": {
+   "igdb": "playing-house",
+   "steam": "3560990"
+  },
+  "label_en": "Playing House",
+  "wikidata": "Q135076446"
+ },
+ {
+  "ids": {
    "igdb": "mochiko-the-samurai",
    "steam": "3600160"
   },
   "label_en": "Mochiko The Samurai",
   "wikidata": "Q135077446"
+ },
+ {
+  "ids": {
+   "igdb": "anime-fart-simulator",
+   "steam": "3643630"
+  },
+  "label_en": "Anime Fart Simulator",
+  "wikidata": "Q135078446"
  },
  {
   "ids": {
@@ -1145,5 +1210,21 @@
   },
   "label_en": "Backrooms Maze 2D",
   "wikidata": "Q141480446"
+ },
+ {
+  "ids": {
+   "igdb": "come-out-cat",
+   "steam": "3930300"
+  },
+  "label_en": "Come Out, Cat",
+  "wikidata": "Q142313446"
+ },
+ {
+  "ids": {
+   "igdb": "yoglabs-testing-initiative",
+   "steam": "3962400"
+  },
+  "label_en": "YogLabs: Testing Initiative",
+  "wikidata": "Q142317446"
  }
 ]

@@ -849,6 +849,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "120351",
+   "igdb": "medic-pacific-war",
+   "steam": "1281640"
+  },
+  "label_en": "Medic: Pacific War",
+  "wikidata": "Q134968634"
+ },
+ {
+  "ids": {
    "howlongtobeat": "92881",
    "igdb": "stack-defense",
    "steam": "1466300"
@@ -906,6 +915,15 @@
   },
   "label_en": "Dessert Tank: The Saga of Hansel and Gretel Prologue",
   "wikidata": "Q135023634"
+ },
+ {
+  "ids": {
+   "epic": "ggparty-ecf203",
+   "igdb": "gg-party",
+   "steam": "1796340"
+  },
+  "label_en": "GG-Party",
+  "wikidata": "Q135024634"
  },
  {
   "ids": {
@@ -1112,6 +1130,14 @@
  },
  {
   "ids": {
+   "igdb": "dungeon-warfare-iii",
+   "steam": "3419220"
+  },
+  "label_en": "Dungeon Warfare 3",
+  "wikidata": "Q135072634"
+ },
+ {
+  "ids": {
    "igdb": "inspoquest",
    "steam": "3449390"
   },
@@ -1125,6 +1151,14 @@
   },
   "label_en": "Frontiers Reach : Battlespace",
   "wikidata": "Q135075634"
+ },
+ {
+  "ids": {
+   "igdb": "aau-black-site",
+   "steam": "3607440"
+  },
+  "label_en": "A.A.U.",
+  "wikidata": "Q135077634"
  },
  {
   "ids": {

@@ -172,6 +172,13 @@
  },
  {
   "ids": {
+   "mobygames": "251265"
+  },
+  "label_en": "Susume! Taisen Puzzle-dama",
+  "wikidata": "Q9080755"
+ },
+ {
+  "ids": {
    "igdb": "kono-hareta-sora-no-shita-de",
    "mobygames": "60108"
   },
@@ -813,7 +820,8 @@
   "enwiki": "Sprinkle Islands",
   "ids": {
    "howlongtobeat": "130390",
-   "igdb": "sprinkle-islands"
+   "igdb": "sprinkle-islands",
+   "mobygames": "231524"
   },
   "label_en": "Sprinkle Islands",
   "wikidata": "Q126034755"
@@ -884,6 +892,14 @@
  },
  {
   "ids": {
+   "igdb": "baseless",
+   "steam": "1129260"
+  },
+  "label_en": "Baseless",
+  "wikidata": "Q134967755"
+ },
+ {
+  "ids": {
    "igdb": "experimental",
    "steam": "1498440"
   },
@@ -913,6 +929,14 @@
   },
   "label_en": "3D Chess Q14",
   "wikidata": "Q135018755"
+ },
+ {
+  "ids": {
+   "igdb": "high-school-dirty-secrets",
+   "steam": "2115490"
+  },
+  "label_en": "High School Dirty Secrets",
+  "wikidata": "Q135019755"
  },
  {
   "ids": {
@@ -1139,6 +1163,14 @@
  },
  {
   "ids": {
+   "igdb": "bot-colony-redux",
+   "steam": "3613080"
+  },
+  "label_en": "Bot Colony _redux",
+  "wikidata": "Q135077755"
+ },
+ {
+  "ids": {
    "howlongtobeat": "168650",
    "igdb": "stick-and-stack",
    "steam": "3655080"
@@ -1220,10 +1252,26 @@
  },
  {
   "ids": {
+   "igdb": "100-cafe-cats",
+   "steam": "4118430"
+  },
+  "label_en": "100 Cafe Cats",
+  "wikidata": "Q141480755"
+ },
+ {
+  "ids": {
    "igdb": "sex-sin-and-rocknroll",
    "steam": "4280130"
   },
   "label_en": "Sex, Sin & Rock'N'Roll",
   "wikidata": "Q141481755"
+ },
+ {
+  "ids": {
+   "igdb": "all-about-luck",
+   "steam": "4209240"
+  },
+  "label_en": "All About Luck",
+  "wikidata": "Q142316755"
  }
 ]

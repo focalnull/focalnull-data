@@ -1290,6 +1290,14 @@
  },
  {
   "ids": {
+   "igdb": "lakelady",
+   "steam": "3111010"
+  },
+  "label_en": "LakeLady",
+  "wikidata": "Q135058758"
+ },
+ {
+  "ids": {
    "igdb": "clash-of-swords-and-beams",
    "mobygames": "234916",
    "steam": "3142890"
@@ -1389,6 +1397,14 @@
  },
  {
   "ids": {
+   "igdb": "quadrofriend",
+   "steam": "3516740"
+  },
+  "label_en": "Quadrofriend",
+  "wikidata": "Q135081758"
+ },
+ {
+  "ids": {
    "igdb": "terraforge",
    "steam": "2452900"
   },
@@ -1452,5 +1468,13 @@
   },
   "label_en": "Bob's World",
   "wikidata": "Q141732758"
+ },
+ {
+  "ids": {
+   "igdb": "minnano-gensokyo-single",
+   "steam": "1223020"
+  },
+  "label_en": "Minnano Gensokyo Single",
+  "wikidata": "Q142316758"
  }
 ]

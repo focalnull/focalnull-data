@@ -1093,6 +1093,14 @@
  },
  {
   "ids": {
+   "igdb": "momo-crash--1",
+   "steam": "3077570"
+  },
+  "label_en": "MOMO Crash",
+  "wikidata": "Q135057553"
+ },
+ {
+  "ids": {
    "igdb": "gnomes-vs-knights",
    "steam": "3105980"
   },
@@ -1159,11 +1167,27 @@
  },
  {
   "ids": {
+   "igdb": "den-pain",
+   "steam": "3522960"
+  },
+  "label_en": "DEN PAIN",
+  "wikidata": "Q135075553"
+ },
+ {
+  "ids": {
    "igdb": "survivors-dawn-zombie-world",
    "steam": "3565220"
   },
   "label_en": "Survivors Dawn: Zombie World",
   "wikidata": "Q135076553"
+ },
+ {
+  "ids": {
+   "igdb": "soviet-survival",
+   "steam": "3603940"
+  },
+  "label_en": "Soviet Survival",
+  "wikidata": "Q135077553"
  },
  {
   "ids": {
@@ -1221,5 +1245,13 @@
   },
   "label_en": "Barfender: CO-OP Bar Simulator",
   "wikidata": "Q142090553"
+ },
+ {
+  "ids": {
+   "igdb": "simuladron",
+   "steam": "4094990"
+  },
+  "label_en": "SimuLadron",
+  "wikidata": "Q142313553"
  }
 ]

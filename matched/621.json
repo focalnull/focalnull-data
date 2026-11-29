@@ -909,6 +909,15 @@
  },
  {
   "ids": {
+   "gog": "game/bail_force_cyberpunk_bounty_hunters",
+   "igdb": "bail-force-cyberpunk-bounty-hunters",
+   "steam": "2398140"
+  },
+  "label_en": "Bail Force: Cyberpunk Bounty Hunters",
+  "wikidata": "Q135030621"
+ },
+ {
+  "ids": {
    "igdb": "parfum-nostalgique",
    "steam": "2437640"
   },
@@ -962,6 +971,14 @@
   },
   "label_en": "The Krilling: Scare Feast!",
   "wikidata": "Q135050621"
+ },
+ {
+  "ids": {
+   "igdb": "devastablance-mountain-brotherhood",
+   "steam": "2894900"
+  },
+  "label_en": "Devastablance. Mountain Brotherhood",
+  "wikidata": "Q135051621"
  },
  {
   "ids": {
@@ -1042,11 +1059,27 @@
  },
  {
   "ids": {
+   "igdb": "dice-goblins-den",
+   "steam": "3196940"
+  },
+  "label_en": "Dice Goblin's Den",
+  "wikidata": "Q135061621"
+ },
+ {
+  "ids": {
    "mobygames": "239514",
    "steam": "3225530"
   },
   "label_en": "The Wetrooms: Liminal Pools",
   "wikidata": "Q135062621"
+ },
+ {
+  "ids": {
+   "igdb": "storms-wrath",
+   "steam": "3284910"
+  },
+  "label_en": "Storm's Wrath",
+  "wikidata": "Q135064621"
  },
  {
   "ids": {
@@ -1086,6 +1119,14 @@
   },
   "label_en": "Murder Inc",
   "wikidata": "Q135074621"
+ },
+ {
+  "ids": {
+   "igdb": "day-of-drift",
+   "steam": "3650050"
+  },
+  "label_en": "DAY OF DRIFT",
+  "wikidata": "Q135078621"
  },
  {
   "ids": {
@@ -1147,5 +1188,21 @@
   },
   "label_en": "Emoji Battlefield: Summer Vacation",
   "wikidata": "Q141481621"
+ },
+ {
+  "ids": {
+   "igdb": "pih-2",
+   "steam": "4547970"
+  },
+  "label_en": "Pih 2",
+  "wikidata": "Q142313621"
+ },
+ {
+  "ids": {
+   "igdb": "leons-identitat",
+   "steam": "1401610"
+  },
+  "label_en": "Leons Identität",
+  "wikidata": "Q142316621"
  }
 ]

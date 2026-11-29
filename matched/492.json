@@ -910,6 +910,14 @@
  },
  {
   "ids": {
+   "igdb": "dragon-inn",
+   "steam": "2198120"
+  },
+  "label_en": "Dragon Inn",
+  "wikidata": "Q135015492"
+ },
+ {
+  "ids": {
    "igdb": "laserpoint",
    "steam": "1993190"
   },
@@ -1029,6 +1037,14 @@
  },
  {
   "ids": {
+   "igdb": "panthalassa",
+   "steam": "2955720"
+  },
+  "label_en": "Panthalassa",
+  "wikidata": "Q135053492"
+ },
+ {
+  "ids": {
    "igdb": "versus-purgatory",
    "steam": "2986680"
   },
@@ -1109,6 +1125,22 @@
  },
  {
   "ids": {
+   "igdb": "phoenixs-faye",
+   "steam": "3521270"
+  },
+  "label_en": "Phoenix's Faye",
+  "wikidata": "Q135075492"
+ },
+ {
+  "ids": {
+   "igdb": "furniture-fu",
+   "steam": "3645490"
+  },
+  "label_en": "Furniture Fu",
+  "wikidata": "Q135078492"
+ },
+ {
+  "ids": {
    "howlongtobeat": "10075",
    "igdb": "the-lost-souls",
    "pcgamingwiki": "The_Lost_Souls",
@@ -1177,5 +1209,21 @@
  {
   "label_en": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle",
   "wikidata": "Q142141492"
+ },
+ {
+  "ids": {
+   "igdb": "feed-the-queen",
+   "steam": "4135750"
+  },
+  "label_en": "Feed The Queen",
+  "wikidata": "Q142313492"
+ },
+ {
+  "ids": {
+   "igdb": "tobiano",
+   "steam": "3991700"
+  },
+  "label_en": "Tobiano",
+  "wikidata": "Q142317492"
  }
 ]

@@ -1072,6 +1072,14 @@
  },
  {
   "ids": {
+   "igdb": "gug--1",
+   "steam": "2824790"
+  },
+  "label_en": "GUG",
+  "wikidata": "Q135049506"
+ },
+ {
+  "ids": {
    "igdb": "einsteins-cats",
    "steam": "2857980"
   },
@@ -1110,6 +1118,14 @@
   },
   "label_en": "Seek",
   "wikidata": "Q135061506"
+ },
+ {
+  "ids": {
+   "igdb": "night-plane",
+   "steam": "3310570"
+  },
+  "label_en": "Night Plane",
+  "wikidata": "Q135065506"
  },
  {
   "ids": {
@@ -1160,6 +1176,14 @@
  },
  {
   "ids": {
+   "igdb": "last-term-first-love",
+   "steam": "3690400"
+  },
+  "label_en": "Last Term, First Love",
+  "wikidata": "Q135079506"
+ },
+ {
+  "ids": {
    "igdb": "the-dreamland",
    "steam": "2259270"
   },
@@ -1204,5 +1228,13 @@
   },
   "label_en": "Autobahn Tokio",
   "wikidata": "Q142102506"
+ },
+ {
+  "ids": {
+   "igdb": "cat-or-bread",
+   "steam": "574820"
+  },
+  "label_en": "Cat or Bread?",
+  "wikidata": "Q142313506"
  }
 ]

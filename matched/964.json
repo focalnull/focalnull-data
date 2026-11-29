@@ -1022,6 +1022,14 @@
  },
  {
   "ids": {
+   "igdb": "goblinamerica",
+   "steam": "1944040"
+  },
+  "label_en": "goblinAmerica",
+  "wikidata": "Q135021964"
+ },
+ {
+  "ids": {
    "igdb": "orbital-combat",
    "steam": "1693780"
   },
@@ -1223,6 +1231,14 @@
  },
  {
   "ids": {
+   "igdb": "echoes-of-steel--1",
+   "steam": "3356840"
+  },
+  "label_en": "Echoes of Steel",
+  "wikidata": "Q135066964"
+ },
+ {
+  "ids": {
    "igdb": "evas-hook",
    "steam": "3396030"
   },
@@ -1245,6 +1261,22 @@
   },
   "label_en": "Cute Space Shooter",
   "wikidata": "Q135074964"
+ },
+ {
+  "ids": {
+   "igdb": "santas-hitlist-ceo-edition",
+   "steam": "3581590"
+  },
+  "label_en": "Santa's Hitlist CEO Edition",
+  "wikidata": "Q135076964"
+ },
+ {
+  "ids": {
+   "igdb": "try-to-drive",
+   "steam": "3621700"
+  },
+  "label_en": "Try To Drive",
+  "wikidata": "Q135077964"
  },
  {
   "ids": {
@@ -1322,11 +1354,50 @@
   "wikidata": "Q141397964"
  },
  {
+  "ids": {
+   "igdb": "tricolo",
+   "steam": "4165190"
+  },
+  "label_en": "Tricolo",
+  "wikidata": "Q141480964"
+ },
+ {
+  "ids": {
+   "igdb": "feed-me-more-brains",
+   "steam": "4553100"
+  },
+  "label_en": "Feed Me More Brains",
+  "wikidata": "Q141481964"
+ },
+ {
   "label_en": "Pou Miners",
   "wikidata": "Q141805964"
  },
  {
   "label_en": "Alunagem",
   "wikidata": "Q141981964"
+ },
+ {
+  "ids": {
+   "mobygames": "2709"
+  },
+  "label_en": "Jane's Combat Simulations: USNF'97 - U.S. Navy Fighters",
+  "wikidata": "Q142306964"
+ },
+ {
+  "ids": {
+   "igdb": "heads-adventures-chibichibi",
+   "steam": "4137570"
+  },
+  "label_en": "Head's Adventures: Chibichibi",
+  "wikidata": "Q142313964"
+ },
+ {
+  "ids": {
+   "igdb": "quarion",
+   "steam": "3870310"
+  },
+  "label_en": "Quarion",
+  "wikidata": "Q142315964"
  }
 ]

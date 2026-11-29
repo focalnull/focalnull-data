@@ -461,6 +461,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "159645",
+   "igdb": "sanatorium-a-mental-asylum-simulator",
+   "metacritic": "sanatorium-a-mental-asylum-simulator",
+   "steam": "2059090"
+  },
+  "label_en": "Sanatorium - A Mental Asylum Simulator",
+  "wikidata": "Q117748174"
+ },
+ {
+  "ids": {
    "igdb": "abi-and-the-soul",
    "mobygames": "195514",
    "steam": "1661810"
@@ -802,8 +812,26 @@
   "wikidata": "Q126696174"
  },
  {
+  "ids": {
+   "igdb": "the-fear-business",
+   "steam": "2855770"
+  },
+  "label_en": "The Fear Business",
+  "wikidata": "Q130710174"
+ },
+ {
   "label_en": "Dandy's World - Bake Night Terror!",
   "wikidata": "Q130723174"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "153568",
+   "igdb": "illusion-carnival",
+   "mobygames": "227606",
+   "steam": "2796340"
+  },
+  "label_en": "Illusion Carnival",
+  "wikidata": "Q130732174"
  },
  {
   "ids": {
@@ -866,6 +894,14 @@
   },
   "label_en": "Escape from Darkness",
   "wikidata": "Q134995174"
+ },
+ {
+  "ids": {
+   "igdb": "call-of-the-golden-valley",
+   "steam": "2131660"
+  },
+  "label_en": "Call of the Golden Valley",
+  "wikidata": "Q135014174"
  },
  {
   "ids": {
@@ -949,6 +985,14 @@
   },
   "label_en": "Realms Of Bondage",
   "wikidata": "Q135028174"
+ },
+ {
+  "ids": {
+   "igdb": "alyssa",
+   "steam": "2420580"
+  },
+  "label_en": "ALYSSA",
+  "wikidata": "Q135031174"
  },
  {
   "ids": {
@@ -1142,6 +1186,14 @@
  },
  {
   "ids": {
+   "igdb": "domain-of-hallucination",
+   "steam": "3363580"
+  },
+  "label_en": "Domain of Hallucination",
+  "wikidata": "Q135067174"
+ },
+ {
+  "ids": {
    "igdb": "heritage",
    "mobygames": "80213",
    "steam": "3371840"
@@ -1172,6 +1224,22 @@
   },
   "label_en": "IINTWO",
   "wikidata": "Q135074174"
+ },
+ {
+  "ids": {
+   "igdb": "one-more-experiment",
+   "steam": "3508790"
+  },
+  "label_en": "One More Experiment",
+  "wikidata": "Q135075174"
+ },
+ {
+  "ids": {
+   "igdb": "wiz-herd",
+   "steam": "3631040"
+  },
+  "label_en": "Wiz-Herd",
+  "wikidata": "Q135078174"
  },
  {
   "ids": {
@@ -1231,5 +1299,29 @@
   },
   "label_en": "Demon Street",
   "wikidata": "Q141481174"
+ },
+ {
+  "ids": {
+   "igdb": "boba-cafe-simulator",
+   "steam": "3683770"
+  },
+  "label_en": "Boba Cafe Simulator",
+  "wikidata": "Q142313174"
+ },
+ {
+  "ids": {
+   "igdb": "take-a-hint",
+   "steam": "4297760"
+  },
+  "label_en": "Take a Hint",
+  "wikidata": "Q142314174"
+ },
+ {
+  "ids": {
+   "igdb": "baggage-handler-simulator",
+   "steam": "3647090"
+  },
+  "label_en": "Baggage Handler Simulator",
+  "wikidata": "Q142317174"
  }
 ]

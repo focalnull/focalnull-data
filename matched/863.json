@@ -1141,6 +1141,14 @@
  },
  {
   "ids": {
+   "igdb": "house-fighters-total-mess",
+   "steam": "2936430"
+  },
+  "label_en": "House Fighters: Total Mess",
+  "wikidata": "Q135052863"
+ },
+ {
+  "ids": {
    "igdb": "summon-joint-escape",
    "steam": "2998970"
   },
@@ -1189,6 +1197,14 @@
   },
   "label_en": "Sexy Memory Puzzle - Kinky Workout",
   "wikidata": "Q135061863"
+ },
+ {
+  "ids": {
+   "igdb": "case-files-internal-affairs",
+   "steam": "3233260"
+  },
+  "label_en": "Case Files: Internal Affairs",
+  "wikidata": "Q135062863"
  },
  {
   "ids": {
@@ -1334,5 +1350,37 @@
   },
   "label_en": "Berry Busy Tidy Up!",
   "wikidata": "Q142203863"
+ },
+ {
+  "ids": {
+   "igdb": "the-art-of-fight",
+   "steam": "531270"
+  },
+  "label_en": "The Art of Fight",
+  "wikidata": "Q142313863"
+ },
+ {
+  "ids": {
+   "igdb": "isekai-bistro",
+   "steam": "3570940"
+  },
+  "label_en": "Isekai Bistro",
+  "wikidata": "Q142315863"
+ },
+ {
+  "ids": {
+   "igdb": "horse-riding-classic",
+   "steam": "4384880"
+  },
+  "label_en": "Horse Riding Classic",
+  "wikidata": "Q142316863"
+ },
+ {
+  "ids": {
+   "igdb": "the-butler",
+   "steam": "4168280"
+  },
+  "label_en": "The Butler",
+  "wikidata": "Q142317863"
  }
 ]

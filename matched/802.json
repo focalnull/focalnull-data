@@ -1009,6 +1009,14 @@
  },
  {
   "ids": {
+   "igdb": "lighthaze-world",
+   "steam": "1747190"
+  },
+  "label_en": "Lighthaze World",
+  "wikidata": "Q135023802"
+ },
+ {
+  "ids": {
    "mobygames": "220076",
    "steam": "2311820"
   },
@@ -1082,10 +1090,26 @@
  },
  {
   "ids": {
+   "igdb": "the-demons-told-me-to-make-this-game",
+   "steam": "2835690"
+  },
+  "label_en": "The Demons Told Me to Make This Game",
+  "wikidata": "Q135049802"
+ },
+ {
+  "ids": {
    "steam": "2965290"
   },
   "label_en": "DeepWeb Simulator: Prologue",
   "wikidata": "Q135053802"
+ },
+ {
+  "ids": {
+   "igdb": "space-base",
+   "steam": "2996960"
+  },
+  "label_en": "Space Base",
+  "wikidata": "Q135054802"
  },
  {
   "ids": {
@@ -1102,6 +1126,22 @@
   },
   "label_en": "Cult of the Dragon",
   "wikidata": "Q135056802"
+ },
+ {
+  "ids": {
+   "igdb": "command-deck",
+   "steam": "3084740"
+  },
+  "label_en": "Command Deck",
+  "wikidata": "Q135057802"
+ },
+ {
+  "ids": {
+   "igdb": "proton-vr",
+   "steam": "3143930"
+  },
+  "label_en": "PROTON VR",
+  "wikidata": "Q135059802"
  },
  {
   "ids": {
@@ -1126,6 +1166,14 @@
   },
   "label_en": "Night at Grandma's",
   "wikidata": "Q135065802"
+ },
+ {
+  "ids": {
+   "igdb": "clown-is-hungry",
+   "steam": "3351330"
+  },
+  "label_en": "Clown Is Hungry",
+  "wikidata": "Q135066802"
  },
  {
   "ids": {
@@ -1172,6 +1220,14 @@
   },
   "label_en": "A journey through shadow, to Reach the light.",
   "wikidata": "Q135077802"
+ },
+ {
+  "ids": {
+   "igdb": "gun-shop-manager",
+   "steam": "3656640"
+  },
+  "label_en": "Gun Shop Manager",
+  "wikidata": "Q135078802"
  },
  {
   "ids": {
@@ -1261,5 +1317,21 @@
   },
   "label_en": "The Hambagu Shop",
   "wikidata": "Q141694802"
+ },
+ {
+  "ids": {
+   "igdb": "dungeon-bodega-simulator",
+   "steam": "3458180"
+  },
+  "label_en": "Dungeon Bodega Simulator",
+  "wikidata": "Q142313802"
+ },
+ {
+  "ids": {
+   "igdb": "endless-defense-survival",
+   "steam": "3303150"
+  },
+  "label_en": "Endless Defense: Survival",
+  "wikidata": "Q142317802"
  }
 ]

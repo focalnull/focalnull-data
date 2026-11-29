@@ -823,6 +823,16 @@
   "wikidata": "Q122825911"
  },
  {
+  "ids": {
+   "igdb": "craftlings",
+   "metacritic": "craftlings",
+   "pcgamingwiki": "Craftlings",
+   "steam": "1771110"
+  },
+  "label_en": "Craftlings",
+  "wikidata": "Q123120911"
+ },
+ {
   "enwiki": "Duet Night Abyss",
   "ids": {
    "epic": "duetnightabyss-016366",
@@ -1136,6 +1146,14 @@
  },
  {
   "ids": {
+   "igdb": "marks-power",
+   "steam": "2768320"
+  },
+  "label_en": "Mark's power",
+  "wikidata": "Q135047911"
+ },
+ {
+  "ids": {
    "igdb": "autotag",
    "steam": "2806140"
   },
@@ -1195,6 +1213,14 @@
  },
  {
   "ids": {
+   "igdb": "deadly-trick",
+   "steam": "3088400"
+  },
+  "label_en": "Deadly Trick",
+  "wikidata": "Q135057911"
+ },
+ {
+  "ids": {
    "igdb": "precept",
    "steam": "3115520"
   },
@@ -1228,6 +1254,14 @@
  },
  {
   "ids": {
+   "igdb": "slingshot-pilot",
+   "steam": "3293180"
+  },
+  "label_en": "Slingshot Pilot",
+  "wikidata": "Q135064911"
+ },
+ {
+  "ids": {
    "howlongtobeat": "168117",
    "igdb": "alter-age",
    "mobygames": "239907",
@@ -1251,6 +1285,30 @@
   },
   "label_en": "The Mindvasion",
   "wikidata": "Q135074911"
+ },
+ {
+  "ids": {
+   "igdb": "wave-leads-you-dot-dot-dot",
+   "steam": "3578960"
+  },
+  "label_en": "Wave Leads You...",
+  "wikidata": "Q135076911"
+ },
+ {
+  "ids": {
+   "igdb": "nothing-strange-here",
+   "steam": "3664070"
+  },
+  "label_en": "Nothing Strange Here",
+  "wikidata": "Q135078911"
+ },
+ {
+  "ids": {
+   "igdb": "the-shade",
+   "steam": "3712390"
+  },
+  "label_en": "The Shade",
+  "wikidata": "Q135079911"
  },
  {
   "ids": {
@@ -1336,5 +1394,21 @@
   },
   "label_en": "Fu-Fu-Chan: Way Up!",
   "wikidata": "Q141481911"
+ },
+ {
+  "ids": {
+   "igdb": "feebay-simulator",
+   "steam": "3547880"
+  },
+  "label_en": "FeeBay Simulator",
+  "wikidata": "Q142315911"
+ },
+ {
+  "ids": {
+   "igdb": "within-of-static-northgate-mall",
+   "steam": "4319350"
+  },
+  "label_en": "Within of Static: Northgate Mall",
+  "wikidata": "Q142316911"
  }
 ]

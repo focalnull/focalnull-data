@@ -1052,6 +1052,14 @@
  },
  {
   "ids": {
+   "igdb": "flans-bn",
+   "steam": "3363040"
+  },
+  "label_en": "Flan's BN",
+  "wikidata": "Q135067148"
+ },
+ {
+  "ids": {
    "steam": "3468590"
   },
   "label_en": "Astral Quest",
@@ -1071,6 +1079,14 @@
   },
   "label_en": "Dodot!",
   "wikidata": "Q135076148"
+ },
+ {
+  "ids": {
+   "igdb": "valiant-villagers",
+   "steam": "3588050"
+  },
+  "label_en": "Valiant Villagers",
+  "wikidata": "Q135077148"
  },
  {
   "ids": {
@@ -1153,5 +1169,30 @@
  {
   "label_en": "Crabmeat",
   "wikidata": "Q141683148"
+ },
+ {
+  "ids": {
+   "gog": "game/the_seven_days_i_spent_with_you",
+   "igdb": "the-seven-days-i-spent-with-you",
+   "steam": "3946810"
+  },
+  "label_en": "The Seven Days I Spent With You",
+  "wikidata": "Q142313148"
+ },
+ {
+  "ids": {
+   "igdb": "we-junk-artists",
+   "steam": "3470550"
+  },
+  "label_en": "We, Junk Artists",
+  "wikidata": "Q142314148"
+ },
+ {
+  "ids": {
+   "igdb": "oeuf",
+   "steam": "3831080"
+  },
+  "label_en": "Oeuf",
+  "wikidata": "Q142317148"
  }
 ]

@@ -1032,6 +1032,14 @@
  },
  {
   "ids": {
+   "igdb": "astromart-adventures",
+   "steam": "2824320"
+  },
+  "label_en": "AstroMart Adventures",
+  "wikidata": "Q135049485"
+ },
+ {
+  "ids": {
    "igdb": "beaked-buccaneer",
    "steam": "2890130"
   },
@@ -1218,5 +1226,13 @@
   },
   "label_en": "Naughty New Year",
   "wikidata": "Q141481485"
+ },
+ {
+  "ids": {
+   "igdb": "dread-fields",
+   "steam": "4258770"
+  },
+  "label_en": "Dread Fields",
+  "wikidata": "Q142313485"
  }
 ]

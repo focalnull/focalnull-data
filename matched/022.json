@@ -1050,6 +1050,14 @@
  },
  {
   "ids": {
+   "igdb": "all-one-click",
+   "steam": "2588750"
+  },
+  "label_en": "All one click",
+  "wikidata": "Q135043022"
+ },
+ {
+  "ids": {
    "igdb": "dispel--1",
    "steam": "2629410"
   },
@@ -1063,6 +1071,14 @@
   },
   "label_en": "Bull-Bia Ricky",
   "wikidata": "Q135051022"
+ },
+ {
+  "ids": {
+   "igdb": "pie-in-the-sky",
+   "steam": "2941360"
+  },
+  "label_en": "Pie in the Sky",
+  "wikidata": "Q135053022"
  },
  {
   "ids": {
@@ -1165,6 +1181,30 @@
  },
  {
   "ids": {
+   "igdb": "little-big-backrooms",
+   "steam": "3583380"
+  },
+  "label_en": "Little Big Backrooms",
+  "wikidata": "Q135077022"
+ },
+ {
+  "ids": {
+   "igdb": "negative-space--2",
+   "steam": "3624300"
+  },
+  "label_en": "Negative Space",
+  "wikidata": "Q135078022"
+ },
+ {
+  "ids": {
+   "igdb": "phantom-necro",
+   "steam": "3718410"
+  },
+  "label_en": "Phantom Necro",
+  "wikidata": "Q135080022"
+ },
+ {
+  "ids": {
    "igdb": "sgs-overlord",
    "steam": "2639440"
   },
@@ -1216,5 +1256,21 @@
   },
   "label_en": "Dungeons & Donuts",
   "wikidata": "Q141482022"
+ },
+ {
+  "ids": {
+   "igdb": "hypnosync",
+   "steam": "2986590"
+  },
+  "label_en": "Hypnosync",
+  "wikidata": "Q142314022"
+ },
+ {
+  "ids": {
+   "igdb": "dream-about-you",
+   "steam": "4129770"
+  },
+  "label_en": "Dream About You",
+  "wikidata": "Q142317022"
  }
 ]

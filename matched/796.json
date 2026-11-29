@@ -1279,6 +1279,22 @@
  },
  {
   "ids": {
+   "igdb": "twilight-canyon",
+   "steam": "2996810"
+  },
+  "label_en": "Twilight Canyon",
+  "wikidata": "Q135054796"
+ },
+ {
+  "ids": {
+   "igdb": "tokyo-trigger",
+   "steam": "3053130"
+  },
+  "label_en": "Tokyo Trigger",
+  "wikidata": "Q135056796"
+ },
+ {
+  "ids": {
    "igdb": "the-secret-of-whispering",
    "steam": "3084570"
   },
@@ -1367,6 +1383,14 @@
  },
  {
   "ids": {
+   "igdb": "western-death",
+   "steam": "3634880"
+  },
+  "label_en": "Western Death",
+  "wikidata": "Q135081796"
+ },
+ {
+  "ids": {
    "igdb": "ballex-2-the-hanging-gardens",
    "steam": "1383570"
   },
@@ -1428,5 +1452,21 @@
   },
   "label_en": "Blade.exe",
   "wikidata": "Q141480796"
+ },
+ {
+  "ids": {
+   "igdb": "the-night-cleaner",
+   "steam": "4226350"
+  },
+  "label_en": "The Night Cleaner",
+  "wikidata": "Q142316796"
+ },
+ {
+  "ids": {
+   "igdb": "sculptrvr",
+   "steam": "418520"
+  },
+  "label_en": "SculptrVR",
+  "wikidata": "Q142317796"
  }
 ]

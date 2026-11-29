@@ -615,6 +615,7 @@
   "wikidata": "Q123397370"
  },
  {
+  "enwiki": "Harvest Moon: The Winds of Anthos",
   "ids": {
    "howlongtobeat": "129179",
    "igdb": "harvest-moon-the-winds-of-anthos",
@@ -828,6 +829,14 @@
  },
  {
   "ids": {
+   "igdb": "keys-of-fury",
+   "steam": "1546690"
+  },
+  "label_en": "Keys of Fury",
+  "wikidata": "Q134991370"
+ },
+ {
+  "ids": {
    "igdb": "kaya-joshi-magical-detective",
    "steam": "1596450"
   },
@@ -1024,6 +1033,14 @@
  },
  {
   "ids": {
+   "igdb": "full-metal-sergeant-2",
+   "steam": "3130170"
+  },
+  "label_en": "Full Metal Sergeant 2",
+  "wikidata": "Q135059370"
+ },
+ {
+  "ids": {
    "igdb": "the-soldier-and-the-golden-princess",
    "mobygames": "233656",
    "steam": "3159960"
@@ -1185,5 +1202,21 @@
  {
   "label_en": "Drive Away",
   "wikidata": "Q142179370"
+ },
+ {
+  "ids": {
+   "igdb": "lots-of-cats-on-an-adventure",
+   "steam": "3777270"
+  },
+  "label_en": "Lots of Cats on an Adventure",
+  "wikidata": "Q142313370"
+ },
+ {
+  "ids": {
+   "igdb": "elarienne",
+   "steam": "3304340"
+  },
+  "label_en": "Elarienne",
+  "wikidata": "Q142317370"
  }
 ]

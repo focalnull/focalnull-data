@@ -997,6 +997,14 @@
  },
  {
   "ids": {
+   "igdb": "miami-hotel-sim",
+   "steam": "1936810"
+  },
+  "label_en": "Miami Hotel Simulator",
+  "wikidata": "Q135021852"
+ },
+ {
+  "ids": {
    "igdb": "alien-abduction-experience",
    "steam": "1808420"
   },
@@ -1206,6 +1214,30 @@
  },
  {
   "ids": {
+   "igdb": "cats-around-us-black-cat",
+   "steam": "3426090"
+  },
+  "label_en": "Cats Around Us: Black Cat",
+  "wikidata": "Q135072852"
+ },
+ {
+  "ids": {
+   "igdb": "spinera",
+   "steam": "3576520"
+  },
+  "label_en": "Spinera",
+  "wikidata": "Q135076852"
+ },
+ {
+  "ids": {
+   "igdb": "the-people-of-sea-sun-and-salt",
+   "steam": "3617200"
+  },
+  "label_en": "The people of Sea, Sun & Salt",
+  "wikidata": "Q135077852"
+ },
+ {
+  "ids": {
    "igdb": "fall-cat",
    "steam": "3709460"
   },
@@ -1278,5 +1310,21 @@
   },
   "label_en": "Chiki Chiki Machine Mō Race 2: In Space",
   "wikidata": "Q142111852"
+ },
+ {
+  "ids": {
+   "igdb": "ai-spellcraft",
+   "steam": "3622760"
+  },
+  "label_en": "AI Spellcraft",
+  "wikidata": "Q142316852"
+ },
+ {
+  "ids": {
+   "igdb": "the-jiang-shi-2-curse-of-soul",
+   "steam": "3016520"
+  },
+  "label_en": "The Jiang Shi 2: Curse of Soul",
+  "wikidata": "Q142317852"
  }
 ]

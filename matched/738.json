@@ -294,6 +294,7 @@
   "wikidata": "Q55615738"
  },
  {
+  "enwiki": "Ys V: Lost Kefin, Kingdom of Sand (2006 video game)",
   "ids": {
    "mobygames": "61199"
   },
@@ -1100,6 +1101,14 @@
  },
  {
   "ids": {
+   "igdb": "vanillabeast-mystery-kink",
+   "steam": "2722990"
+  },
+  "label_en": "VanillaBeast: Mystery Kink",
+  "wikidata": "Q135046738"
+ },
+ {
+  "ids": {
    "igdb": "the-scarlet-chaos",
    "steam": "2799970"
   },
@@ -1247,6 +1256,23 @@
  },
  {
   "ids": {
+   "igdb": "ghost-kitchen",
+   "steam": "3572120"
+  },
+  "label_en": "Ghost Kitchen",
+  "wikidata": "Q135076738"
+ },
+ {
+  "ids": {
+   "epic": "the-seven-enchantments-374db8",
+   "igdb": "the-seven-enchantments",
+   "steam": "3612720"
+  },
+  "label_en": "The Seven Enchantments",
+  "wikidata": "Q135077738"
+ },
+ {
+  "ids": {
    "igdb": "the-lost-identity",
    "steam": "3654650"
   },
@@ -1262,6 +1288,14 @@
   },
   "label_en": "Foreskin Fury",
   "wikidata": "Q135080738"
+ },
+ {
+  "ids": {
+   "igdb": "amy-hates-robots",
+   "steam": "3448830"
+  },
+  "label_en": "Amy Hates Robots",
+  "wikidata": "Q135081738"
  },
  {
   "ids": {
@@ -1328,5 +1362,21 @@
   },
   "label_en": "Duckoleon",
   "wikidata": "Q141480738"
+ },
+ {
+  "ids": {
+   "igdb": "spooky-market",
+   "steam": "4326130"
+  },
+  "label_en": "Spooky Market",
+  "wikidata": "Q141481738"
+ },
+ {
+  "ids": {
+   "igdb": "infinite-ruins",
+   "steam": "4317900"
+  },
+  "label_en": "Infinite Ruins",
+  "wikidata": "Q142316738"
  }
 ]

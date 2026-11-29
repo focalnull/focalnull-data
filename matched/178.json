@@ -958,6 +958,14 @@
  },
  {
   "ids": {
+   "igdb": "outcast-tales",
+   "steam": "2551970"
+  },
+  "label_en": "Outcast Tales",
+  "wikidata": "Q135042178"
+ },
+ {
+  "ids": {
    "igdb": "tether-brawl",
    "steam": "2595020"
   },
@@ -1084,11 +1092,27 @@
  },
  {
   "ids": {
+   "igdb": "rogue-factory",
+   "steam": "3212630"
+  },
+  "label_en": "Rogue Factory",
+  "wikidata": "Q135062178"
+ },
+ {
+  "ids": {
    "igdb": "in-essence-nil-maidxman-slash-chapel",
    "steam": "3245270"
   },
   "label_en": "In Essence: Nil - (MaidxMan) / chapel",
   "wikidata": "Q135063178"
+ },
+ {
+  "ids": {
+   "igdb": "motorbike-evolution-2025",
+   "steam": "3273650"
+  },
+  "label_en": "Motorbike Evolution 2025",
+  "wikidata": "Q135064178"
  },
  {
   "ids": {
@@ -1113,6 +1137,30 @@
   },
   "label_en": "Only False",
   "wikidata": "Q135071178"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-nordic-tribe",
+   "steam": "3435710"
+  },
+  "label_en": "The Last Nordic Tribe",
+  "wikidata": "Q135073178"
+ },
+ {
+  "ids": {
+   "igdb": "a-cat-named-gossamergoober",
+   "steam": "3469470"
+  },
+  "label_en": "A Cat named Gossamergoober",
+  "wikidata": "Q135074178"
+ },
+ {
+  "ids": {
+   "igdb": "stickman-puzzle",
+   "steam": "3589540"
+  },
+  "label_en": "Stickman Puzzle",
+  "wikidata": "Q135077178"
  },
  {
   "ids": {
@@ -1205,9 +1253,26 @@
  },
  {
   "ids": {
+   "epic": "pro-basketball-manager-2027-875b40",
+   "igdb": "pro-basketball-manager-2027",
+   "steam": "4411720"
+  },
+  "label_en": "Pro Basketball Manager 2027",
+  "wikidata": "Q141482178"
+ },
+ {
+  "ids": {
    "igdb": "409397"
   },
   "label_en": "Clairvoyage: The Lighthouse",
   "wikidata": "Q142192178"
+ },
+ {
+  "ids": {
+   "igdb": "the-last-cat-in-the-universe",
+   "steam": "4197890"
+  },
+  "label_en": "The Last Cat in the Universe",
+  "wikidata": "Q142313178"
  }
 ]

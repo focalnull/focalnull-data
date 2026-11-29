@@ -1104,6 +1104,14 @@
  },
  {
   "ids": {
+   "igdb": "battlewrights",
+   "steam": "3112470"
+  },
+  "label_en": "Battlewrights",
+  "wikidata": "Q135058810"
+ },
+ {
+  "ids": {
    "igdb": "imperial-settlers-imperial-miners",
    "steam": "3144000"
   },
@@ -1119,6 +1127,14 @@
   },
   "label_en": "CUMVERSE [18+]",
   "wikidata": "Q135060810"
+ },
+ {
+  "ids": {
+   "igdb": "violent-rush",
+   "steam": "3202230"
+  },
+  "label_en": "VIOLENT RUSH",
+  "wikidata": "Q135061810"
  },
  {
   "ids": {
@@ -1148,6 +1164,14 @@
  },
  {
   "ids": {
+   "igdb": "tinker-shot",
+   "steam": "3351280"
+  },
+  "label_en": "TinkerShot",
+  "wikidata": "Q135066810"
+ },
+ {
+  "ids": {
    "mobygames": "236576",
    "steam": "3390790"
   },
@@ -1161,6 +1185,14 @@
   },
   "label_en": "Backrooms Multi-Verses",
   "wikidata": "Q135072810"
+ },
+ {
+  "ids": {
+   "igdb": "color-factory",
+   "steam": "3454660"
+  },
+  "label_en": "Color Factory: Automation Meets Canvas",
+  "wikidata": "Q135073810"
  },
  {
   "ids": {
@@ -1243,5 +1275,21 @@
   },
   "label_en": "Vlak",
   "wikidata": "Q141480810"
+ },
+ {
+  "ids": {
+   "igdb": "dig-island",
+   "steam": "3919360"
+  },
+  "label_en": "Dig Island",
+  "wikidata": "Q142313810"
+ },
+ {
+  "ids": {
+   "igdb": "excremental-game",
+   "steam": "4268200"
+  },
+  "label_en": "Excremental Game",
+  "wikidata": "Q142317810"
  }
 ]

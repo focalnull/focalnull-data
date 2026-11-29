@@ -906,6 +906,14 @@
  },
  {
   "ids": {
+   "igdb": "axom-conquest",
+   "steam": "2143600"
+  },
+  "label_en": "Axom: Conquest",
+  "wikidata": "Q135014427"
+ },
+ {
+  "ids": {
    "igdb": "epic-princess",
    "steam": "2195670"
   },
@@ -1092,6 +1100,14 @@
  },
  {
   "ids": {
+   "igdb": "jacks-510-racing",
+   "steam": "3219800"
+  },
+  "label_en": "Jack's 510 Racing",
+  "wikidata": "Q135062427"
+ },
+ {
+  "ids": {
    "igdb": "10run",
    "steam": "3282440"
   },
@@ -1100,10 +1116,42 @@
  },
  {
   "ids": {
+   "igdb": "c4-classical-caliber-combat-contest",
+   "steam": "3339490"
+  },
+  "label_en": "C4: Classical Caliber Combat Contest",
+  "wikidata": "Q135066427"
+ },
+ {
+  "ids": {
+   "igdb": "anomaly-evolution",
+   "steam": "3443400"
+  },
+  "label_en": "Anomaly Evolution",
+  "wikidata": "Q135073427"
+ },
+ {
+  "ids": {
+   "igdb": "rhythmic",
+   "steam": "3479170"
+  },
+  "label_en": "RHYTHMIC",
+  "wikidata": "Q135074427"
+ },
+ {
+  "ids": {
    "steam": "3599460"
   },
   "label_en": "Conformer",
   "wikidata": "Q135077427"
+ },
+ {
+  "ids": {
+   "igdb": "rogue-shapes",
+   "steam": "3642430"
+  },
+  "label_en": "Rogue Shapes",
+  "wikidata": "Q135078427"
  },
  {
   "ids": {
@@ -1148,6 +1196,14 @@
  },
  {
   "ids": {
+   "igdb": "lysa-hora-the-haunted-hill",
+   "steam": "3963490"
+  },
+  "label_en": "LYSA HORA: The Haunted Hill",
+  "wikidata": "Q138658427"
+ },
+ {
+  "ids": {
    "igdb": "crushed-in-time",
    "pcgamingwiki": "Crushed_In_Time",
    "steam": "3858650"
@@ -1185,5 +1241,29 @@
  {
   "label_en": "Kowloon's Gate: Suzaku",
   "wikidata": "Q141581427"
+ },
+ {
+  "ids": {
+   "igdb": "pinata-go-boom",
+   "steam": "3269180"
+  },
+  "label_en": "Piñata Go Boom",
+  "wikidata": "Q142313427"
+ },
+ {
+  "ids": {
+   "igdb": "echoes-of-red",
+   "steam": "3714400"
+  },
+  "label_en": "Echoes of Red",
+  "wikidata": "Q142316427"
+ },
+ {
+  "ids": {
+   "igdb": "false-myth-2",
+   "steam": "4176000"
+  },
+  "label_en": "False Myth 2",
+  "wikidata": "Q142317427"
  }
 ]

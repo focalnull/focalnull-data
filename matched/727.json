@@ -946,6 +946,14 @@
  },
  {
   "ids": {
+   "igdb": "evolve-lab",
+   "steam": "1569240"
+  },
+  "label_en": "Evolve Lab",
+  "wikidata": "Q134991727"
+ },
+ {
+  "ids": {
    "howlongtobeat": "125652",
    "igdb": "lets-cook-together-2",
    "mobygames": "238231",
@@ -1045,6 +1053,15 @@
  },
  {
   "ids": {
+   "epic": "crystalfall-c79ab5",
+   "igdb": "crystalfall",
+   "steam": "2574970"
+  },
+  "label_en": "Crystalfall",
+  "wikidata": "Q135042727"
+ },
+ {
+  "ids": {
    "igdb": "rescue-the-prisoner",
    "steam": "2616550"
   },
@@ -1090,6 +1107,14 @@
   },
   "label_en": "Shadow Brawl",
   "wikidata": "Q135049727"
+ },
+ {
+  "ids": {
+   "igdb": "zombiecam",
+   "steam": "2865350"
+  },
+  "label_en": "ZOMBIECAM",
+  "wikidata": "Q135050727"
  },
  {
   "ids": {
@@ -1150,6 +1175,24 @@
  },
  {
   "ids": {
+   "epic": "the-golden-caravan-ff4ca9",
+   "gog": "game/the_golden_caravan",
+   "igdb": "the-golden-caravan",
+   "steam": "3169670"
+  },
+  "label_en": "The Golden Caravan",
+  "wikidata": "Q135060727"
+ },
+ {
+  "ids": {
+   "igdb": "saga-of-guardians",
+   "steam": "3200210"
+  },
+  "label_en": "Saga of Guardians",
+  "wikidata": "Q135061727"
+ },
+ {
+  "ids": {
    "steam": "3257630"
   },
   "label_en": "Foxyball",
@@ -1164,11 +1207,35 @@
  },
  {
   "ids": {
+   "igdb": "bunker-constructor-simulator",
+   "steam": "3318490"
+  },
+  "label_en": "Bunker Constructor Simulator",
+  "wikidata": "Q135065727"
+ },
+ {
+  "ids": {
+   "igdb": "tower-arena-survive",
+   "steam": "3348510"
+  },
+  "label_en": "Tower Arena Survive",
+  "wikidata": "Q135066727"
+ },
+ {
+  "ids": {
    "igdb": "room-football-petrol-station",
    "steam": "3571660"
   },
   "label_en": "ROOM FOOTBALL - Petrol Station",
   "wikidata": "Q135076727"
+ },
+ {
+  "ids": {
+   "igdb": "fools-trigger",
+   "steam": "3612300"
+  },
+  "label_en": "Fool's Trigger",
+  "wikidata": "Q135077727"
  },
  {
   "ids": {
@@ -1235,5 +1302,21 @@
   },
   "label_en": "Gang Crime Simulator",
   "wikidata": "Q141858727"
+ },
+ {
+  "ids": {
+   "igdb": "heroes-saga",
+   "steam": "3894300"
+  },
+  "label_en": "Heroes Saga",
+  "wikidata": "Q142316727"
+ },
+ {
+  "ids": {
+   "igdb": "ghost-deliverer",
+   "steam": "3816720"
+  },
+  "label_en": "Ghost Deliverer",
+  "wikidata": "Q142317727"
  }
 ]

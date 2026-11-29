@@ -1011,6 +1011,14 @@
  },
  {
   "ids": {
+   "igdb": "realms-and-ruins-abencor",
+   "steam": "2467200"
+  },
+  "label_en": "Realms and Ruins: Abencor",
+  "wikidata": "Q135032395"
+ },
+ {
+  "ids": {
    "howlongtobeat": "153620",
    "igdb": "lunar-maiden-river-side-angel-and-the-godlike-moment",
    "mobygames": "207183",
@@ -1031,6 +1039,14 @@
  },
  {
   "ids": {
+   "igdb": "smashed--1",
+   "steam": "2709620"
+  },
+  "label_en": "Smashed",
+  "wikidata": "Q135046395"
+ },
+ {
+  "ids": {
    "gog": "game/shadowgate_2",
    "igdb": "shadowgate-2",
    "mobygames": "237335",
@@ -1038,6 +1054,22 @@
   },
   "label_en": "Shadowgate 2",
   "wikidata": "Q135047395"
+ },
+ {
+  "ids": {
+   "igdb": "the-rule-of-she",
+   "steam": "2952970"
+  },
+  "label_en": "The Rule Of SHE",
+  "wikidata": "Q135053395"
+ },
+ {
+  "ids": {
+   "igdb": "moon-2999",
+   "steam": "2983760"
+  },
+  "label_en": "Moon 2999",
+  "wikidata": "Q135054395"
  },
  {
   "ids": {
@@ -1102,11 +1134,27 @@
  },
  {
   "ids": {
+   "igdb": "swooshcat",
+   "steam": "3442170"
+  },
+  "label_en": "SwooshCat",
+  "wikidata": "Q135073395"
+ },
+ {
+  "ids": {
    "igdb": "shelldom",
    "steam": "3477800"
   },
   "label_en": "Shelldom",
   "wikidata": "Q135074395"
+ },
+ {
+  "ids": {
+   "igdb": "hyper-mice-rescue",
+   "steam": "3516800"
+  },
+  "label_en": "Hyper Mice Rescue",
+  "wikidata": "Q135075395"
  },
  {
   "ids": {
@@ -1123,6 +1171,14 @@
   },
   "label_en": "This is Interesting",
   "wikidata": "Q135078395"
+ },
+ {
+  "ids": {
+   "igdb": "earth-ten-days-981hz",
+   "steam": "3685170"
+  },
+  "label_en": "Earth Ten Days : 981HZ",
+  "wikidata": "Q135079395"
  },
  {
   "ids": {
@@ -1182,5 +1238,14 @@
   },
   "label_en": "Area 51: Defence",
   "wikidata": "Q141481395"
+ },
+ {
+  "ids": {
+   "epic": "chrono-ccg-3d6383",
+   "igdb": "chrono-ccg--1",
+   "steam": "4221310"
+  },
+  "label_en": "Chrono CCG",
+  "wikidata": "Q142313395"
  }
 ]

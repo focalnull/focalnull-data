@@ -1097,6 +1097,14 @@
  },
  {
   "ids": {
+   "igdb": "suika-pets",
+   "steam": "2822300"
+  },
+  "label_en": "Suika Pets",
+  "wikidata": "Q135049422"
+ },
+ {
+  "ids": {
    "epic": "floppa-the-dark-forest-518460",
    "igdb": "floppa-the-dark-forest",
    "steam": "2854370"
@@ -1119,6 +1127,22 @@
   },
   "label_en": "Kunkun Terror Express",
   "wikidata": "Q135052422"
+ },
+ {
+  "ids": {
+   "igdb": "slime-survivors",
+   "steam": "2953570"
+  },
+  "label_en": "Slime Survivors",
+  "wikidata": "Q135053422"
+ },
+ {
+  "ids": {
+   "igdb": "the-story-page",
+   "steam": "2984450"
+  },
+  "label_en": "The Story Page",
+  "wikidata": "Q135054422"
  },
  {
   "ids": {
@@ -1170,6 +1194,14 @@
  },
  {
   "ids": {
+   "igdb": "grove--2",
+   "steam": "3307710"
+  },
+  "label_en": "Grove",
+  "wikidata": "Q135065422"
+ },
+ {
+  "ids": {
    "igdb": "101-cats-in-madrid",
    "mobygames": "235520",
    "steam": "3339470"
@@ -1187,6 +1219,14 @@
  },
  {
   "ids": {
+   "igdb": "void-future-hacking-protocol",
+   "steam": "3478560"
+  },
+  "label_en": "void future",
+  "wikidata": "Q135074422"
+ },
+ {
+  "ids": {
    "steam": "3518130"
   },
   "label_en": "Saul of Tarsus - Bible Game",
@@ -1198,6 +1238,14 @@
   },
   "label_en": "CandyNight",
   "wikidata": "Q135076422"
+ },
+ {
+  "ids": {
+   "igdb": "cultivation-magic-world",
+   "steam": "3642180"
+  },
+  "label_en": "Cultivation Magic World 3",
+  "wikidata": "Q135078422"
  },
  {
   "ids": {
@@ -1275,5 +1323,13 @@
   },
   "label_en": "Elemental Soul",
   "wikidata": "Q141481422"
+ },
+ {
+  "ids": {
+   "igdb": "the-clingy-ghost",
+   "steam": "3474310"
+  },
+  "label_en": "The Clingy Ghost",
+  "wikidata": "Q142317422"
  }
 ]

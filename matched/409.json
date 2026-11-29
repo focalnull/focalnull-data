@@ -944,6 +944,14 @@
   "wikidata": "Q126723409"
  },
  {
+  "ids": {
+   "igdb": "heralds-of-the-avirentes-ch-1-wings-of-change",
+   "steam": "2360560"
+  },
+  "label_en": "Heralds of the Avirentes — Ch. 1 Wings of Change",
+  "wikidata": "Q130304409"
+ },
+ {
   "label_en": "Worlds - History Simulator",
   "wikidata": "Q131619409"
  },
@@ -1179,6 +1187,16 @@
  },
  {
   "ids": {
+   "howlongtobeat": "176071",
+   "igdb": "time-snatcher-handy",
+   "metacritic": "time-snatcher-handy",
+   "steam": "3191110"
+  },
+  "label_en": "Time Snatcher Handy",
+  "wikidata": "Q135061409"
+ },
+ {
+  "ids": {
    "igdb": "jewel-match-solitaire-winterscapes-3-collectors-edition",
    "steam": "3307200"
   },
@@ -1187,11 +1205,35 @@
  },
  {
   "ids": {
+   "igdb": "hollow-memories",
+   "steam": "3442740"
+  },
+  "label_en": "Hollow Memories",
+  "wikidata": "Q135073409"
+ },
+ {
+  "ids": {
    "igdb": "100-closes",
    "steam": "3517600"
   },
   "label_en": "100 Closes",
   "wikidata": "Q135075409"
+ },
+ {
+  "ids": {
+   "igdb": "viking-breaker",
+   "steam": "3598580"
+  },
+  "label_en": "Viking Breaker",
+  "wikidata": "Q135077409"
+ },
+ {
+  "ids": {
+   "igdb": "magecraft-spellbuilding",
+   "steam": "3641420"
+  },
+  "label_en": "Magecraft: Spellbuilding",
+  "wikidata": "Q135078409"
  },
  {
   "ids": {
@@ -1253,5 +1295,29 @@
   },
   "label_en": "Cheater's Table",
   "wikidata": "Q141481409"
+ },
+ {
+  "ids": {
+   "igdb": "rest-area-simulator",
+   "steam": "3732960"
+  },
+  "label_en": "Rest Area Simulator",
+  "wikidata": "Q142313409"
+ },
+ {
+  "ids": {
+   "igdb": "cats-vs-zombies-ii",
+   "steam": "4173130"
+  },
+  "label_en": "Cats vs Zombies II",
+  "wikidata": "Q142316409"
+ },
+ {
+  "ids": {
+   "igdb": "beholgar-ii",
+   "steam": "3802600"
+  },
+  "label_en": "Beholgar II",
+  "wikidata": "Q142317409"
  }
 ]

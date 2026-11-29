@@ -1003,6 +1003,14 @@
  },
  {
   "ids": {
+   "igdb": "mokete",
+   "steam": "2598700"
+  },
+  "label_en": "Mokete",
+  "wikidata": "Q135043277"
+ },
+ {
+  "ids": {
    "igdb": "mangoji",
    "mobygames": "217828",
    "steam": "2782390"
@@ -1125,6 +1133,14 @@
  },
  {
   "ids": {
+   "igdb": "tiny-eden",
+   "steam": "3375110"
+  },
+  "label_en": "Tiny Eden",
+  "wikidata": "Q135071277"
+ },
+ {
+  "ids": {
    "igdb": "1-dot-96-dot-9-all-update",
    "steam": "3406660"
   },
@@ -1170,6 +1186,17 @@
   },
   "label_en": "The Dark Quarter",
   "wikidata": "Q135080277"
+ },
+ {
+  "ids": {
+   "gog": "game/chapel_3d_the_ascent",
+   "igdb": "chapel-3-d-the-ascent",
+   "mobygames": "255538",
+   "pcgamingwiki": "Chapel_3-D:_The_Ascent",
+   "steam": "1904680"
+  },
+  "label_en": "Chapel 3-D: The Ascent",
+  "wikidata": "Q135081277"
  },
  {
   "ids": {
@@ -1222,5 +1249,21 @@
   },
   "label_en": "The Witch and the Lost Babies",
   "wikidata": "Q141481277"
+ },
+ {
+  "ids": {
+   "igdb": "fap-queen-ii",
+   "steam": "1173280"
+  },
+  "label_en": "Fap Queen II",
+  "wikidata": "Q142313277"
+ },
+ {
+  "ids": {
+   "igdb": "the-bygone-days-of-her-and-the-flowers",
+   "steam": "3903190"
+  },
+  "label_en": "The Bygone Days of Her and the Flowers",
+  "wikidata": "Q142314277"
  }
 ]

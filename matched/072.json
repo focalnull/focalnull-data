@@ -1097,6 +1097,15 @@
  },
  {
   "ids": {
+   "gog": "game/valor_of_man",
+   "igdb": "valor-of-man",
+   "steam": "2699280"
+  },
+  "label_en": "Valor Of Man",
+  "wikidata": "Q135046072"
+ },
+ {
+  "ids": {
    "mobygames": "226580",
    "steam": "2736150"
   },
@@ -1144,6 +1153,17 @@
   },
   "label_en": "Vault",
   "wikidata": "Q135057072"
+ },
+ {
+  "ids": {
+   "epic": "knightica-3be45c",
+   "gog": "game/knightica",
+   "igdb": "knightica",
+   "mobygames": "249120",
+   "steam": "3093400"
+  },
+  "label_en": "Knightica",
+  "wikidata": "Q135058072"
  },
  {
   "ids": {
@@ -1196,11 +1216,27 @@
  },
  {
   "ids": {
+   "igdb": "maize--1",
+   "steam": "3398960"
+  },
+  "label_en": "MAiZE",
+  "wikidata": "Q135072072"
+ },
+ {
+  "ids": {
    "igdb": "gomiboru",
    "steam": "3432630"
   },
   "label_en": "Gomiboru",
   "wikidata": "Q135073072"
+ },
+ {
+  "ids": {
+   "igdb": "kin-and-quarry",
+   "steam": "3505770"
+  },
+  "label_en": "Kin and Quarry",
+  "wikidata": "Q135075072"
  },
  {
   "ids": {
@@ -1288,5 +1324,21 @@
  {
   "label_en": "LEGO DUPLO Playtime",
   "wikidata": "Q142111072"
+ },
+ {
+  "ids": {
+   "igdb": "93-kuindzhi",
+   "steam": "4275420"
+  },
+  "label_en": "93, Kuindzhi",
+  "wikidata": "Q142312072"
+ },
+ {
+  "ids": {
+   "igdb": "dream-of-corpse-lady",
+   "steam": "2842800"
+  },
+  "label_en": "Dream of Corpse Lady",
+  "wikidata": "Q142313072"
  }
 ]

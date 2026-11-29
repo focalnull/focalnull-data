@@ -972,6 +972,14 @@
  },
  {
   "ids": {
+   "igdb": "enigmatic-worlds",
+   "steam": "2558730"
+  },
+  "label_en": "Enigmatic Worlds",
+  "wikidata": "Q135042318"
+ },
+ {
+  "ids": {
    "igdb": "algor-pew-pew",
    "mobygames": "210683",
    "steam": "2599700"
@@ -1203,5 +1211,37 @@
   },
   "label_en": "Guinea Pig Runaway Together",
   "wikidata": "Q141481318"
+ },
+ {
+  "ids": {
+   "igdb": "my-singing-monsters-karaoke",
+   "steam": "4633140"
+  },
+  "label_en": "My Singing Monsters Karaoke",
+  "wikidata": "Q142313318"
+ },
+ {
+  "ids": {
+   "igdb": "eggstreme-farming",
+   "steam": "4152550"
+  },
+  "label_en": "Eggstreme Farming",
+  "wikidata": "Q142314318"
+ },
+ {
+  "ids": {
+   "igdb": "grandma-left-me-a-building",
+   "steam": "4599880"
+  },
+  "label_en": "Grandma Left Me A Building",
+  "wikidata": "Q142316318"
+ },
+ {
+  "ids": {
+   "igdb": "cold-rails",
+   "steam": "4334530"
+  },
+  "label_en": "Cold Rails",
+  "wikidata": "Q142317318"
  }
 ]

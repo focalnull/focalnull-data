@@ -1058,6 +1058,14 @@
  },
  {
   "ids": {
+   "igdb": "dissimilar",
+   "steam": "2904360"
+  },
+  "label_en": "Dissimilar",
+  "wikidata": "Q135051884"
+ },
+ {
+  "ids": {
    "igdb": "black-submarine-deep-seek",
    "steam": "3024710"
   },
@@ -1161,11 +1169,27 @@
  },
  {
   "ids": {
+   "igdb": "gun-center-simulator",
+   "steam": "3618200"
+  },
+  "label_en": "Gun Center Simulator",
+  "wikidata": "Q135077884"
+ },
+ {
+  "ids": {
    "igdb": "whispers-of-wings-jigsaw-puzzles",
    "steam": "3661290"
   },
   "label_en": "Whispers of Wings Jigsaw Puzzles",
   "wikidata": "Q135078884"
+ },
+ {
+  "ids": {
+   "igdb": "lo-fi-golf",
+   "steam": "3711030"
+  },
+  "label_en": "Lo-Fi Golf",
+  "wikidata": "Q135079884"
  },
  {
   "ids": {
@@ -1273,5 +1297,29 @@
   },
   "label_en": "Backrooms Union",
   "wikidata": "Q141481884"
+ },
+ {
+  "ids": {
+   "igdb": "the-ratline",
+   "steam": "3756940"
+  },
+  "label_en": "The Ratline",
+  "wikidata": "Q142313884"
+ },
+ {
+  "ids": {
+   "igdb": "increbraintal",
+   "steam": "3863830"
+  },
+  "label_en": "Increbraintal",
+  "wikidata": "Q142315884"
+ },
+ {
+  "ids": {
+   "igdb": "sauve-le-sherif",
+   "steam": "4760110"
+  },
+  "label_en": "Sauve le Shérif",
+  "wikidata": "Q142316884"
  }
 ]

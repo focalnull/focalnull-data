@@ -914,6 +914,15 @@
  },
  {
   "ids": {
+   "gog": "game/paper_animal_adventure",
+   "igdb": "paper-animal-adventure",
+   "steam": "1982120"
+  },
+  "label_en": "Paper Animal Adventure",
+  "wikidata": "Q135017268"
+ },
+ {
+  "ids": {
    "steam": "2095890"
   },
   "label_en": "Black Gunner Wukong: Prologue",
@@ -967,6 +976,15 @@
   },
   "label_en": "Smash Room",
   "wikidata": "Q135029268"
+ },
+ {
+  "ids": {
+   "igdb": "grey-heritage-noble-duty",
+   "pcgamingwiki": "Grey_Heritage:_Noble_Duty",
+   "steam": "2424300"
+  },
+  "label_en": "Grey Heritage: Noble Duty",
+  "wikidata": "Q135031268"
  },
  {
   "ids": {
@@ -1040,6 +1058,14 @@
   },
   "label_en": "The Dearest Person",
   "wikidata": "Q135051268"
+ },
+ {
+  "ids": {
+   "igdb": "mamas-sleeping-angels",
+   "steam": "2918310"
+  },
+  "label_en": "Mama's Sleeping Angels",
+  "wikidata": "Q135052268"
  },
  {
   "ids": {
@@ -1146,6 +1172,14 @@
   "wikidata": "Q135067268"
  },
  {
+  "ids": {
+   "igdb": "games-of-the-monarchs-eye",
+   "steam": "3374920"
+  },
+  "label_en": "Games of the Monarch's Eye",
+  "wikidata": "Q135071268"
+ },
+ {
   "enwiki": "The Mr. Rabbit Magic Show",
   "ids": {
    "gog": "game/the_mr_rabbit_magic_show",
@@ -1157,6 +1191,14 @@
   },
   "label_en": "The Mr. Rabbit Magic Show",
   "wikidata": "Q135074268"
+ },
+ {
+  "ids": {
+   "igdb": "deep-blue-devour-and-evolve",
+   "steam": "3553750"
+  },
+  "label_en": "Deep Blue: Devour and Evolve",
+  "wikidata": "Q135076268"
  },
  {
   "ids": {
@@ -1209,5 +1251,29 @@
   },
   "label_en": "Oil's Well",
   "wikidata": "Q142081268"
+ },
+ {
+  "ids": {
+   "igdb": "lost-antinomy",
+   "steam": "2521180"
+  },
+  "label_en": "Lost: Antinomy",
+  "wikidata": "Q142313268"
+ },
+ {
+  "ids": {
+   "igdb": "lored",
+   "steam": "3418150"
+  },
+  "label_en": "Lored",
+  "wikidata": "Q142314268"
+ },
+ {
+  "ids": {
+   "igdb": "kimchi-a-stars-in-the-trash-story",
+   "steam": "3835170"
+  },
+  "label_en": "Kimchi: A Stars in the Trash Story",
+  "wikidata": "Q142316268"
  }
 ]

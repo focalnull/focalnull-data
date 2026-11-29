@@ -1060,6 +1060,23 @@
  },
  {
   "ids": {
+   "igdb": "three-wishes",
+   "pcgamingwiki": "Three_Wishes",
+   "steam": "2692730"
+  },
+  "label_en": "Three Wishes",
+  "wikidata": "Q135045912"
+ },
+ {
+  "ids": {
+   "igdb": "pumpkin-woods",
+   "steam": "2729830"
+  },
+  "label_en": "Pumpkin Woods",
+  "wikidata": "Q135046912"
+ },
+ {
+  "ids": {
    "igdb": "sealed-in-wax",
    "steam": "2768110"
   },
@@ -1073,6 +1090,14 @@
   },
   "label_en": "Always Forward",
   "wikidata": "Q135050912"
+ },
+ {
+  "ids": {
+   "igdb": "risky-rocket",
+   "steam": "2905160"
+  },
+  "label_en": "Risky Rocket",
+  "wikidata": "Q135051912"
  },
  {
   "ids": {
@@ -1163,6 +1188,22 @@
  },
  {
   "ids": {
+   "igdb": "automatic-kingdom",
+   "steam": "3427940"
+  },
+  "label_en": "Automatic Kingdom",
+  "wikidata": "Q135072912"
+ },
+ {
+  "ids": {
+   "igdb": "y2roll",
+   "steam": "3459420"
+  },
+  "label_en": "Y2ROLL",
+  "wikidata": "Q135073912"
+ },
+ {
+  "ids": {
    "igdb": "vox-populi-australia-2025",
    "steam": "3539270"
   },
@@ -1176,6 +1217,22 @@
   },
   "label_en": "Lab Eject",
   "wikidata": "Q135077912"
+ },
+ {
+  "ids": {
+   "igdb": "bounce-cat",
+   "steam": "3664230"
+  },
+  "label_en": "Bounce Cat",
+  "wikidata": "Q135078912"
+ },
+ {
+  "ids": {
+   "igdb": "cosmic-destroyer",
+   "steam": "3712340"
+  },
+  "label_en": "Cosmic Destroyer",
+  "wikidata": "Q135079912"
  },
  {
   "ids": {
@@ -1258,10 +1315,42 @@
  },
  {
   "ids": {
+   "igdb": "hexzen",
+   "pcgamingwiki": "Hexzen",
+   "steam": "4886450"
+  },
+  "label_en": "Hexzen",
+  "wikidata": "Q141481912"
+ },
+ {
+  "ids": {
    "igdb": "teach-my-little-sister-how-to-drive",
    "steam": "3948460"
   },
   "label_en": "Teach My Little Sister How To Drive",
   "wikidata": "Q141567912"
+ },
+ {
+  "ids": {
+   "mobygames": "43450"
+  },
+  "label_en": "Vegas Girls",
+  "wikidata": "Q142306912"
+ },
+ {
+  "ids": {
+   "igdb": "hirotonfas-american-revolution-smuggler",
+   "steam": "3789080"
+  },
+  "label_en": "Hirotonfa's American Revolution Smuggler",
+  "wikidata": "Q142315912"
+ },
+ {
+  "ids": {
+   "igdb": "meeple-incremental",
+   "steam": "4353350"
+  },
+  "label_en": "Meeple Incremental",
+  "wikidata": "Q142316912"
  }
 ]

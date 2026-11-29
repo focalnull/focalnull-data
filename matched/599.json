@@ -1036,6 +1036,14 @@
  },
  {
   "ids": {
+   "igdb": "monorace",
+   "steam": "2860870"
+  },
+  "label_en": "MonoRace",
+  "wikidata": "Q135050599"
+ },
+ {
+  "ids": {
    "igdb": "dungeon-mercenaries",
    "steam": "2928090"
   },
@@ -1134,6 +1142,14 @@
  },
  {
   "ids": {
+   "igdb": "haunted-room-205",
+   "steam": "3694590"
+  },
+  "label_en": "Haunted Room : 205",
+  "wikidata": "Q135079599"
+ },
+ {
+  "ids": {
    "howlongtobeat": "51502",
    "igdb": "sky-jump",
    "mobygames": "153413",
@@ -1205,5 +1221,22 @@
   },
   "label_en": "Dirty Business",
   "wikidata": "Q141481599"
+ },
+ {
+  "ids": {
+   "epic": "endix-9f1da1",
+   "igdb": "endix",
+   "steam": "4356840"
+  },
+  "label_en": "Endix",
+  "wikidata": "Q142314599"
+ },
+ {
+  "ids": {
+   "igdb": "vanya-online",
+   "steam": "4866960"
+  },
+  "label_en": "Vanya Online",
+  "wikidata": "Q142317599"
  }
 ]

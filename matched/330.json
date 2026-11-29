@@ -345,6 +345,7 @@
   "wikidata": "Q63811330"
  },
  {
+  "enwiki": "Spooky's Jump Scare Mansion: HD Renovation",
   "ids": {
    "howlongtobeat": "44177",
    "igdb": "spookys-jump-scare-mansion-hd-renovation",
@@ -1028,6 +1029,14 @@
  },
  {
   "ids": {
+   "igdb": "the-island-escape-room",
+   "steam": "2819730"
+  },
+  "label_en": "The Island - Escape Room",
+  "wikidata": "Q135049330"
+ },
+ {
+  "ids": {
    "igdb": "clossure",
    "steam": "2851710"
   },
@@ -1041,6 +1050,17 @@
   },
   "label_en": "The Way of Cooking",
   "wikidata": "Q135051330"
+ },
+ {
+  "ids": {
+   "epic": "terrible-lizards-4527d2",
+   "gog": "game/terrible_lizards",
+   "igdb": "terrible-lizards",
+   "pcgamingwiki": "Terrible_Lizards",
+   "steam": "2920220"
+  },
+  "label_en": "Terrible Lizards",
+  "wikidata": "Q135052330"
  },
  {
   "ids": {
@@ -1102,6 +1122,23 @@
   },
   "label_en": "Exposed Livestream",
   "wikidata": "Q135065330"
+ },
+ {
+  "enwiki": "Elsewhere Electric",
+  "ids": {
+   "igdb": "elsewhere-electric",
+   "steam": "3439970"
+  },
+  "label_en": "Elsewhere Electric",
+  "wikidata": "Q135073330"
+ },
+ {
+  "ids": {
+   "igdb": "draggin",
+   "steam": "3475110"
+  },
+  "label_en": "Draggin'",
+  "wikidata": "Q135074330"
  },
  {
   "ids": {
@@ -1208,5 +1245,13 @@
   },
   "label_en": "Sync Together",
   "wikidata": "Q141481330"
+ },
+ {
+  "ids": {
+   "igdb": "cargo-hunters",
+   "steam": "4197990"
+  },
+  "label_en": "Cargo Hunters",
+  "wikidata": "Q142313330"
  }
 ]

@@ -881,6 +881,14 @@
  },
  {
   "ids": {
+   "igdb": "fight-dot-exe",
+   "steam": "1715860"
+  },
+  "label_en": "Fight.EXE",
+  "wikidata": "Q134964762"
+ },
+ {
+  "ids": {
    "igdb": "safe--1",
    "pcgamingwiki": "Safe",
    "steam": "920780"
@@ -905,6 +913,22 @@
   },
   "label_en": "Wizdom",
   "wikidata": "Q134968762"
+ },
+ {
+  "ids": {
+   "igdb": "grapple-gunners",
+   "steam": "2161230"
+  },
+  "label_en": "Grapple Gunners",
+  "wikidata": "Q135014762"
+ },
+ {
+  "ids": {
+   "igdb": "bura-the-way-the-wind-blows",
+   "steam": "2006540"
+  },
+  "label_en": "Bura: The Way the Wind Blows",
+  "wikidata": "Q135017762"
  },
  {
   "ids": {
@@ -965,6 +989,22 @@
   },
   "label_en": "Charge!",
   "wikidata": "Q135030762"
+ },
+ {
+  "ids": {
+   "igdb": "jump-to-success",
+   "steam": "2441910"
+  },
+  "label_en": "Jump To Success",
+  "wikidata": "Q135031762"
+ },
+ {
+  "ids": {
+   "igdb": "dungeon-crawl-tower-run",
+   "steam": "2480020"
+  },
+  "label_en": "Dungeon Crawl Tower Run",
+  "wikidata": "Q135032762"
  },
  {
   "ids": {
@@ -1117,6 +1157,14 @@
  },
  {
   "ids": {
+   "igdb": "detective-rainy-night",
+   "steam": "3389720"
+  },
+  "label_en": "DETECTIVE - Rainy night",
+  "wikidata": "Q135071762"
+ },
+ {
+  "ids": {
    "igdb": "idle-town-billionaire",
    "steam": "3422900"
   },
@@ -1223,5 +1271,21 @@
  {
   "label_en": "Verty3",
   "wikidata": "Q141882762"
+ },
+ {
+  "ids": {
+   "igdb": "air-defender",
+   "steam": "3985030"
+  },
+  "label_en": "Air Defender",
+  "wikidata": "Q142313762"
+ },
+ {
+  "ids": {
+   "igdb": "tales-of-terrarum",
+   "steam": "3864100"
+  },
+  "label_en": "Tales of Terrarum",
+  "wikidata": "Q142316762"
  }
 ]

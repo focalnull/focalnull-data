@@ -1129,6 +1129,14 @@
  },
  {
   "ids": {
+   "igdb": "moony-black-lotus",
+   "steam": "2900900"
+  },
+  "label_en": "MOONY:Black_Lotus",
+  "wikidata": "Q135051793"
+ },
+ {
+  "ids": {
    "igdb": "cross-the-world",
    "steam": "2965140"
   },
@@ -1142,6 +1150,14 @@
   },
   "label_en": "Insectum - Epic Battles of Bugs",
   "wikidata": "Q135054793"
+ },
+ {
+  "ids": {
+   "igdb": "bonanit-a-menorcan-horror-story",
+   "steam": "3022010"
+  },
+  "label_en": "Bonanit - A Menorcan Horror Story",
+  "wikidata": "Q135055793"
  },
  {
   "ids": {
@@ -1173,6 +1189,14 @@
   },
   "label_en": "Creatures and Creations",
   "wikidata": "Q135061793"
+ },
+ {
+  "ids": {
+   "igdb": "mahou-shoujo-escape",
+   "steam": "3230470"
+  },
+  "label_en": "Mahou Shoujo Escape",
+  "wikidata": "Q135062793"
  },
  {
   "ids": {
@@ -1289,5 +1313,30 @@
  {
   "label_en": "Multidude",
   "wikidata": "Q141539793"
+ },
+ {
+  "ids": {
+   "gog": "game/static_dread_the_submarine",
+   "igdb": "static-dread-the-submarine",
+   "steam": "4042160"
+  },
+  "label_en": "Static Dread: The Submarine",
+  "wikidata": "Q142313793"
+ },
+ {
+  "ids": {
+   "igdb": "revolgear-zero",
+   "steam": "3941820"
+  },
+  "label_en": "Revolgear Zero",
+  "wikidata": "Q142316793"
+ },
+ {
+  "ids": {
+   "igdb": "bus-manager-26",
+   "steam": "4529360"
+  },
+  "label_en": "Bus Manager 26",
+  "wikidata": "Q142317793"
  }
 ]

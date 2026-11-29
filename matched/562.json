@@ -815,6 +815,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "145499",
+   "igdb": "no-name-village",
+   "steam": "2201500"
+  },
+  "label_en": "No Name Village",
+  "wikidata": "Q135015562"
+ },
+ {
+  "ids": {
    "igdb": "no-more-money",
    "mobygames": "206221",
    "steam": "2246300"
@@ -853,6 +862,14 @@
   },
   "label_en": "XXX Talent",
   "wikidata": "Q135021562"
+ },
+ {
+  "ids": {
+   "igdb": "panta-rhei",
+   "steam": "1730550"
+  },
+  "label_en": "Panta Rhei",
+  "wikidata": "Q135023562"
  },
  {
   "ids": {
@@ -895,6 +912,14 @@
   },
   "label_en": "DARKLIGHT",
   "wikidata": "Q135033562"
+ },
+ {
+  "ids": {
+   "igdb": "bonefield-bodycam-horror",
+   "steam": "2567770"
+  },
+  "label_en": "BoneField: Bodycam Horror",
+  "wikidata": "Q135042562"
  },
  {
   "ids": {
@@ -1031,11 +1056,28 @@
  },
  {
   "ids": {
+   "igdb": "man-of-nollyn",
+   "steam": "3523520"
+  },
+  "label_en": "Man of Nollyn",
+  "wikidata": "Q135075562"
+ },
+ {
+  "ids": {
    "igdb": "box-king",
    "steam": "3565560"
   },
   "label_en": "BOX KING",
   "wikidata": "Q135076562"
+ },
+ {
+  "ids": {
+   "igdb": "digger-galactic-treasures",
+   "pcgamingwiki": "Digger:_Galactic_Treasures",
+   "steam": "3604430"
+  },
+  "label_en": "Digger: Galactic Treasures",
+  "wikidata": "Q135077562"
  },
  {
   "ids": {
@@ -1090,5 +1132,21 @@
  {
   "label_en": "Runoff: Pipe League",
   "wikidata": "Q142199562"
+ },
+ {
+  "ids": {
+   "igdb": "violent-horror-stories-2",
+   "steam": "3636960"
+  },
+  "label_en": "Violent Horror Stories 2",
+  "wikidata": "Q142314562"
+ },
+ {
+  "ids": {
+   "igdb": "r-dot-a-t-number-200",
+   "steam": "4324120"
+  },
+  "label_en": "R.A.T#200",
+  "wikidata": "Q142317562"
  }
 ]

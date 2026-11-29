@@ -1020,6 +1020,14 @@
  },
  {
   "ids": {
+   "igdb": "808",
+   "steam": "3209690"
+  },
+  "label_en": "808",
+  "wikidata": "Q135062091"
+ },
+ {
+  "ids": {
    "igdb": "shooting-aircraft",
    "steam": "3270780"
   },
@@ -1057,6 +1065,14 @@
   },
   "label_en": "8 YOUs+ (from KUUKIYOMI 4: Consider It)",
   "wikidata": "Q135072091"
+ },
+ {
+  "ids": {
+   "igdb": "v2-cucumber-scam",
+   "steam": "3465740"
+  },
+  "label_en": "V2 Cucumber Scam",
+  "wikidata": "Q135074091"
  },
  {
   "ids": {
@@ -1134,5 +1150,21 @@
  {
   "label_en": "ClaimLand",
   "wikidata": "Q141738091"
+ },
+ {
+  "ids": {
+   "igdb": "ore-factory-squad",
+   "steam": "4210580"
+  },
+  "label_en": "Ore Factory Squad",
+  "wikidata": "Q142313091"
+ },
+ {
+  "ids": {
+   "igdb": "unquiet-grey",
+   "steam": "4309120"
+  },
+  "label_en": "Unquiet Grey",
+  "wikidata": "Q142317091"
  }
 ]

@@ -889,6 +889,17 @@
  },
  {
   "ids": {
+   "epic": "battlecore-arena",
+   "igdb": "battlecore-arena",
+   "mobygames": "98945",
+   "pcgamingwiki": "BattleCore_Arena",
+   "steam": "2613870"
+  },
+  "label_en": "BattleCore Arena",
+  "wikidata": "Q126453713"
+ },
+ {
+  "ids": {
    "igdb": "dark-days--2",
    "mobygames": "220113",
    "steam": "2856570"
@@ -1099,10 +1110,26 @@
  },
  {
   "ids": {
+   "igdb": "blonsters",
+   "steam": "3019110"
+  },
+  "label_en": "Blonsters",
+  "wikidata": "Q135055713"
+ },
+ {
+  "ids": {
    "steam": "3049900"
   },
   "label_en": "Desktop Wanwano-",
   "wikidata": "Q135056713"
+ },
+ {
+  "ids": {
+   "igdb": "100-indonesia-cats",
+   "steam": "3141070"
+  },
+  "label_en": "100 Indonesia Cats",
+  "wikidata": "Q135059713"
  },
  {
   "ids": {
@@ -1147,10 +1174,34 @@
  },
  {
   "ids": {
+   "igdb": "the-lists-vr",
+   "steam": "3421520"
+  },
+  "label_en": "The Lists VR",
+  "wikidata": "Q135072713"
+ },
+ {
+  "ids": {
    "steam": "3451550"
   },
   "label_en": "Robot Problems",
   "wikidata": "Q135073713"
+ },
+ {
+  "ids": {
+   "igdb": "wail",
+   "steam": "3653460"
+  },
+  "label_en": "Wail",
+  "wikidata": "Q135078713"
+ },
+ {
+  "ids": {
+   "igdb": "cook-for-me-grandpa",
+   "steam": "3701370"
+  },
+  "label_en": "Cook My Meal Grandpa!",
+  "wikidata": "Q135079713"
  },
  {
   "ids": {
@@ -1237,5 +1288,21 @@
   },
   "label_en": "Cyberpunk Store Simulator",
   "wikidata": "Q141480713"
+ },
+ {
+  "ids": {
+   "igdb": "redacted-the-safehouse",
+   "steam": "403620"
+  },
+  "label_en": "[Redacted] the Safehouse",
+  "wikidata": "Q142316713"
+ },
+ {
+  "ids": {
+   "igdb": "non-league-manager",
+   "steam": "4483600"
+  },
+  "label_en": "Non-League Manager",
+  "wikidata": "Q142317713"
  }
 ]

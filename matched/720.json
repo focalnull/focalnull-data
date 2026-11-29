@@ -1238,6 +1238,14 @@
  },
  {
   "ids": {
+   "igdb": "life-and-shadow-celestial-call",
+   "steam": "3702120"
+  },
+  "label_en": "Life & Shadow: Celestial Call",
+  "wikidata": "Q135079720"
+ },
+ {
+  "ids": {
    "igdb": "waves-of-death",
    "steam": "858740"
   },
@@ -1296,6 +1304,14 @@
  },
  {
   "ids": {
+   "igdb": "78",
+   "steam": "1849510"
+  },
+  "label_en": "78",
+  "wikidata": "Q140458720"
+ },
+ {
+  "ids": {
    "igdb": "pawsome-resort",
    "steam": "3759220"
   },
@@ -1313,5 +1329,21 @@
  {
   "label_en": "Ultimate 8 Ball Pool+",
   "wikidata": "Q141914720"
+ },
+ {
+  "ids": {
+   "igdb": "pesadelo-regressao",
+   "steam": "378930"
+  },
+  "label_en": "Pesadelo: Regressão",
+  "wikidata": "Q142316720"
+ },
+ {
+  "ids": {
+   "igdb": "unhappy-place",
+   "steam": "2106680"
+  },
+  "label_en": "UnHappy Place",
+  "wikidata": "Q142317720"
  }
 ]

@@ -574,6 +574,7 @@
   "wikidata": "Q113587711"
  },
  {
+  "enwiki": "Sonic Colors (Nintendo DS video game)",
   "ids": {
    "igdb": "sonic-colors--1",
    "metacritic": "sonic-colors",
@@ -1191,6 +1192,15 @@
  },
  {
   "ids": {
+   "howlongtobeat": "170945",
+   "igdb": "100-china-cats",
+   "steam": "3141120"
+  },
+  "label_en": "100 China Cats",
+  "wikidata": "Q135059711"
+ },
+ {
+  "ids": {
    "igdb": "dimension-warrior",
    "steam": "3199740"
   },
@@ -1214,6 +1224,14 @@
   },
   "label_en": "100 hidden Cats : Kitty House 2",
   "wikidata": "Q135064711"
+ },
+ {
+  "ids": {
+   "igdb": "grorb-grow-the-orb",
+   "steam": "3318080"
+  },
+  "label_en": "Grorb: Grow the Orb",
+  "wikidata": "Q135065711"
  },
  {
   "ids": {
@@ -1263,6 +1281,14 @@
   },
   "label_en": "Sneaky All-Nighter",
   "wikidata": "Q135077711"
+ },
+ {
+  "ids": {
+   "igdb": "up-to-divine",
+   "steam": "3653300"
+  },
+  "label_en": "Up To Divine",
+  "wikidata": "Q135078711"
  },
  {
   "ids": {
@@ -1335,5 +1361,21 @@
   },
   "label_en": "Street Life Simulator",
   "wikidata": "Q141480711"
+ },
+ {
+  "ids": {
+   "igdb": "skewer-squad",
+   "steam": "3926160"
+  },
+  "label_en": "Skewer Squad",
+  "wikidata": "Q142313711"
+ },
+ {
+  "ids": {
+   "igdb": "sector-13-haunted-woods",
+   "steam": "4244040"
+  },
+  "label_en": "Sector 13: Haunted Woods",
+  "wikidata": "Q142317711"
  }
 ]

@@ -1025,11 +1025,27 @@
  },
  {
   "ids": {
+   "igdb": "hex-strikers",
+   "steam": "2408870"
+  },
+  "label_en": "Hex Strikers",
+  "wikidata": "Q135030879"
+ },
+ {
+  "ids": {
    "howlongtobeat": "148160",
    "steam": "2540100"
   },
   "label_en": "Crime Scene Cleaner: Prologue",
   "wikidata": "Q135041879"
+ },
+ {
+  "ids": {
+   "igdb": "wacky-west",
+   "steam": "2582470"
+  },
+  "label_en": "Wacky West",
+  "wikidata": "Q135042879"
  },
  {
   "ids": {
@@ -1063,6 +1079,14 @@
   },
   "label_en": "Rugby League Team Manager 4",
   "wikidata": "Q135049879"
+ },
+ {
+  "ids": {
+   "igdb": "galactic-love-utopia",
+   "steam": "2870550"
+  },
+  "label_en": "Galactic Love Utopia",
+  "wikidata": "Q135050879"
  },
  {
   "ids": {
@@ -1168,6 +1192,14 @@
  },
  {
   "ids": {
+   "igdb": "heading-over-it-with-the-twins--1",
+   "steam": "3538140"
+  },
+  "label_en": "Heading Over It with The Twins",
+  "wikidata": "Q135075879"
+ },
+ {
+  "ids": {
    "igdb": "synthetic-hopes",
    "steam": "3578060"
   },
@@ -1217,5 +1249,29 @@
  {
   "label_en": "Crap, I'm Broke: Out of Pocket",
   "wikidata": "Q138331879"
+ },
+ {
+  "ids": {
+   "igdb": "sherlock-hidden-object-and-match-3-mystery",
+   "steam": "3760230"
+  },
+  "label_en": "Sherlock: Hidden Object & Match-3 Mystery",
+  "wikidata": "Q142313879"
+ },
+ {
+  "ids": {
+   "igdb": "nightmare-drive--1",
+   "steam": "4200440"
+  },
+  "label_en": "Nightmare Drive",
+  "wikidata": "Q142315879"
+ },
+ {
+  "ids": {
+   "igdb": "replay-value-second-hand-games",
+   "steam": "3683940"
+  },
+  "label_en": "Replay Value: Second Hand Games",
+  "wikidata": "Q142316879"
  }
 ]

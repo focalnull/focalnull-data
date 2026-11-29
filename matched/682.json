@@ -1117,6 +1117,15 @@
  },
  {
   "ids": {
+   "igdb": "book-smugglers",
+   "mobygames": "255270",
+   "steam": "2720940"
+  },
+  "label_en": "Book Smugglers",
+  "wikidata": "Q135046682"
+ },
+ {
+  "ids": {
    "igdb": "babe-lathe",
    "steam": "2831320"
   },
@@ -1222,6 +1231,14 @@
  },
  {
   "ids": {
+   "igdb": "dot-headspace",
+   "steam": "3347280"
+  },
+  "label_en": ".HEADSPACE",
+  "wikidata": "Q135066682"
+ },
+ {
+  "ids": {
    "igdb": "taram-baba",
    "steam": "3420790"
   },
@@ -1246,6 +1263,14 @@
  },
  {
   "ids": {
+   "igdb": "bait-and-tackle",
+   "steam": "3529390"
+  },
+  "label_en": "Bait & Tackle",
+  "wikidata": "Q135075682"
+ },
+ {
+  "ids": {
    "igdb": "inkronos",
    "steam": "3652220"
   },
@@ -1261,6 +1286,14 @@
   },
   "label_en": "Police Helicopter Simulator",
   "wikidata": "Q135080682"
+ },
+ {
+  "ids": {
+   "igdb": "the-vast-white",
+   "steam": "3301000"
+  },
+  "label_en": "The Vast White",
+  "wikidata": "Q135081682"
  },
  {
   "ids": {
@@ -1305,5 +1338,13 @@
   },
   "label_en": "Plink by Pokerist",
   "wikidata": "Q141481682"
+ },
+ {
+  "ids": {
+   "igdb": "hextreaming-deep",
+   "steam": "2106050"
+  },
+  "label_en": "Hextreaming: Deep",
+  "wikidata": "Q142316682"
  }
 ]

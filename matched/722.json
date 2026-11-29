@@ -1093,6 +1093,14 @@
  },
  {
   "ids": {
+   "igdb": "mafia-life-simulator",
+   "steam": "3050460"
+  },
+  "label_en": "Mafia Life Simulator",
+  "wikidata": "Q135056722"
+ },
+ {
+  "ids": {
    "igdb": "darok",
    "steam": "3110120"
   },
@@ -1118,6 +1126,14 @@
  },
  {
   "ids": {
+   "igdb": "sunken-dragon",
+   "steam": "3257760"
+  },
+  "label_en": "Sunken Dragon",
+  "wikidata": "Q135063722"
+ },
+ {
+  "ids": {
    "igdb": "evil-lurks-below",
    "steam": "3286560"
   },
@@ -1134,6 +1150,14 @@
  },
  {
   "ids": {
+   "igdb": "tricks-treats-and-mirrors-an-eog-side-story",
+   "steam": "3451930"
+  },
+  "label_en": "Tricks, Treats and Mirrors - An EoG Side Story",
+  "wikidata": "Q135073722"
+ },
+ {
+  "ids": {
    "igdb": "monster-girl-and-the-mysterious-adventure-remastered-edition",
    "steam": "3491230"
   },
@@ -1147,6 +1171,14 @@
   },
   "label_en": "BLOCK+HOLE",
   "wikidata": "Q135077722"
+ },
+ {
+  "ids": {
+   "igdb": "figurine-shop-simulator",
+   "steam": "3702020"
+  },
+  "label_en": "Figurine Shop Simulator",
+  "wikidata": "Q135079722"
  },
  {
   "ids": {
@@ -1209,5 +1241,21 @@
  {
   "label_en": "My Talking Tom 2+",
   "wikidata": "Q141926722"
+ },
+ {
+  "ids": {
+   "igdb": "super-harvester",
+   "steam": "2870150"
+  },
+  "label_en": "Super Harvester",
+  "wikidata": "Q142316722"
+ },
+ {
+  "ids": {
+   "igdb": "irresistible-love",
+   "steam": "3029880"
+  },
+  "label_en": "Irresistible Love",
+  "wikidata": "Q142317722"
  }
 ]

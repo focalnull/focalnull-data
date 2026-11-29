@@ -549,6 +549,16 @@
  },
  {
   "ids": {
+   "epic": "metavoidal-6e75ad",
+   "howlongtobeat": "131664",
+   "igdb": "metavoidal",
+   "steam": "2221780"
+  },
+  "label_en": "Metavoidal",
+  "wikidata": "Q123189956"
+ },
+ {
+  "ids": {
    "igdb": "cosmos-delivery-and-logistics",
    "steam": "2479950"
   },
@@ -832,6 +842,14 @@
  },
  {
   "ids": {
+   "igdb": "guntouchables",
+   "steam": "2543510"
+  },
+  "label_en": "Guntouchables",
+  "wikidata": "Q135041956"
+ },
+ {
+  "ids": {
    "igdb": "shadows-in-silence",
    "steam": "2626760"
   },
@@ -916,6 +934,14 @@
  },
  {
   "ids": {
+   "igdb": "cumming-of-age",
+   "steam": "3116930"
+  },
+  "label_en": "Cumming of Age",
+  "wikidata": "Q135058956"
+ },
+ {
+  "ids": {
    "igdb": "barbecue-with-friends",
    "steam": "3148010"
   },
@@ -975,6 +1001,14 @@
   },
   "label_en": "A Dream About Parking Lots",
   "wikidata": "Q135074956"
+ },
+ {
+  "ids": {
+   "igdb": "museum-magnate",
+   "steam": "3621210"
+  },
+  "label_en": "Museum Magnate",
+  "wikidata": "Q135077956"
  },
  {
   "ids": {
@@ -1053,11 +1087,43 @@
  },
  {
   "ids": {
+   "igdb": "glue-blocks",
+   "steam": "4135890"
+  },
+  "label_en": "Glue Blocks",
+  "wikidata": "Q141480956"
+ },
+ {
+  "ids": {
    "epic": "grizzy-and-the-lemmings-crazy-party-bf7c82",
    "igdb": "grizzy-and-the-lemmings-crazy-party",
    "steam": "4706880"
   },
   "label_en": "Grizzy & the Lemmings: Crazy Party",
   "wikidata": "Q141481956"
+ },
+ {
+  "ids": {
+   "igdb": "sandtable-war-three-kingdoms",
+   "steam": "3885930"
+  },
+  "label_en": "SandTable War: Three Kingdoms",
+  "wikidata": "Q142313956"
+ },
+ {
+  "ids": {
+   "igdb": "sync-or-sink",
+   "steam": "3626910"
+  },
+  "label_en": "Sync or Sink",
+  "wikidata": "Q142315956"
+ },
+ {
+  "ids": {
+   "igdb": "seamspace-minesweeper",
+   "steam": "3871600"
+  },
+  "label_en": "Seamspace: Minesweeper",
+  "wikidata": "Q142316956"
  }
 ]

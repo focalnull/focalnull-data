@@ -1199,6 +1199,14 @@
  },
  {
   "ids": {
+   "igdb": "reds-ascent",
+   "steam": "2687280"
+  },
+  "label_en": "Red's Ascent",
+  "wikidata": "Q135045779"
+ },
+ {
+  "ids": {
    "igdb": "aimx--1",
    "steam": "2724640"
   },
@@ -1295,6 +1303,14 @@
  },
  {
   "ids": {
+   "igdb": "cats-with-standards",
+   "steam": "3320020"
+  },
+  "label_en": "Cats With Standards",
+  "wikidata": "Q135065779"
+ },
+ {
+  "ids": {
    "igdb": "the-fourth-anno",
    "steam": "3350910"
   },
@@ -1335,11 +1351,36 @@
  },
  {
   "ids": {
+   "igdb": "ramen-simulator",
+   "steam": "3574020"
+  },
+  "label_en": "Ramen Simulator",
+  "wikidata": "Q135076779"
+ },
+ {
+  "ids": {
    "igdb": "tiger-simulator--1",
    "steam": "3655590"
   },
   "label_en": "Tiger Simulator",
   "wikidata": "Q135078779"
+ },
+ {
+  "ids": {
+   "igdb": "find-all-9-fantasy",
+   "steam": "3704300"
+  },
+  "label_en": "FIND ALL 9: Fantasy",
+  "wikidata": "Q135079779"
+ },
+ {
+  "ids": {
+   "igdb": "myrobot",
+   "mobygames": "258278",
+   "steam": "3597510"
+  },
+  "label_en": "MyRobot",
+  "wikidata": "Q135081779"
  },
  {
   "ids": {
@@ -1403,5 +1444,13 @@
  {
   "label_en": "Bonogurashi: Kore de Kanpeki Disu",
   "wikidata": "Q141493779"
+ },
+ {
+  "ids": {
+   "igdb": "system-arrival",
+   "steam": "5019800"
+  },
+  "label_en": "System Arrival",
+  "wikidata": "Q142316779"
  }
 ]

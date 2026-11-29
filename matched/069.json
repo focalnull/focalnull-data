@@ -870,6 +870,14 @@
  },
  {
   "ids": {
+   "igdb": "snapshot-aquarium",
+   "steam": "1821550"
+  },
+  "label_en": "Snapshot Aquarium",
+  "wikidata": "Q135025069"
+ },
+ {
+  "ids": {
    "epic": "goobnballoons-7fe5f9",
    "igdb": "goobnballoonsdx",
    "mobygames": "240919",
@@ -989,6 +997,14 @@
  },
  {
   "ids": {
+   "igdb": "pandoras-toybox",
+   "steam": "3030190"
+  },
+  "label_en": "Pandora's Toybox",
+  "wikidata": "Q135056069"
+ },
+ {
+  "ids": {
    "howlongtobeat": "160748",
    "igdb": "mash-box--1",
    "steam": "3062380"
@@ -1046,6 +1062,14 @@
  },
  {
   "ids": {
+   "igdb": "its-time-to-meet-god",
+   "steam": "3545880"
+  },
+  "label_en": "Its Time To Meet God",
+  "wikidata": "Q135076069"
+ },
+ {
+  "ids": {
    "steam": "3585210"
   },
   "label_en": "Your Granny",
@@ -1058,6 +1082,14 @@
   },
   "label_en": "Lost In The Grotto: Thievery",
   "wikidata": "Q135079069"
+ },
+ {
+  "ids": {
+   "igdb": "aquaville",
+   "steam": "3720880"
+  },
+  "label_en": "Aquaville",
+  "wikidata": "Q135080069"
  },
  {
   "ids": {
@@ -1104,5 +1136,13 @@
   },
   "label_en": "Femdom Girlfriend 9: Yuki's Femdom Beatdown",
   "wikidata": "Q141481069"
+ },
+ {
+  "ids": {
+   "igdb": "seek-girl-ii",
+   "steam": "1149660"
+  },
+  "label_en": "Seek Girl II",
+  "wikidata": "Q142313069"
  }
 ]

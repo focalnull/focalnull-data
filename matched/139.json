@@ -944,6 +944,14 @@
  },
  {
   "ids": {
+   "igdb": "dark-atlas-infernum",
+   "steam": "2089630"
+  },
+  "label_en": "Dark Atlas: Infernum",
+  "wikidata": "Q135019139"
+ },
+ {
+  "ids": {
    "howlongtobeat": "151248",
    "mobygames": "177977",
    "steam": "1839360"
@@ -1012,6 +1020,14 @@
   },
   "label_en": "Crime Pays",
   "wikidata": "Q135033139"
+ },
+ {
+  "ids": {
+   "igdb": "tangled-crisis",
+   "steam": "2519440"
+  },
+  "label_en": "Tangled Crisis",
+  "wikidata": "Q135034139"
  },
  {
   "ids": {
@@ -1219,9 +1235,33 @@
  },
  {
   "ids": {
+   "igdb": "shift-chess",
+   "steam": "4746450"
+  },
+  "label_en": "Shift Chess",
+  "wikidata": "Q141482139"
+ },
+ {
+  "ids": {
    "igdb": "trivox"
   },
   "label_en": "Trivox",
   "wikidata": "Q141958139"
+ },
+ {
+  "ids": {
+   "igdb": "myrdalssandur-iceland",
+   "steam": "1248990"
+  },
+  "label_en": "Mýrdalssandur, Iceland",
+  "wikidata": "Q142313139"
+ },
+ {
+  "ids": {
+   "igdb": "campsite-hustle",
+   "steam": "3708070"
+  },
+  "label_en": "Campsite Hustle",
+  "wikidata": "Q142314139"
  }
 ]

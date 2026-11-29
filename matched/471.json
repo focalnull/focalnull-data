@@ -1172,6 +1172,22 @@
  },
  {
   "ids": {
+   "igdb": "who-are-you--2",
+   "steam": "2646450"
+  },
+  "label_en": "Who Are You!?",
+  "wikidata": "Q135044471"
+ },
+ {
+  "ids": {
+   "igdb": "knight-case-files",
+   "steam": "2656440"
+  },
+  "label_en": "Knight Case Files",
+  "wikidata": "Q135045471"
+ },
+ {
+  "ids": {
    "howlongtobeat": "158244",
    "igdb": "depths-of-darkness",
    "steam": "2712720"
@@ -1218,6 +1234,14 @@
   },
   "label_en": "Cyberpunk Horror",
   "wikidata": "Q135052471"
+ },
+ {
+  "ids": {
+   "igdb": "adulting--1",
+   "steam": "2986190"
+  },
+  "label_en": "Adulting",
+  "wikidata": "Q135054471"
  },
  {
   "ids": {
@@ -1293,6 +1317,22 @@
   "wikidata": "Q135077471"
  },
  {
+  "ids": {
+   "igdb": "reborn-the-evil-being",
+   "steam": "3644710"
+  },
+  "label_en": "Reborn: The Evil Being",
+  "wikidata": "Q135078471"
+ },
+ {
+  "ids": {
+   "igdb": "mumagi-stellar-saviors",
+   "steam": "3689240"
+  },
+  "label_en": "Mumagi: Stellar Saviors",
+  "wikidata": "Q135079471"
+ },
+ {
   "enwiki": "NBA 2K26",
   "ids": {
    "igdb": "nba-2k26",
@@ -1341,6 +1381,17 @@
   },
   "label_en": "Drive Ahead!",
   "wikidata": "Q141070471"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "190571",
+   "igdb": "scarlet-skips",
+   "metacritic": "scarlet-skips",
+   "pcgamingwiki": "Scarlet_Skips",
+   "steam": "4513480"
+  },
+  "label_en": "Scarlet Skips",
+  "wikidata": "Q141401471"
  },
  {
   "ids": {

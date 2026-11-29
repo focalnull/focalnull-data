@@ -877,6 +877,14 @@
  },
  {
   "ids": {
+   "igdb": "squad-tactics",
+   "steam": "2336810"
+  },
+  "label_en": "Squad Tactics",
+  "wikidata": "Q135027542"
+ },
+ {
+  "ids": {
    "igdb": "hoverkitty-in-the-hoververse-chapter-two",
    "steam": "2472970"
   },
@@ -918,6 +926,14 @@
  },
  {
   "ids": {
+   "igdb": "tiny--1",
+   "steam": "2926680"
+  },
+  "label_en": "Only Up: Tiny",
+  "wikidata": "Q135052542"
+ },
+ {
+  "ids": {
    "igdb": "silent-mourning",
    "steam": "2957330"
   },
@@ -931,6 +947,14 @@
   },
   "label_en": "Soul of Savarog",
   "wikidata": "Q135054542"
+ },
+ {
+  "ids": {
+   "igdb": "manners-be-damned",
+   "steam": "3044620"
+  },
+  "label_en": "Manners Be Damned!",
+  "wikidata": "Q135056542"
  },
  {
   "ids": {
@@ -967,6 +991,15 @@
  },
  {
   "ids": {
+   "epic": "ryder-95aa72",
+   "igdb": "ryder",
+   "steam": "3283790"
+  },
+  "label_en": "Ryder",
+  "wikidata": "Q135064542"
+ },
+ {
+  "ids": {
    "igdb": "pathogen-code-omega",
    "steam": "3312190"
   },
@@ -975,11 +1008,30 @@
  },
  {
   "ids": {
+   "howlongtobeat": "171381",
+   "igdb": "fill-up-the-hole",
+   "mobygames": "245186",
+   "pcgamingwiki": "Fill_Up_The_Hole",
+   "steam": "3343160"
+  },
+  "label_en": "Fill Up The Hole",
+  "wikidata": "Q135066542"
+ },
+ {
+  "ids": {
    "igdb": "golf-island--1",
    "steam": "3415790"
   },
   "label_en": "Golf Island",
   "wikidata": "Q135072542"
+ },
+ {
+  "ids": {
+   "igdb": "battery-farm",
+   "steam": "3446230"
+  },
+  "label_en": "Battery Farm",
+  "wikidata": "Q135073542"
  },
  {
   "ids": {
@@ -996,6 +1048,14 @@
   },
   "label_en": "Zui's Witch Academy",
   "wikidata": "Q135077542"
+ },
+ {
+  "ids": {
+   "igdb": "forsaken-struggle",
+   "steam": "3646930"
+  },
+  "label_en": "Forsaken Struggle",
+  "wikidata": "Q135078542"
  },
  {
   "ids": {
@@ -1056,5 +1116,21 @@
   },
   "label_en": "Harem Fantasy",
   "wikidata": "Q141481542"
+ },
+ {
+  "ids": {
+   "igdb": "passion-rift",
+   "steam": "3578240"
+  },
+  "label_en": "Passion Rift",
+  "wikidata": "Q142314542"
+ },
+ {
+  "ids": {
+   "igdb": "dig-raiders-anomaly-extraction",
+   "steam": "4368640"
+  },
+  "label_en": "Dig Raiders: Anomaly Extraction",
+  "wikidata": "Q142317542"
  }
 ]

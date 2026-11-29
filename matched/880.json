@@ -1135,6 +1135,15 @@
  },
  {
   "ids": {
+   "igdb": "fire-and-ashes--1",
+   "pcgamingwiki": "Fire_and_Ashes",
+   "steam": "1751730"
+  },
+  "label_en": "FIRE AND ASHES",
+  "wikidata": "Q135023880"
+ },
+ {
+  "ids": {
    "igdb": "wuhan-clan",
    "steam": "1809750"
   },
@@ -1220,6 +1229,14 @@
   },
   "label_en": "Animal Tracker",
   "wikidata": "Q135048880"
+ },
+ {
+  "ids": {
+   "igdb": "karjala",
+   "steam": "2837780"
+  },
+  "label_en": "KARJALA",
+  "wikidata": "Q135049880"
  },
  {
   "ids": {
@@ -1402,5 +1419,21 @@
   },
   "label_en": "Darkward",
   "wikidata": "Q141480880"
+ },
+ {
+  "ids": {
+   "igdb": "gospodars-tales",
+   "steam": "4342570"
+  },
+  "label_en": "Gospodar's Tales",
+  "wikidata": "Q142315880"
+ },
+ {
+  "ids": {
+   "igdb": "underchoice",
+   "steam": "3740010"
+  },
+  "label_en": "Underchoice",
+  "wikidata": "Q142316880"
  }
 ]

@@ -1014,6 +1014,14 @@
  },
  {
   "ids": {
+   "igdb": "cosmic-holes-junior",
+   "steam": "2486910"
+  },
+  "label_en": "COSMIC HOLES Junior",
+  "wikidata": "Q135032924"
+ },
+ {
+  "ids": {
    "igdb": "metagraph",
    "steam": "2584520"
   },
@@ -1110,11 +1118,27 @@
  },
  {
   "ids": {
+   "igdb": "fragile-reflection",
+   "steam": "3088670"
+  },
+  "label_en": "Fragile Reflection",
+  "wikidata": "Q135057924"
+ },
+ {
+  "ids": {
    "igdb": "punchball--1",
    "steam": "3147090"
   },
   "label_en": "PUNCHBALL",
   "wikidata": "Q135059924"
+ },
+ {
+  "ids": {
+   "igdb": "kooeh-a-timeless-delight",
+   "steam": "3205520"
+  },
+  "label_en": "Kooeh: A Timeless Delight",
+  "wikidata": "Q135061924"
  },
  {
   "ids": {
@@ -1124,6 +1148,16 @@
   },
   "label_en": "Monster Ops 7",
   "wikidata": "Q135063924"
+ },
+ {
+  "enwiki": "Waterpark Simulator",
+  "ids": {
+   "igdb": "waterpark-simulator--1",
+   "pcgamingwiki": "Waterpark_Simulator",
+   "steam": "3293260"
+  },
+  "label_en": "Waterpark Simulator",
+  "wikidata": "Q135064924"
  },
  {
   "ids": {
@@ -1151,12 +1185,28 @@
  },
  {
   "ids": {
+   "igdb": "teraslide",
+   "steam": "3459600"
+  },
+  "label_en": "TERASLIDE",
+  "wikidata": "Q135073924"
+ },
+ {
+  "ids": {
    "igdb": "world-war-ii-armored-recon",
    "mobygames": "244653",
    "steam": "3579720"
   },
   "label_en": "World War II Armored Recon",
   "wikidata": "Q135076924"
+ },
+ {
+  "ids": {
+   "igdb": "hidden-portals-eternal-balance-collectors-edition",
+   "steam": "3620070"
+  },
+  "label_en": "Hidden Portals: Eternal Balance Collector's Edition",
+  "wikidata": "Q135077924"
  },
  {
   "ids": {
@@ -1224,5 +1274,29 @@
   },
   "label_en": "ToSaVa",
   "wikidata": "Q141481924"
+ },
+ {
+  "ids": {
+   "igdb": "romance-of-the-three-kingdoms-maker",
+   "steam": "397720"
+  },
+  "label_en": "Romance of the Three Kingdoms Maker",
+  "wikidata": "Q142313924"
+ },
+ {
+  "ids": {
+   "igdb": "five-nights-at-dreams",
+   "steam": "3874470"
+  },
+  "label_en": "Five Nights at Dream's​",
+  "wikidata": "Q142315924"
+ },
+ {
+  "ids": {
+   "igdb": "sunset-summit--1",
+   "steam": "3874450"
+  },
+  "label_en": "Sunset Summit",
+  "wikidata": "Q142316924"
  }
 ]
