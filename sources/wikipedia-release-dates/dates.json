@@ -1,6 +1,6 @@
 {
 "format": 1,
-"as_of": "2026-11-22",
+"as_of": "2026-11-29",
 "games": {
 "Q100166325": {
 "title": "Magic: Legends",
@@ -9,7 +9,7 @@
 },
 "Q1001925": {
 "title": "Flashback (1992 video game)",
-"revision": "2026-11-11T20:36:25Z",
+"revision": "2026-11-23T08:18:10Z",
 "dates": [
 {
 "date": "1993-02-20",
@@ -202,11 +202,6 @@
 }
 ]
 },
-"Q10288037": {
-"title": "Galaxy on Fire 2",
-"revision": "2026-08-10T20:30:09Z",
-"dates": []
-},
 "Q1029538": {
 "title": "Batman: The Caped Crusader",
 "revision": "2026-09-20T17:35:02Z",
@@ -359,7 +354,7 @@
 },
 "Q1043534": {
 "title": "Galaga",
-"revision": "2026-11-13T14:10:58Z",
+"revision": "2026-11-25T02:32:05Z",
 "dates": [
 {
 "date": "1985-02-15",
@@ -390,7 +385,7 @@
 },
 "Q1045068": {
 "title": "Carrier Command",
-"revision": "2026-11-22T17:33:57Z",
+"revision": "2026-11-23T15:54:02Z",
 "dates": []
 },
 "Q104522019": {
@@ -499,7 +494,7 @@
 },
 "Q1046574": {
 "title": "Golden Axe (video game)",
-"revision": "2026-11-13T14:12:10Z",
+"revision": "2026-11-24T10:47:07Z",
 "dates": [
 {
 "date": "1989-01-27",
@@ -625,7 +620,7 @@
 },
 "Q1058928": {
 "title": "Play Novel Silent Hill",
-"revision": "2026-10-27T14:30:29Z",
+"revision": "2026-11-27T04:49:36Z",
 "dates": [
 {
 "date": "2001-03-21",
@@ -673,7 +668,7 @@
 },
 "Q1065670": {
 "title": "Shuffle!",
-"revision": "2026-05-18T01:04:36Z",
+"revision": "2026-11-24T03:02:26Z",
 "dates": [
 {
 "date": "2004-01-30",
@@ -787,7 +782,7 @@
 },
 "Q106860786": {
 "title": "StepManiaX",
-"revision": "2026-11-20T18:54:18Z",
+"revision": "2026-11-27T15:53:52Z",
 "dates": [
 {
 "date": "2017-06-10",
@@ -865,7 +860,7 @@
 },
 "Q107208573": {
 "title": "Rocksmith+",
-"revision": "2026-07-07T05:01:07Z",
+"revision": "2026-11-28T23:47:26Z",
 "dates": [
 {
 "date": "2022-09-06",
@@ -886,7 +881,7 @@
 },
 "Q107210481": {
 "title": "Decentraland",
-"revision": "2026-08-26T23:30:11Z",
+"revision": "2026-11-28T23:01:48Z",
 "dates": [
 {
 "date": "2020-02-20",
@@ -1113,22 +1108,6 @@
 }
 ]
 },
-"Q107960542": {
-"title": "Coral Island (video game)",
-"revision": "2026-11-19T06:48:59Z",
-"dates": [
-{
-"date": "2023-11-14",
-"platforms": "PS5, Windows, Xbox Series X/S",
-"note": ""
-},
-{
-"date": "2026-12-07",
-"platforms": "Nintendo Switch 2",
-"note": ""
-}
-]
-},
 "Q1081894": {
 "title": "Space Ace",
 "revision": "2026-11-20T18:17:23Z",
@@ -1200,7 +1179,7 @@
 },
 "Q10853009": {
 "title": "The Powder Toy",
-"revision": "2026-11-15T23:26:28Z",
+"revision": "2026-11-28T21:22:41Z",
 "dates": []
 },
 "Q10856190": {
@@ -1229,20 +1208,9 @@
 "revision": "2026-08-24T13:38:52Z",
 "dates": []
 },
-"Q108607230": {
-"title": "Z-Type",
-"revision": "2026-07-14T18:45:01Z",
-"dates": [
-{
-"date": "2011-01-10",
-"platforms": "",
-"note": ""
-}
-]
-},
 "Q108684907": {
 "title": "8:46 (video game)",
-"revision": "2026-11-20T17:05:50Z",
+"revision": "2026-11-23T18:33:49Z",
 "dates": []
 },
 "Q108899515": {
@@ -1378,17 +1346,12 @@
 },
 "Q110367996": {
 "title": "Wordle",
-"revision": "2026-11-22T14:45:39Z",
+"revision": "2026-11-28T05:38:23Z",
 "dates": []
 },
 "Q110397619": {
 "title": "Summertime Saga",
 "revision": "2026-10-22T22:23:21Z",
-"dates": []
-},
-"Q110476247": {
-"title": "Showa American Story",
-"revision": "2026-11-13T22:58:43Z",
 "dates": []
 },
 "Q1105706": {
@@ -1415,7 +1378,7 @@
 },
 "Q111023388": {
 "title": "The Witcher IV",
-"revision": "2026-10-05T18:39:09Z",
+"revision": "2026-11-27T01:27:45Z",
 "dates": []
 },
 "Q111175030": {
@@ -1437,11 +1400,6 @@
 "Q1114413": {
 "title": "Worms: The Director's Cut",
 "revision": "2026-02-11T18:10:44Z",
-"dates": []
-},
-"Q1114758": {
-"title": "Alien Breed: Tower Assault",
-"revision": "2026-10-11T00:06:59Z",
 "dates": []
 },
 "Q1115150": {
@@ -1636,7 +1594,7 @@
 },
 "Q112966923": {
 "title": "Foundation (video game)",
-"revision": "2026-08-26T17:09:08Z",
+"revision": "2026-11-24T05:25:12Z",
 "dates": [
 {
 "date": "2025-01-31",
@@ -1986,7 +1944,7 @@
 },
 "Q11350772": {
 "title": "Lolita Syndrome",
-"revision": "2026-01-19T23:18:53Z",
+"revision": "2026-11-24T03:06:40Z",
 "dates": []
 },
 "Q11351231": {
@@ -2331,7 +2289,7 @@
 },
 "Q1142341": {
 "title": "Crystal Castles (video game)",
-"revision": "2026-10-30T03:25:15Z",
+"revision": "2026-11-23T16:05:13Z",
 "dates": [
 {
 "date": "1983-07-08",
@@ -2483,7 +2441,7 @@
 },
 "Q11477459": {
 "title": "Legend of the River King",
-"revision": "2026-11-17T17:11:41Z",
+"revision": "2026-11-28T11:01:12Z",
 "dates": [
 {
 "date": "1997-09-19",
@@ -2792,7 +2750,7 @@
 },
 "Q1163986": {
 "title": "FlightGear",
-"revision": "2026-11-21T12:59:51Z",
+"revision": "2026-11-28T17:13:25Z",
 "dates": [
 {
 "date": "1997-07-17",
@@ -2803,7 +2761,7 @@
 },
 "Q116452836": {
 "title": "Calculator (Nintendo Switch)",
-"revision": "2026-10-03T11:25:27Z",
+"revision": "2026-11-28T23:55:14Z",
 "dates": [
 {
 "date": "2021-05-12",
@@ -2861,7 +2819,7 @@
 },
 "Q1168536": {
 "title": "Dead or Alive 5",
-"revision": "2026-11-17T21:38:34Z",
+"revision": "2026-11-29T00:09:26Z",
 "dates": [
 {
 "date": "2012-09-25",
@@ -2928,7 +2886,7 @@
 },
 "Q118143124": {
 "title": "Little Kitty, Big City",
-"revision": "2026-11-05T03:44:02Z",
+"revision": "2026-11-28T13:57:12Z",
 "dates": [
 {
 "date": "2024-05-09",
@@ -2941,7 +2899,7 @@
 "note": ""
 },
 {
-"date": "2026-09-22",
+"date": "2026-10-12",
 "platforms": "Android, iOS",
 "note": ""
 }
@@ -2949,7 +2907,7 @@
 },
 "Q1182593": {
 "title": "Defender (video game)",
-"revision": "2026-11-22T06:15:11Z",
+"revision": "2026-11-29T05:05:32Z",
 "dates": []
 },
 "Q1182594": {
@@ -2981,7 +2939,7 @@
 },
 "Q1187558": {
 "title": "Insaniquarium",
-"revision": "2026-08-21T14:24:18Z",
+"revision": "2026-11-25T22:20:25Z",
 "dates": [
 {
 "date": "2001-08-31",
@@ -3045,7 +3003,7 @@
 },
 "Q1192514": {
 "title": "Galaxian",
-"revision": "2026-11-13T14:11:04Z",
+"revision": "2026-11-29T12:52:15Z",
 "dates": [
 {
 "date": "1979-09-15",
@@ -3076,12 +3034,12 @@
 },
 "Q1192794": {
 "title": "Missile Command",
-"revision": "2026-11-03T10:11:27Z",
+"revision": "2026-11-28T04:42:40Z",
 "dates": []
 },
 "Q1192945": {
 "title": "The Dagger of Amon Ra",
-"revision": "2026-10-15T09:47:07Z",
+"revision": "2026-11-25T03:29:46Z",
 "dates": []
 },
 "Q11929495": {
@@ -3097,7 +3055,7 @@
 },
 "Q1193484": {
 "title": "Active Worlds",
-"revision": "2025-03-16T11:08:13Z",
+"revision": "2026-11-28T17:41:01Z",
 "dates": [
 {
 "date": "1995-06-28",
@@ -3390,7 +3348,7 @@
 },
 "Q1200546": {
 "title": "Descent (video game)",
-"revision": "2026-11-07T18:42:06Z",
+"revision": "2026-11-25T21:35:18Z",
 "dates": [
 {
 "date": "1995-03-03",
@@ -3463,7 +3421,7 @@
 },
 "Q1202075": {
 "title": "Yosuga no Sora",
-"revision": "2026-11-01T18:06:51Z",
+"revision": "2026-11-26T00:25:19Z",
 "dates": [
 {
 "date": "2008-12-05",
@@ -3625,6 +3583,11 @@
 }
 ]
 },
+"Q12335619": {
+"title": "Ski Resort Tycoon",
+"revision": "2025-07-13T08:11:07Z",
+"dates": []
+},
 "Q123418469": {
 "title": "Immaculate Grid",
 "revision": "2026-08-28T04:57:51Z",
@@ -3749,7 +3712,7 @@
 },
 "Q126194": {
 "title": "Minesweeper (video game)",
-"revision": "2026-11-13T13:17:54Z",
+"revision": "2026-11-23T22:46:48Z",
 "dates": []
 },
 "Q126194570": {
@@ -3807,7 +3770,7 @@
 },
 "Q1284570": {
 "title": "M.U.L.E.",
-"revision": "2026-11-16T08:21:55Z",
+"revision": "2026-11-28T21:15:33Z",
 "dates": []
 },
 "Q129170266": {
@@ -3828,7 +3791,7 @@
 },
 "Q1293494": {
 "title": "The Pink Panther: Hokus Pokus Pink",
-"revision": "2026-10-21T13:40:37Z",
+"revision": "2026-11-27T11:14:12Z",
 "dates": [
 {
 "date": "1997-10-18",
@@ -3936,20 +3899,9 @@
 "revision": "2026-11-17T22:29:35Z",
 "dates": []
 },
-"Q1315687": {
-"title": "Tag: The Power of Paint",
-"revision": "2026-07-26T09:19:02Z",
-"dates": [
-{
-"date": "2008-05-01",
-"platforms": "",
-"note": ""
-}
-]
-},
 "Q1319139": {
 "title": "Kung-Fu Master (video game)",
-"revision": "2026-11-06T12:00:29Z",
+"revision": "2026-11-27T20:30:34Z",
 "dates": [
 {
 "date": "1985-06-21",
@@ -4001,7 +3953,7 @@
 },
 "Q1324646": {
 "title": "Gradius (video game)",
-"revision": "2026-11-13T14:12:25Z",
+"revision": "2026-11-28T02:06:08Z",
 "dates": [
 {
 "date": "1986-04-25",
@@ -4027,12 +3979,12 @@
 },
 "Q132659987": {
 "title": "Samurai Pizza Cats: Blast from the Past!",
-"revision": "2026-11-02T14:08:58Z",
+"revision": "2026-11-23T02:26:48Z",
 "dates": []
 },
 "Q1327963": {
 "title": "Xevious",
-"revision": "2026-11-13T14:48:26Z",
+"revision": "2026-11-23T06:09:27Z",
 "dates": [
 {
 "date": "1984-11-08",
@@ -4240,7 +4192,7 @@
 },
 "Q134252750": {
 "title": "Corpse Party II: Darkness Distortion",
-"revision": "2026-11-17T22:12:00Z",
+"revision": "2026-11-27T01:03:30Z",
 "dates": []
 },
 "Q134695031": {
@@ -4270,7 +4222,7 @@
 },
 "Q134731888": {
 "title": "The Expanse: Osiris Reborn",
-"revision": "2026-11-11T15:50:32Z",
+"revision": "2026-11-24T20:07:17Z",
 "dates": []
 },
 "Q134740493": {
@@ -4372,12 +4324,12 @@
 },
 "Q135904040": {
 "title": "Lords of the Fallen II",
-"revision": "2026-06-25T14:30:37Z",
+"revision": "2026-11-25T15:35:08Z",
 "dates": []
 },
 "Q135998000": {
 "title": "Honkai: Nexus Anima",
-"revision": "2026-11-17T19:19:45Z",
+"revision": "2026-11-23T19:42:40Z",
 "dates": []
 },
 "Q1360961": {
@@ -4403,7 +4355,7 @@
 },
 "Q136373824": {
 "title": "Petit Planet",
-"revision": "2026-11-11T19:58:23Z",
+"revision": "2026-11-24T21:03:06Z",
 "dates": [
 {
 "date": "2026-12-04",
@@ -4441,7 +4393,7 @@
 },
 "Q136808415": {
 "title": "Over Requiemz",
-"revision": "2026-08-20T15:08:54Z",
+"revision": "2026-11-28T17:44:33Z",
 "dates": [
 {
 "date": "2025-04-17",
@@ -4515,11 +4467,6 @@
 "note": ""
 }
 ]
-},
-"Q1372919": {
-"title": "Prehistorik",
-"revision": "2026-10-11T00:30:16Z",
-"dates": []
 },
 "Q137363533": {
 "title": "Ontos (video game)",
@@ -4606,7 +4553,7 @@
 },
 "Q1385731": {
 "title": "Eye of the Beholder (video game)",
-"revision": "2026-11-19T11:49:42Z",
+"revision": "2026-11-24T21:30:33Z",
 "dates": [
 {
 "date": "1994-05-04",
@@ -4637,7 +4584,7 @@
 },
 "Q139548684": {
 "title": "EA Sports FC 27",
-"revision": "2026-11-20T22:22:24Z",
+"revision": "2026-11-29T11:55:29Z",
 "dates": [
 {
 "date": "2026-09-25",
@@ -4659,7 +4606,7 @@
 },
 "Q139555316": {
 "title": "Hello Kitty Party Land",
-"revision": "2026-11-06T15:56:12Z",
+"revision": "2026-11-23T13:04:42Z",
 "dates": [
 {
 "date": "2026-10-29",
@@ -4712,7 +4659,7 @@
 },
 "Q140096973": {
 "title": "Spyro: A Realm Beyond",
-"revision": "2026-11-11T20:40:03Z",
+"revision": "2026-11-23T06:46:33Z",
 "dates": []
 },
 "Q140139664": {
@@ -4722,7 +4669,7 @@
 },
 "Q140290636": {
 "title": "Iron Nest",
-"revision": "2026-11-13T23:22:13Z",
+"revision": "2026-11-26T01:20:33Z",
 "dates": [
 {
 "date": "2026-08-06",
@@ -4733,7 +4680,7 @@
 },
 "Q140325241": {
 "title": "Casualties: Unknown",
-"revision": "2026-11-21T09:40:08Z",
+"revision": "2026-11-26T03:33:04Z",
 "dates": [
 {
 "date": "2026-11-09",
@@ -4780,17 +4727,17 @@
 },
 "Q141221380": {
 "title": "Exterminauts",
-"revision": "2026-11-20T06:07:12Z",
+"revision": "2026-11-28T02:06:48Z",
 "dates": []
 },
 "Q141221416": {
 "title": "Humankind 2",
-"revision": "2026-11-11T16:09:23Z",
+"revision": "2026-11-29T04:24:13Z",
 "dates": []
 },
 "Q1412856": {
 "title": "Liero",
-"revision": "2026-10-21T17:50:31Z",
+"revision": "2026-11-28T17:16:59Z",
 "dates": [
 {
 "date": "1998-01-01",
@@ -4832,6 +4779,11 @@
 "Q1418928": {
 "title": "Silent Service (video game)",
 "revision": "2026-09-26T09:40:03Z",
+"dates": []
+},
+"Q14192408": {
+"title": "Warlords II",
+"revision": "2026-06-16T02:36:26Z",
 "dates": []
 },
 "Q1420251": {
@@ -4883,7 +4835,7 @@
 },
 "Q1430264": {
 "title": "Heavy Gear",
-"revision": "2026-09-24T12:27:37Z",
+"revision": "2026-11-23T01:54:37Z",
 "dates": []
 },
 "Q1430706": {
@@ -4928,11 +4880,6 @@
 }
 ]
 },
-"Q1444226": {
-"title": "Test Drive III: The Passion",
-"revision": "2025-09-18T14:38:45Z",
-"dates": []
-},
 "Q144559": {
 "title": "Zak McKracken and the Alien Mindbenders",
 "revision": "2026-11-05T23:40:10Z",
@@ -4956,12 +4903,12 @@
 },
 "Q1449443": {
 "title": "Nomic",
-"revision": "2026-11-02T10:18:48Z",
+"revision": "2026-11-29T08:23:04Z",
 "dates": []
 },
 "Q1450279": {
 "title": "Flying Shark",
-"revision": "2026-09-22T08:31:00Z",
+"revision": "2026-11-25T21:14:26Z",
 "dates": [
 {
 "date": "1987-03-14",
@@ -5130,11 +5077,6 @@
 "Q1511144": {
 "title": "SimEarth",
 "revision": "2026-11-02T18:00:38Z",
-"dates": []
-},
-"Q15121695": {
-"title": "Barbarian II: The Dungeon of Drax",
-"revision": "2026-09-20T17:19:09Z",
 "dates": []
 },
 "Q15121740": {
@@ -5344,7 +5286,7 @@
 },
 "Q15707420": {
 "title": "Flappy Bird",
-"revision": "2026-11-21T16:01:34Z",
+"revision": "2026-11-28T23:55:41Z",
 "dates": [
 {
 "date": "2013-05-24",
@@ -5450,7 +5392,7 @@
 },
 "Q1587638": {
 "title": "Dungeon Master (video game)",
-"revision": "2026-11-17T06:26:06Z",
+"revision": "2026-11-24T14:33:03Z",
 "dates": [
 {
 "date": "1987-12-15",
@@ -5471,7 +5413,7 @@
 },
 "Q15923058": {
 "title": "J.R.R. Tolkien's The Lord of the Rings, Vol. I (1994 video game)",
-"revision": "2026-02-02T20:01:56Z",
+"revision": "2026-11-23T19:23:03Z",
 "dates": [
 {
 "date": "1995-05-23",
@@ -5570,6 +5512,11 @@
 "Q160083": {
 "title": ".kkrieger",
 "revision": "2026-03-08T09:42:31Z",
+"dates": []
+},
+"Q1604644": {
+"title": "3D Movie Maker",
+"revision": "2026-11-28T17:30:33Z",
 "dates": []
 },
 "Q1610083": {
@@ -5673,7 +5620,7 @@
 },
 "Q16213351": {
 "title": "Fable Legends",
-"revision": "2026-09-25T11:28:32Z",
+"revision": "2026-11-28T20:16:14Z",
 "dates": []
 },
 "Q16220124": {
@@ -5813,7 +5760,7 @@
 },
 "Q16267667": {
 "title": "Warhammer 40,000: Eternal Crusade",
-"revision": "2026-10-22T22:25:29Z",
+"revision": "2026-11-27T00:48:30Z",
 "dates": [
 {
 "date": "2016-09-23",
@@ -6055,7 +6002,7 @@
 },
 "Q1634660": {
 "title": "Future Wars",
-"revision": "2026-02-15T21:28:43Z",
+"revision": "2026-11-29T01:52:36Z",
 "dates": []
 },
 "Q1634991": {
@@ -6091,7 +6038,7 @@
 },
 "Q1643499": {
 "title": "The Dark Eye (video game)",
-"revision": "2026-11-04T10:41:39Z",
+"revision": "2026-11-26T13:23:43Z",
 "dates": []
 },
 "Q1644576": {
@@ -6447,7 +6394,7 @@
 },
 "Q16971686": {
 "title": "Disney Infinity 2.0",
-"revision": "2026-11-17T21:41:01Z",
+"revision": "2026-11-23T09:47:11Z",
 "dates": [
 {
 "date": "2014-09-18",
@@ -6478,7 +6425,7 @@
 },
 "Q16987803": {
 "title": "BeamNG.drive",
-"revision": "2026-11-18T18:18:37Z",
+"revision": "2026-11-24T00:46:54Z",
 "dates": [
 {
 "date": "2015-05-29",
@@ -6516,7 +6463,7 @@
 },
 "Q170331": {
 "title": "Travian",
-"revision": "2026-10-16T22:26:44Z",
+"revision": "2026-11-28T18:19:58Z",
 "dates": [
 {
 "date": "2004-09-05",
@@ -6681,7 +6628,7 @@
 },
 "Q170489": {
 "title": "Super Mario Galaxy",
-"revision": "2026-11-17T22:40:33Z",
+"revision": "2026-11-24T18:46:49Z",
 "dates": [
 {
 "date": "2007-11-01",
@@ -6861,7 +6808,7 @@
 },
 "Q17154489": {
 "title": "Rise of the Tomb Raider",
-"revision": "2026-11-07T20:47:10Z",
+"revision": "2026-11-26T20:05:01Z",
 "dates": [
 {
 "date": "2015-11-10",
@@ -6912,7 +6859,7 @@
 },
 "Q17155554": {
 "title": "Just Dance Now",
-"revision": "2026-11-19T23:20:08Z",
+"revision": "2026-11-28T09:16:31Z",
 "dates": [
 {
 "date": "2014-09-25",
@@ -7042,11 +6989,6 @@
 }
 ]
 },
-"Q17219933": {
-"title": "Tokyo 7th Sisters",
-"revision": "2026-10-15T13:22:07Z",
-"dates": []
-},
 "Q17226811": {
 "title": "Girl Friend Beta",
 "revision": "2026-09-03T00:08:50Z",
@@ -7116,7 +7058,7 @@
 },
 "Q173626": {
 "title": "Pac-Man",
-"revision": "2026-11-22T00:38:49Z",
+"revision": "2026-11-29T10:43:54Z",
 "dates": [
 {
 "date": "1980-05-22",
@@ -7127,7 +7069,7 @@
 },
 "Q1736788": {
 "title": "Robotron: 2084",
-"revision": "2026-11-07T06:26:22Z",
+"revision": "2026-11-23T03:07:09Z",
 "dates": [
 {
 "date": "1986-05-15",
@@ -7249,12 +7191,12 @@
 },
 "Q17514513": {
 "title": "Pioneer (video game)",
-"revision": "2026-09-07T18:50:55Z",
+"revision": "2026-11-28T21:50:49Z",
 "dates": []
 },
 "Q17515002": {
 "title": "Cataclysm: Dark Days Ahead",
-"revision": "2026-10-26T00:35:48Z",
+"revision": "2026-11-28T21:50:53Z",
 "dates": [
 {
 "date": "2013-02-26",
@@ -7280,7 +7222,7 @@
 },
 "Q1756631": {
 "title": "Hack (video game)",
-"revision": "2026-11-18T14:15:51Z",
+"revision": "2026-11-28T17:13:49Z",
 "dates": [
 {
 "date": "1984-01-17",
@@ -7322,7 +7264,7 @@
 },
 "Q17635446": {
 "title": "Music 2000",
-"revision": "2026-11-10T20:20:33Z",
+"revision": "2026-11-28T23:36:44Z",
 "dates": [
 {
 "date": "1999-11-26",
@@ -7354,7 +7296,7 @@
 },
 "Q1767176": {
 "title": "SimCity 2000",
-"revision": "2026-08-17T11:46:12Z",
+"revision": "2026-11-29T04:29:29Z",
 "dates": [
 {
 "date": "1995-02-28",
@@ -7420,7 +7362,7 @@
 },
 "Q17709318": {
 "title": "Chessmaster 2000",
-"revision": "2026-09-21T15:40:53Z",
+"revision": "2026-11-23T15:55:35Z",
 "dates": []
 },
 "Q1773728": {
@@ -7463,7 +7405,7 @@
 },
 "Q1778141": {
 "title": "The Hobbit (1982 video game)",
-"revision": "2026-09-25T08:23:18Z",
+"revision": "2026-11-25T21:19:56Z",
 "dates": []
 },
 "Q1784535": {
@@ -7484,7 +7426,7 @@
 },
 "Q1788165": {
 "title": "Spy Hunter",
-"revision": "2026-11-13T14:35:46Z",
+"revision": "2026-11-27T11:10:31Z",
 "dates": []
 },
 "Q1788949": {
@@ -7562,7 +7504,7 @@
 },
 "Q18010871": {
 "title": "Show by Rock!!",
-"revision": "2026-09-25T10:33:57Z",
+"revision": "2026-11-27T12:12:25Z",
 "dates": [
 {
 "date": "2013-07-30",
@@ -7578,7 +7520,7 @@
 },
 "Q1804014": {
 "title": "Rainbow Islands",
-"revision": "2026-09-24T14:23:44Z",
+"revision": "2026-11-26T06:25:33Z",
 "dates": [
 {
 "date": "1988-07-26",
@@ -7682,7 +7624,7 @@
 },
 "Q18149495": {
 "title": "Cuphead",
-"revision": "2026-11-07T18:35:46Z",
+"revision": "2026-11-25T21:36:16Z",
 "dates": [
 {
 "date": "2017-09-29",
@@ -7813,11 +7755,6 @@
 }
 ]
 },
-"Q182251": {
-"title": "Air-Sea Battle",
-"revision": "2026-11-09T17:45:12Z",
-"dates": []
-},
 "Q18337555": {
 "title": "Eastern Mind: The Lost Souls of Tong Nou",
 "revision": "2026-09-13T02:50:20Z",
@@ -7867,12 +7804,12 @@
 },
 "Q18349201": {
 "title": "Crazy Frog Racer",
-"revision": "2026-11-20T16:51:29Z",
+"revision": "2026-11-23T06:29:27Z",
 "dates": []
 },
 "Q18351361": {
 "title": "Madeline (video game series)",
-"revision": "2026-11-21T03:09:37Z",
+"revision": "2026-11-25T05:29:38Z",
 "dates": []
 },
 "Q1835554": {
@@ -8015,12 +7952,12 @@
 },
 "Q1848971": {
 "title": "Shadowrun (1994 video game)",
-"revision": "2026-11-06T12:00:29Z",
+"revision": "2026-11-26T01:36:04Z",
 "dates": []
 },
 "Q1848990": {
 "title": "Shadowrun (1993 video game)",
-"revision": "2026-07-19T07:03:10Z",
+"revision": "2026-11-26T01:34:12Z",
 "dates": [
 {
 "date": "1994-03-25",
@@ -8139,7 +8076,7 @@
 },
 "Q1865060": {
 "title": "Gauntlet II",
-"revision": "2026-11-13T14:11:31Z",
+"revision": "2026-11-24T10:37:25Z",
 "dates": [
 {
 "date": "1991-04-25",
@@ -8464,7 +8401,7 @@
 },
 "Q18920887": {
 "title": "Lego Jurassic World",
-"revision": "2026-11-21T08:18:22Z",
+"revision": "2026-11-23T20:30:47Z",
 "dates": [
 {
 "date": "2015-06-12",
@@ -8495,7 +8432,7 @@
 },
 "Q18920891": {
 "title": "Lego Marvel's Avengers",
-"revision": "2026-11-07T19:45:45Z",
+"revision": "2026-11-26T20:22:05Z",
 "dates": [
 {
 "date": "2016-01-26",
@@ -8624,7 +8561,7 @@
 },
 "Q1920147": {
 "title": "Super Contra",
-"revision": "2026-11-13T14:38:19Z",
+"revision": "2026-11-26T05:38:57Z",
 "dates": [
 {
 "date": "1990-02-02",
@@ -8674,6 +8611,11 @@
 "note": ""
 }
 ]
+},
+"Q1925552": {
+"title": "Ikari III: The Rescue",
+"revision": "2026-11-27T08:40:03Z",
+"dates": []
 },
 "Q1929662": {
 "title": "Turrican",
@@ -9186,7 +9128,7 @@
 },
 "Q1974580": {
 "title": "The Jungle Book (video game)",
-"revision": "2026-11-10T12:32:32Z",
+"revision": "2026-11-25T20:29:09Z",
 "dates": [
 {
 "date": "1994-08-26",
@@ -9404,17 +9346,6 @@
 "revision": "2026-07-28T13:46:05Z",
 "dates": []
 },
-"Q1984146": {
-"title": "Heimdall (video game)",
-"revision": "2025-12-23T16:46:45Z",
-"dates": [
-{
-"date": "1994-03-18",
-"platforms": "Sega CD",
-"note": ""
-}
-]
-},
 "Q1985756": {
 "title": "RoboCop (1988 video game)",
 "revision": "2026-11-18T22:14:52Z",
@@ -9501,7 +9432,7 @@
 },
 "Q19907391": {
 "title": "Pixel Dungeon",
-"revision": "2026-11-07T10:29:12Z",
+"revision": "2026-11-28T23:59:26Z",
 "dates": []
 },
 "Q1990991": {
@@ -9511,7 +9442,7 @@
 },
 "Q1992811": {
 "title": "The Adventures of Bayou Billy",
-"revision": "2026-11-02T15:36:11Z",
+"revision": "2026-11-24T16:23:48Z",
 "dates": [
 {
 "date": "1988-08-12",
@@ -9705,7 +9636,7 @@
 },
 "Q2002828": {
 "title": "Bomberman II",
-"revision": "2026-11-14T01:44:17Z",
+"revision": "2026-11-29T12:44:06Z",
 "dates": [
 {
 "date": "1991-06-28",
@@ -10234,7 +10165,7 @@
 },
 "Q20366055": {
 "title": "Shadow Warrior 2",
-"revision": "2026-10-30T12:34:09Z",
+"revision": "2026-11-24T22:35:56Z",
 "dates": [
 {
 "date": "2016-10-13",
@@ -10281,7 +10212,7 @@
 },
 "Q2042716": {
 "title": "Guerrilla War (video game)",
-"revision": "2026-09-22T15:54:29Z",
+"revision": "2026-11-24T10:58:12Z",
 "dates": [
 {
 "date": "1988-12-26",
@@ -10587,7 +10518,7 @@
 },
 "Q20707439": {
 "title": "Aliens (1990 video game)",
-"revision": "2026-11-07T18:00:45Z",
+"revision": "2026-11-29T11:10:35Z",
 "dates": []
 },
 "Q20710560": {
@@ -10603,7 +10534,7 @@
 },
 "Q20712180": {
 "title": "Brandish (video game)",
-"revision": "2026-09-16T21:08:56Z",
+"revision": "2026-11-28T11:40:45Z",
 "dates": [
 {
 "date": "1991-10-25",
@@ -11004,7 +10935,7 @@
 },
 "Q20972506": {
 "title": "Danganronpa V3: Killing Harmony",
-"revision": "2026-11-17T19:31:24Z",
+"revision": "2026-11-28T12:25:48Z",
 "dates": [
 {
 "date": "2017-01-12",
@@ -11096,7 +11027,7 @@
 },
 "Q2098302": {
 "title": "Target: Renegade",
-"revision": "2026-09-25T22:39:05Z",
+"revision": "2026-11-24T12:51:34Z",
 "dates": []
 },
 "Q20983112": {
@@ -11178,7 +11109,7 @@
 },
 "Q21039915": {
 "title": "Subnautica",
-"revision": "2026-11-14T23:56:00Z",
+"revision": "2026-11-25T10:56:42Z",
 "dates": [
 {
 "date": "2018-01-23",
@@ -11271,7 +11202,7 @@
 },
 "Q2113943": {
 "title": "Road Blaster",
-"revision": "2026-11-17T00:12:04Z",
+"revision": "2026-11-24T22:20:30Z",
 "dates": [
 {
 "date": "1985-08-01",
@@ -11338,7 +11269,7 @@
 },
 "Q2119476": {
 "title": "Titanic: Adventure Out of Time",
-"revision": "2026-11-20T05:00:03Z",
+"revision": "2026-11-23T15:49:29Z",
 "dates": [
 {
 "date": "1996-11-20",
@@ -11422,7 +11353,7 @@
 },
 "Q2140407": {
 "title": "Rogue (video game)",
-"revision": "2026-10-26T21:52:42Z",
+"revision": "2026-11-23T05:37:42Z",
 "dates": []
 },
 "Q2141683": {
@@ -11484,17 +11415,6 @@
 {
 "date": "2020-04-28",
 "platforms": "Nintendo Switch",
-"note": ""
-}
-]
-},
-"Q21463176": {
-"title": "Heavy Gear (video game)",
-"revision": "2026-05-27T06:32:19Z",
-"dates": [
-{
-"date": "1997-11-26",
-"platforms": "",
 "note": ""
 }
 ]
@@ -11599,7 +11519,7 @@
 },
 "Q21563294": {
 "title": "Gran Turismo Sport",
-"revision": "2026-06-06T16:03:16Z",
+"revision": "2026-11-25T21:01:27Z",
 "dates": [
 {
 "date": "2017-10-17",
@@ -11660,42 +11580,6 @@
 "note": ""
 }
 ]
-},
-"Q21663904": {
-"title": "Utawarerumono: Mask of Truth",
-"revision": "2026-02-25T12:21:50Z",
-"dates": [
-{
-"date": "2016-09-21",
-"platforms": "",
-"note": ""
-},
-{
-"date": "2016-09-21",
-"platforms": "PlayStation 3",
-"note": ""
-},
-{
-"date": "2016-09-21",
-"platforms": "PlayStation 4, PlayStation Vita",
-"note": ""
-},
-{
-"date": "2017-09-05",
-"platforms": "PlayStation 4, PlayStation Vita",
-"note": ""
-},
-{
-"date": "2020-01-23",
-"platforms": "Windows",
-"note": ""
-}
-]
-},
-"Q2168378": {
-"title": "Codename: ICEMAN",
-"revision": "2026-07-21T01:02:56Z",
-"dates": []
 },
 "Q2169654": {
 "title": "ActRaiser 2",
@@ -11865,7 +11749,7 @@
 },
 "Q220665": {
 "title": "Space Invaders",
-"revision": "2026-11-19T18:02:15Z",
+"revision": "2026-11-26T15:41:25Z",
 "dates": [
 {
 "date": "1980-03-10",
@@ -12041,27 +11925,6 @@
 }
 ]
 },
-"Q22328612": {
-"title": "The Idolmaster Platinum Stars",
-"revision": "2026-02-11T12:09:42Z",
-"dates": [
-{
-"date": "2016-07-28",
-"platforms": "",
-"note": ""
-},
-{
-"date": "2016-09-28",
-"platforms": "",
-"note": ""
-}
-]
-},
-"Q2234957": {
-"title": "X-Men: Madness in Murderworld",
-"revision": "2025-09-23T16:48:06Z",
-"dates": []
-},
 "Q2240236": {
 "title": "Ultima III: Exodus",
 "revision": "2026-11-12T20:20:49Z",
@@ -12127,7 +11990,7 @@
 },
 "Q2262840": {
 "title": "DonPachi",
-"revision": "2026-11-13T14:06:58Z",
+"revision": "2026-11-23T09:12:58Z",
 "dates": [
 {
 "date": "1996-04-26",
@@ -12169,7 +12032,7 @@
 },
 "Q2268000": {
 "title": "The Colonel's Bequest",
-"revision": "2026-10-20T05:23:47Z",
+"revision": "2026-11-24T19:20:43Z",
 "dates": []
 },
 "Q2268040": {
@@ -12363,7 +12226,7 @@
 },
 "Q2294890": {
 "title": "Bosconian",
-"revision": "2026-11-13T14:00:46Z",
+"revision": "2026-11-28T21:55:14Z",
 "dates": [
 {
 "date": "1981-11-20",
@@ -12686,7 +12549,7 @@
 },
 "Q2329383": {
 "title": "Spider-Man vs. The Kingpin",
-"revision": "2026-11-22T16:46:43Z",
+"revision": "2026-11-23T04:03:58Z",
 "dates": [
 {
 "date": "1991-10-18",
@@ -12702,7 +12565,7 @@
 },
 "Q2333387": {
 "title": "Hard Drivin'",
-"revision": "2026-11-13T14:13:55Z",
+"revision": "2026-11-24T11:27:26Z",
 "dates": [
 {
 "date": "1989-02-12",
@@ -12811,7 +12674,7 @@
 },
 "Q2353348": {
 "title": "Karateka (video game)",
-"revision": "2026-11-17T22:02:04Z",
+"revision": "2026-11-24T17:55:46Z",
 "dates": [
 {
 "date": "1985-12-05",
@@ -12858,7 +12721,7 @@
 },
 "Q2360218": {
 "title": "Mega Man 6",
-"revision": "2026-10-23T21:45:16Z",
+"revision": "2026-11-27T00:49:24Z",
 "dates": [
 {
 "date": "1993-11-05",
@@ -12920,7 +12783,7 @@
 },
 "Q2366720": {
 "title": "Super Pac-Man",
-"revision": "2026-11-13T14:38:55Z",
+"revision": "2026-11-26T21:34:53Z",
 "dates": [
 {
 "date": "1999-11-03",
@@ -12936,7 +12799,7 @@
 },
 "Q2367736": {
 "title": "The Hunt for Red October (1987 video game)",
-"revision": "2026-11-19T03:48:41Z",
+"revision": "2026-11-25T21:31:43Z",
 "dates": []
 },
 "Q2370191": {
@@ -12971,17 +12834,6 @@
 {
 "date": "2000-03-23",
 "platforms": "Dreamcast",
-"note": ""
-}
-]
-},
-"Q2373154": {
-"title": "Taz in Escape from Mars",
-"revision": "2026-09-12T02:37:14Z",
-"dates": [
-{
-"date": "1994-09-23",
-"platforms": "Genesis/Mega Drive",
 "note": ""
 }
 ]
@@ -13322,7 +13174,7 @@
 },
 "Q2417526": {
 "title": "Leisure Suit Larry Goes Looking for Love (in Several Wrong Places)",
-"revision": "2026-11-13T14:53:23Z",
+"revision": "2026-11-25T16:08:12Z",
 "dates": []
 },
 "Q24204162": {
@@ -13337,7 +13189,7 @@
 },
 "Q24292173": {
 "title": "WWE 2K17",
-"revision": "2026-08-27T20:07:00Z",
+"revision": "2026-11-22T20:00:57Z",
 "dates": [
 {
 "date": "2016-10-11",
@@ -13421,7 +13273,7 @@
 },
 "Q244140": {
 "title": "Angband (video game)",
-"revision": "2026-11-08T21:11:42Z",
+"revision": "2026-11-27T22:35:41Z",
 "dates": []
 },
 "Q2443162": {
@@ -13442,7 +13294,7 @@
 },
 "Q2444507": {
 "title": "Grand Prix Circuit (video game)",
-"revision": "2026-11-19T03:40:16Z",
+"revision": "2026-11-24T10:50:10Z",
 "dates": []
 },
 "Q2444553": {
@@ -13478,7 +13330,7 @@
 },
 "Q24451480": {
 "title": "NHL 17",
-"revision": "2026-08-17T05:27:06Z",
+"revision": "2026-11-22T20:21:06Z",
 "dates": [
 {
 "date": "2016-09-13",
@@ -13724,15 +13576,10 @@
 },
 "Q2471454": {
 "title": "Metroid II: Return of Samus",
-"revision": "2026-10-23T21:27:49Z",
+"revision": "2026-11-23T13:41:58Z",
 "dates": [
 {
 "date": "1992-01-21",
-"platforms": "",
-"note": ""
-},
-{
-"date": "1992-05-21",
 "platforms": "",
 "note": ""
 }
@@ -13792,27 +13639,6 @@
 {
 "date": "2017-07-13",
 "platforms": "",
-"note": ""
-}
-]
-},
-"Q24807284": {
-"title": "Raid: World War II",
-"revision": "2026-10-25T09:54:01Z",
-"dates": [
-{
-"date": "2017-09-26",
-"platforms": "Windows",
-"note": ""
-},
-{
-"date": "2017-10-10",
-"platforms": "PlayStation 4, Xbox One",
-"note": ""
-},
-{
-"date": "2017-10-13",
-"platforms": "PlayStation 4, Xbox One",
 "note": ""
 }
 ]
@@ -13902,37 +13728,6 @@
 {
 "date": "2017-03-03",
 "platforms": "Switch",
-"note": ""
-}
-]
-},
-"Q2496449": {
-"title": "Michelin Rally Masters: Race of Champions",
-"revision": "2026-04-19T22:10:24Z",
-"dates": [
-{
-"date": "2000-04-12",
-"platforms": "Windows",
-"note": ""
-},
-{
-"date": "2000-07-25",
-"platforms": "Windows",
-"note": ""
-},
-{
-"date": "2000-09-26",
-"platforms": "Windows",
-"note": ""
-},
-{
-"date": "2000-04-26",
-"platforms": "PlayStation",
-"note": ""
-},
-{
-"date": "2000-10-24",
-"platforms": "PlayStation",
 "note": ""
 }
 ]
@@ -14029,7 +13824,7 @@
 },
 "Q2521841": {
 "title": "Ultima VI: The False Prophet",
-"revision": "2026-10-22T01:19:26Z",
+"revision": "2026-11-26T17:09:37Z",
 "dates": []
 },
 "Q2524818": {
@@ -14103,7 +13898,7 @@
 },
 "Q2529856": {
 "title": "Yume Nikki",
-"revision": "2026-11-11T06:55:22Z",
+"revision": "2026-11-25T02:53:05Z",
 "dates": [
 {
 "date": "2004-06-26",
@@ -14246,7 +14041,7 @@
 },
 "Q254255": {
 "title": "IRacing",
-"revision": "2026-11-13T14:52:56Z",
+"revision": "2026-11-26T12:48:35Z",
 "dates": [
 {
 "date": "2008-08-26",
@@ -14591,7 +14386,7 @@
 },
 "Q2588960": {
 "title": "Combat (video game)",
-"revision": "2026-09-17T22:35:27Z",
+"revision": "2026-11-23T07:27:36Z",
 "dates": []
 },
 "Q2590391": {
@@ -14633,7 +14428,7 @@
 },
 "Q2610664": {
 "title": "Sword of Sodan",
-"revision": "2026-01-06T20:10:09Z",
+"revision": "2026-11-26T17:07:47Z",
 "dates": []
 },
 "Q2613588": {
@@ -15010,7 +14805,7 @@
 },
 "Q2682583": {
 "title": "Buck Rogers: Planet of Zoom",
-"revision": "2026-11-13T14:01:04Z",
+"revision": "2026-11-23T15:44:53Z",
 "dates": [
 {
 "date": "1982-11-30",
@@ -15272,7 +15067,7 @@
 },
 "Q2721797": {
 "title": "Double Dragon II: The Revenge",
-"revision": "2026-10-05T13:46:40Z",
+"revision": "2026-11-23T19:46:51Z",
 "dates": [
 {
 "date": "1991-12-20",
@@ -15401,7 +15196,7 @@
 },
 "Q2736832": {
 "title": "Lethal Enforcers",
-"revision": "2026-11-06T12:03:37Z",
+"revision": "2026-11-26T07:40:21Z",
 "dates": [
 {
 "date": "1992-10-08",
@@ -15558,7 +15353,7 @@
 },
 "Q2746048": {
 "title": "Earth Defense Force (video game)",
-"revision": "2026-11-02T17:31:45Z",
+"revision": "2026-11-26T02:14:18Z",
 "dates": [
 {
 "date": "1991-10-25",
@@ -15585,7 +15380,7 @@
 },
 "Q2746704": {
 "title": "Sorcerian",
-"revision": "2026-10-23T20:52:16Z",
+"revision": "2026-11-28T23:13:24Z",
 "dates": [
 {
 "date": "1987-12-20",
@@ -15647,7 +15442,7 @@
 },
 "Q2747904": {
 "title": "Mighty Morphin Power Rangers (video game)",
-"revision": "2026-11-01T19:35:31Z",
+"revision": "2026-11-26T21:58:07Z",
 "dates": [
 {
 "date": "1995-11-25",
@@ -15666,11 +15461,6 @@
 "note": ""
 }
 ]
-},
-"Q2748421": {
-"title": "Striker (video game)",
-"revision": "2026-10-11T13:20:07Z",
-"dates": []
 },
 "Q2752913": {
 "title": "Deus Ex Machina (video game)",
@@ -15769,7 +15559,7 @@
 },
 "Q27700820": {
 "title": "Steins;Gate: Linear Bounded Phenogram",
-"revision": "2026-07-17T13:57:19Z",
+"revision": "2026-11-26T23:36:42Z",
 "dates": [
 {
 "date": "2013-04-25",
@@ -15883,7 +15673,7 @@
 },
 "Q2787136": {
 "title": "Manhunter: New York",
-"revision": "2026-11-18T18:56:20Z",
+"revision": "2026-11-28T03:17:17Z",
 "dates": []
 },
 "Q27886953": {
@@ -15893,37 +15683,6 @@
 {
 "date": "2015-04-22",
 "platforms": "",
-"note": ""
-}
-]
-},
-"Q2789783": {
-"title": "Starblade (1991 game)",
-"revision": "2026-11-13T14:36:25Z",
-"dates": [
-{
-"date": "1994-10-28",
-"platforms": "Sega CD",
-"note": ""
-},
-{
-"date": "1994-12-15",
-"platforms": "3DO",
-"note": ""
-},
-{
-"date": "1994-12-16",
-"platforms": "3DO",
-"note": ""
-},
-{
-"date": "1995-03-31",
-"platforms": "PlayStation",
-"note": ""
-},
-{
-"date": "1996-04-27",
-"platforms": "PlayStation",
 "note": ""
 }
 ]
@@ -16225,7 +15984,7 @@
 },
 "Q28324942": {
 "title": "Quick, Draw!",
-"revision": "2026-10-30T12:41:20Z",
+"revision": "2026-11-27T22:15:43Z",
 "dates": [
 {
 "date": "2016-11-14",
@@ -16236,7 +15995,7 @@
 },
 "Q2836804": {
 "title": "Alien 3 (video game)",
-"revision": "2026-10-02T12:01:15Z",
+"revision": "2026-11-29T09:40:30Z",
 "dates": [
 {
 "date": "1992-10-21",
@@ -16352,22 +16111,6 @@
 {
 "date": "2004-07-09",
 "platforms": "Game Boy Advance",
-"note": ""
-}
-]
-},
-"Q28501087": {
-"title": "The King of Fighters EX: Neo Blood",
-"revision": "2026-10-04T11:20:59Z",
-"dates": [
-{
-"date": "2002-01-01",
-"platforms": "",
-"note": ""
-},
-{
-"date": "2002-08-23",
-"platforms": "",
 "note": ""
 }
 ]
@@ -16629,7 +16372,7 @@
 },
 "Q287600": {
 "title": "Eye of the Beholder II: The Legend of Darkmoon",
-"revision": "2026-04-03T00:34:35Z",
+"revision": "2026-11-24T21:27:46Z",
 "dates": []
 },
 "Q2877832": {
@@ -16946,7 +16689,7 @@
 },
 "Q2906326": {
 "title": "Blazing Star",
-"revision": "2026-11-13T14:00:07Z",
+"revision": "2026-11-28T17:35:23Z",
 "dates": [
 {
 "date": "1998-01-19",
@@ -16962,7 +16705,7 @@
 },
 "Q29097738": {
 "title": "Steven Universe: Save the Light",
-"revision": "2026-10-07T22:40:56Z",
+"revision": "2026-11-27T13:19:02Z",
 "dates": [
 {
 "date": "2017-10-31",
@@ -16993,7 +16736,7 @@
 },
 "Q2910422": {
 "title": "Boogerman: A Pick and Flick Adventure",
-"revision": "2026-11-17T21:30:28Z",
+"revision": "2026-11-26T10:04:31Z",
 "dates": [
 {
 "date": "1994-11-18",
@@ -17193,7 +16936,7 @@
 },
 "Q2982637": {
 "title": "Colin McRae Rally 2005",
-"revision": "2026-11-15T22:54:16Z",
+"revision": "2026-11-24T22:36:42Z",
 "dates": [
 {
 "date": "2004-09-24",
@@ -17637,7 +17380,7 @@
 },
 "Q3008142": {
 "title": "Cyberball",
-"revision": "2026-11-14T19:21:37Z",
+"revision": "2026-11-23T16:06:03Z",
 "dates": [
 {
 "date": "1990-07-28",
@@ -17712,7 +17455,7 @@
 },
 "Q3020084": {
 "title": "Thunder Blade",
-"revision": "2026-11-13T14:43:32Z",
+"revision": "2026-11-27T11:17:56Z",
 "dates": [
 {
 "date": "1987-12-18",
@@ -17750,11 +17493,6 @@
 "note": ""
 }
 ]
-},
-"Q3020724": {
-"title": "Death Knights of Krynn",
-"revision": "2026-10-30T18:14:14Z",
-"dates": []
 },
 "Q3020979": {
 "title": "Decap Attack",
@@ -17813,11 +17551,6 @@
 "note": ""
 }
 ]
-},
-"Q3025663": {
-"title": "Dungeon (video game)",
-"revision": "2026-05-28T11:51:26Z",
-"dates": []
 },
 "Q3026640": {
 "title": "Dick Vitale's \"Awesome, Baby!\" College Hoops",
@@ -18021,7 +17754,7 @@
 },
 "Q3047547": {
 "title": "Edge (video game)",
-"revision": "2026-04-05T06:14:29Z",
+"revision": "2026-11-26T13:11:58Z",
 "dates": [
 {
 "date": "2009-12-17",
@@ -18130,7 +17863,7 @@
 },
 "Q30607545": {
 "title": "Everybody's Golf (2017 video game)",
-"revision": "2025-11-26T04:25:34Z",
+"revision": "2026-11-28T15:09:57Z",
 "dates": [
 {
 "date": "2017-08-29",
@@ -18162,12 +17895,12 @@
 },
 "Q3062745": {
 "title": "Eye of the Beholder III: Assault on Myth Drannor",
-"revision": "2026-04-02T03:14:39Z",
+"revision": "2026-11-24T21:31:52Z",
 "dates": []
 },
 "Q306348": {
 "title": "Narcissu",
-"revision": "2025-12-01T11:58:34Z",
+"revision": "2026-11-28T05:33:04Z",
 "dates": []
 },
 "Q30644185": {
@@ -18194,7 +17927,7 @@
 },
 "Q3072842": {
 "title": "Firefox (video game)",
-"revision": "2026-11-17T00:07:09Z",
+"revision": "2026-11-24T16:46:18Z",
 "dates": []
 },
 "Q3073740": {
@@ -18302,7 +18035,7 @@
 },
 "Q3087515": {
 "title": "Frenzy (1982 video game)",
-"revision": "2026-11-04T01:53:48Z",
+"revision": "2026-11-24T02:48:17Z",
 "dates": [
 {
 "date": "2024-12-05",
@@ -18417,7 +18150,7 @@
 },
 "Q30922259": {
 "title": "Animal Crossing Plaza",
-"revision": "2026-11-10T14:01:00Z",
+"revision": "2026-11-28T21:37:13Z",
 "dates": [
 {
 "date": "2013-08-08",
@@ -18614,22 +18347,6 @@
 "revision": "2026-11-13T14:12:16Z",
 "dates": []
 },
-"Q3117291": {
-"title": "Ground Zero: Texas",
-"revision": "2026-06-12T20:06:40Z",
-"dates": [
-{
-"date": "1994-02-18",
-"platforms": "Sega CD",
-"note": ""
-},
-{
-"date": "2021-03-23",
-"platforms": "PlayStation 4, Windows",
-"note": ""
-}
-]
-},
 "Q3121450": {
 "title": "Guwange",
 "revision": "2026-11-13T14:13:49Z",
@@ -18653,7 +18370,7 @@
 },
 "Q3129158": {
 "title": "Heavyweight Champ",
-"revision": "2026-09-19T23:09:23Z",
+"revision": "2026-11-23T13:40:27Z",
 "dates": []
 },
 "Q3130597": {
@@ -18757,7 +18474,7 @@
 },
 "Q3155818": {
 "title": "It Came from the Desert",
-"revision": "2026-11-11T08:33:40Z",
+"revision": "2026-11-25T16:06:21Z",
 "dates": []
 },
 "Q3178522": {
@@ -18860,7 +18577,7 @@
 },
 "Q3195035": {
 "title": "Ken Griffey Jr. Presents Major League Baseball",
-"revision": "2026-11-15T19:26:23Z",
+"revision": "2026-11-27T19:43:19Z",
 "dates": []
 },
 "Q3195863": {
@@ -19003,11 +18720,6 @@
 }
 ]
 },
-"Q3233977": {
-"title": "New Rally-X",
-"revision": "2026-11-13T14:22:40Z",
-"dates": []
-},
 "Q3235182": {
 "title": "AdventureQuest",
 "revision": "2026-04-12T00:58:59Z",
@@ -19026,12 +18738,12 @@
 },
 "Q3245478": {
 "title": "Gold Rush!",
-"revision": "2026-10-24T15:29:59Z",
+"revision": "2026-11-26T07:05:40Z",
 "dates": []
 },
 "Q3263142": {
 "title": "The Evil Dead (video game)",
-"revision": "2026-09-22T17:14:32Z",
+"revision": "2026-11-24T02:05:38Z",
 "dates": []
 },
 "Q3273389": {
@@ -19290,7 +19002,7 @@
 },
 "Q3282068": {
 "title": "Resident Evil Survivor 2 – Code: Veronica",
-"revision": "2026-11-13T14:29:49Z",
+"revision": "2026-11-23T12:42:42Z",
 "dates": [
 {
 "date": "2001-11-08",
@@ -19397,11 +19109,6 @@
 "note": ""
 }
 ]
-},
-"Q3286006": {
-"title": "Mankind (video game)",
-"revision": "2025-02-25T13:31:29Z",
-"dates": []
 },
 "Q3286611": {
 "title": "NBA 2K7",
@@ -19515,7 +19222,7 @@
 },
 "Q33027058": {
 "title": "A3!",
-"revision": "2026-10-07T21:01:58Z",
+"revision": "2026-11-24T16:17:46Z",
 "dates": [
 {
 "date": "2017-01-27",
@@ -20264,11 +19971,6 @@
 }
 ]
 },
-"Q3481169": {
-"title": "Shadow of the Beast III",
-"revision": "2026-07-26T08:32:45Z",
-"dates": []
-},
 "Q3481264": {
 "title": "Shakes & Fidget",
 "revision": "2026-08-25T21:16:57Z",
@@ -20431,7 +20133,7 @@
 },
 "Q3497140": {
 "title": "Stargate (1995 console video game)",
-"revision": "2026-10-24T01:12:57Z",
+"revision": "2026-11-23T22:23:15Z",
 "dates": [
 {
 "date": "1995-03-24",
@@ -20471,14 +20173,9 @@
 }
 ]
 },
-"Q3500399": {
-"title": "Strider (1989 NES video game)",
-"revision": "2026-09-15T23:08:05Z",
-"dates": []
-},
 "Q3500405": {
 "title": "Strider II (1990 video game)",
-"revision": "2026-11-22T02:27:24Z",
+"revision": "2026-11-23T00:39:28Z",
 "dates": []
 },
 "Q3502381": {
@@ -20522,16 +20219,6 @@
 "Q351926": {
 "title": "Labyrinth: The Computer Game",
 "revision": "2026-10-28T16:36:14Z",
-"dates": []
-},
-"Q3520514": {
-"title": "The Dark Queen of Krynn",
-"revision": "2026-10-12T10:10:40Z",
-"dates": []
-},
-"Q3520913": {
-"title": "The Flash (video game)",
-"revision": "2025-07-08T11:50:22Z",
 "dates": []
 },
 "Q3521190": {
@@ -20611,11 +20298,6 @@
 "note": ""
 }
 ]
-},
-"Q3522969": {
-"title": "The Terminator (Sega video game)",
-"revision": "2026-11-18T11:14:18Z",
-"dates": []
 },
 "Q3522971": {
 "title": "Skynet (video game)",
@@ -20933,7 +20615,7 @@
 },
 "Q3570920": {
 "title": "Xenosaga: Pied Piper",
-"revision": "2026-09-07T20:10:01Z",
+"revision": "2026-11-27T12:02:29Z",
 "dates": [
 {
 "date": "2004-07-14",
@@ -21031,53 +20713,15 @@
 }
 ]
 },
-"Q3608533": {
-"title": "Tehkan World Cup",
-"revision": "2026-07-19T17:23:38Z",
-"dates": [
-{
-"date": "1986-01-16",
-"platforms": "",
-"note": ""
-}
-]
-},
 "Q3611745": {
 "title": "Alien (1982 video game)",
-"revision": "2026-11-17T19:46:58Z",
+"revision": "2026-11-29T09:24:45Z",
 "dates": []
 },
 "Q3611748": {
 "title": "Alien (1984 video game)",
 "revision": "2026-11-17T19:45:20Z",
 "dates": []
-},
-"Q3611758": {
-"title": "Alien Breed 3D II: The Killing Grounds",
-"revision": "2026-02-15T04:34:29Z",
-"dates": [
-{
-"date": "1996-04-26",
-"platforms": "",
-"note": ""
-}
-]
-},
-"Q3611777": {
-"title": "Aliens: Thanatos Encounter",
-"revision": "2026-05-15T00:11:43Z",
-"dates": [
-{
-"date": "2001-03-21",
-"platforms": "",
-"note": ""
-},
-{
-"date": "2001-04-13",
-"platforms": "",
-"note": ""
-}
-]
 },
 "Q3613155": {
 "title": "Alter Ego (1986 video game)",
@@ -21212,7 +20856,7 @@
 },
 "Q3647960": {
 "title": "Bebe's Kids (video game)",
-"revision": "2026-06-17T01:18:05Z",
+"revision": "2026-11-26T16:41:32Z",
 "dates": []
 },
 "Q3660478": {
@@ -21264,7 +20908,7 @@
 },
 "Q3702876": {
 "title": "Police Quest: Open Season",
-"revision": "2026-11-06T12:00:29Z",
+"revision": "2026-11-26T07:56:26Z",
 "dates": []
 },
 "Q3735532": {
@@ -21384,7 +21028,7 @@
 },
 "Q3777241": {
 "title": "Brawl Brothers",
-"revision": "2026-11-06T12:02:14Z",
+"revision": "2026-11-24T16:41:29Z",
 "dates": [
 {
 "date": "1992-12-22",
@@ -21432,7 +21076,7 @@
 },
 "Q379904": {
 "title": "Colossal Cave Adventure",
-"revision": "2026-11-17T02:30:46Z",
+"revision": "2026-11-29T18:31:40Z",
 "dates": []
 },
 "Q379915": {
@@ -21631,7 +21275,7 @@
 },
 "Q389929": {
 "title": "XBill",
-"revision": "2026-10-11T00:02:08Z",
+"revision": "2026-11-28T17:58:41Z",
 "dates": [
 {
 "date": "1994-07-21",
@@ -21690,7 +21334,7 @@
 },
 "Q39052500": {
 "title": "Brutal Doom",
-"revision": "2026-09-12T20:18:47Z",
+"revision": "2026-11-29T02:19:24Z",
 "dates": [
 {
 "date": "2010-08-19",
@@ -21701,7 +21345,7 @@
 },
 "Q39054749": {
 "title": "Google Feud",
-"revision": "2026-09-16T17:45:58Z",
+"revision": "2026-11-29T00:10:07Z",
 "dates": [
 {
 "date": "2013-04-23",
@@ -21770,7 +21414,7 @@
 },
 "Q3907266": {
 "title": "Police Quest II: The Vengeance",
-"revision": "2026-11-06T12:02:14Z",
+"revision": "2026-11-25T16:29:56Z",
 "dates": []
 },
 "Q3907267": {
@@ -21816,7 +21460,7 @@
 },
 "Q392948": {
 "title": "HardBall!",
-"revision": "2026-10-29T16:03:42Z",
+"revision": "2026-11-24T23:06:55Z",
 "dates": []
 },
 "Q3930132": {
@@ -21945,7 +21589,7 @@
 },
 "Q3968290": {
 "title": "Star Control II",
-"revision": "2026-11-08T22:01:01Z",
+"revision": "2026-11-26T04:07:20Z",
 "dates": []
 },
 "Q3973447": {
@@ -21955,7 +21599,7 @@
 },
 "Q3978980": {
 "title": "Swordigo",
-"revision": "2026-05-02T23:33:45Z",
+"revision": "2026-11-22T23:53:53Z",
 "dates": [
 {
 "date": "2012-03-22",
@@ -22144,7 +21788,7 @@
 },
 "Q4038498": {
 "title": "F29 Retaliator",
-"revision": "2026-07-12T11:16:44Z",
+"revision": "2026-11-26T02:54:06Z",
 "dates": []
 },
 "Q4038565": {
@@ -22170,7 +21814,7 @@
 },
 "Q4040415": {
 "title": "Hard Truck: 18 Wheels of Steel",
-"revision": "2026-05-27T20:59:26Z",
+"revision": "2026-11-29T07:23:43Z",
 "dates": [
 {
 "date": "2002-08-16",
@@ -22324,7 +21968,7 @@
 },
 "Q40889221": {
 "title": "Coming Out on Top",
-"revision": "2026-10-30T17:59:05Z",
+"revision": "2026-11-28T23:11:34Z",
 "dates": [
 {
 "date": "2014-12-10",
@@ -22352,11 +21996,6 @@
 "Q4130802": {
 "title": "GAG The Impotent Mystery",
 "revision": "2026-11-11T08:41:21Z",
-"dates": []
-},
-"Q4155027": {
-"title": "Darwin (video game)",
-"revision": "2026-10-05T12:51:31Z",
 "dates": []
 },
 "Q4156284": {
@@ -22574,7 +22213,7 @@
 },
 "Q43371386": {
 "title": "Valkyria Chronicles 4",
-"revision": "2026-05-22T00:17:30Z",
+"revision": "2026-11-24T19:52:58Z",
 "dates": [
 {
 "date": "2018-03-21",
@@ -22677,12 +22316,12 @@
 },
 "Q4412717": {
 "title": "Mixed-Up Mother Goose",
-"revision": "2026-11-18T19:10:09Z",
+"revision": "2026-11-27T17:37:03Z",
 "dates": []
 },
 "Q441629": {
 "title": "The Faery Tale Adventure",
-"revision": "2026-09-23T04:43:31Z",
+"revision": "2026-11-24T19:54:15Z",
 "dates": []
 },
 "Q44346": {
@@ -22776,26 +22415,10 @@
 "revision": "2026-01-17T06:26:01Z",
 "dates": []
 },
-"Q451510": {
-"title": "Exile (1988 video game)",
-"revision": "2026-01-06T20:41:24Z",
-"dates": []
-},
 "Q45177719": {
 "title": "The Terminator (DOS)",
 "revision": "2026-11-18T11:14:18Z",
 "dates": []
-},
-"Q45255003": {
-"title": "Sengoku Night Blood",
-"revision": "2026-09-27T04:36:06Z",
-"dates": [
-{
-"date": "2017-05-29",
-"platforms": "",
-"note": ""
-}
-]
 },
 "Q45319480": {
 "title": "Culdcept Revolt",
@@ -22825,7 +22448,7 @@
 },
 "Q4545526": {
 "title": "005",
-"revision": "2026-11-13T13:53:48Z",
+"revision": "2026-11-28T00:17:59Z",
 "dates": []
 },
 "Q454924": {
@@ -22835,7 +22458,7 @@
 },
 "Q457231": {
 "title": "Ambermoon",
-"revision": "2026-09-14T15:05:26Z",
+"revision": "2026-11-26T10:59:02Z",
 "dates": []
 },
 "Q45791178": {
@@ -22963,6 +22586,11 @@
 "revision": "2026-11-19T01:29:49Z",
 "dates": []
 },
+"Q4725693": {
+"title": "Alice: An Interactive Museum",
+"revision": "2026-08-02T14:40:55Z",
+"dates": []
+},
 "Q474102": {
 "title": "Night Driver (video game)",
 "revision": "2026-11-13T14:22:52Z",
@@ -22976,7 +22604,7 @@
 },
 "Q4741208": {
 "title": "Amber: Journeys Beyond",
-"revision": "2026-10-30T17:43:33Z",
+"revision": "2026-11-24T11:25:08Z",
 "dates": []
 },
 "Q47473878": {
@@ -23191,7 +22819,7 @@
 },
 "Q4811604": {
 "title": "Astron Belt",
-"revision": "2026-11-18T23:33:08Z",
+"revision": "2026-11-23T16:38:32Z",
 "dates": []
 },
 "Q4817939": {
@@ -23349,6 +22977,11 @@
 "revision": "2026-11-13T13:58:28Z",
 "dates": []
 },
+"Q4870131": {
+"title": "Battle Tryst",
+"revision": "2026-11-13T13:58:34Z",
+"dates": []
+},
 "Q4873263": {
 "title": "Battletoads Arcade",
 "revision": "2026-01-14T08:21:08Z",
@@ -23459,6 +23092,11 @@
 "revision": "2026-10-19T14:51:13Z",
 "dates": []
 },
+"Q4923701": {
+"title": "Blade Runner (1985 video game)",
+"revision": "2026-11-23T15:40:56Z",
+"dates": []
+},
 "Q4925404": {
 "title": "Blaster (video game)",
 "revision": "2026-10-04T18:40:44Z",
@@ -23477,12 +23115,12 @@
 },
 "Q4927532": {
 "title": "BloodNet",
-"revision": "2026-08-03T03:20:21Z",
+"revision": "2026-11-29T08:19:40Z",
 "dates": []
 },
 "Q493675": {
 "title": "Gunship (video game)",
-"revision": "2026-09-22T16:09:47Z",
+"revision": "2026-11-24T11:00:38Z",
 "dates": []
 },
 "Q4943692": {
@@ -23529,6 +23167,11 @@
 "Q5005880": {
 "title": "C-Dogs",
 "revision": "2025-04-12T02:31:20Z",
+"dates": []
+},
+"Q5010683": {
+"title": "CFL Football '99",
+"revision": "2026-08-26T20:37:36Z",
 "dates": []
 },
 "Q50296587": {
@@ -23590,7 +23233,7 @@
 },
 "Q5049075": {
 "title": "Casper (video game)",
-"revision": "2026-10-22T01:25:30Z",
+"revision": "2026-11-24T03:03:27Z",
 "dates": []
 },
 "Q5051162": {
@@ -23615,7 +23258,7 @@
 },
 "Q507627": {
 "title": "Stardoll",
-"revision": "2026-10-31T11:19:02Z",
+"revision": "2026-11-23T13:26:45Z",
 "dates": []
 },
 "Q508293": {
@@ -23626,11 +23269,6 @@
 "Q5094556": {
 "title": "Chex Quest",
 "revision": "2026-11-17T21:34:20Z",
-"dates": []
-},
-"Q510308": {
-"title": "Zone 66",
-"revision": "2026-10-07T19:29:32Z",
 "dates": []
 },
 "Q5116115": {
@@ -23661,7 +23299,7 @@
 },
 "Q5136569": {
 "title": "Clue (1998 video game)",
-"revision": "2026-07-24T05:53:01Z",
+"revision": "2026-11-23T21:44:35Z",
 "dates": []
 },
 "Q5152196": {
@@ -23993,7 +23631,7 @@
 },
 "Q5243398": {
 "title": "Days of Thunder (1990 video game)",
-"revision": "2026-11-08T02:19:49Z",
+"revision": "2026-11-23T19:42:50Z",
 "dates": []
 },
 "Q5245427": {
@@ -24040,27 +23678,6 @@
 {
 "date": "2022-03-31",
 "platforms": "PlayStation 5, Xbox Series X/S",
-"note": ""
-}
-]
-},
-"Q52640920": {
-"title": "Fightback (video game)",
-"revision": "2026-09-21T22:48:37Z",
-"dates": [
-{
-"date": "2013-07-02",
-"platforms": "iOS",
-"note": ""
-},
-{
-"date": "2013-12-19",
-"platforms": "iOS",
-"note": ""
-},
-{
-"date": "2014-07-08",
-"platforms": "Android",
 "note": ""
 }
 ]
@@ -24119,7 +23736,7 @@
 },
 "Q5305218": {
 "title": "Dragon Hopper",
-"revision": "2026-10-31T03:12:07Z",
+"revision": "2026-11-28T20:20:30Z",
 "dates": [
 {
 "date": "2026-08-04",
@@ -24183,11 +23800,6 @@
 "Q5305511": {
 "title": "Dragster (video game)",
 "revision": "2026-11-11T08:37:56Z",
-"dates": []
-},
-"Q5306486": {
-"title": "Dream Zone",
-"revision": "2026-11-17T07:04:19Z",
 "dates": []
 },
 "Q5315191": {
@@ -24336,7 +23948,7 @@
 },
 "Q5359853": {
 "title": "Elf Bowling",
-"revision": "2026-10-26T18:37:12Z",
+"revision": "2026-11-25T15:59:47Z",
 "dates": [
 {
 "date": "2005-11-28",
@@ -24352,7 +23964,7 @@
 },
 "Q53998035": {
 "title": "Beat Saber",
-"revision": "2026-11-16T20:31:11Z",
+"revision": "2026-11-27T05:16:53Z",
 "dates": [
 {
 "date": "2019-05-21",
@@ -24587,9 +24199,14 @@
 "revision": "2026-10-30T14:15:47Z",
 "dates": []
 },
+"Q5474798": {
+"title": "Fountain of Dreams",
+"revision": "2026-10-20T05:45:45Z",
+"dates": []
+},
 "Q5476994": {
 "title": "Hugo (video game)",
-"revision": "2026-11-21T10:49:25Z",
+"revision": "2026-11-23T15:58:58Z",
 "dates": []
 },
 "Q54823977": {
@@ -24625,7 +24242,7 @@
 },
 "Q54859": {
 "title": "Star Wars: Battlefront (2004 video game)",
-"revision": "2026-11-16T01:45:30Z",
+"revision": "2026-11-26T04:07:42Z",
 "dates": [
 {
 "date": "2004-09-17",
@@ -24782,7 +24399,7 @@
 },
 "Q5499673": {
 "title": "FreeSpace 2 Source Code Project",
-"revision": "2025-10-22T15:35:43Z",
+"revision": "2026-11-28T19:37:38Z",
 "dates": []
 },
 "Q5500415": {
@@ -24797,7 +24414,7 @@
 },
 "Q5503553": {
 "title": "Friday the 13th: The Computer Game",
-"revision": "2026-09-22T08:47:46Z",
+"revision": "2026-11-24T02:28:05Z",
 "dates": []
 },
 "Q5505259": {
@@ -24896,7 +24513,7 @@
 },
 "Q5516346": {
 "title": "Gadget: Invention, Travel, & Adventure",
-"revision": "2026-11-05T19:05:50Z",
+"revision": "2026-11-23T23:52:17Z",
 "dates": [
 {
 "date": "1993-11-28",
@@ -25032,7 +24649,7 @@
 },
 "Q55264442": {
 "title": "Trap Adventure 2",
-"revision": "2026-11-20T08:24:28Z",
+"revision": "2026-11-23T22:16:09Z",
 "dates": [
 {
 "date": "2016-06-29",
@@ -25064,7 +24681,7 @@
 },
 "Q55312": {
 "title": "Star Wars: TIE Fighter",
-"revision": "2026-10-16T16:27:25Z",
+"revision": "2026-11-26T15:24:21Z",
 "dates": [
 {
 "date": "1994-07-20",
@@ -25398,22 +25015,22 @@
 },
 "Q55616": {
 "title": "Battlezone (1980 video game)",
-"revision": "2026-10-10T13:27:20Z",
+"revision": "2026-11-23T06:18:36Z",
 "dates": []
 },
 "Q55620": {
 "title": "Bionic Commando (1987 video game)",
-"revision": "2026-10-01T15:57:04Z",
+"revision": "2026-11-23T15:35:42Z",
 "dates": []
 },
 "Q55624153": {
 "title": "Muppet Treasure Island (video game)",
-"revision": "2026-08-13T20:47:00Z",
+"revision": "2026-11-27T08:07:42Z",
 "dates": []
 },
 "Q55630773": {
 "title": "Punch Line (video game)",
-"revision": "2026-05-28T14:29:33Z",
+"revision": "2026-11-23T15:12:34Z",
 "dates": [
 {
 "date": "2016-04-28",
@@ -25543,7 +25160,7 @@
 },
 "Q5575485": {
 "title": "Street Fighter II: Champion Edition",
-"revision": "2026-11-13T14:37:19Z",
+"revision": "2026-11-26T17:53:47Z",
 "dates": [
 {
 "date": "1992-04-17",
@@ -25579,7 +25196,7 @@
 },
 "Q55815": {
 "title": "Elite (video game)",
-"revision": "2026-11-07T06:09:28Z",
+"revision": "2026-11-23T20:05:04Z",
 "dates": [
 {
 "date": "1984-09-20",
@@ -25653,7 +25270,7 @@
 },
 "Q5619390": {
 "title": "Gunship 2000",
-"revision": "2026-11-07T06:25:32Z",
+"revision": "2026-11-26T21:35:03Z",
 "dates": []
 },
 "Q56273779": {
@@ -25780,12 +25397,12 @@
 },
 "Q5636885": {
 "title": "Habitat (video game)",
-"revision": "2026-11-01T05:53:32Z",
+"revision": "2026-11-25T21:38:52Z",
 "dates": []
 },
 "Q5643315": {
 "title": "Halo 2600",
-"revision": "2026-11-17T21:55:53Z",
+"revision": "2026-11-26T07:45:49Z",
 "dates": []
 },
 "Q56545173": {
@@ -25847,7 +25464,7 @@
 },
 "Q5664513": {
 "title": "Hatris",
-"revision": "2026-04-01T02:03:05Z",
+"revision": "2026-11-27T00:50:26Z",
 "dates": [
 {
 "date": "1990-07-06",
@@ -26014,12 +25631,12 @@
 },
 "Q5791050": {
 "title": "Crisis Beat",
-"revision": "2026-11-13T14:50:11Z",
+"revision": "2026-11-27T03:25:28Z",
 "dates": []
 },
 "Q58045522": {
 "title": "Deltarune",
-"revision": "2026-11-21T00:24:19Z",
+"revision": "2026-11-29T02:36:28Z",
 "dates": [
 {
 "date": "2018-10-31",
@@ -26065,7 +25682,7 @@
 },
 "Q581771": {
 "title": "Foldit",
-"revision": "2026-11-01T17:38:50Z",
+"revision": "2026-11-28T19:50:45Z",
 "dates": [
 {
 "date": "2008-05-08",
@@ -26103,7 +25720,7 @@
 },
 "Q5889427": {
 "title": "Homefront: The Revolution",
-"revision": "2026-11-17T21:58:04Z",
+"revision": "2026-11-23T22:20:06Z",
 "dates": [
 {
 "date": "2016-05-17",
@@ -26140,7 +25757,7 @@
 },
 "Q59202338": {
 "title": "Moon Child (video game)",
-"revision": "2026-11-12T20:29:53Z",
+"revision": "2026-11-28T00:08:22Z",
 "dates": [
 {
 "date": "1997-10-04",
@@ -26233,22 +25850,6 @@
 "revision": "2026-09-26T18:15:51Z",
 "dates": []
 },
-"Q5981107": {
-"title": "The Penguins of Madagascar (video game)",
-"revision": "2024-05-29T22:15:00Z",
-"dates": [
-{
-"date": "2010-11-02",
-"platforms": "",
-"note": ""
-},
-{
-"date": "2010-11-19",
-"platforms": "",
-"note": ""
-}
-]
-},
 "Q598169": {
 "title": "Priston Tale",
 "revision": "2026-10-10T23:06:14Z",
@@ -26339,7 +25940,7 @@
 },
 "Q60099491": {
 "title": "MediEvil (2019 video game)",
-"revision": "2026-05-18T03:18:05Z",
+"revision": "2026-11-26T03:55:08Z",
 "dates": [
 {
 "date": "2019-10-25",
@@ -26355,12 +25956,7 @@
 },
 "Q6023299": {
 "title": "Indiana Jones and the Temple of Doom (1985 video game)",
-"revision": "2026-11-13T14:15:10Z",
-"dates": []
-},
-"Q6038377": {
-"title": "Inspector Gadget (video game)",
-"revision": "2026-10-21T16:38:53Z",
+"revision": "2026-11-25T21:34:26Z",
 "dates": []
 },
 "Q60394447": {
@@ -26386,7 +25982,7 @@
 },
 "Q60541527": {
 "title": "The Cat in the Hat (video game)",
-"revision": "2026-06-17T01:21:32Z",
+"revision": "2026-11-26T02:10:18Z",
 "dates": [
 {
 "date": "2003-11-04",
@@ -26407,7 +26003,7 @@
 },
 "Q605445": {
 "title": "Sokoban",
-"revision": "2026-11-22T05:47:40Z",
+"revision": "2026-11-28T23:34:47Z",
 "dates": []
 },
 "Q6057997": {
@@ -26438,7 +26034,7 @@
 },
 "Q607073": {
 "title": "NHL '94",
-"revision": "2026-11-20T04:35:43Z",
+"revision": "2026-11-27T17:38:35Z",
 "dates": [
 {
 "date": "1994-03-31",
@@ -26585,17 +26181,6 @@
 }
 ]
 },
-"Q60982329": {
-"title": "CATS: Crash Arena Turbo Stars",
-"revision": "2026-11-14T21:28:05Z",
-"dates": [
-{
-"date": "2017-04-19",
-"platforms": "",
-"note": ""
-}
-]
-},
 "Q60982500": {
 "title": "The Persistence",
 "revision": "2026-11-02T01:42:27Z",
@@ -26734,7 +26319,7 @@
 },
 "Q6129971": {
 "title": "James Bond 007 (1984 video game)",
-"revision": "2026-11-15T08:41:28Z",
+"revision": "2026-11-25T14:50:36Z",
 "dates": []
 },
 "Q6132261": {
@@ -26965,7 +26550,7 @@
 },
 "Q62128996": {
 "title": "Outward",
-"revision": "2026-11-07T20:28:39Z",
+"revision": "2026-11-27T23:45:21Z",
 "dates": [
 {
 "date": "2019-03-26",
@@ -27512,7 +27097,7 @@
 },
 "Q644479": {
 "title": "Kaboom! (video game)",
-"revision": "2026-10-14T17:30:41Z",
+"revision": "2026-11-26T21:41:48Z",
 "dates": []
 },
 "Q644838": {
@@ -27848,6 +27433,27 @@
 "revision": "2026-06-18T00:56:59Z",
 "dates": []
 },
+"Q65084777": {
+"title": "Courier Crisis",
+"revision": "2026-10-21T23:21:25Z",
+"dates": [
+{
+"date": "1997-11-14",
+"platforms": "PlayStation",
+"note": ""
+},
+{
+"date": "1997-12-20",
+"platforms": "Sega Saturn",
+"note": ""
+},
+{
+"date": "1998-05-15",
+"platforms": "Sega Saturn",
+"note": ""
+}
+]
+},
 "Q65127636": {
 "title": "Blacksad: Under the Skin",
 "revision": "2026-10-10T18:42:11Z",
@@ -27871,7 +27477,7 @@
 },
 "Q651591": {
 "title": "Transport Tycoon",
-"revision": "2026-11-02T06:27:16Z",
+"revision": "2026-11-22T20:46:56Z",
 "dates": [
 {
 "date": "1997-09-15",
@@ -27928,7 +27534,7 @@
 },
 "Q6521381": {
 "title": "Lemonade Stand",
-"revision": "2026-11-16T09:55:33Z",
+"revision": "2026-11-26T12:18:20Z",
 "dates": []
 },
 "Q65227402": {
@@ -27942,14 +27548,9 @@
 }
 ]
 },
-"Q652549": {
-"title": "K.C. Munchkin!",
-"revision": "2026-11-01T18:34:49Z",
-"dates": []
-},
 "Q6552947": {
 "title": "Metal Gear (video game)",
-"revision": "2026-11-21T01:56:02Z",
+"revision": "2026-11-26T17:59:52Z",
 "dates": [
 {
 "date": "1987-07-13",
@@ -28295,7 +27896,7 @@
 },
 "Q676587": {
 "title": "Armagetron Advanced",
-"revision": "2026-11-22T12:22:00Z",
+"revision": "2026-11-28T18:24:05Z",
 "dates": []
 },
 "Q677764": {
@@ -28451,7 +28052,7 @@
 },
 "Q6942932": {
 "title": "Muslim Massacre (video game)",
-"revision": "2026-10-24T08:19:06Z",
+"revision": "2026-11-28T04:44:36Z",
 "dates": []
 },
 "Q6946381": {
@@ -28518,7 +28119,7 @@
 },
 "Q698705": {
 "title": "Double Dragon (video game)",
-"revision": "2026-11-10T20:17:38Z",
+"revision": "2026-11-28T07:07:27Z",
 "dates": [
 {
 "date": "1987-04-22",
@@ -28593,22 +28194,6 @@
 "revision": "2026-09-25T01:51:09Z",
 "dates": []
 },
-"Q7038925": {
-"title": "Ninja Hayate",
-"revision": "2026-11-08T19:00:16Z",
-"dates": [
-{
-"date": "1996-07-05",
-"platforms": "PlayStation",
-"note": ""
-},
-{
-"date": "1997-01-17",
-"platforms": "Saturn",
-"note": ""
-}
-]
-},
 "Q7046447": {
 "title": "Noctropolis",
 "revision": "2026-06-13T03:31:46Z",
@@ -28680,7 +28265,7 @@
 },
 "Q7121840": {
 "title": "Pac-In-Time",
-"revision": "2026-04-15T02:19:00Z",
+"revision": "2026-11-29T12:38:51Z",
 "dates": [
 {
 "date": "1995-01-03",
@@ -28903,17 +28488,6 @@
 "revision": "2026-09-18T22:29:42Z",
 "dates": []
 },
-"Q7262504": {
-"title": "Putty Squad",
-"revision": "2026-08-22T21:24:43Z",
-"dates": [
-{
-"date": "2013-12-24",
-"platforms": "Amiga",
-"note": ""
-}
-]
-},
 "Q7273276": {
 "title": "List of R-Type video games",
 "revision": "2026-03-31T15:43:24Z",
@@ -28983,7 +28557,7 @@
 },
 "Q734758": {
 "title": "Gauntlet (1985 video game)",
-"revision": "2026-11-13T14:11:25Z",
+"revision": "2026-11-24T10:33:55Z",
 "dates": [
 {
 "date": "1985-10-15",
@@ -28993,17 +28567,6 @@
 {
 "date": "1985-10-15",
 "platforms": "Arcade",
-"note": ""
-}
-]
-},
-"Q7352488": {
-"title": "Robin Hood: Prince of Thieves (video game)",
-"revision": "2026-09-03T04:02:54Z",
-"dates": [
-{
-"date": "1992-12-10",
-"platforms": "",
 "note": ""
 }
 ]
@@ -29312,7 +28875,7 @@
 },
 "Q748890": {
 "title": "Asteroids (video game)",
-"revision": "2026-11-18T16:45:26Z",
+"revision": "2026-11-25T03:30:08Z",
 "dates": [
 {
 "date": "1999-09-21",
@@ -29521,6 +29084,17 @@
 }
 ]
 },
+"Q7683582": {
+"title": "Tanktics (1999 video game)",
+"revision": "2026-05-20T06:52:57Z",
+"dates": [
+{
+"date": "1999-10-08",
+"platforms": "",
+"note": ""
+}
+]
+},
 "Q7688458": {
 "title": "Tattoo Assassins",
 "revision": "2026-11-13T14:39:49Z",
@@ -29546,11 +29120,6 @@
 "note": ""
 }
 ]
-},
-"Q7696390": {
-"title": "Telengard",
-"revision": "2026-11-11T19:05:29Z",
-"dates": []
 },
 "Q7698710": {
 "title": "Temple of Apshai",
@@ -29601,7 +29170,7 @@
 },
 "Q7706797": {
 "title": "Tetris Plus",
-"revision": "2026-10-30T06:02:08Z",
+"revision": "2026-11-28T08:38:00Z",
 "dates": [
 {
 "date": "1996-08-30",
@@ -29660,11 +29229,6 @@
 "note": ""
 }
 ]
-},
-"Q7728537": {
-"title": "The Cyber Shinobi",
-"revision": "2026-10-22T17:32:14Z",
-"dates": []
 },
 "Q7729412": {
 "title": "The Death Trap",
@@ -29755,7 +29319,7 @@
 },
 "Q7759704": {
 "title": "The Realm Online",
-"revision": "2026-09-12T12:38:57Z",
+"revision": "2026-11-23T00:10:47Z",
 "dates": []
 },
 "Q775973": {
@@ -29771,7 +29335,7 @@
 },
 "Q7769089": {
 "title": "The Three Stooges (video game)",
-"revision": "2026-11-20T20:08:39Z",
+"revision": "2026-11-23T14:11:47Z",
 "dates": []
 },
 "Q7776843": {
@@ -29802,7 +29366,7 @@
 },
 "Q7805168": {
 "title": "Time Traveler (video game)",
-"revision": "2026-11-17T00:39:10Z",
+"revision": "2026-11-24T16:48:20Z",
 "dates": []
 },
 "Q7806576": {
@@ -29812,7 +29376,7 @@
 },
 "Q78222636": {
 "title": "IL-2 Sturmovik: Great Battles",
-"revision": "2026-07-25T11:09:35Z",
+"revision": "2026-11-27T07:04:16Z",
 "dates": [
 {
 "date": "2013-11-19",
@@ -30021,11 +29585,6 @@
 "revision": "2025-11-09T15:14:34Z",
 "dates": []
 },
-"Q7933123": {
-"title": "Violence Fight",
-"revision": "2026-11-13T14:45:53Z",
-"dates": []
-},
 "Q7934911": {
 "title": "Virtua Cop 3",
 "revision": "2026-11-13T14:46:05Z",
@@ -30049,7 +29608,7 @@
 },
 "Q794367": {
 "title": "Beyond Good & Evil (video game)",
-"revision": "2026-11-17T21:28:57Z",
+"revision": "2026-11-28T11:34:30Z",
 "dates": [
 {
 "date": "2003-11-11",
@@ -30153,17 +29712,6 @@
 "title": "Welltris",
 "revision": "2026-10-19T23:34:27Z",
 "dates": []
-},
-"Q798519": {
-"title": "Mission: Impossible (1990 video game)",
-"revision": "2026-07-20T21:24:09Z",
-"dates": [
-{
-"date": "1991-11-28",
-"platforms": "",
-"note": ""
-}
-]
 },
 "Q798676": {
 "title": "Bad Dudes Vs. DragonNinja",
@@ -30400,7 +29948,7 @@
 },
 "Q812832": {
 "title": "Beach Head (video game)",
-"revision": "2026-09-20T17:54:54Z",
+"revision": "2026-11-23T06:22:06Z",
 "dates": []
 },
 "Q81288": {
@@ -30507,7 +30055,7 @@
 },
 "Q81723487": {
 "title": "Grezzo 2",
-"revision": "2026-10-23T19:36:57Z",
+"revision": "2026-11-25T02:03:58Z",
 "dates": []
 },
 "Q81919703": {
@@ -30624,7 +30172,7 @@
 },
 "Q843248": {
 "title": "Ninja Baseball Bat Man",
-"revision": "2026-09-29T00:29:37Z",
+"revision": "2026-11-26T09:02:20Z",
 "dates": [
 {
 "date": "2026-12-10",
@@ -30749,7 +30297,7 @@
 },
 "Q845327": {
 "title": "Knights of Xentar",
-"revision": "2026-06-02T02:23:24Z",
+"revision": "2026-11-23T02:28:35Z",
 "dates": [
 {
 "date": "1992-01-31",
@@ -30797,7 +30345,7 @@
 },
 "Q853143": {
 "title": "Super Mario World",
-"revision": "2026-10-30T00:28:12Z",
+"revision": "2026-11-25T02:46:38Z",
 "dates": [
 {
 "date": "1990-11-21",
@@ -30858,7 +30406,7 @@
 },
 "Q856904": {
 "title": "NetHack",
-"revision": "2026-11-18T18:12:13Z",
+"revision": "2026-11-28T17:06:42Z",
 "dates": [
 {
 "date": "1987-07-28",
@@ -30999,7 +30547,7 @@
 },
 "Q85850877": {
 "title": "Kanye Quest 3030",
-"revision": "2026-11-16T01:58:04Z",
+"revision": "2026-11-26T22:39:32Z",
 "dates": [
 {
 "date": "2013-07-22",
@@ -31114,7 +30662,7 @@
 },
 "Q869371": {
 "title": "Firefall (video game)",
-"revision": "2026-11-08T21:26:21Z",
+"revision": "2026-11-26T01:26:46Z",
 "dates": [
 {
 "date": "2014-07-29",
@@ -31226,12 +30774,12 @@
 },
 "Q887292": {
 "title": "Somari",
-"revision": "2026-11-17T07:37:07Z",
+"revision": "2026-11-27T23:30:57Z",
 "dates": []
 },
 "Q88759": {
 "title": "Bubble Bobble (video game)",
-"revision": "2026-11-13T14:00:55Z",
+"revision": "2026-11-23T15:44:10Z",
 "dates": [
 {
 "date": "1987-10-30",
@@ -31280,11 +30828,6 @@
 }
 ]
 },
-"Q88828": {
-"title": "Captain Blood (1988 video game)",
-"revision": "2026-11-16T01:55:22Z",
-"dates": []
-},
 "Q88855": {
 "title": "California Games",
 "revision": "2026-10-16T14:14:28Z",
@@ -31298,12 +30841,12 @@
 },
 "Q88921": {
 "title": "Cabal (video game)",
-"revision": "2026-09-21T14:51:05Z",
+"revision": "2026-11-23T15:53:03Z",
 "dates": []
 },
 "Q88947": {
 "title": "Renegade (video game)",
-"revision": "2026-10-23T21:51:33Z",
+"revision": "2026-11-23T13:02:07Z",
 "dates": [
 {
 "date": "1987-04-17",
@@ -31319,7 +30862,7 @@
 },
 "Q890852": {
 "title": "The Adventures of Batman & Robin (video game)",
-"revision": "2026-10-24T02:48:32Z",
+"revision": "2026-11-25T22:07:23Z",
 "dates": [
 {
 "date": "1995-07-14",
@@ -31445,7 +30988,7 @@
 },
 "Q909627": {
 "title": "Microsoft Solitaire",
-"revision": "2026-11-07T20:12:02Z",
+"revision": "2026-11-28T19:13:59Z",
 "dates": [
 {
 "date": "1990-05-22",
@@ -31625,7 +31168,7 @@
 },
 "Q91247": {
 "title": "Zaxxon",
-"revision": "2026-11-13T14:48:38Z",
+"revision": "2026-11-23T20:37:17Z",
 "dates": [
 {
 "date": "1981-12-26",
@@ -31683,7 +31226,7 @@
 },
 "Q923826": {
 "title": "Bomberman (1983 video game)",
-"revision": "2026-11-21T15:11:17Z",
+"revision": "2026-11-28T10:20:20Z",
 "dates": []
 },
 "Q924462": {
@@ -31704,7 +31247,7 @@
 },
 "Q9299613": {
 "title": "Ninja Gaiden (1992 video game)",
-"revision": "2026-10-22T21:38:13Z",
+"revision": "2026-11-26T22:48:51Z",
 "dates": [
 {
 "date": "1992-07-16",
@@ -31862,7 +31405,7 @@
 },
 "Q960337": {
 "title": "James Pond: Underwater Agent",
-"revision": "2026-11-18T16:45:43Z",
+"revision": "2026-11-28T07:19:25Z",
 "dates": []
 },
 "Q96238264": {
@@ -31893,7 +31436,7 @@
 },
 "Q96240040": {
 "title": "Destruction AllStars",
-"revision": "2026-10-16T08:24:58Z",
+"revision": "2026-11-26T10:57:12Z",
 "dates": [
 {
 "date": "2021-02-02",
@@ -31920,7 +31463,7 @@
 },
 "Q96391249": {
 "title": "MTV Music Generator 2",
-"revision": "2026-10-24T12:50:38Z",
+"revision": "2026-11-28T23:25:46Z",
 "dates": [
 {
 "date": "2001-05-25",
@@ -32053,7 +31596,7 @@
 },
 "Q971909": {
 "title": "SuperTuxKart",
-"revision": "2026-11-22T04:13:24Z",
+"revision": "2026-11-27T02:56:17Z",
 "dates": [
 {
 "date": "2007-08-06",
@@ -32069,7 +31612,7 @@
 },
 "Q97656849": {
 "title": "Fable (2027 video game)",
-"revision": "2026-11-19T22:16:20Z",
+"revision": "2026-11-27T20:52:58Z",
 "dates": [
 {
 "date": "2027-02-23",
@@ -32106,12 +31649,12 @@
 },
 "Q977919": {
 "title": "E.T. the Extra-Terrestrial (video game)",
-"revision": "2026-11-11T16:18:14Z",
+"revision": "2026-11-23T19:51:05Z",
 "dates": []
 },
 "Q979571": {
 "title": "Alien Breed 3D",
-"revision": "2026-08-25T19:25:58Z",
+"revision": "2026-11-29T09:48:12Z",
 "dates": []
 },
 "Q980719": {
