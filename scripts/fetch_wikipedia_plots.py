@@ -32,6 +32,7 @@ import argparse
 import datetime as dt
 import html
 import json
+import os
 import re
 import sys
 from html.parser import HTMLParser
@@ -237,6 +238,13 @@ def main(argv: list[str] | None = None) -> int:
     views = views_file.get("games") if isinstance(views_file, dict) else {}
     games = candidates(details, views if isinstance(views, dict) else {})
     stored = load(OUT)
+    # Audit F17: if the details files were read as nearly empty, dropping every game that is "no longer a
+    # candidate" would empty the plot file in one run. Stop instead; ALLOW_SHRINK=1 overrides it on purpose.
+    if stored and len(games) < len([q for q in stored if q]) * 0.9 and os.environ.get("ALLOW_SHRINK") != "1":
+        raise SystemExit(
+            f"Refusing to write: only {len(games):,} candidate games, fewer than 90% of the {len(stored):,} "
+            "stored plots. Nothing was changed; check sources/wikidata-details, or set ALLOW_SHRINK=1."
+        )
     info = article_info([title for _, title in games])
     todo, dropped = plan(games, info, stored, args.limit)
     for qid in dropped:

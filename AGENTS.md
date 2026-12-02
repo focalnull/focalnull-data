@@ -1,0 +1,12 @@
+# AGENTS.md — focalnull-data
+
+Public repository: open data only (Wikidata CC0, Wikipedia page views CC0, Commons metadata, ProtonDB ODbL summary, Wikipedia plot paragraphs CC BY-SA with credit). Never app code, secrets, logos or data without an open licence. Every change goes branch → PR → review → Vic merges. British English.
+
+## Known pitfalls (audit of 2 Dec 2026)
+
+- **Polite to Wikimedia:** one request at a time, 0.5 s pause, a User-Agent with this repo's URL, back-off on 429/5xx, no `maxlag` on reads, never follow Wikipedia redirects for per-game data.
+- **Never shrink by accident:** a refresh that would leave fewer than 90 % of the stored games or plots stops with a message instead of writing.
+- **focalnull-web reads these files** (`matched/*.json`, `sources/wikidata-details/games/<000–999>.json`, `labels.json`, page views): the 1,000-bucket naming ("Q-number modulo 1,000") and field names are a contract. Change them only together with focalnull-web.
+- **Pin actions to commit SHAs** (this repo has `contents: write`); done 2 Dec 2026 — keep it that way.
+- **Shared queue:** most jobs share the `refresh` concurrency group, where GitHub keeps only one waiting run; schedule new jobs away from the Sunday ones.
+- **Live check:** `scripts/check_live.py` (`.github/workflows/live-check.yml`, daily 09:23 UTC) opens DropSlate's public files and opens one issue "DropSlate live check failed" when something is broken. Its limits are copied from focalnull-web (`MAX_ROWS_READ`, `MAX_FILES`, `MAX_DETAIL_BUCKETS`): change them together.

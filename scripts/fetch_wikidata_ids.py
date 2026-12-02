@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 import time
 import urllib.error
@@ -149,6 +150,26 @@ def write_buckets(records: list[dict]) -> int:
     return len(groups)
 
 
+def stored_game_count() -> int:
+    total = 0
+    for path in MATCHED.glob("*.json"):
+        try:
+            total += len(json.loads(path.read_text(encoding="utf-8")))
+        except (OSError, ValueError):
+            continue
+    return total
+
+
+def refuse_to_shrink(new: int, old: int, share: float = 0.9) -> None:
+    """Audit F17 (2 Dec 2026): a query that comes back much shorter than last time (a partial answer from the
+    query service) must not shrink the hub that DropSlate imports from. ALLOW_SHRINK=1 overrides it on purpose."""
+    if old and new < old * share and os.environ.get("ALLOW_SHRINK") != "1":
+        raise SystemExit(
+            f"Refusing to write: the query returned {new:,} games, fewer than {share:.0%} of the {old:,} stored. "
+            "Nothing was changed; run again later, or set ALLOW_SHRINK=1 if the drop is real."
+        )
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--limit", type=int, default=0, help="only fetch the first N games (0 = all)")
@@ -157,6 +178,8 @@ def main() -> int:
 
     qids = list_game_ids()
     print(f"Games with a platform and a release date on Wikidata: {len(qids)}")
+    if not args.limit:
+        refuse_to_shrink(len(qids), stored_game_count())
     if args.limit:
         qids = qids[: args.limit]
     records: list[dict] = []

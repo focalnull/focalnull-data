@@ -1,0 +1,61 @@
+name: DropSlate live check
+
+# Daily 09:23 UTC (audit I1, 2 Dec 2026): opens the files DropSlate and focalnull-images really read — the
+# catalogue pointer and manifest, covers.json, the poster index, studios.json — and checks they answer, have
+# the expected shape and leave room under the limits that stop a publication. A problem opens (or comments
+# on) one issue titled "DropSlate live check failed", so Vic gets an e-mail; it is closed by the next good run.
+# Public repository, so these minutes are free. It reads only public URLs and needs no secret.
+on:
+  schedule:
+    - cron: "23 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: live-check
+  cancel-in-progress: false
+
+jobs:
+  live-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Test the check
+        run: python -m unittest tests.test_check_live -v
+      - name: Check the live files
+        id: check
+        env:
+          LIVE_CHECK_REPORT: ${{ runner.temp }}/live-check.md
+        run: python -u scripts/check_live.py
+      - name: Open or update the issue
+        if: failure() && steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT: ${{ runner.temp }}/live-check.md
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="DropSlate live check failed"
+          { cat "$REPORT" 2>/dev/null || echo "The check stopped before writing a report."; echo; echo "Run: $RUN_URL"; } > "$RUNNER_TEMP/body.md"
+          number="$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number --jq '.[0].number')"
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+          fi
+      - name: Close the issue when everything is back
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          number="$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"DropSlate live check failed\" in:title" --json number --jq '.[0].number')"
+          if [ -n "$number" ]; then
+            gh issue close "$number" --repo "$GITHUB_REPOSITORY" --comment "Back to normal: $RUN_URL"
+          fi

@@ -1,5 +1,6 @@
 import sys
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
@@ -89,3 +90,15 @@ class MetacriticTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ShrinkGuardTests(unittest.TestCase):
+    # Audit F17 (2 Dec 2026): a partial query answer must never shrink the hub.
+    def test_a_much_shorter_list_is_refused_and_a_normal_one_passes(self):
+        import fetch_wikidata_ids as ids
+        with self.assertRaisesRegex(SystemExit, "Refusing to write"):
+            ids.refuse_to_shrink(80_000, 100_000)
+        ids.refuse_to_shrink(95_000, 100_000)
+        ids.refuse_to_shrink(10, 0)
+        with mock.patch.dict(ids.os.environ, {"ALLOW_SHRINK": "1"}):
+            ids.refuse_to_shrink(1, 100_000)
