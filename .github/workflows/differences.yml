@@ -6,8 +6,9 @@ name: Differences report
 # minutes are free. 10:17 leaves room for a late details run (up to 5 hours) and the steps after it,
 # so this run never replaces a pending one in the shared "refresh" group.
 on:
-  schedule:
-    - cron: "17 10 * * 0"
+  # Started on time by the Cloudflare Worker focalnull-scheduler (focalnull-web workers/scheduler/schedule.mjs,
+  # C133, 3 Dec 2026): GitHub ran our schedules 5–18 hours late, so the cron lines were removed. The watchdog
+  # here still restarts the job if a run is missed.
   workflow_dispatch:
 
 permissions:

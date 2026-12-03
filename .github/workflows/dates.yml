@@ -7,9 +7,9 @@ name: Dates to update
 # since the last run are not read again, so after the first run (~2,300 articles, ~30 minutes) a
 # weekly run reads only the edited ones.
 on:
-  schedule:
-    - cron: "37 10 * * 0"
-    - cron: "37 5 * * 1-6"
+  # Started on time by the Cloudflare Worker focalnull-scheduler (focalnull-web workers/scheduler/schedule.mjs,
+  # C133, 3 Dec 2026): GitHub ran our schedules 5–18 hours late, so the cron lines were removed. The watchdog
+  # here still restarts the job if a run is missed.
   workflow_dispatch:
     inputs:
       mode:

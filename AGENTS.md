@@ -4,7 +4,7 @@ Public repository: open data only (Wikidata CC0, Wikipedia page views CC0, Commo
 
 ## Known pitfalls (audit of 2 Dec 2026)
 
-- **Dropped schedules (L135).** GitHub can drop a scheduled run without creating it. `.github/workflows/watchdog.yml` (every 3 h) restarts any job in `WATCHED` (`scripts/workflow_watchdog.py`) whose newest success is too old, one per concurrency group per run. A new scheduled workflow is added to `WATCHED` in the same PR.
+- **Dropped schedules (L135).** GitHub can drop a scheduled run without creating it. `.github/workflows/watchdog.yml` (every 3 h) restarts any job in `WATCHED` (`scripts/workflow_watchdog.py`) whose newest success is too old, one per concurrency group per run. A new scheduled workflow is added to `WATCHED` in the same PR. Start times live in focalnull-web's Cloudflare Worker `focalnull-scheduler` (`workers/scheduler/schedule.mjs`, C133), which starts each job on time with workflow_dispatch; workflows here have no `schedule:` (GitHub ran them 5–18 hours late), except the watchdog itself, which is the fallback.
 - **Polite to Wikimedia:** one request at a time, 0.5 s pause, a User-Agent with this repo's URL, back-off on 429/5xx, no `maxlag` on reads, never follow Wikipedia redirects for per-game data.
 - **Never shrink by accident:** a refresh that would leave fewer than 90 % of the stored games or plots stops with a message instead of writing.
 - **focalnull-web reads these files** (`matched/*.json`, `sources/wikidata-details/games/<000–999>.json`, `labels.json`, page views): the 1,000-bucket naming ("Q-number modulo 1,000") and field names are a contract. Change them only together with focalnull-web.
