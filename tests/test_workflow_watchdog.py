@@ -91,7 +91,9 @@ class RepositoryListTests(unittest.TestCase):
         for workflow, hours, _, group, inputs in w.WATCHED:
             text = (root / ".github/workflows" / workflow).read_text(encoding="utf-8")
             self.assertIn("workflow_dispatch:", text, workflow)
-            self.assertIn("schedule:", text, workflow)
+            # C133: started by the Cloudflare scheduler Worker; a GitHub cron line would run the job twice.
+            self.assertIn("focalnull-scheduler", text, workflow)
+            self.assertNotIn("\n  schedule:", text, workflow)
             self.assertIn(group, text, workflow)
             for name in inputs or {}:
                 self.assertIn(f"{name}:", text)

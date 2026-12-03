@@ -3,8 +3,9 @@ name: Refresh game details
 # Every Sunday at 02:47 UTC (all games, about 1.5-2.5 hours), after "Refresh game IDs",
 # and by hand when needed. Public repository, so these minutes are free.
 on:
-  schedule:
-    - cron: "47 2 * * 0"
+  # Started on time by the Cloudflare Worker focalnull-scheduler (focalnull-web workers/scheduler/schedule.mjs,
+  # C133, 3 Dec 2026): GitHub ran our schedules 5–18 hours late, so the cron lines were removed. The watchdog
+  # here still restarts the job if a run is missed.
   workflow_dispatch:
     inputs:
       buckets:
