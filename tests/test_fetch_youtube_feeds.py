@@ -185,6 +185,8 @@ class RunTests(unittest.TestCase):
         self.assertEqual(channels[1]["resolved"], "2026-12-03")
         self.assertTrue(lines[0].startswith("Channels read: 3"))
         self.assertTrue(any(line.startswith("Resolved @gabsmolders") for line in lines))
+        self.assertIn("Waiting for Vic: 1 name a game we know but with other words or a namesake, "
+                      "1 name no game we know (ign 1, playthrough 1).", lines)
         for entry in pool.values():
             self.assertNotIn("title", entry)           # titles are never stored
 
