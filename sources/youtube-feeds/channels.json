@@ -8,9 +8,9 @@
   {"handle": "coryxkenshin", "name": "CoryxKenshin", "role": "playthrough"},
   {"handle": "jacksepticeye", "name": "jacksepticeye", "role": "playthrough"},
   {"handle": "nemesislacroix", "name": "Nemesis", "role": "playthrough"},
-  {"handle": "agirlandagame", "name": "A Girl and a Game", "role": "playthrough"},
+  {"handle": "agirlandagame", "name": "AGirlAndAGame", "role": "playthrough"},
   {"handle": "marzz", "name": "Marz", "role": "playthrough"},
-  {"handle": "fandomgames", "name": "Fandom Games", "role": "spoiler", "title_pattern": "honest game trailers"},
+  {"handle": "fandomgames", "name": "Honest Game Trailers", "role": "spoiler", "title_pattern": "honest game trailers"},
   {"handle": "jakebaldino", "name": "Jake Baldino", "role": "discussion"}
  ],
  "format": 1

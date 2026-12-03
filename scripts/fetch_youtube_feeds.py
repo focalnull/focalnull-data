@@ -499,6 +499,15 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     if cycle * SLOT_HOURS > MAX_CYCLE_HOURS:
         lines.append(f"Warning: a full round of studio channels takes {cycle * SLOT_HOURS} h "
                      f"(limit {MAX_CYCLE_HOURS} h): raise OFFICIAL_PER_RUN or narrow the channel list.")
+    waiting = [e for v, e in fresh.items() if v not in stored and e["match"] == "unsure"]
+    if waiting:
+        named = sum(1 for e in waiting if e.get("candidates"))
+        roles: dict[str, int] = {}
+        for e in waiting:
+            roles[e["role"]] = roles.get(e["role"], 0) + 1
+        lines.append(f"Waiting for Vic: {named} name a game we know but with other words or a namesake, "
+                     f"{len(waiting) - named} name no game we know ("
+                     + ", ".join(f"{r} {n}" for r, n in sorted(roles.items())) + ").")
     by_kind: dict[str, int] = {}
     for entry in pool.values():
         by_kind[entry["kind"]] = by_kind.get(entry["kind"], 0) + 1
