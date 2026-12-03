@@ -122,6 +122,9 @@ def statements(claims: dict, prop: str) -> list[dict]:
     return [s for s in values if isinstance(s, dict) and s.get("rank") != "deprecated"]
 
 
+YOUTUBE_CHANNEL = re.compile(r"^UC[A-Za-z0-9_-]{22}$")
+
+
 def truthy(claims: dict, prop: str) -> list:
     kept = statements(claims, prop)
     preferred = [s for s in kept if s.get("rank") == "preferred"]
@@ -330,6 +333,12 @@ def fetch_labels(ids: list[str], companies: set[str], pause: float) -> dict:
                 logo = truthy(entity.get("claims") or {}, "P154")[:1] if props != "labels" else []
                 if logo:
                     entry["logo"] = logo[0]
+                # C70 (video pool, Vic 20 Nov 2026 B50): a company's official YouTube channel ID (P2397), so the
+                # feed job can watch developers' and publishers' own channels for trailers. Only well-formed IDs.
+                channel = [c for c in (truthy(entity.get("claims") or {}, "P2397") if props != "labels" else [])
+                           if isinstance(c, str) and YOUTUBE_CHANNEL.match(c)][:1]
+                if channel:
+                    entry["youtube"] = channel[0]
                 if entry:
                     result[entity["id"]] = entry
             time.sleep(pause)

@@ -174,6 +174,17 @@ class DetailTests(unittest.TestCase):
         self.assertEqual(labels, {"Q2001": {"en": "Larian Studios", "logo": "Larian.svg"},
                                   "Q1406": {"en": "Microsoft Windows"}})
 
+    def test_labels_include_a_company_youtube_channel(self):
+        # C70: a well-formed channel ID (P2397) is kept; malformed values are dropped.
+        claims = {"P2397": [string("P2397", "UCmm_mBH_eaDfXZJVMkM7MLQ")]}
+        bad = {"P2397": [string("P2397", "larianstudios")]}
+        reply = {"entities": {"Q2001": {"id": "Q2001", "labels": {"en": {"value": "Larian Studios"}}, "claims": claims},
+                              "Q2002": {"id": "Q2002", "labels": {"en": {"value": "Other"}}, "claims": bad}}}
+        with mock.patch.object(d, "request_json", side_effect=[reply]), mock.patch.object(d.time, "sleep"):
+            labels = d.fetch_labels(["Q2001", "Q2002"], {"Q2001", "Q2002"}, pause=0)
+        self.assertEqual(labels["Q2001"], {"en": "Larian Studios", "youtube": "UCmm_mBH_eaDfXZJVMkM7MLQ"})
+        self.assertEqual(labels["Q2002"], {"en": "Other"})
+
     def test_files_are_valid_json_one_entry_per_line(self):
         with tempfile.TemporaryDirectory() as tmp:
             with mock.patch.object(d, "GAMES", Path(tmp) / "games"), \
