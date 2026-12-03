@@ -168,7 +168,7 @@ class RunTests(unittest.TestCase):
             f"channel_id={STUDIO}": feed("Supergiant Games", [("sup00000001", "Hades II - Launch Trailer", "2026-11-30"),
                                                               ("sup00000002", "Studio holiday message", "2026-11-30")]),
         })
-        pool, channels, lines = f.run(channels, {STUDIO: ["Q900"]}, GAMES, INDEX, KNOWN, {}, NOW, get=get)
+        pool, channels, lines = f.run(channels, {STUDIO: ["Q900"]}, GAMES, INDEX, KNOWN, {}, NOW, get=get, check=None)
         self.assertEqual(pool["ign00000001"], {"channel": IGN, "role": "ign", "kind": "trailer", "via": "IGN",
                                                "published": "2026-12-02", "match": "exact", "game": "Q2",
                                                "first_seen": "2026-12-03"})
@@ -199,7 +199,7 @@ class RunTests(unittest.TestCase):
             "/@marzz": f'<link rel="canonical" href="https://www.youtube.com/channel/{other}">',
             f"channel_id={other}": feed("Completely Different", []),
         })
-        pool, channels, lines = f.run(channels, {}, GAMES, INDEX, KNOWN, {}, NOW, get=get)
+        pool, channels, lines = f.run(channels, {}, GAMES, INDEX, KNOWN, {}, NOW, get=get, check=None)
         self.assertEqual(pool, {})
         self.assertNotIn("id", channels[1])
         self.assertEqual(sum(1 for line in lines if line.startswith("Warning:")), 2)
@@ -210,14 +210,14 @@ class RunTests(unittest.TestCase):
         get = self.pages({f"channel_id={IGN}": f.Transient("HTTP 503"), "/@acgreviews": f.Transient("HTTP 429")})
         pool, _, lines = f.run([{"id": IGN, "name": "IGN", "role": "ign"},
                                 {"handle": "acgreviews", "name": "ACG", "role": "reviewer"}],
-                               {}, GAMES, INDEX, KNOWN, stored, NOW, get=get)
+                               {}, GAMES, INDEX, KNOWN, stored, NOW, get=get, check=None)
         self.assertEqual(pool, stored)
         self.assertEqual(sum(1 for line in lines if line.startswith("Warning:")), 2)
 
     def test_a_run_stops_early_when_youtube_is_not_answering(self):
         channels = [{"id": "UC" + f"{n:022d}", "name": f"Channel {n}", "role": "discussion"} for n in range(9)]
         get = self.pages({"channel_id=": f.Transient("HTTP 503")})
-        pool, _, lines = f.run(channels, {STUDIO: ["Q900"]}, GAMES, INDEX, KNOWN, {}, NOW, get=get)
+        pool, _, lines = f.run(channels, {STUDIO: ["Q900"]}, GAMES, INDEX, KNOWN, {}, NOW, get=get, check=None)
         self.assertEqual(len(get.calls), f.GIVE_UP_AFTER)
         self.assertEqual(pool, {})
         self.assertTrue(any("stopped early" in line for line in lines))
@@ -253,6 +253,67 @@ class RunTests(unittest.TestCase):
         self.assertEqual(f.official_channels(labels, GAMES), {STUDIO: ["Q900"]})
         self.assertEqual(f.official_channels({}, GAMES), {})
 
+
+
+class SeriesAndPlayableTests(unittest.TestCase):
+    def test_series_key_is_the_title_part_before_the_number_and_holds_no_text(self):
+        a = f.series_key("UCgab", "THIS GAME IS TERRIFYING | Silent Hill f - Part 3")
+        b = f.series_key("UCgab", "I CAN'T BREATHE | Silent Hill f - Part 4")
+        self.assertEqual(a, b)
+        self.assertRegex(a, r"^[0-9a-f]{12}$")
+        self.assertNotEqual(a, f.series_key("UCjack", "Silent Hill f - Part 3"))   # other channel
+        self.assertIsNone(f.series_key("UCgab", "THIS GAME IS TERRIFYING"))         # no part number
+
+    def test_vague_parts_follow_an_exactly_matched_part_of_the_same_series(self):
+        key = f.series_key("UCgab", "Hades - Part 1")
+        pool = {
+            "p1": {"match": "exact", "game": "Q1", "series": key, "kind": "playthrough"},
+            "p2": {"match": "unsure", "series": key, "kind": "playthrough", "candidates": ["Q1"]},
+            "p3": {"match": "unsure", "series": "other", "kind": "playthrough"},
+        }
+        self.assertEqual(f.follow_series(pool), 1)
+        self.assertEqual(pool["p2"], {"match": "series", "game": "Q1", "series": key, "kind": "playthrough"})
+        self.assertEqual(pool["p3"]["match"], "unsure")
+
+    def test_two_games_in_one_series_key_follow_nothing(self):
+        pool = {"a": {"match": "exact", "game": "Q1", "series": "k"}, "b": {"match": "exact", "game": "Q2", "series": "k"},
+                "c": {"match": "unsure", "series": "k"}}
+        self.assertEqual(f.follow_series(pool), 0)
+
+    def test_playable_check_hides_dead_videos_and_brings_them_back(self):
+        today = NOW.date()
+        pool = {"new00000001": {"first_seen": "2026-12-03"},
+                "old00000001": {"first_seen": "2026-11-01", "checked": "2026-11-20", "playable": True},
+                "old00000002": {"first_seen": "2026-11-01", "checked": "2026-11-20", "playable": False, "dead": "private"},
+                "fresh000001": {"first_seen": "2026-11-01", "checked": "2026-12-01", "playable": True}}
+        answers = {"new00000001": 404, "old00000001": 403, "old00000002": 200}
+        asked = []
+        lines = f.check_playable(pool, today, status=lambda v: asked.append(v) or answers[v])
+        self.assertNotIn("fresh000001", asked)                       # checked 2 days ago: not due
+        self.assertEqual(asked[0], "new00000001")                    # new videos first
+        self.assertEqual(pool["new00000001"], {"first_seen": "2026-12-03", "checked": "2026-12-03",
+                                               "playable": False, "dead": "deleted"})
+        self.assertEqual(pool["old00000001"]["dead"], "private")
+        self.assertEqual(pool["old00000002"]["playable"], True)
+        self.assertNotIn("dead", pool["old00000002"])
+        self.assertEqual(lines[0], "Playable check: 3 checked (3 were due), 2 newly hidden as private or deleted, 1 back again.")
+
+    def test_no_answer_is_retried_and_a_silent_youtube_stops_the_checks(self):
+        pool = {f"v{n:010d}": {"first_seen": "2026-12-03"} for n in range(9)}
+        asked = []
+        lines = f.check_playable(pool, NOW.date(), status=lambda v: asked.append(v) and None)
+        self.assertEqual(len(asked), f.GIVE_UP_AFTER)
+        self.assertTrue(all("checked" not in e for e in pool.values()))
+        self.assertTrue(lines[-1].startswith("Warning:"))
+
+    def test_merge_keeps_the_check_and_never_downgrades_a_series_match(self):
+        stored = {"v": {"match": "series", "game": "Q1", "first_seen": "2026-12-01", "checked": "2026-12-01", "playable": True}}
+        fresh = {"v": {"match": "unsure", "first_seen": "2026-12-03"}}
+        self.assertEqual(f.merge(stored, fresh, NOW.date()), stored)
+        stored["v"]["match"] = "unsure"
+        fresh["v"] = {"match": "exact", "game": "Q1", "first_seen": "2026-12-03"}
+        merged = f.merge(stored, fresh, NOW.date())["v"]
+        self.assertEqual((merged["match"], merged["first_seen"], merged["checked"]), ("exact", "2026-12-01", "2026-12-01"))
 
 class ChannelFileTests(unittest.TestCase):
     def test_the_committed_channel_list_is_valid(self):

@@ -24,8 +24,12 @@ game is not kept at all. Nothing here publishes anything: DropSlate reads the po
 
 Output: sources/youtube-feeds/videos.json
   {"format": 1, "as_of": "YYYY-MM-DD",
-   "videos": {"<video id>": {"channel", "role", "kind", "published", "match": "exact"|"unsure",
-                             "game"?, "candidates"?, "part"?, "via"?, "studio"?, "first_seen"}}}
+   "videos": {"<video id>": {"channel", "role", "kind", "published", "match": "exact"|"series"|"unsure",
+                             "game"?, "candidates"?, "part"?, "series"?, "via"?, "studio"?, "first_seen",
+                             "checked"?, "playable"?, "dead"?}}}
+"series" = a playthrough part whose title is vague but whose series (same channel, same title before the
+part number) already has an exactly matched part. "playable" comes from YouTube's public oEmbed check
+(step 2b): new videos the day they arrive, all weekly; false = private or deleted, hidden by DropSlate.
 Video titles are read but never stored (they are the channels' own text; this repository holds open
 data only): IDs, dates and our own sorting are facts.
 
@@ -70,6 +74,9 @@ OFFICIAL_PER_RUN = 300       # studio channels read per run; the rest wait for t
 SLOT_HOURS = 3               # the schedule's interval: one rotation slot per run
 MAX_CYCLE_HOURS = 72         # warn when a studio channel would be read less often than this
 GIVE_UP_AFTER = 5            # this many unreadable channels in a row: YouTube is not answering, stop the run early
+CHECK_PER_RUN = 400          # oEmbed checks a run at most (new videos first, then the oldest weekly rechecks)
+RECHECK_DAYS = 7             # every pool video is checked again after this many days
+OEMBED = "https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch%3Fv%3D{id}"
 UNSURE_DAYS = 120            # an unsure video nobody matched is dropped after this long
 SHRINK_GUARD = 0.9           # never write a pool with fewer than 90 % of the stored videos (R11)
 CHANNEL_ID = re.compile(r"^UC[0-9A-Za-z_-]{22}$")
@@ -296,6 +303,24 @@ def classify(role: str, title: str, pattern: re.Pattern | None = None) -> str | 
     return None
 
 
+def series_key(channel: str, title: str) -> str | None:
+    """A short fingerprint of "this channel's series of this game": the title part just before the part
+    number ("THIS GAME IS TERRIFYING | Silent Hill f - Part 3" -> "silent hill f"), hashed with the channel
+    so no title text is stored. None when the title has no part number."""
+    found = PART.search(title)
+    if not found:
+        return None
+    pieces = [fold(p) for p in SPLIT.split(title[:found.start()]) if fold(p)]
+    if not pieces:
+        return None
+    words = pieces[-1].split()
+    while words and words[-1] in PART_WORDS:
+        words.pop()
+    if not words:
+        return None
+    return hashlib.sha256(f"{channel}|{' '.join(words)}".encode()).hexdigest()[:12]
+
+
 def part_number(title: str) -> int | None:
     found = PART.search(title)
     return int(found.group(1)) if found else None
@@ -378,12 +403,91 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str) -> d
         part = part_number(video["title"])
         if part is not None:
             entry["part"] = part
+        key = series_key(channel["id"], video["title"])
+        if key:
+            entry["series"] = key
     if role == "ign" and kind == "trailer":
         entry["via"] = "IGN"
     if role == "official" and game:
         makers = set(games.get(game, {}).get("developers") or []) | set(games.get(game, {}).get("publishers") or [])
         entry["studio"] = bool(makers & set(channel.get("companies") or []))
     return entry
+
+
+def follow_series(pool: dict) -> int:
+    """Unsure playthrough parts take the game of their series once any part of it was matched exactly
+    (later also by Vic in Studio). They are marked "series", never "exact". Returns how many changed."""
+    known: dict[str, set[str]] = {}
+    for entry in pool.values():
+        if entry.get("series") and entry.get("match") == "exact" and entry.get("game"):
+            known.setdefault(entry["series"], set()).add(entry["game"])
+    changed = 0
+    for entry in pool.values():
+        games = known.get(entry.get("series") or "")
+        if entry.get("match") == "unsure" and games and len(games) == 1:
+            entry["game"], entry["match"] = next(iter(games)), "series"
+            entry.pop("candidates", None)
+            changed += 1
+    return changed
+
+
+def oembed_status(video: str, opener=urllib.request.urlopen, sleep=time.sleep) -> int | None:
+    """200 playable, 401/403 private or not embeddable, 404 deleted; None when YouTube did not answer."""
+    request = urllib.request.Request(OEMBED.format(id=video), headers={"User-Agent": USER_AGENT})
+    for wait in (0, 5):
+        if wait:
+            sleep(wait)
+        try:
+            with opener(request, timeout=15) as response:
+                response.read(20_000)
+            sleep(PAUSE)
+            return 200
+        except urllib.error.HTTPError as error:
+            if error.code in (401, 403, 404):
+                sleep(PAUSE)
+                return error.code
+            if error.code not in (429, 500, 502, 503, 504):
+                return None
+        except (urllib.error.URLError, OSError, ValueError):
+            pass
+    return None
+
+
+def check_playable(pool: dict, today: dt.date, status=oembed_status, limit: int = CHECK_PER_RUN) -> list[str]:
+    """Step 2b (B98): new videos are checked the day they arrive, every video again weekly. A dead video is
+    kept with playable false (DropSlate hides it) and comes back by itself when it plays again."""
+    due_by = (today - dt.timedelta(days=RECHECK_DAYS)).isoformat()
+    due = [v for v, e in pool.items() if not e.get("checked") or e["checked"] <= due_by]
+    due.sort(key=lambda v: (bool(pool[v].get("checked")), pool[v].get("checked", ""), v))
+    checked = dead = back = failed = 0
+    in_a_row = 0
+    for video in due[:limit]:
+        if in_a_row >= GIVE_UP_AFTER:
+            break
+        code = status(video)
+        if code is None:
+            failed += 1
+            in_a_row += 1
+            continue
+        in_a_row = 0
+        entry, was = pool[video], pool[video].get("playable")
+        entry["checked"] = today.isoformat()
+        checked += 1
+        if code == 200:
+            entry["playable"] = True
+            entry.pop("dead", None)
+            back += was is False
+        else:
+            entry["playable"] = False
+            entry["dead"] = "deleted" if code == 404 else "private"
+            dead += was is not False
+    lines = [f"Playable check: {checked} checked ({len(due)} were due), {dead} newly hidden as private or deleted, "
+             f"{back} back again."]
+    if len(due) > limit:
+        lines.append(f"{len(due) - limit} checks wait for the next run.")
+    if failed:
+        lines.append(f"Warning: {failed} playable checks got no answer from YouTube; they are retried next run.")
+    return lines
 
 
 def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
@@ -393,16 +497,17 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
     for video, entry in fresh.items():
         old = pool.get(video)
         if old:
-            if old.get("match") == "exact" and entry.get("match") != "exact":
+            if old.get("match") in ("exact", "series") and entry.get("match") == "unsure":
                 continue
-            entry = {**entry, "first_seen": old.get("first_seen", entry["first_seen"])}
+            kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead") if k in old}
+            entry = {**entry, **kept}
         pool[video] = entry
     limit = (today - dt.timedelta(days=UNSURE_DAYS)).isoformat()
-    return {v: e for v, e in pool.items() if e.get("match") == "exact" or e.get("first_seen", "9") >= limit}
+    return {v: e for v, e in pool.items() if e.get("match") in ("exact", "series") or e.get("first_seen", "9") >= limit}
 
 
 def run(channels: list[dict], official: dict[str, list[str]], games, index, known, stored: dict,
-        now: dt.datetime, get=http_get) -> tuple[dict, list[dict], list[str]]:
+        now: dt.datetime, get=http_get, check=check_playable) -> tuple[dict, list[dict], list[str]]:
     """(new pool, channels with any newly resolved id, summary lines)."""
     today, lines, fresh = now.date().isoformat(), [], {}
     read = failed = in_a_row = 0
@@ -488,8 +593,12 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         lines.append(f"Warning: {GIVE_UP_AFTER} channels in a row could not be read, so the run stopped early; "
                      "the stored pool is kept and the next run tries again.")
     pool = merge(stored, fresh, now.date())
+    followed = follow_series(pool)
+    if followed:
+        lines.append(f"Series: {followed} playthrough parts took the game of an already matched part.")
+    lines.extend(check(pool, now.date()) if check else [])
     new = [v for v in fresh if v not in stored]
-    exact = sum(1 for v in new if fresh[v]["match"] == "exact")
+    exact = sum(1 for v in new if pool.get(v, {}).get("match") in ("exact", "series"))
     lines.insert(0, f"Channels read: {read} ({len(channels)} hand-picked, {len(due)} of {len(ids)} studio "
                     f"channels this run; a full round takes {cycle * SLOT_HOURS} h). Not read: {failed}.")
     lines.insert(1, f"New videos: {len(new)} ({exact} matched to one game, {len(new) - exact} waiting for Vic). "
@@ -499,7 +608,7 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     if cycle * SLOT_HOURS > MAX_CYCLE_HOURS:
         lines.append(f"Warning: a full round of studio channels takes {cycle * SLOT_HOURS} h "
                      f"(limit {MAX_CYCLE_HOURS} h): raise OFFICIAL_PER_RUN or narrow the channel list.")
-    waiting = [e for v, e in fresh.items() if v not in stored and e["match"] == "unsure"]
+    waiting = [pool[v] for v in fresh if v not in stored and pool.get(v, {}).get("match") == "unsure"]
     if waiting:
         named = sum(1 for e in waiting if e.get("candidates"))
         roles: dict[str, int] = {}
