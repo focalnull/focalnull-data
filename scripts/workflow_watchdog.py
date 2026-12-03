@@ -27,6 +27,7 @@ API = "https://api.github.com"
 WATCHED = [
     ("live-check.yml", 26, "DropSlate live check (daily)", "live-check", None),
     ("plots.yml", 26, "Plot paragraphs (daily)", "refresh", None),
+    ("youtube-feeds.yml", 9, "Video pool feeds (every 3 hours)", "youtube-feeds", {"dry_run": "false"}),
     ("dates.yml", 30, "Dates to update (daily hand-dates check)", "hand-dates", {"mode": "daily"}),
     ("refresh.yml", 8 * 24, "Refresh game IDs (weekly)", "refresh", None),
     ("details.yml", 8 * 24, "Refresh game details (weekly)", "refresh", None),

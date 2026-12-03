@@ -1,0 +1,17 @@
+{
+ "channels": [
+  {"id": "UCKy1dAqELo0zrOtPkf0eTMw", "name": "IGN", "role": "ign"},
+  {"id": "UCNvzD7Z-g64bPXxGzaQaa4g", "name": "gameranx", "role": "reviewer", "title_pattern": "before you buy"},
+  {"handle": "acgreviews", "name": "ACG", "role": "reviewer"},
+  {"handle": "girlfriendreviews", "name": "Girlfriend Reviews", "role": "reviewer", "title_pattern": "."},
+  {"handle": "gabsmolders", "name": "Gab Smolders", "role": "playthrough"},
+  {"handle": "coryxkenshin", "name": "CoryxKenshin", "role": "playthrough"},
+  {"handle": "jacksepticeye", "name": "jacksepticeye", "role": "playthrough"},
+  {"handle": "nemesislacroix", "name": "Nemesis", "role": "playthrough"},
+  {"handle": "agirlandagame", "name": "A Girl and a Game", "role": "playthrough"},
+  {"handle": "marzz", "name": "Marz", "role": "playthrough"},
+  {"handle": "fandomgames", "name": "Fandom Games", "role": "spoiler", "title_pattern": "honest game trailers"},
+  {"handle": "jakebaldino", "name": "Jake Baldino", "role": "discussion"}
+ ],
+ "format": 1
+}

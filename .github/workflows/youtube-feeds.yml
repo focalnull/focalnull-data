@@ -1,0 +1,54 @@
+name: Video pool feeds
+
+# DropSlate C70 step 2a (Vic 20 Nov + 3 Dec 2026): every 3 hours, read the public upload feeds of the
+# hand-picked channels (sources/youtube-feeds/channels.json) and of studios' official channels (Wikidata
+# P2397), sort each new upload into a category and match it to one game by title
+# (scripts/fetch_youtube_feeds.py). No API key. Public repository, so these minutes are free.
+# Started by hand it is a dry run unless the box is unticked: it reads everything and saves nothing.
+on:
+  schedule:
+    - cron: "11 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Only report, save nothing
+        type: boolean
+        required: false
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  feeds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # Its own group: it runs 8 times a day and must never take the one waiting place of the "refresh"
+    # group from a weekly job (audit F4). Pushes still rebase first.
+    concurrency:
+      group: youtube-feeds
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Run tests
+        run: python -m unittest tests.test_fetch_youtube_feeds -v
+      - name: Read the feeds
+        env:
+          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '--dry-run' || '' }}
+        run: python -u scripts/fetch_youtube_feeds.py $DRY_RUN
+      - name: Save changed files
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources/youtube-feeds
+          if git diff --cached --quiet; then
+            echo "No changes." >> "$GITHUB_STEP_SUMMARY"
+          else
+            git commit -m "Refresh video pool"
+            git pull --rebase
+            git push
+          fi

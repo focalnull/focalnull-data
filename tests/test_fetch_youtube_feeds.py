@@ -1,0 +1,276 @@
+import datetime as dt
+import json
+import re
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+import fetch_youtube_feeds as f  # noqa: E402
+
+NOW = dt.datetime(2026, 12, 3, 12, 0, tzinfo=dt.timezone.utc)
+
+# The shape of YouTube's public channel feed (feeds/videos.xml), cut to the fields we read.
+def feed(name, entries):
+    items = "".join(f"""
+ <entry>
+  <id>yt:video:{vid}</id><yt:videoId>{vid}</yt:videoId><yt:channelId>UCx</yt:channelId>
+  <title>{title}</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v={vid}"/>
+  <author><name>{name}</name><uri>https://www.youtube.com/channel/UCx</uri></author>
+  <published>{day}T15:00:11+00:00</published><updated>{day}T16:00:00+00:00</updated>
+  <media:group><media:title>{title}</media:title><media:description>text we never read</media:description></media:group>
+ </entry>""" for vid, title, day in entries)
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <link rel="self" href="http://www.youtube.com/feeds/videos.xml?channel_id=UCx"/>
+ <id>yt:channel:x</id><yt:channelId>x</yt:channelId><title>{name}</title>
+ <author><name>{name}</name><uri>https://www.youtube.com/channel/UCx</uri></author>
+ <published>2006-09-19T02:04:51+00:00</published>{items}
+</feed>"""
+
+
+GAMES = {
+    "Q1": {"id": "Q1", "is_game": True, "labels": {"en": "Hades"}, "developers": ["Q900"], "publishers": ["Q900"]},
+    "Q2": {"id": "Q2", "is_game": True, "labels": {"en": "Hades II"}, "aliases": {"en": ["Hades 2"]}, "developers": ["Q900"]},
+    "Q3": {"id": "Q3", "is_game": True, "labels": {"en": "Doom"}},
+    "Q4": {"id": "Q4", "is_game": True, "labels": {"en": "Doom"}},
+    "Q5": {"id": "Q5", "is_game": True, "labels": {"en": "Baldur's Gate 3"}},
+    "Q6": {"id": "Q6", "is_game": True, "labels": {"mul": "Pokémon Legends: Z-A"}},
+    "Q7": {"id": "Q7", "is_game": True, "labels": {"en": "Control"}},
+    "Q8": {"id": "Q8", "is_game": True, "labels": {"en": "Control"}},          # little-known namesake
+    "Q9": {"id": "Q9", "is_game": False, "labels": {"en": "Hades: The Expansion"}},
+    "Q10": {"id": "Q10", "is_game": True, "labels": {"en": "Halo"}},
+}
+INDEX = f.build_index(GAMES)
+KNOWN = {"Q1", "Q2", "Q3", "Q4", "Q5", "Q6", "Q7", "Q10"}
+IGN = "UCKy1dAqELo0zrOtPkf0eTMw"
+STUDIO = "UC" + "s" * 22
+
+
+def match(title, parts=False):
+    return f.match_game(title, INDEX, KNOWN, parts)
+
+
+class FeedTests(unittest.TestCase):
+    def test_reads_ids_titles_and_days_and_the_channel_name(self):
+        name, videos = f.parse_feed(feed("IGN", [("abcdefghijk", "Hades II Review", "2026-12-01"),
+                                                 ("bad id", "x", "2026-12-01")]))
+        self.assertEqual(name, "IGN")
+        self.assertEqual(videos, [{"id": "abcdefghijk", "title": "Hades II Review", "published": "2026-12-01"}])
+
+    def test_a_page_that_is_not_a_feed_is_a_passing_error(self):
+        for text in ("<html><body>Before you continue to YouTube</body></html>", "not xml at all",
+                     '<?xml version="1.0"?><!DOCTYPE feed [<!ENTITY a "b">]><feed/>'):
+            with self.assertRaises(f.Transient):
+                f.parse_feed(text)
+
+    def test_channel_id_comes_from_the_page_itself(self):
+        page = '<head><link rel="canonical" href="https://www.youtube.com/channel/UCK9_x2DsoJs_ZRlvrbTLIvg"></head>'
+        self.assertEqual(f.channel_id_from_page(page), "UCK9_x2DsoJs_ZRlvrbTLIvg")
+        self.assertEqual(f.channel_id_from_page('{"externalId":"UCK9_x2DsoJs_ZRlvrbTLIvg"}'), "UCK9_x2DsoJs_ZRlvrbTLIvg")
+        self.assertIsNone(f.channel_id_from_page("<html>consent page</html>"))
+
+
+class MatchTests(unittest.TestCase):
+    def test_title_that_names_one_game_exactly(self):
+        self.assertEqual(match("Hades II - Official Launch Trailer"), ("Q2", []))
+        self.assertEqual(match("Hades 2 Review"), ("Q2", []))                      # English alias
+        self.assertEqual(match("Baldur's Gate 3 - Before You Buy"), ("Q5", []))
+        self.assertEqual(match('Baldur’s Gate 3 Review "Buy, Wait for Sale, Never Touch?"'), ("Q5", []))
+        self.assertEqual(match("Honest Game Trailers | Hades"), ("Q1", []))
+        self.assertEqual(match("Pokemon Legends Z-A – Gameplay Trailer | Nintendo Switch"), ("Q6", []))
+        self.assertEqual(match("Hades II Trailer 2"), ("Q2", []))
+
+    def test_a_sequel_we_do_not_know_is_never_filed_under_the_first_game(self):
+        self.assertEqual(match("Hades 3 - Reveal Trailer"), (None, []))
+        self.assertEqual(match("Hades II Part III - Teaser"), (None, []))
+        self.assertEqual(match("Halo - Campaign Evolved - Official Trailer"), (None, ["Q10"]))
+
+    def test_same_named_games_wait_unless_only_one_is_well_known(self):
+        self.assertEqual(match("Doom - Official Trailer"), (None, ["Q3", "Q4"]))
+        self.assertEqual(match("Control - Launch Trailer"), ("Q7", []))
+
+    def test_words_around_the_name_make_it_unsure_with_the_game_as_a_candidate(self):
+        self.assertEqual(match("THIS GAME IS TERRIFYING | Hades - Part 3", parts=True), (None, ["Q1"]))
+        self.assertEqual(match("The Best Games of 2026"), (None, []))
+
+    def test_part_numbers_count_only_for_playthroughs(self):
+        self.assertEqual(match("Hades - Part 3", parts=True), ("Q1", []))
+        self.assertEqual(match("Hades - Part 3"), (None, ["Q1"]))
+        self.assertEqual(f.part_number("Hades - Part 12 - The End"), 12)
+        self.assertEqual(f.part_number("Hades | Episode 4"), 4)
+        self.assertEqual(f.part_number("Hades #7"), 7)
+        self.assertIsNone(f.part_number("Hades II"))
+
+    def test_expansions_are_not_games(self):
+        self.assertEqual(match("Hades: The Expansion - Trailer"), (None, []))
+
+
+class ClassifyTests(unittest.TestCase):
+    def test_official_channels(self):
+        c = lambda t: f.classify("official", t)  # noqa: E731
+        self.assertEqual(c("Hades II - Launch Trailer"), "trailer")
+        self.assertEqual(c("Hades II - Behind the Scenes Trailer"), "behind_the_scenes")
+        self.assertEqual(c("Hades II Developer Diary #3"), "behind_the_scenes")
+        self.assertEqual(c("Hades II Original Soundtrack - Full Album"), "soundtrack")
+        self.assertEqual(c("Hades II - 12 Minutes of Gameplay"), "clip")
+        self.assertIsNone(c("We're hiring!"))
+
+    def test_ign_keeps_trailers_and_reviews_only(self):
+        c = lambda t: f.classify("ign", t)  # noqa: E731
+        self.assertEqual(c("Hades II - Official Trailer"), "trailer")
+        self.assertEqual(c("Hades II Review"), "review")
+        self.assertIsNone(c("Hades II Review in Progress"))
+        self.assertIsNone(c("Daily Fix: the news"))
+
+    def test_hand_picked_channels_use_their_own_pattern(self):
+        byb = re.compile("before you buy", re.I)
+        self.assertEqual(f.classify("reviewer", "Hades II - Before You Buy", byb), "review")
+        self.assertIsNone(f.classify("reviewer", "10 Things Hades II Doesn't Tell You", byb))
+        self.assertEqual(f.classify("reviewer", "Hades II Review"), "review")
+        self.assertEqual(f.classify("playthrough", "anything at all"), "playthrough")
+        self.assertEqual(f.classify("discussion", "anything at all"), "discussion")
+        honest = re.compile("honest game trailers", re.I)
+        self.assertEqual(f.classify("spoiler", "Honest Game Trailers | Hades", honest), "spoiler_trailer")
+        self.assertIsNone(f.classify("spoiler", "Top 10 lists", honest))
+
+
+class RunTests(unittest.TestCase):
+    def pages(self, table):
+        calls = []
+
+        def get(url):
+            calls.append(url)
+            for key, value in table.items():
+                if key in url:
+                    if isinstance(value, Exception):
+                        raise value
+                    return value
+            raise LookupError("404")
+        get.calls = calls
+        return get
+
+    def test_a_run_sorts_matches_and_resolves_a_handle(self):
+        channels = [
+            {"id": IGN, "name": "IGN", "role": "ign"},
+            {"handle": "gabsmolders", "name": "Gab Smolders", "role": "playthrough"},
+        ]
+        gab = "UC" + "g" * 22
+        get = self.pages({
+            f"channel_id={IGN}": feed("IGN", [("ign00000001", "Hades II - Official Trailer", "2026-12-02"),
+                                              ("ign00000002", "Doom - Official Trailer", "2026-12-02"),
+                                              ("ign00000003", "Daily Fix", "2026-12-02"),
+                                              ("ign00000004", "Starfall 9 - Official Trailer", "2026-12-02")]),
+            "/@gabsmolders": f'<link rel="canonical" href="https://www.youtube.com/channel/{gab}">',
+            f"channel_id={gab}": feed("Gab Smolders", [("gab00000001", "Hades - Part 2", "2026-12-01"),
+                                                       ("gab00000002", "I CAN'T LOOK", "2026-12-02")]),
+            f"channel_id={STUDIO}": feed("Supergiant Games", [("sup00000001", "Hades II - Launch Trailer", "2026-11-30"),
+                                                              ("sup00000002", "Studio holiday message", "2026-11-30")]),
+        })
+        pool, channels, lines = f.run(channels, {STUDIO: ["Q900"]}, GAMES, INDEX, KNOWN, {}, NOW, get=get)
+        self.assertEqual(pool["ign00000001"], {"channel": IGN, "role": "ign", "kind": "trailer", "via": "IGN",
+                                               "published": "2026-12-02", "match": "exact", "game": "Q2",
+                                               "first_seen": "2026-12-03"})
+        self.assertEqual(pool["ign00000002"]["match"], "unsure")
+        self.assertEqual(pool["ign00000002"]["candidates"], ["Q3", "Q4"])
+        self.assertNotIn("ign00000003", pool)          # not a trailer or review
+        self.assertNotIn("ign00000004", pool)          # names no game we know
+        self.assertEqual(pool["gab00000001"]["game"], "Q1")
+        self.assertEqual(pool["gab00000001"]["part"], 2)
+        self.assertEqual(pool["gab00000002"]["match"], "unsure")   # hand-picked: waits for Vic
+        self.assertEqual(pool["sup00000001"]["studio"], True)
+        self.assertNotIn("sup00000002", pool)
+        self.assertEqual(channels[1]["id"], gab)
+        self.assertEqual(channels[1]["resolved"], "2026-12-03")
+        self.assertTrue(lines[0].startswith("Channels read: 3"))
+        self.assertTrue(any(line.startswith("Resolved @gabsmolders") for line in lines))
+        for entry in pool.values():
+            self.assertNotIn("title", entry)           # titles are never stored
+
+    def test_a_feed_with_another_name_is_not_used_and_a_handle_is_not_saved(self):
+        other = "UC" + "o" * 22
+        channels = [{"id": IGN, "name": "IGN", "role": "ign"},
+                    {"handle": "marzz", "name": "Marz", "role": "playthrough"}]
+        get = self.pages({
+            f"channel_id={IGN}": feed("Some Other Channel", [("ign00000001", "Hades II - Official Trailer", "2026-12-02")]),
+            "/@marzz": f'<link rel="canonical" href="https://www.youtube.com/channel/{other}">',
+            f"channel_id={other}": feed("Completely Different", []),
+        })
+        pool, channels, lines = f.run(channels, {}, GAMES, INDEX, KNOWN, {}, NOW, get=get)
+        self.assertEqual(pool, {})
+        self.assertNotIn("id", channels[1])
+        self.assertEqual(sum(1 for line in lines if line.startswith("Warning:")), 2)
+
+    def test_failures_are_warnings_and_keep_what_is_stored(self):
+        stored = {"old00000001": {"channel": IGN, "role": "ign", "kind": "review", "published": "2026-11-01",
+                                  "match": "exact", "game": "Q1", "first_seen": "2026-11-01"}}
+        get = self.pages({f"channel_id={IGN}": f.Transient("HTTP 503"), "/@acgreviews": f.Transient("HTTP 429")})
+        pool, _, lines = f.run([{"id": IGN, "name": "IGN", "role": "ign"},
+                                {"handle": "acgreviews", "name": "ACG", "role": "reviewer"}],
+                               {}, GAMES, INDEX, KNOWN, stored, NOW, get=get)
+        self.assertEqual(pool, stored)
+        self.assertEqual(sum(1 for line in lines if line.startswith("Warning:")), 2)
+
+    def test_a_run_stops_early_when_youtube_is_not_answering(self):
+        channels = [{"id": "UC" + f"{n:022d}", "name": f"Channel {n}", "role": "discussion"} for n in range(9)]
+        get = self.pages({"channel_id=": f.Transient("HTTP 503")})
+        pool, _, lines = f.run(channels, {STUDIO: ["Q900"]}, GAMES, INDEX, KNOWN, {}, NOW, get=get)
+        self.assertEqual(len(get.calls), f.GIVE_UP_AFTER)
+        self.assertEqual(pool, {})
+        self.assertTrue(any("stopped early" in line for line in lines))
+
+    def test_merge_keeps_first_seen_and_exact_matches_and_drops_old_unsure_ones(self):
+        today = NOW.date()
+        stored = {
+            "a" * 11: {"match": "exact", "game": "Q1", "kind": "trailer", "first_seen": "2026-01-01"},
+            "b" * 11: {"match": "unsure", "kind": "playthrough", "first_seen": "2026-07-01"},
+            "c" * 11: {"match": "unsure", "kind": "playthrough", "first_seen": "2026-11-20"},
+        }
+        fresh = {"a" * 11: {"match": "unsure", "kind": "trailer", "first_seen": "2026-12-03"},
+                 "c" * 11: {"match": "exact", "game": "Q2", "kind": "playthrough", "first_seen": "2026-12-03"}}
+        pool = f.merge(stored, fresh, today)
+        self.assertEqual(pool["a" * 11]["game"], "Q1")
+        self.assertNotIn("b" * 11, pool)
+        self.assertEqual(pool["c" * 11], {"match": "exact", "game": "Q2", "kind": "playthrough", "first_seen": "2026-11-20"})
+
+    def test_studio_channels_take_turns_and_all_get_one(self):
+        ids = ["UC" + f"{n:022d}" for n in range(1000)]
+        due, cycle = f.due_official(ids, 0, per_run=300)
+        self.assertEqual(cycle, 4)
+        seen = set()
+        for slot in range(cycle):
+            seen.update(f.due_official(ids, slot, per_run=300)[0])
+        self.assertEqual(seen, set(ids))
+        self.assertEqual(f.due_official(ids[:10], 7, per_run=300), (ids[:10], 1))
+
+    def test_official_channels_come_from_companies_of_our_games_only(self):
+        labels = {"items": {"Q900": {"en": "Supergiant Games", "youtube": STUDIO},
+                            "Q901": {"en": "Unrelated", "youtube": "UC" + "u" * 22},
+                            "Q902": {"en": "Bad", "youtube": "not-an-id"}}}
+        self.assertEqual(f.official_channels(labels, GAMES), {STUDIO: ["Q900"]})
+        self.assertEqual(f.official_channels({}, GAMES), {})
+
+
+class ChannelFileTests(unittest.TestCase):
+    def test_the_committed_channel_list_is_valid(self):
+        channels = f.read_channels()
+        self.assertGreaterEqual(len(channels), 12)
+        self.assertEqual(len({c.get("id") or c["handle"] for c in channels}), len(channels))
+        self.assertTrue(all(c["role"] in f.ROLES and c["role"] != "official" for c in channels))
+
+    def test_the_committed_pool_is_valid(self):
+        data = json.loads(f.OUT.read_text(encoding="utf-8"))
+        self.assertEqual(data["format"], 1)
+        for video, entry in data["videos"].items():
+            self.assertRegex(video, f.VIDEO_ID)
+            self.assertIn(entry["match"], ("exact", "unsure"))
+            self.assertNotIn("title", entry)
+
+    def test_the_workflow_is_watched(self):
+        import workflow_watchdog as w
+        self.assertIn("youtube-feeds.yml", [entry[0] for entry in w.WATCHED])
+
+
+if __name__ == "__main__":
+    unittest.main()
