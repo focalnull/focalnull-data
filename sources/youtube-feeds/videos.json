@@ -1,5 +1,1653 @@
 {
- "as_of": null,
+ "as_of": "2026-12-03",
  "format": 1,
- "videos": {}
+ "videos": {
+  "-FAaCiiB8yI": {
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2025-11-16",
+   "role": "playthrough"
+  },
+  "00ij3qt3t2I": {
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q134740495",
+   "kind": "playthrough",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-12-01",
+   "role": "playthrough"
+  },
+  "1HXbnNHa9n4": {
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-20",
+   "role": "playthrough"
+  },
+  "1IDTEUAsiJQ": {
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-19",
+   "role": "playthrough"
+  },
+  "1U1Fpnec-kE": {
+   "candidates": [
+    "Q130360297"
+   ],
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2025-11-22",
+   "role": "playthrough"
+  },
+  "23tUb16jGUU": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-10-23",
+   "role": "discussion"
+  },
+  "2ITzIazwh3Y": {
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2025-12-15",
+   "role": "playthrough"
+  },
+  "3_ybkhzgKJg": {
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2025-12-08",
+   "role": "playthrough"
+  },
+  "3k4s0LTtZFM": {
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-23",
+   "role": "playthrough"
+  },
+  "4AWhD1O_PkA": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-19",
+   "role": "discussion"
+  },
+  "51EZw5q3Hdc": {
+   "channel": "UCf6J9yokPS0ys456jvjLBGQ",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q113586305",
+   "kind": "spoiler_trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-01-27",
+   "role": "spoiler"
+  },
+  "559dfDr2AYQ": {
+   "candidates": [
+    "Q125341011"
+   ],
+   "channel": "UCK9_x1DImhU-eolIay5rb2Q",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "review",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-10-01",
+   "role": "reviewer"
+  },
+  "5GJKGMXIHt0": {
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-10",
+   "role": "playthrough"
+  },
+  "5JxXBWOrT2c": {
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-06",
+   "role": "playthrough"
+  },
+  "5lE_BwR76u0": {
+   "channel": "UCf6J9yokPS0ys456jvjLBGQ",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q110029330",
+   "kind": "spoiler_trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2025-11-25",
+   "role": "spoiler"
+  },
+  "5wsTvGM8I24": {
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-22",
+   "role": "playthrough"
+  },
+  "6Pu9Esq05uI": {
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-10-31",
+   "role": "playthrough"
+  },
+  "6knniRftwoE": {
+   "candidates": [
+    "Q116947317"
+   ],
+   "channel": "UCK9_x1DImhU-eolIay5rb2Q",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "review",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-09-18",
+   "role": "reviewer"
+  },
+  "73nq4ZiagTM": {
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-20",
+   "role": "playthrough"
+  },
+  "7Ogg_SMgXnM": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-10-09",
+   "role": "discussion"
+  },
+  "7Qv_BY-es9c": {
+   "candidates": [
+    "Q135025550"
+   ],
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-24",
+   "role": "playthrough"
+  },
+  "89i6C--HcHI": {
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-30",
+   "role": "playthrough"
+  },
+  "8iQpbgJcmvs": {
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 2,
+   "playable": true,
+   "published": "2026-11-14",
+   "role": "playthrough",
+   "series": "16833ba4ad53"
+  },
+  "8lzY1O0IlD0": {
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-23",
+   "role": "playthrough"
+  },
+  "9PSOjLxsUCU": {
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 3,
+   "playable": true,
+   "published": "2026-11-17",
+   "role": "playthrough",
+   "series": "16833ba4ad53"
+  },
+  "9Xi118VLFfs": {
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q133804475",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2025-11-26",
+   "role": "reviewer"
+  },
+  "9Z8KGCRV6Os": {
+   "candidates": [
+    "Q8030537",
+    "Q108479474"
+   ],
+   "channel": "UCf6J9yokPS0ys456jvjLBGQ",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "spoiler_trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-10-20",
+   "role": "spoiler"
+  },
+  "AJbKLI56hok": {
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-01",
+   "role": "playthrough"
+  },
+  "AjTVfzt4who": {
+   "candidates": [
+    "Q131436199"
+   ],
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 5,
+   "playable": true,
+   "published": "2025-11-06",
+   "role": "playthrough",
+   "series": "a2eec9a111fe"
+  },
+  "Am0nB4gx77c": {
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-27",
+   "role": "playthrough"
+  },
+  "AnuLTAJbR8M": {
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-27",
+   "role": "playthrough"
+  },
+  "BMONzrUgtQg": {
+   "channel": "UCf6J9yokPS0ys456jvjLBGQ",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q137363920",
+   "kind": "spoiler_trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-02-24",
+   "role": "spoiler"
+  },
+  "BSLZPmjpPN8": {
+   "channel": "UCNvzD7Z-g64bPXxGzaQaa4g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "review",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-02",
+   "role": "reviewer"
+  },
+  "BtYj5Xk0LOU": {
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-15",
+   "role": "playthrough"
+  },
+  "DtTQXWhE8HU": {
+   "candidates": [
+    "Q23648408"
+   ],
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 1,
+   "playable": true,
+   "published": "2026-11-20",
+   "role": "playthrough",
+   "series": "34aa072dad9b"
+  },
+  "E-v6Q1X04lA": {
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q142313598",
+   "kind": "playthrough",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-11-29",
+   "role": "playthrough"
+  },
+  "E91hRBbJObI": {
+   "candidates": [
+    "Q124983920"
+   ],
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 1,
+   "playable": true,
+   "published": "2026-03-07",
+   "role": "playthrough",
+   "series": "ab9a38a3ccb0"
+  },
+  "EP-va57vIWc": {
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "review",
+   "match": "unsure",
+   "playable": true,
+   "published": "2024-12-09",
+   "role": "reviewer"
+  },
+  "EbZcrOsFjOw": {
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "review",
+   "match": "unsure",
+   "playable": true,
+   "published": "2025-05-31",
+   "role": "reviewer"
+  },
+  "Ebcwx7h1JP0": {
+   "candidates": [
+    "Q142065818"
+   ],
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-06",
+   "role": "playthrough"
+  },
+  "Eeq0gBr-deM": {
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-27",
+   "role": "playthrough"
+  },
+  "ElkA7ea2pIw": {
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-29",
+   "role": "playthrough"
+  },
+  "FCjWBAXeZJo": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-10-31",
+   "role": "discussion"
+  },
+  "FQa691wGpJI": {
+   "channel": "UCK9_x1DImhU-eolIay5rb2Q",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "review",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-09-10",
+   "role": "reviewer"
+  },
+  "FUPD52KAjIY": {
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-24",
+   "role": "playthrough"
+  },
+  "GZpHo0g1biw": {
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-15",
+   "role": "playthrough"
+  },
+  "H3b_3DaZ108": {
+   "channel": "UCf6J9yokPS0ys456jvjLBGQ",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q85979990",
+   "kind": "spoiler_trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-04-28",
+   "role": "spoiler"
+  },
+  "HBSPBGRn9AA": {
+   "candidates": [
+    "Q135910563"
+   ],
+   "channel": "UCKy1dAqELo0zrOtPkf0eTMw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-03",
+   "role": "ign",
+   "via": "IGN"
+  },
+  "HPROEFLihF8": {
+   "candidates": [
+    "Q752835",
+    "Q114770599"
+   ],
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 10,
+   "playable": true,
+   "published": "2026-11-19",
+   "role": "playthrough",
+   "series": "a3fb3ce1e526"
+  },
+  "Hd2MpOl35nk": {
+   "channel": "UCf6J9yokPS0ys456jvjLBGQ",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q96240015",
+   "kind": "spoiler_trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-05-26",
+   "role": "spoiler"
+  },
+  "IKngqjFvwyI": {
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-28",
+   "role": "playthrough"
+  },
+  "IwrDiI7ghFA": {
+   "candidates": [
+    "Q209045"
+   ],
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 13,
+   "playable": true,
+   "published": "2026-11-30",
+   "role": "playthrough",
+   "series": "c1251dda0ce9"
+  },
+  "J18nXpZHyyI": {
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 2,
+   "playable": true,
+   "published": "2026-11-19",
+   "role": "playthrough",
+   "series": "c1251dda0ce9"
+  },
+  "K7NKu3eaKeU": {
+   "channel": "UCK9_x1DImhU-eolIay5rb2Q",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "review",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-30",
+   "role": "reviewer"
+  },
+  "KLICb4ZMAtI": {
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 4,
+   "playable": true,
+   "published": "2026-11-19",
+   "role": "playthrough",
+   "series": "16833ba4ad53"
+  },
+  "KQluXw_5bMk": {
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q113989188",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2024-02-15",
+   "role": "reviewer"
+  },
+  "LJ6mG4xhBHI": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-25",
+   "role": "discussion"
+  },
+  "LsOITbl6wHw": {
+   "channel": "UCf6J9yokPS0ys456jvjLBGQ",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "spoiler_trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-24",
+   "role": "spoiler"
+  },
+  "MJqirxnK7zw": {
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-21",
+   "role": "playthrough"
+  },
+  "MQYjw82gso4": {
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-10-22",
+   "role": "playthrough"
+  },
+  "Ms9yXv8YRbg": {
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 9,
+   "playable": true,
+   "published": "2026-11-26",
+   "role": "playthrough",
+   "series": "c1251dda0ce9"
+  },
+  "O2HDbypTiAI": {
+   "channel": "UCK9_x1DImhU-eolIay5rb2Q",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "review",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-08-17",
+   "role": "reviewer"
+  },
+  "OOjJGTVdpII": {
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 1,
+   "playable": true,
+   "published": "2026-11-08",
+   "role": "playthrough",
+   "series": "16833ba4ad53"
+  },
+  "OPZoLZBXD0Y": {
+   "candidates": [
+    "Q131436199"
+   ],
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 3,
+   "playable": true,
+   "published": "2025-11-04",
+   "role": "playthrough",
+   "series": "a2eec9a111fe"
+  },
+  "PI_qgAU8ZQQ": {
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-17",
+   "role": "playthrough"
+  },
+  "Q7qQvhi4dU0": {
+   "candidates": [
+    "Q23648408"
+   ],
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 3,
+   "playable": true,
+   "published": "2026-12-02",
+   "role": "playthrough",
+   "series": "34aa072dad9b"
+  },
+  "QnVdxIpBPJM": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-01",
+   "role": "discussion"
+  },
+  "RLcHcVXjoV0": {
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 7,
+   "playable": true,
+   "published": "2026-11-24",
+   "role": "playthrough",
+   "series": "c1251dda0ce9"
+  },
+  "RfcJ3oZpf1U": {
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 11,
+   "playable": true,
+   "published": "2026-11-28",
+   "role": "playthrough",
+   "series": "c1251dda0ce9"
+  },
+  "SUkWgThrh9M": {
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2025-11-15",
+   "role": "playthrough"
+  },
+  "TEyT-xp0dW8": {
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-01",
+   "role": "playthrough"
+  },
+  "Tbres23UqbU": {
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-20",
+   "role": "playthrough"
+  },
+  "UyuRs90K_Us": {
+   "candidates": [
+    "Q116947317"
+   ],
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-18",
+   "role": "playthrough"
+  },
+  "WqBup3fehVc": {
+   "candidates": [
+    "Q23648408"
+   ],
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 2,
+   "playable": true,
+   "published": "2026-11-25",
+   "role": "playthrough",
+   "series": "34aa072dad9b"
+  },
+  "XJmljAw4gqs": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-10-21",
+   "role": "discussion"
+  },
+  "XYHfJ-Wg1Ms": {
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "review",
+   "match": "unsure",
+   "playable": true,
+   "published": "2024-01-01",
+   "role": "reviewer"
+  },
+  "YBcoRWnD0p4": {
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-29",
+   "role": "playthrough"
+  },
+  "YTBNK7cqtcg": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-03",
+   "role": "discussion"
+  },
+  "YqDI8mOYZ5E": {
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 3,
+   "playable": true,
+   "published": "2026-11-30",
+   "role": "playthrough",
+   "series": "551994c5a2be"
+  },
+  "Ys8Osdjq9-k": {
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-01",
+   "role": "playthrough"
+  },
+  "YwRreh7WeaQ": {
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-10-31",
+   "role": "playthrough"
+  },
+  "ZNQMXy2CYOI": {
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-10-30",
+   "role": "playthrough"
+  },
+  "_6Px-rOzJ3s": {
+   "channel": "UCf6J9yokPS0ys456jvjLBGQ",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "spoiler_trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-08-25",
+   "role": "spoiler"
+  },
+  "_NMsE9LSaZM": {
+   "candidates": [
+    "Q116947317"
+   ],
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-23",
+   "role": "playthrough"
+  },
+  "_UknCZPD3mI": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-12",
+   "role": "discussion"
+  },
+  "_XsugWLd_0o": {
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-08",
+   "role": "playthrough"
+  },
+  "_YYTNDINzs0": {
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 5,
+   "playable": true,
+   "published": "2026-11-19",
+   "role": "playthrough",
+   "series": "c33f5e839d76"
+  },
+  "a7yKCSyCF34": {
+   "candidates": [
+    "Q752835",
+    "Q114770599"
+   ],
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 12,
+   "playable": true,
+   "published": "2026-12-02",
+   "role": "playthrough",
+   "series": "a3fb3ce1e526"
+  },
+  "aKq1KCyQGG8": {
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-09",
+   "role": "playthrough"
+  },
+  "aVXbYwJnm7s": {
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q131767872",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2025-07-27",
+   "role": "reviewer"
+  },
+  "ajZE5n308d4": {
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "review",
+   "match": "unsure",
+   "playable": true,
+   "published": "2025-05-26",
+   "role": "reviewer"
+  },
+  "apo1_6aT6LE": {
+   "channel": "UCf6J9yokPS0ys456jvjLBGQ",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q132178505",
+   "kind": "spoiler_trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2025-10-31",
+   "role": "spoiler"
+  },
+  "bx4pmh8v35M": {
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-25",
+   "role": "playthrough"
+  },
+  "cHxV-GIvKeY": {
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-24",
+   "role": "playthrough"
+  },
+  "dOv42-TPMpk": {
+   "channel": "UCf6J9yokPS0ys456jvjLBGQ",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q133872130",
+   "kind": "spoiler_trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-09-22",
+   "role": "spoiler"
+  },
+  "eQUsUd65j_o": {
+   "candidates": [
+    "Q2660542",
+    "Q108479502"
+   ],
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "review",
+   "match": "unsure",
+   "playable": true,
+   "published": "2023-11-11",
+   "role": "reviewer"
+  },
+  "etycvxXlTSc": {
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 4,
+   "playable": true,
+   "published": "2026-11-21",
+   "role": "playthrough",
+   "series": "c1251dda0ce9"
+  },
+  "fCbR05Op8a0": {
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-16",
+   "role": "playthrough"
+  },
+  "fExCu83_fAs": {
+   "candidates": [
+    "Q131436199"
+   ],
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 1,
+   "playable": true,
+   "published": "2025-10-23",
+   "role": "playthrough",
+   "series": "a2eec9a111fe"
+  },
+  "gE2LsC8EMUE": {
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q86919275",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2024-02-04",
+   "role": "reviewer"
+  },
+  "gYZ6C5XAnks": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-10",
+   "role": "discussion"
+  },
+  "givPMZRPxvU": {
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-16",
+   "role": "playthrough"
+  },
+  "h3N-Ma84DoM": {
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-02",
+   "role": "playthrough"
+  },
+  "hI4k9ewBEFA": {
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 3,
+   "playable": true,
+   "published": "2026-11-20",
+   "role": "playthrough",
+   "series": "c1251dda0ce9"
+  },
+  "hOT31_F5B6g": {
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 1,
+   "playable": true,
+   "published": "2026-12-02",
+   "role": "playthrough",
+   "series": "aa4af07c1037"
+  },
+  "hSHIb8l6I2I": {
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 8,
+   "playable": true,
+   "published": "2026-11-25",
+   "role": "playthrough",
+   "series": "c1251dda0ce9"
+  },
+  "hvcmmAKwYlE": {
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-18",
+   "role": "playthrough"
+  },
+  "i8rHcYHCi0Q": {
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2025-12-19",
+   "role": "playthrough"
+  },
+  "ievbysv9WF8": {
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q118645527",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2024-04-07",
+   "role": "reviewer"
+  },
+  "jml9En4-qDg": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-06",
+   "role": "discussion"
+  },
+  "js5sX5oKPTA": {
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q55286432",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2023-10-08",
+   "role": "reviewer"
+  },
+  "kV2OvAGqWFA": {
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 12,
+   "playable": true,
+   "published": "2026-11-29",
+   "role": "playthrough",
+   "series": "c1251dda0ce9"
+  },
+  "kjVBmRA8PQE": {
+   "channel": "UCK9_x1DImhU-eolIay5rb2Q",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q137363885",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-09-25",
+   "role": "reviewer"
+  },
+  "lgcXFEb-p7c": {
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q135452327",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2024-08-26",
+   "role": "reviewer"
+  },
+  "mBtSxo69MZE": {
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q163628",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2023-12-03",
+   "role": "reviewer"
+  },
+  "nZBGZiPwH-s": {
+   "channel": "UCf6J9yokPS0ys456jvjLBGQ",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q102290641",
+   "kind": "spoiler_trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-06-23",
+   "role": "spoiler"
+  },
+  "oB49Wb1oji8": {
+   "candidates": [
+    "Q125175413"
+   ],
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 13,
+   "playable": true,
+   "published": "2026-11-20",
+   "role": "playthrough",
+   "series": "6a09eeb36c39"
+  },
+  "oCT5ahw6jRk": {
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-12",
+   "role": "playthrough"
+  },
+  "oZjbXugmrSQ": {
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-22",
+   "role": "playthrough"
+  },
+  "oxa09D9bmJ8": {
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "review",
+   "match": "unsure",
+   "playable": true,
+   "published": "2024-06-08",
+   "role": "reviewer"
+  },
+  "pf_etO__2fQ": {
+   "channel": "UCK9_x1DImhU-eolIay5rb2Q",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q139969570",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-10-13",
+   "role": "reviewer"
+  },
+  "qk-Ttzqi7Pw": {
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 5,
+   "playable": true,
+   "published": "2026-11-22",
+   "role": "playthrough",
+   "series": "c1251dda0ce9"
+  },
+  "s97C9jKQjMU": {
+   "channel": "UCf6J9yokPS0ys456jvjLBGQ",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q124983920",
+   "kind": "spoiler_trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-03-24",
+   "role": "spoiler"
+  },
+  "sBiuJkmeALE": {
+   "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q135451595",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2024-05-11",
+   "role": "reviewer"
+  },
+  "sYp97bflcBI": {
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-14",
+   "role": "playthrough"
+  },
+  "tOZ_20w8OSM": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-13",
+   "role": "discussion"
+  },
+  "tTdyWAuHonw": {
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-02",
+   "role": "playthrough"
+  },
+  "tUF94k_UwNI": {
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 10,
+   "playable": true,
+   "published": "2026-11-27",
+   "role": "playthrough",
+   "series": "c1251dda0ce9"
+  },
+  "tY7PPlgy-zA": {
+   "channel": "UCKy1dAqELo0zrOtPkf0eTMw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q140036699",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-12-02",
+   "role": "ign"
+  },
+  "tgUN7ZCWyx8": {
+   "channel": "UCK9_x1DImhU-eolIay5rb2Q",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q124296459",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-08-31",
+   "role": "reviewer"
+  },
+  "tj746tnAs9U": {
+   "candidates": [
+    "Q135908573"
+   ],
+   "channel": "UCK9_x1DImhU-eolIay5rb2Q",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "review",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-10-12",
+   "role": "reviewer"
+  },
+  "uYAze4PT-JE": {
+   "candidates": [
+    "Q1326889",
+    "Q2881324",
+    "Q139683849"
+   ],
+   "channel": "UCf6J9yokPS0ys456jvjLBGQ",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "spoiler_trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-07-29",
+   "role": "spoiler"
+  },
+  "uZGnqBLC60Y": {
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 1,
+   "playable": true,
+   "published": "2026-11-18",
+   "role": "playthrough",
+   "series": "c1251dda0ce9"
+  },
+  "ueWDCgpVuWg": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-10-14",
+   "role": "discussion"
+  },
+  "umDq3LY7sFA": {
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 2,
+   "playable": true,
+   "published": "2026-11-24",
+   "role": "playthrough",
+   "series": "551994c5a2be"
+  },
+  "vKgQyeW12kw": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-10-28",
+   "role": "discussion"
+  },
+  "x9A8elqIyK8": {
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-21",
+   "role": "playthrough"
+  },
+  "xAn911X-X-0": {
+   "channel": "UCKy1dAqELo0zrOtPkf0eTMw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q129521052",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-12-03",
+   "role": "ign"
+  },
+  "xAsApiJ-0zI": {
+   "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 6,
+   "playable": true,
+   "published": "2026-11-23",
+   "role": "playthrough",
+   "series": "c1251dda0ce9"
+  },
+  "xi1RrD9s_VM": {
+   "candidates": [
+    "Q130360297"
+   ],
+   "channel": "UCiYcA0gJzg855iSKMrX3oHg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2025-10-22",
+   "role": "playthrough"
+  },
+  "yHQ0hHSrAdc": {
+   "candidates": [
+    "Q752835",
+    "Q114770599"
+   ],
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "part": 11,
+   "playable": true,
+   "published": "2026-11-28",
+   "role": "playthrough",
+   "series": "a3fb3ce1e526"
+  },
+  "ycRAg2n6mp8": {
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-18",
+   "role": "playthrough"
+  },
+  "zMhduvT1RHo": {
+   "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-05",
+   "role": "discussion"
+  },
+  "zVn1hoO2vq4": {
+   "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-10-29",
+   "role": "playthrough"
+  },
+  "zYw3wlJl40g": {
+   "channel": "UCYLHs-NR2le96KKqXofUOXg",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-26",
+   "role": "playthrough"
+  },
+  "zhnGfFbjwlg": {
+   "channel": "UCf6J9yokPS0ys456jvjLBGQ",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "game": "Q126462072",
+   "kind": "spoiler_trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2025-12-23",
+   "role": "spoiler"
+  },
+  "zuIkgmT63Dk": {
+   "candidates": [
+    "Q213911",
+    "Q140140365"
+   ],
+   "channel": "UC4oo36VSTk5fH6YJSICEDMA",
+   "checked": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-11-19",
+   "role": "playthrough"
+  }
+ }
 }
