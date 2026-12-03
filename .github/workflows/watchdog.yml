@@ -1,0 +1,36 @@
+name: Workflow watchdog
+
+# L135 (3 Dec 2026): GitHub can drop a scheduled run without creating it (the DropSlate daily sync was
+# dropped on 1 and 3 Dec). Every 3 hours this checks each scheduled job's newest success
+# (scripts/workflow_watchdog.py); a job past its limit with no run queued or running is started again with
+# workflow_dispatch (one job per concurrency group per run) and leaves a warning. Public repository, so free.
+on:
+  schedule:
+    - cron: "29 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Only report, start nothing
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: workflow-watchdog
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Restart scheduled jobs GitHub dropped
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python3 scripts/workflow_watchdog.py $DRY_RUN
