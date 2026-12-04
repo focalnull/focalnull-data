@@ -383,6 +383,11 @@ class PlaylistAndTagTests(unittest.TestCase):
         self.assertIn("gab00000004", pool)
         self.assertNotIn("gab00000005", pool)            # a 2019 series: its game is known, its parts stay out
         self.assertTrue(any(line.startswith("By match: ") for line in lines))
+        # parts an earlier run brought in from that old series leave again
+        stored = {"gab00000005": {"channel": GAB, "role": "playthrough", "kind": "playthrough", "published": "2019-03-01",
+                                  "match": "playlist", "game": "Q10", "first_seen": "2026-12-03"}}
+        pool, _, _ = self.run_with(api, stored=stored)
+        self.assertNotIn("gab00000005", pool)
 
     def test_an_exact_title_match_is_never_changed_by_a_playlist(self):
         stored = {"gab00000009": {"channel": GAB, "role": "playthrough", "kind": "playthrough", "published": "2026-11-01",

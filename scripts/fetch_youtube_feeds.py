@@ -567,6 +567,17 @@ def apply_playlists(pool: dict, cache: dict, roles: dict[str, str], games, today
             entry["game"], entry["match"] = game, "playlist"
             entry.pop("candidates", None)
             matched += 1
+    # Clean-up (4 Dec 2026): parts an earlier run brought in from a playlist that is not being played now
+    # leave again, so a run made before this limit existed is undone by the next one.
+    stale = set()
+    for channel, entry in cache.items():
+        for playlist in (entry or {}).get("playlists", {}).values():
+            rows = playlist.get("videos") or []
+            if not any(isinstance(day, str) and day >= recent for _, day, _ in rows):
+                stale.update(row[0] for row in rows)
+    for video in [v for v, e in pool.items() if v in stale and e.get("match") == "playlist" and e.get("role") == "playthrough"
+                  and e.get("published", "") < recent]:
+        del pool[video]
     for channel, entry in cache.items():
         if roles.get(channel) != "playthrough":
             continue
@@ -890,7 +901,11 @@ def main(argv=None) -> int:
                                 stored, now, playlists=cache, api=api)
     saved = "nothing saved (dry run)"
     if not args.dry_run:
-        if len(pool) < len(stored) * SHRINK_GUARD:
+        # Old playlist parts taken out on purpose (the clean-up above) don't count as shrinking.
+        cleaned = sum(1 for v, e in stored.items() if v not in pool and e.get("match") == "playlist")
+        if cleaned:
+            lines.append(f"Playlists: {cleaned} parts of series not played now left the pool.")
+        if len(pool) < (len(stored) - cleaned) * SHRINK_GUARD:
             lines.append(f"Warning: the new pool has {len(pool)} videos, the stored one {len(stored)}; not written.")
             saved = "not saved (shrink guard)"
         else:
