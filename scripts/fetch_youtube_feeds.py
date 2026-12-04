@@ -28,7 +28,15 @@ Output: sources/youtube-feeds/videos.json
                              "game"?, "candidates"?, "part"?, "series"?, "via"?, "studio"?, "first_seen",
                              "checked"?, "playable"?, "dead"?}}}
 "series" = a playthrough part whose title is vague but whose series (same channel, same title before the
-part number) already has an exactly matched part. "playable" comes from YouTube's public oEmbed check
+part number) already has an exactly matched part. "playlist" (Vic, 4 Dec 2026 17:17) = the video sits in one
+of the channel's own playlists whose title names exactly one game (many let's-play channels keep one
+playlist per game): a video whose own title names no game takes that game, and a playthrough playlist brings
+in its earlier parts too. Playlists come from the YouTube Data API (free key in the YOUTUBE_API_KEY secret;
+without it this step is skipped), are read again weekly (the API terms ask for refreshes within 30 days) and
+kept in sources/youtube-feeds/playlists.json as IDs and dates only — playlist titles are never stored.
+"tags" (Vic, 17:23) = still unsure after that, but the uploader's own tags and the hashtags in its
+description name exactly one game (the same API, one unit per 50 videos; each video is asked once,
+"tags_checked"; tags and descriptions are never stored). "playable" comes from YouTube's public oEmbed check
 (step 2b): new videos the day they arrive, all weekly; false = private or deleted, hidden by DropSlate.
 Video titles are read but never stored (they are the channels' own text; this repository holds open
 data only): IDs, dates and our own sorting are facts.
@@ -50,6 +58,7 @@ import sys
 import time
 import unicodedata
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -78,6 +87,16 @@ CHECK_PER_RUN = 400          # oEmbed checks a run at most (new videos first, th
 RECHECK_DAYS = 7             # every pool video is checked again after this many days
 OEMBED = "https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch%3Fv%3D{id}"
 UNSURE_DAYS = 120            # an unsure video nobody matched is dropped after this long
+API = "https://www.googleapis.com/youtube/v3/"
+PLAYLISTS = FOLDER / "playlists.json"
+PLAYLIST_DAYS = 7            # a channel's playlists are read again after this many days
+PLAYLIST_CHANNELS_PER_RUN = 40   # channels whose playlists are (re)read per run: ~1-3 API units each + items
+MAX_PLAYLISTS = 200          # per channel
+TAG_CHECKS_PER_RUN = 200     # unsure videos whose tags are read per run (50 per API call)
+HASHTAG = re.compile(r"#([^\s#]{2,60})")
+MAX_ITEMS = 500              # per playlist
+PLAYLIST_ROLES = ("official", "playthrough", "discussion")   # channels whose playlists are read
+STRONG = ("exact", "series", "playlist", "tags")   # matches DropSlate may show
 SHRINK_GUARD = 0.9           # never write a pool with fewer than 90 % of the stored videos (R11)
 CHANNEL_ID = re.compile(r"^UC[0-9A-Za-z_-]{22}$")
 VIDEO_ID = re.compile(r"^[0-9A-Za-z_-]{11}$")
@@ -382,19 +401,205 @@ def due_official(ids: list[str], slot: int, per_run: int = OFFICIAL_PER_RUN) -> 
 
 
 # --------------------------------------------------------------------------------------------
+# Playlists (Vic, 4 Dec 2026 17:17): one playlist per game on many channels tells us the game when the
+# video titles don't.
+
+def api_get(endpoint: str, params: dict, key: str, get=http_get) -> dict:
+    """One YouTube Data API call. Errors never show the URL (it holds the key)."""
+    url = f"{API}{endpoint}?{urllib.parse.urlencode({**params, 'key': key})}"
+    try:
+        text = get(url)
+    except LookupError:
+        raise Transient("API answered 404") from None
+    try:
+        data = json.loads(text)
+    except ValueError:
+        raise Transient("API reply is not JSON") from None
+    if not isinstance(data, dict) or "error" in data:
+        raise Transient("API answered with an error")
+    return data
+
+
+def channel_playlists(channel: str, api) -> list[tuple[str, str]]:
+    """[(playlist id, title)] of a channel's public playlists (titles are used here and never stored)."""
+    found, token = [], None
+    while len(found) < MAX_PLAYLISTS:
+        params = {"part": "snippet", "channelId": channel, "maxResults": 50, **({"pageToken": token} if token else {})}
+        data = api("playlists", params)
+        for item in data.get("items") or []:
+            pid, title = item.get("id"), (item.get("snippet") or {}).get("title")
+            if isinstance(pid, str) and re.match(r"^[0-9A-Za-z_-]{10,64}$", pid) and isinstance(title, str) and title.strip():
+                found.append((pid, title.strip()))
+        token = data.get("nextPageToken")
+        if not token:
+            break
+    return found[:MAX_PLAYLISTS]
+
+
+def playlist_videos(playlist: str, api) -> list[dict]:
+    """[{"id", "title", "published", "position"}] of a playlist's public videos, in playlist order."""
+    found, token = [], None
+    while len(found) < MAX_ITEMS:
+        params = {"part": "snippet,contentDetails", "playlistId": playlist, "maxResults": 50,
+                  **({"pageToken": token} if token else {})}
+        data = api("playlistItems", params)
+        for item in data.get("items") or []:
+            details, snippet = item.get("contentDetails") or {}, item.get("snippet") or {}
+            video, day = details.get("videoId"), str(details.get("videoPublishedAt") or "")
+            if isinstance(video, str) and VIDEO_ID.match(video) and re.match(r"^\d{4}-\d{2}-\d{2}T", day):
+                found.append({"id": video, "title": str(snippet.get("title") or ""), "published": day[:10],
+                              "position": snippet.get("position")})
+        token = data.get("nextPageToken")
+        if not token:
+            break
+    return found[:MAX_ITEMS]
+
+
+def refresh_playlists(cache: dict, channels: list[str], api, index, known, today: dt.date,
+                      per_run: int = PLAYLIST_CHANNELS_PER_RUN) -> list[str]:
+    """Reads the playlists of channels not read for PLAYLIST_DAYS (oldest first, `per_run` a run) and keeps,
+    per channel, every playlist whose title names exactly one game: its game and its videos as
+    [id, published, part]. A channel that fails keeps what was stored and is tried again next run."""
+    due_by = (today - dt.timedelta(days=PLAYLIST_DAYS)).isoformat()
+    due = sorted((c for c in channels if (cache.get(c) or {}).get("checked", "") <= due_by),
+                 key=lambda c: ((cache.get(c) or {}).get("checked", ""), c))
+    read = games = failed = 0
+    for channel in due[:per_run]:
+        try:
+            kept = {}
+            for pid, title in channel_playlists(channel, api):
+                game, _ = match_game(title, index, known, parts_allowed=True)
+                if not game:
+                    continue
+                videos = playlist_videos(pid, api)
+                kept[pid] = {"game": game, "videos": [[v["id"], v["published"], part_number(v["title"])] for v in videos]}
+                games += 1
+        except Transient as error:
+            failed += 1
+            if failed >= GIVE_UP_AFTER:
+                break
+            continue
+        cache[channel] = {"checked": today.isoformat(), "playlists": kept}
+        read += 1
+    lines = [f"Playlists: {read} channels read ({len(due)} were due), {games} playlists that name one game."]
+    if len(due) > per_run:
+        lines.append(f"{len(due) - per_run} channels' playlists wait for the next run.")
+    if failed:
+        lines.append(f"Warning: the playlists of {failed} channels could not be read; they are tried again next run.")
+    return lines
+
+
+def tag_index(index: dict[str, set[str]]) -> dict[str, set[str]]:
+    """Game names with the spaces taken out, so "#SilentHillF" and the tag "silent hill f" both find them."""
+    squeezed: dict[str, set[str]] = {}
+    for name, games in index.items():
+        squeezed.setdefault(name.replace(" ", ""), set()).update(games)
+    return squeezed
+
+
+def game_from_tags(tags: list[str], squeezed: dict[str, set[str]], known: set[str]) -> str | None:
+    """The one game the uploader's tags and hashtags name, or None (none, or several different games)."""
+    found: set[str] = set()
+    for tag in tags:
+        games = squeezed.get(fold(tag).replace(" ", "")) or set()
+        famous = games & known
+        if len(games) == 1:
+            found |= games
+        elif len(famous) == 1:
+            found |= famous
+    return next(iter(found)) if len(found) == 1 else None
+
+
+def match_by_tags(pool: dict, api, index, known, games, today: str, limit: int = TAG_CHECKS_PER_RUN) -> list[str]:
+    """Unsure videos not asked before get their tags and description hashtags read once; one game -> "tags"."""
+    due = sorted((v for v, e in pool.items() if e.get("match") == "unsure" and not e.get("tags_checked")),
+                 key=lambda v: (pool[v].get("first_seen", ""), v))[:limit]
+    squeezed, matched, failed = tag_index(index), 0, 0
+    for start in range(0, len(due), 50):
+        batch = due[start:start + 50]
+        try:
+            data = api("videos", {"part": "snippet", "id": ",".join(batch), "maxResults": 50})
+        except Transient:
+            failed += len(batch)
+            continue
+        for item in data.get("items") or []:
+            video, snippet = item.get("id"), item.get("snippet") or {}
+            if video not in pool:
+                continue
+            tags = [t for t in snippet.get("tags") or [] if isinstance(t, str)]
+            tags += HASHTAG.findall(str(snippet.get("description") or ""))
+            game = game_from_tags(tags, squeezed, known)
+            if game in games:
+                pool[video].update(game=game, match="tags")
+                pool[video].pop("candidates", None)
+                matched += 1
+        for video in batch:
+            pool[video]["tags_checked"] = today
+    lines = [f"Tags: {len(due) - failed} waiting videos asked, {matched} matched to one game by their tags or hashtags."]
+    if failed:
+        lines.append(f"Warning: the tags of {failed} videos could not be read; asked again next run.")
+    return lines
+
+
+def listed_games(cache: dict) -> dict[str, str]:
+    """Video -> game from the stored playlists; a video in playlists of two different games is left out."""
+    seen: dict[str, set[str]] = {}
+    for entry in cache.values():
+        for playlist in (entry or {}).get("playlists", {}).values():
+            for row in playlist.get("videos") or []:
+                seen.setdefault(row[0], set()).add(playlist.get("game"))
+    return {video: next(iter(games)) for video, games in seen.items() if len(games) == 1 and next(iter(games))}
+
+
+def apply_playlists(pool: dict, cache: dict, roles: dict[str, str], games, today: str) -> tuple[int, int]:
+    """Unsure pool videos found in a one-game playlist take that game ("playlist"); a playthrough channel's
+    playlist also brings in its parts the feed no longer shows. Exact matches are never changed.
+    Returns (videos matched, parts added)."""
+    listed = listed_games(cache)
+    matched = added = 0
+    for video, entry in pool.items():
+        game = listed.get(video)
+        if entry.get("match") == "unsure" and game in games:
+            entry["game"], entry["match"] = game, "playlist"
+            entry.pop("candidates", None)
+            matched += 1
+    for channel, entry in cache.items():
+        if roles.get(channel) != "playthrough":
+            continue
+        for playlist in (entry or {}).get("playlists", {}).values():
+            game = playlist.get("game")
+            if game not in games:
+                continue
+            for video, published, part in playlist.get("videos") or []:
+                if video in pool or listed.get(video) != game:
+                    continue
+                pool[video] = {"channel": channel, "role": "playthrough", "kind": "playthrough", "published": published,
+                               "match": "playlist", "game": game, "first_seen": today,
+                               **({"part": part} if isinstance(part, int) else {})}
+                added += 1
+    return matched, added
+
+
+# --------------------------------------------------------------------------------------------
 # The run
 
-def sort_video(video: dict, channel: dict, index, known, games, today: str) -> dict | None:
-    """The pool entry for one upload, or None when it is not kept."""
+def sort_video(video: dict, channel: dict, index, known, games, today: str,
+               listed: dict[str, str] | None = None) -> dict | None:
+    """The pool entry for one upload, or None when it is not kept. `listed` = video -> the game of the
+    channel playlist it sits in (one game only)."""
     role = channel["role"]
     kind = classify(role, video["title"], channel.get("pattern"))
     if kind is None:
         return None
     game, candidates = match_game(video["title"], index, known, parts_allowed=role == "playthrough")
+    by_playlist = None
+    if game is None and listed and listed.get(video["id"]) in games:
+        game = by_playlist = listed[video["id"]]
+        candidates = []
     if game is None and role in ("official", "ign") and not candidates:
         return None                      # names no game: not something Vic should have to look at
     entry = {"channel": channel["id"], "role": role, "kind": kind, "published": video["published"],
-             "match": "exact" if game else "unsure", "first_seen": today}
+             "match": ("playlist" if by_playlist else "exact") if game else "unsure", "first_seen": today}
     if game:
         entry["game"] = game
     elif candidates:
@@ -419,7 +624,7 @@ def follow_series(pool: dict) -> int:
     (later also by Vic in Studio). They are marked "series", never "exact". Returns how many changed."""
     known: dict[str, set[str]] = {}
     for entry in pool.values():
-        if entry.get("series") and entry.get("match") == "exact" and entry.get("game"):
+        if entry.get("series") and entry.get("match") in ("exact", "playlist") and entry.get("game"):
             known.setdefault(entry["series"], set()).add(entry["game"])
     changed = 0
     for entry in pool.values():
@@ -497,19 +702,33 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
     for video, entry in fresh.items():
         old = pool.get(video)
         if old:
-            if old.get("match") in ("exact", "series") and entry.get("match") == "unsure":
+            if old.get("match") in STRONG and entry.get("match") == "unsure":
                 continue
-            kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead") if k in old}
+            kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked") if k in old}
             entry = {**entry, **kept}
         pool[video] = entry
     limit = (today - dt.timedelta(days=UNSURE_DAYS)).isoformat()
-    return {v: e for v, e in pool.items() if e.get("match") in ("exact", "series") or e.get("first_seen", "9") >= limit}
+    return {v: e for v, e in pool.items() if e.get("match") in STRONG or e.get("first_seen", "9") >= limit}
 
 
 def run(channels: list[dict], official: dict[str, list[str]], games, index, known, stored: dict,
-        now: dt.datetime, get=http_get, check=check_playable) -> tuple[dict, list[dict], list[str]]:
-    """(new pool, channels with any newly resolved id, summary lines)."""
+        now: dt.datetime, get=http_get, check=check_playable, playlists: dict | None = None,
+        api=None) -> tuple[dict, list[dict], list[str]]:
+    """(new pool, channels with any newly resolved id, summary lines). `playlists` = the stored playlist
+    cache (updated in place); `api` = an API caller, None without a key (the playlist step is skipped)."""
     today, lines, fresh = now.date().isoformat(), [], {}
+    cache = playlists if playlists is not None else {}
+    roles = {c["id"]: c["role"] for c in channels if c.get("id")}
+    roles.update({cid: "official" for cid in official if cid not in roles})
+    playlist_lines = []
+    if api is not None:
+        wanted = sorted(c for c, role in roles.items() if role in PLAYLIST_ROLES)
+        # hand-picked channels first, so their playlists are never starved by hundreds of studio channels
+        wanted.sort(key=lambda c: roles[c] == "official")
+        playlist_lines = refresh_playlists(cache, wanted, api, index, known, now.date())
+    elif playlists is not None:
+        playlist_lines = ["Playlists: not read (no YOUTUBE_API_KEY); stored playlists still used."]
+    listed = listed_games(cache)
     read = failed = in_a_row = 0
 
     def get_counted(url: str) -> str:
@@ -570,7 +789,7 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
             if videos is None:
                 continue
         for video in videos:
-            entry = sort_video(video, channel, index, known, games, today)
+            entry = sort_video(video, channel, index, known, games, today, listed)
             if entry:
                 fresh[video["id"]] = entry
 
@@ -585,7 +804,7 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         channel = {"id": cid, "role": "official", "companies": official[cid]}
         videos = read_feed(channel)
         for video in videos or []:
-            entry = sort_video(video, channel, index, known, games, today)
+            entry = sort_video(video, channel, index, known, games, today, listed)
             if entry:
                 fresh[video["id"]] = entry
 
@@ -593,16 +812,22 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         lines.append(f"Warning: {GIVE_UP_AFTER} channels in a row could not be read, so the run stopped early; "
                      "the stored pool is kept and the next run tries again.")
     pool = merge(stored, fresh, now.date())
+    by_list, parts = apply_playlists(pool, cache, roles, games, today)
+    if by_list or parts:
+        playlist_lines.append(f"Playlists matched {by_list} waiting videos and brought in {parts} earlier playthrough parts.")
+    if api is not None:
+        playlist_lines.extend(match_by_tags(pool, api, index, known, games, today))
     followed = follow_series(pool)
     if followed:
         lines.append(f"Series: {followed} playthrough parts took the game of an already matched part.")
     lines.extend(check(pool, now.date()) if check else [])
     new = [v for v in fresh if v not in stored]
-    exact = sum(1 for v in new if pool.get(v, {}).get("match") in ("exact", "series"))
+    exact = sum(1 for v in new if pool.get(v, {}).get("match") in STRONG)
     lines.insert(0, f"Channels read: {read} ({len(channels)} hand-picked, {len(due)} of {len(ids)} studio "
                     f"channels this run; a full round takes {cycle * SLOT_HOURS} h). Not read: {failed}.")
     lines.insert(1, f"New videos: {len(new)} ({exact} matched to one game, {len(new) - exact} waiting for Vic). "
                     f"Pool: {len(pool)} videos.")
+    lines.extend(playlist_lines)
     if not ids:
         lines.append("Studio channels: none yet (labels.json gains them with the Sunday details run).")
     if cycle * SLOT_HOURS > MAX_CYCLE_HOURS:
@@ -647,8 +872,13 @@ def main(argv=None) -> int:
     before = read_json(OUT, "Video pool") if OUT.exists() else None
     stored = before.get("videos") if isinstance(before, dict) and isinstance(before.get("videos"), dict) else {}
 
+    stored_lists = read_json(PLAYLISTS, "Video pool playlists") if PLAYLISTS.exists() else None
+    cache = dict(stored_lists.get("channels") or {}) if isinstance(stored_lists, dict) else {}
+    before_cache = json.dumps(cache, sort_keys=True)
+    key = os.environ.get("YOUTUBE_API_KEY", "").strip()
+    api = (lambda endpoint, params: api_get(endpoint, params, key)) if key else None
     pool, channels, lines = run(channels, official_channels(labels, games), games, build_index(games), known,
-                                stored, now)
+                                stored, now, playlists=cache, api=api)
     saved = "nothing saved (dry run)"
     if not args.dry_run:
         if len(pool) < len(stored) * SHRINK_GUARD:
@@ -657,6 +887,8 @@ def main(argv=None) -> int:
         else:
             if pool != stored:
                 write_json(OUT, {"format": 1, "as_of": now.date().isoformat(), "videos": pool})
+            if json.dumps(cache, sort_keys=True) != before_cache:
+                write_json(PLAYLISTS, {"format": 1, "channels": cache})
             if any(c.get("resolved") == now.date().isoformat() for c in channels):
                 rows = [{k: v for k, v in c.items() if k != "pattern"} for c in channels]
                 write_json(CHANNELS, {"format": 1, "channels": rows})

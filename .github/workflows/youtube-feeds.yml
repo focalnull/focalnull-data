@@ -39,6 +39,9 @@ jobs:
       - name: Read the feeds
         env:
           DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '--dry-run' || '' }}
+          # Vic, 4 Dec 2026: channel playlists and uploaders' tags (YouTube Data API, free key, read-only).
+          # Without the secret the playlist and tag steps are skipped and the feeds work as before.
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python -u scripts/fetch_youtube_feeds.py $DRY_RUN
       - name: Save changed files
         if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}

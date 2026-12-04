@@ -315,6 +315,118 @@ class SeriesAndPlayableTests(unittest.TestCase):
         merged = f.merge(stored, fresh, NOW.date())["v"]
         self.assertEqual((merged["match"], merged["first_seen"], merged["checked"]), ("exact", "2026-12-01", "2026-12-01"))
 
+GAB = "UC" + "g" * 22
+
+
+def fake_api(playlists=None, items=None, videos=None, fail=()):
+    """A stand-in for the YouTube Data API: playlists per channel, items per playlist, snippets per video."""
+    calls = []
+
+    def api(endpoint, params):
+        calls.append((endpoint, dict(params)))
+        if endpoint in fail:
+            raise f.Transient("API answered with an error")
+        if endpoint == "playlists":
+            rows = (playlists or {}).get(params["channelId"], [])
+            return {"items": [{"id": pid, "snippet": {"title": title}} for pid, title in rows]}
+        if endpoint == "playlistItems":
+            rows = (items or {}).get(params["playlistId"], [])
+            return {"items": [{"contentDetails": {"videoId": vid, "videoPublishedAt": f"{day}T10:00:00Z"},
+                               "snippet": {"title": title, "position": n}} for n, (vid, title, day) in enumerate(rows)]}
+        if endpoint == "videos":
+            return {"items": [{"id": vid, "snippet": (videos or {}).get(vid, {})} for vid in params["id"].split(",")]}
+        raise AssertionError(endpoint)
+    api.calls = calls
+    return api
+
+
+class PlaylistAndTagTests(unittest.TestCase):
+    """Vic, 4 Dec 2026 17:17 + 17:23: a channel's one-game playlists, then the uploader's tags."""
+
+    def run_with(self, api, stored=None, cache=None, feeds=None):
+        channels = [{"id": GAB, "name": "Gab Smolders", "role": "playthrough"}]
+        pages = feeds or {f"channel_id={GAB}": feed("Gab Smolders", [("gab00000002", "I CAN'T LOOK", "2026-12-02"),
+                                                                   ("gab00000003", "WHAT IS THIS", "2026-12-02")])}
+
+        def get(url):
+            for key, text in pages.items():
+                if key in url:
+                    return text
+            raise LookupError("404")
+        cache = {} if cache is None else cache
+        pool, _, lines = f.run(channels, {}, GAMES, INDEX, KNOWN, stored or {}, NOW, get=get, check=None,
+                               playlists=cache, api=api)
+        return pool, cache, lines
+
+    def test_a_one_game_playlist_names_the_game_and_brings_in_earlier_parts(self):
+        api = fake_api(playlists={GAB: [("PLhades00001", "Hades Full Playthrough"), ("PLmixed00001", "Scary games!"),
+                                        ("PLdoom000001", "Doom")]},
+                       items={"PLhades00001": [("gab00000001", "THE END?? Part 1", "2026-11-20"),
+                                               ("gab00000002", "I CAN'T LOOK", "2026-12-02")]})
+        pool, cache, lines = self.run_with(api)
+        self.assertEqual((pool["gab00000002"]["match"], pool["gab00000002"]["game"]), ("playlist", "Q1"))
+        self.assertEqual(pool["gab00000001"], {"channel": GAB, "role": "playthrough", "kind": "playthrough",
+                                               "published": "2026-11-20", "match": "playlist", "game": "Q1",
+                                               "first_seen": "2026-12-03", "part": 1})
+        self.assertEqual(pool["gab00000003"]["match"], "unsure")
+        # only the one-game playlist is kept (Doom has two games, the mixed one none); no titles stored
+        self.assertEqual(list(cache[GAB]["playlists"]), ["PLhades00001"])
+        self.assertEqual(cache[GAB]["playlists"]["PLhades00001"]["videos"][0], ["gab00000001", "2026-11-20", 1])
+        self.assertNotIn("Hades Full Playthrough", json.dumps(cache))
+        self.assertIn("Playlists matched 0 waiting videos and brought in 1 earlier playthrough parts.", lines)   # the feed video took it while sorted
+
+    def test_an_exact_title_match_is_never_changed_by_a_playlist(self):
+        stored = {"gab00000009": {"channel": GAB, "role": "playthrough", "kind": "playthrough", "published": "2026-11-01",
+                                  "match": "exact", "game": "Q5", "first_seen": "2026-11-01"}}
+        api = fake_api(playlists={GAB: [("PLhades00001", "Hades")]}, items={"PLhades00001": [("gab00000009", "x", "2026-11-01")]})
+        pool, _, _ = self.run_with(api, stored=stored)
+        self.assertEqual((pool["gab00000009"]["match"], pool["gab00000009"]["game"]), ("exact", "Q5"))
+
+    def test_playlists_are_read_weekly_and_a_failure_keeps_what_is_stored(self):
+        cache = {GAB: {"checked": "2026-12-01", "playlists": {"PLhades00001": {"game": "Q1", "videos": [["gab00000002", "2026-12-02", None]]}}}}
+        api = fake_api(fail=("playlists",))
+        pool, cache, lines = self.run_with(api, cache=cache)
+        self.assertFalse([c for c in api.calls if c[0] == "playlists"])     # read 2 days ago: not due
+        self.assertEqual(pool["gab00000002"]["match"], "playlist")          # the stored playlist still counts
+        old = {GAB: {"checked": "2026-11-20", "playlists": cache[GAB]["playlists"]}}
+        pool, cache, lines = self.run_with(api, cache=old)
+        self.assertEqual(cache[GAB]["checked"], "2026-11-20")
+        self.assertTrue(any(line.startswith("Warning: the playlists of 1 channels") for line in lines))
+
+    def test_without_a_key_nothing_is_asked_and_stored_playlists_still_count(self):
+        cache = {GAB: {"checked": "2026-11-01", "playlists": {"PLhades00001": {"game": "Q1", "videos": [["gab00000003", "2026-12-02", None]]}}}}
+        pool, _, lines = self.run_with(None, cache=cache)
+        self.assertEqual(pool["gab00000003"]["match"], "playlist")
+        self.assertIn("Playlists: not read (no YOUTUBE_API_KEY); stored playlists still used.", lines)
+
+    def test_tags_and_hashtags_that_name_one_game_match_once(self):
+        api = fake_api(videos={"gab00000002": {"tags": ["gab smolders", "baldur's gate 3", "horror"]},
+                               "gab00000003": {"tags": ["Hades", "Halo"], "description": "#letsplay"}})
+        pool, _, lines = self.run_with(api)
+        self.assertEqual((pool["gab00000002"]["match"], pool["gab00000002"]["game"]), ("tags", "Q5"))
+        self.assertEqual(pool["gab00000003"]["match"], "unsure")              # two games named: not used
+        self.assertEqual(pool["gab00000003"]["tags_checked"], "2026-12-03")
+        self.assertIn("Tags: 2 waiting videos asked, 1 matched to one game by their tags or hashtags.", lines)
+        self.assertNotIn("tags", pool["gab00000002"])                         # tags are never stored
+        # asked once only
+        again = fake_api()
+        self.run_with(again, stored=pool)
+        self.assertFalse([c for c in again.calls if c[0] == "videos" and "gab00000003" in c[1]["id"]])
+
+    def test_hashtags_without_spaces_find_the_game(self):
+        squeezed = f.tag_index(INDEX)
+        self.assertEqual(f.game_from_tags(f.HASHTAG.findall("Playing #BaldursGate3 tonight #gaming"), squeezed, KNOWN), "Q5")
+        self.assertIsNone(f.game_from_tags(["Doom"], squeezed, KNOWN))     # two Dooms, both well known
+        self.assertEqual(f.game_from_tags(["Control"], squeezed, KNOWN), "Q7")   # only one well-known Control
+
+    def test_the_api_key_never_appears_in_an_error(self):
+        def get(url):
+            raise f.Transient("HTTP 403")
+        with self.assertRaises(f.Transient) as caught:
+            f.api_get("playlists", {"channelId": GAB}, "SECRET-KEY", get=get)
+        self.assertNotIn("SECRET-KEY", str(caught.exception))
+
+
 class ChannelFileTests(unittest.TestCase):
     def test_the_committed_channel_list_is_valid(self):
         channels = f.read_channels()
@@ -327,7 +439,7 @@ class ChannelFileTests(unittest.TestCase):
         self.assertEqual(data["format"], 1)
         for video, entry in data["videos"].items():
             self.assertRegex(video, f.VIDEO_ID)
-            self.assertIn(entry["match"], ("exact", "unsure"))
+            self.assertIn(entry["match"], (*f.STRONG, "unsure"))
             self.assertNotIn("title", entry)
 
     def test_the_workflow_is_watched(self):
