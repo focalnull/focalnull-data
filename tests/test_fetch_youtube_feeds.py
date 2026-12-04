@@ -375,6 +375,15 @@ class PlaylistAndTagTests(unittest.TestCase):
         self.assertNotIn("Hades Full Playthrough", json.dumps(cache))
         self.assertIn("Playlists matched 0 waiting videos and brought in 1 earlier playthrough parts.", lines)   # the feed video took it while sorted
 
+    def test_only_a_series_played_now_brings_in_its_earlier_parts(self):
+        api = fake_api(playlists={GAB: [("PLhades00001", "Hades"), ("PLhalo000001", "Halo Playthrough")]},
+                       items={"PLhades00001": [("gab00000001", "Part 1", "2026-11-20"), ("gab00000004", "Part 2", "2026-11-21")],
+                              "PLhalo000001": [("gab00000005", "Part 1", "2019-03-01"), ("gab00000006", "Part 2", "2019-03-02")]})
+        pool, _, lines = self.run_with(api)
+        self.assertIn("gab00000004", pool)
+        self.assertNotIn("gab00000005", pool)            # a 2019 series: its game is known, its parts stay out
+        self.assertTrue(any(line.startswith("By match: ") for line in lines))
+
     def test_an_exact_title_match_is_never_changed_by_a_playlist(self):
         stored = {"gab00000009": {"channel": GAB, "role": "playthrough", "kind": "playthrough", "published": "2026-11-01",
                                   "match": "exact", "game": "Q5", "first_seen": "2026-11-01"}}

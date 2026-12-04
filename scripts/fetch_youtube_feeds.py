@@ -92,6 +92,7 @@ PLAYLISTS = FOLDER / "playlists.json"
 PLAYLIST_DAYS = 7            # a channel's playlists are read again after this many days
 PLAYLIST_CHANNELS_PER_RUN = 40   # channels whose playlists are (re)read per run: ~1-3 API units each + items
 MAX_PLAYLISTS = 200          # per channel
+BACKLOG_DAYS = 60           # a playthrough playlist brings in its earlier parts only if it had an upload this recently
 TAG_CHECKS_PER_RUN = 200     # unsure videos whose tags are read per run (50 per API call)
 HASHTAG = re.compile(r"#([^\s#]{2,60})")
 MAX_ITEMS = 500              # per playlist
@@ -553,10 +554,13 @@ def listed_games(cache: dict) -> dict[str, str]:
 
 def apply_playlists(pool: dict, cache: dict, roles: dict[str, str], games, today: str) -> tuple[int, int]:
     """Unsure pool videos found in a one-game playlist take that game ("playlist"); a playthrough channel's
-    playlist also brings in its parts the feed no longer shows. Exact matches are never changed.
-    Returns (videos matched, parts added)."""
+    playlist also brings in its parts the feed no longer shows — but only for a series the channel is
+    playing now (a playlist holding a video uploaded in the last BACKLOG_DAYS), not every playthrough the
+    channel ever made (the first run brought in 3,586 old parts, Vic 4 Dec 18:01). Exact matches are never
+    changed. Returns (videos matched, parts added)."""
     listed = listed_games(cache)
     matched = added = 0
+    recent = (dt.date.fromisoformat(today) - dt.timedelta(days=BACKLOG_DAYS)).isoformat()
     for video, entry in pool.items():
         game = listed.get(video)
         if entry.get("match") == "unsure" and game in games:
@@ -568,9 +572,10 @@ def apply_playlists(pool: dict, cache: dict, roles: dict[str, str], games, today
             continue
         for playlist in (entry or {}).get("playlists", {}).values():
             game = playlist.get("game")
-            if game not in games:
+            rows = playlist.get("videos") or []
+            if game not in games or not any(isinstance(day, str) and day >= recent for _, day, _ in rows):
                 continue
-            for video, published, part in playlist.get("videos") or []:
+            for video, published, part in rows:
                 if video in pool or listed.get(video) != game:
                     continue
                 pool[video] = {"channel": channel, "role": "playthrough", "kind": "playthrough", "published": published,
@@ -842,6 +847,10 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         lines.append(f"Waiting for Vic: {named} name a game we know but with other words or a namesake, "
                      f"{len(waiting) - named} name no game we know ("
                      + ", ".join(f"{r} {n}" for r, n in sorted(roles.items())) + ").")
+    by_match: dict[str, int] = {}
+    for entry in pool.values():
+        by_match[entry.get("match", "?")] = by_match.get(entry.get("match", "?"), 0) + 1
+    lines.append("By match: " + ", ".join(f"{k} {n}" for k, n in sorted(by_match.items())) + ".")
     by_kind: dict[str, int] = {}
     for entry in pool.values():
         by_kind[entry["kind"]] = by_kind.get(entry["kind"], 0) + 1
