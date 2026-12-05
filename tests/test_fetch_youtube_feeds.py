@@ -168,7 +168,7 @@ class RunTests(unittest.TestCase):
             f"channel_id={STUDIO}": feed("Supergiant Games", [("sup00000001", "Hades II - Launch Trailer", "2026-11-30"),
                                                               ("sup00000002", "Studio holiday message", "2026-11-30")]),
         })
-        pool, channels, lines = f.run(channels, {STUDIO: ["Q900"]}, GAMES, INDEX, KNOWN, {}, NOW, get=get, check=None)
+        pool, channels, lines = f.run(channels, {STUDIO: ["Q900"]}, GAMES, INDEX, KNOWN, {}, NOW, get=get, check=None, shorts=None)
         self.assertEqual(pool["ign00000001"], {"channel": IGN, "role": "ign", "kind": "trailer", "via": "IGN",
                                                "published": "2026-12-02", "match": "exact", "game": "Q2",
                                                "first_seen": "2026-12-03"})
@@ -199,7 +199,7 @@ class RunTests(unittest.TestCase):
             "/@marzz": f'<link rel="canonical" href="https://www.youtube.com/channel/{other}">',
             f"channel_id={other}": feed("Completely Different", []),
         })
-        pool, channels, lines = f.run(channels, {}, GAMES, INDEX, KNOWN, {}, NOW, get=get, check=None)
+        pool, channels, lines = f.run(channels, {}, GAMES, INDEX, KNOWN, {}, NOW, get=get, check=None, shorts=None)
         self.assertEqual(pool, {})
         self.assertNotIn("id", channels[1])
         self.assertEqual(sum(1 for line in lines if line.startswith("Warning:")), 2)
@@ -210,14 +210,14 @@ class RunTests(unittest.TestCase):
         get = self.pages({f"channel_id={IGN}": f.Transient("HTTP 503"), "/@acgreviews": f.Transient("HTTP 429")})
         pool, _, lines = f.run([{"id": IGN, "name": "IGN", "role": "ign"},
                                 {"handle": "acgreviews", "name": "ACG", "role": "reviewer"}],
-                               {}, GAMES, INDEX, KNOWN, stored, NOW, get=get, check=None)
+                               {}, GAMES, INDEX, KNOWN, stored, NOW, get=get, check=None, shorts=None)
         self.assertEqual(pool, stored)
         self.assertEqual(sum(1 for line in lines if line.startswith("Warning:")), 2)
 
     def test_a_run_stops_early_when_youtube_is_not_answering(self):
         channels = [{"id": "UC" + f"{n:022d}", "name": f"Channel {n}", "role": "discussion"} for n in range(9)]
         get = self.pages({"channel_id=": f.Transient("HTTP 503")})
-        pool, _, lines = f.run(channels, {STUDIO: ["Q900"]}, GAMES, INDEX, KNOWN, {}, NOW, get=get, check=None)
+        pool, _, lines = f.run(channels, {STUDIO: ["Q900"]}, GAMES, INDEX, KNOWN, {}, NOW, get=get, check=None, shorts=None)
         self.assertEqual(len(get.calls), f.GIVE_UP_AFTER)
         self.assertEqual(pool, {})
         self.assertTrue(any("stopped early" in line for line in lines))
@@ -354,7 +354,7 @@ class PlaylistAndTagTests(unittest.TestCase):
                     return text
             raise LookupError("404")
         cache = {} if cache is None else cache
-        pool, _, lines = f.run(channels, {}, GAMES, INDEX, KNOWN, stored or {}, NOW, get=get, check=None,
+        pool, _, lines = f.run(channels, {}, GAMES, INDEX, KNOWN, stored or {}, NOW, get=get, check=None, shorts=None,
                                playlists=cache, api=api)
         return pool, cache, lines
 
@@ -460,6 +460,68 @@ class ChannelFileTests(unittest.TestCase):
         import workflow_watchdog as w
         self.assertIn("youtube-feeds.yml", [entry[0] for entry in w.WATCHED])
 
+
+
+class ShortsCheck(unittest.TestCase):
+    """C143 (Vic, 5 Dec 2026): a 15-second vertical Short was showing on DropSlate as a playthrough."""
+
+    def test_status_reads_the_redirect(self):
+        """YouTube keeps /shorts/<id> for a Short and redirects it for anything else."""
+        import urllib.error
+
+        class Response:
+            status = 200
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+
+        self.assertIs(f.shorts_status("a", opener=lambda *a, **k: Response(), sleep=lambda *_: None), True)
+
+        def redirects(*a, **k):
+            raise urllib.error.HTTPError("u", 303, "See Other", {}, None)
+        self.assertIs(f.shorts_status("b", opener=redirects, sleep=lambda *_: None), False)
+
+        def gone(*a, **k):
+            raise urllib.error.HTTPError("u", 404, "Not Found", {}, None)
+        self.assertIsNone(f.shorts_status("c", opener=gone, sleep=lambda *_: None))
+
+    def test_marks_each_video_once_oldest_first(self):
+        pool = {
+            "new": {"first_seen": "2026-12-05"},
+            "old": {"first_seen": "2026-11-01"},
+            "done": {"first_seen": "2026-10-01", "short": False, "short_checked": "2026-12-01"},
+        }
+        asked = []
+
+        def status(video):
+            asked.append(video)
+            return video == "old"
+
+        lines = f.check_shorts(pool, dt.date(2026, 12, 5), status=status)
+        # Oldest unmarked first, and a video already answered is never asked again.
+        self.assertEqual(asked, ["old", "new"])
+        self.assertIs(pool["old"]["short"], True)
+        self.assertIs(pool["new"]["short"], False)
+        self.assertEqual(pool["done"]["short_checked"], "2026-12-01")
+        self.assertIn("2 checked, 1 are Shorts", lines[0])
+
+    def test_no_answer_leaves_it_for_next_run_and_only_warns(self):
+        pool = {"a": {"first_seen": "2026-11-01"}, "b": {"first_seen": "2026-11-02"}}
+        lines = f.check_shorts(pool, dt.date(2026, 12, 5), status=lambda video: None)
+        self.assertNotIn("short", pool["a"])
+        self.assertTrue(any(line.startswith("Warning:") for line in lines))
+
+    def test_the_cap_leaves_a_backlog(self):
+        pool = {f"v{i}": {"first_seen": f"2026-11-{i + 1:02d}"} for i in range(5)}
+        lines = f.check_shorts(pool, dt.date(2026, 12, 5), status=lambda video: False, limit=2)
+        self.assertEqual(sum(1 for e in pool.values() if "short" in e), 2)
+        self.assertIn("3 Shorts checks wait for the next run", " ".join(lines))
+
+    def test_a_video_seen_again_keeps_its_mark(self):
+        stored = {"a": {"first_seen": "2026-11-01", "match": "exact", "short": True, "short_checked": "2026-12-01"}}
+        fresh = {"a": {"first_seen": "2026-12-05", "match": "exact"}}
+        merged = f.merge(stored, fresh, dt.date(2026, 12, 5))
+        self.assertIs(merged["a"]["short"], True)
+        self.assertEqual(merged["a"]["short_checked"], "2026-12-01")
 
 if __name__ == "__main__":
     unittest.main()
