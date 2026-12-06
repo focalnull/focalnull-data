@@ -97,6 +97,22 @@
    "resolved": "2026-12-06",
    "role": "news",
    "title_pattern": "news wave"
+  },
+  {
+   "handle": "hollowpoiint",
+   "id": "UCmp5y07YIV6i2jPX4x82hVQ",
+   "name": "HollowPoiint",
+   "role": "playthrough",
+   "exclude_pattern": "reaction|reacts|reacting",
+   "rules": [
+    {
+     "role": "discussion",
+     "title_pattern": "discussion|thoughts on|my thoughts|why |let's talk"
+    },
+    {
+     "role": "playthrough"
+    }
+   ]
   }
  ],
  "format": 1

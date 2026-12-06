@@ -15,6 +15,15 @@ studio's official channel from Wikidata P2397 (`labels.json` `youtube`):
   playthrough   every upload, with its Part / Episode / Day number         playthrough
   spoiler       spoiler trailers                                           spoiler_trailer
   discussion    every upload                                               discussion
+  news          gaming news round-ups, never tied to one game              news
+
+A channel entry carries one `role` and may add `title_pattern` (only uploads whose title matches it are
+kept). C147 (Vic, 6 Dec 2026) adds two optional fields for a channel that does more than one thing:
+`exclude_pattern`, checked first, drops an upload outright, and `rules`, an ordered list of
+`{"role", "title_pattern"?}` where the first matching rule wins and the last one carries no pattern, so it
+catches the rest. HollowPoiint uses both: his game discussions go to Discussions, his trailer reactions are
+dropped, and everything else is a playthrough. `role` stays the channel's primary role, which is what the
+playlist step reads.
 
 Matching (B98, Vic 3 Dec 2026): a video is "exact" only when its title names one game exactly — one part
 of the title, with words like "Official Launch Trailer" or "Review" taken off, equals a game's English
@@ -336,6 +345,30 @@ def classify(role: str, title: str, pattern: re.Pattern | None = None) -> str | 
     return None
 
 
+def choose_role(channel: dict, title: str) -> tuple[str, str] | None:
+    """C147 (Vic, 6 Dec 2026): the role and category for one upload of one channel, or None when it is not
+    kept. A channel used to allow one `role` and one `title_pattern`; HollowPoiint needs two roles from one
+    channel (playthroughs and game discussions) and an exclude for his trailer reactions.
+
+    `exclude_pattern` is checked first and drops the upload outright. Then the ordered `rules` are walked and
+    the first one whose own pattern matches wins (a rule with no pattern always matches, so it is the
+    catch-all and goes last). With no `rules`, the entry's own `role` and `title_pattern` decide, exactly as
+    before — every other channel is untouched.
+    """
+    if channel.get("exclude") is not None and channel["exclude"].search(title):
+        return None
+    for rule in channel.get("rules") or []:
+        pattern = rule.get("pattern")
+        if pattern is not None and not pattern.search(title):
+            continue
+        kind = classify(rule["role"], title, pattern)
+        if kind is not None:
+            return rule["role"], kind
+        return None
+    kind = classify(channel["role"], title, channel.get("pattern"))
+    return (channel["role"], kind) if kind is not None else None
+
+
 def series_key(channel: str, title: str) -> str | None:
     """A short fingerprint of "this channel's series of this game": the title part just before the part
     number ("THIS GAME IS TERRIFYING | Silent Hill f - Part 3" -> "silent hill f"), hashed with the channel
@@ -384,7 +417,35 @@ def read_channels(path: Path = CHANNELS) -> list[dict]:
             compiled = re.compile(pattern, re.I) if isinstance(pattern, str) and pattern else None
         except re.error as error:
             raise SystemExit(f"channels.json: {name}: title_pattern is not a valid pattern ({error})") from None
-        channels.append({**row, "pattern": compiled})
+        # C147: one channel may carry several roles. `exclude_pattern` drops an upload outright; `rules` are
+        # walked in order and the first match wins. A bad pattern or role stops the run rather than quietly
+        # filing a video under the wrong category.
+        exclude = row.get("exclude_pattern")
+        try:
+            excluded = re.compile(exclude, re.I) if isinstance(exclude, str) and exclude else None
+        except re.error as error:
+            raise SystemExit(f"channels.json: {name}: exclude_pattern is not a valid pattern ({error})") from None
+        rules = row.get("rules")
+        compiled_rules = []
+        if rules is not None:
+            if not isinstance(rules, list) or not rules:
+                raise SystemExit(f"channels.json: {name}: rules must be a non-empty list")
+            for rule in rules:
+                if not isinstance(rule, dict) or rule.get("role") not in ROLES or rule.get("role") == "official":
+                    raise SystemExit(f"channels.json: {name}: bad rule {rule!r} (role must be one of {ROLES[1:]})")
+                rule_pattern = rule.get("title_pattern")
+                try:
+                    rule_compiled = re.compile(rule_pattern, re.I) if isinstance(rule_pattern, str) and rule_pattern else None
+                except re.error as error:
+                    raise SystemExit(f"channels.json: {name}: rule title_pattern is not a valid pattern ({error})") from None
+                compiled_rules.append({**rule, "pattern": rule_compiled})
+            if compiled_rules[-1].get("pattern") is not None:
+                raise SystemExit(f"channels.json: {name}: the last rule needs no title_pattern, so it catches the rest")
+            if any(r.get("pattern") is None for r in compiled_rules[:-1]):
+                raise SystemExit(f"channels.json: {name}: only the last rule may have no title_pattern")
+            if not any(r["role"] == row["role"] for r in compiled_rules):
+                raise SystemExit(f"channels.json: {name}: one rule must use the channel's own role {row['role']!r}")
+        channels.append({**row, "pattern": compiled, "exclude": excluded, "rules": compiled_rules or None})
     return channels
 
 
@@ -634,10 +695,10 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
                listed: dict[str, str] | None = None) -> dict | None:
     """The pool entry for one upload, or None when it is not kept. `listed` = video -> the game of the
     channel playlist it sits in (one game only)."""
-    role = channel["role"]
-    kind = classify(role, video["title"], channel.get("pattern"))
-    if kind is None:
+    chosen = choose_role(channel, video["title"])
+    if chosen is None:
         return None
+    role, kind = chosen
     if role == "news":
         # A news round-up names many games or none, so it is never matched to one. It is kept with no
         # game at all; the tags step below adds the games it mentions, as a rough list (Vic, 6 Dec 2026).
