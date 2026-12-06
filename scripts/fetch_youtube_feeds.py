@@ -86,6 +86,13 @@ GIVE_UP_AFTER = 5            # this many unreadable channels in a row: YouTube i
 CHECK_PER_RUN = 400          # oEmbed checks a run at most (new videos first, then the oldest weekly rechecks)
 RECHECK_DAYS = 7             # every pool video is checked again after this many days
 OEMBED = "https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch%3Fv%3D{id}"
+# C143 (Vic, 5 Dec 2026): a 15-second vertical Short was showing on DropSlate as a playthrough.
+# YouTube keeps /shorts/<id> for a real Short and redirects it to /watch?v=<id> for anything else,
+# so one request with redirects switched off answers it: 200 = Short, 3xx = not a Short. No API key
+# and no quota. oEmbed cannot do this: checked on 5 Dec, the Short 73nq4ZiagTM and the ordinary
+# video 00ij3qt3t2I both come back 200 x 113 with a 480 x 360 thumbnail.
+SHORTS = "https://www.youtube.com/shorts/{id}"
+SHORTS_PER_RUN = 400         # Shorts checks a run at most, oldest backlog first
 UNSURE_DAYS = 120            # an unsure video nobody matched is dropped after this long
 API = "https://www.googleapis.com/youtube/v3/"
 PLAYLISTS = FOLDER / "playlists.json"
@@ -674,6 +681,72 @@ def oembed_status(video: str, opener=urllib.request.urlopen, sleep=time.sleep) -
     return None
 
 
+class _KeepRedirect(urllib.request.HTTPRedirectHandler):
+    """Reports a redirect as an HTTPError instead of following it, which is the whole signal here."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+def shorts_status(video: str, opener=None, sleep=time.sleep) -> bool | None:
+    """True when the video is a YouTube Short, False when it is not, None when YouTube did not answer.
+    /shorts/<id> stays put for a Short and redirects to /watch?v=<id> for everything else."""
+    if opener is None:
+        opener = urllib.request.build_opener(_KeepRedirect).open
+    request = urllib.request.Request(SHORTS.format(id=video), headers={"User-Agent": USER_AGENT},
+                                     method="HEAD")
+    for wait in (0, 5):
+        if wait:
+            sleep(wait)
+        try:
+            with opener(request, timeout=15) as response:
+                code = response.status
+            sleep(PAUSE)
+            return code == 200
+        except urllib.error.HTTPError as error:
+            if error.code in (301, 302, 303, 307, 308):
+                sleep(PAUSE)
+                return False
+            if error.code in (401, 403, 404):
+                sleep(PAUSE)
+                return None          # gone or blocked: the playable check already handles those
+            if error.code not in (429, 500, 502, 503, 504):
+                return None
+        except (urllib.error.URLError, OSError, ValueError):
+            pass
+    return None
+
+
+def check_shorts(pool: dict, today: dt.date, status=shorts_status, limit: int = SHORTS_PER_RUN) -> list[str]:
+    """C143: mark each video `short` once, oldest backlog first, so DropSlate can leave Shorts out. A video
+    is asked about only once; a run that gets no answer leaves it unmarked and it is retried next run.
+    Never stops the run, and never changes a video that has already been answered."""
+    due = [v for v, e in pool.items() if "short" not in e]
+    due.sort(key=lambda v: (pool[v].get("first_seen", ""), v))
+    checked = shorts = failed = 0
+    in_a_row = 0
+    for video in due[:limit]:
+        if in_a_row >= GIVE_UP_AFTER:
+            break
+        answer = status(video)
+        if answer is None:
+            failed += 1
+            in_a_row += 1
+            continue
+        in_a_row = 0
+        pool[video]["short"] = answer
+        pool[video]["short_checked"] = today.isoformat()
+        checked += 1
+        shorts += answer
+    left = len(due) - checked - failed
+    lines = [f"Shorts check: {checked} checked, {shorts} are Shorts ({len(due)} were unmarked)."]
+    if left > 0:
+        lines.append(f"{left} Shorts checks wait for the next run.")
+    if failed:
+        lines.append(f"Warning: {failed} Shorts checks got no answer from YouTube; they are retried next run.")
+    return lines
+
+
 def check_playable(pool: dict, today: dt.date, status=oembed_status, limit: int = CHECK_PER_RUN) -> list[str]:
     """Step 2b (B98): new videos are checked the day they arrive, every video again weekly. A dead video is
     kept with playable false (DropSlate hides it) and comes back by itself when it plays again."""
@@ -720,7 +793,8 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
         if old:
             if old.get("match") in STRONG and entry.get("match") == "unsure":
                 continue
-            kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked") if k in old}
+            kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked",
+                                        "short", "short_checked") if k in old}
             entry = {**entry, **kept}
         pool[video] = entry
     limit = (today - dt.timedelta(days=UNSURE_DAYS)).isoformat()
@@ -729,7 +803,7 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
 
 def run(channels: list[dict], official: dict[str, list[str]], games, index, known, stored: dict,
         now: dt.datetime, get=http_get, check=check_playable, playlists: dict | None = None,
-        api=None) -> tuple[dict, list[dict], list[str]]:
+        api=None, shorts=check_shorts) -> tuple[dict, list[dict], list[str]]:
     """(new pool, channels with any newly resolved id, summary lines). `playlists` = the stored playlist
     cache (updated in place); `api` = an API caller, None without a key (the playlist step is skipped)."""
     today, lines, fresh = now.date().isoformat(), [], {}
@@ -837,6 +911,9 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     if followed:
         lines.append(f"Series: {followed} playthrough parts took the game of an already matched part.")
     lines.extend(check(pool, now.date()) if check else [])
+    # C143: mark Shorts so DropSlate can leave them out. Capped and retried like the playable check, and
+    # a failure only warns — it never stops the run or the publication.
+    lines.extend(shorts(pool, now.date()) if shorts else [])
     new = [v for v in fresh if v not in stored]
     exact = sum(1 for v in new if pool.get(v, {}).get("match") in STRONG)
     lines.insert(0, f"Channels read: {read} ({len(channels)} hand-picked, {len(due)} of {len(ids)} studio "
