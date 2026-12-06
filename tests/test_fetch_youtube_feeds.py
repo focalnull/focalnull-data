@@ -2,6 +2,7 @@ import datetime as dt
 import json
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -453,7 +454,8 @@ class ChannelFileTests(unittest.TestCase):
         self.assertEqual(data["format"], 1)
         for video, entry in data["videos"].items():
             self.assertRegex(video, f.VIDEO_ID)
-            self.assertIn(entry["match"], (*f.STRONG, "unsure"))
+            # "news" is a real match that DropSlate does not show yet, so it is not in STRONG (data #30).
+            self.assertIn(entry["match"], (*f.STRONG, "unsure", "news"))
             self.assertNotIn("title", entry)
 
     def test_the_workflow_is_watched(self):
@@ -568,6 +570,88 @@ class NewsRole(unittest.TestCase):
         self.assertEqual(spawn["title_pattern"], "news wave")
         # GameLinked is news throughout, so it must not carry a pattern.
         self.assertNotIn("title_pattern", next(c for c in news if c["name"] == "GameLinked"))
+
+class MultiRoleChannel(unittest.TestCase):
+    """C147 (Vic, 6 Dec 2026): HollowPoiint — playthroughs yes, trailer reactions no, discussions to
+    Discussions. One channel, two roles and an exclude, read once per run."""
+
+    def compiled(self):
+        """The committed HollowPoiint entry, compiled by the real loader."""
+        return next(c for c in f.read_channels() if c["name"] == "HollowPoiint")
+
+    def test_the_committed_entry_splits_his_uploads_three_ways(self):
+        channel = self.compiled()
+        self.assertEqual(f.choose_role(channel, "Silksong Part 4 - the bell beast"),
+                         ("playthrough", "playthrough"))
+        self.assertEqual(f.choose_role(channel, "Why Hollow Knight still works"),
+                         ("discussion", "discussion"))
+        # A trailer reaction is dropped outright, whichever rule would otherwise have taken it.
+        self.assertIsNone(f.choose_role(channel, "Silksong trailer reaction"))
+        self.assertIsNone(f.choose_role(channel, "My thoughts on the new trailer - reacting live"))
+
+    def test_the_exclude_beats_every_rule_and_the_last_rule_catches_the_rest(self):
+        channel = self.compiled()
+        # No pattern matches "discussion", so the catch-all playthrough rule takes it.
+        self.assertEqual(f.choose_role(channel, "Blasphemous II blind run day 2")[0], "playthrough")
+        # The exclude is checked before the rules, so order inside `rules` cannot let a reaction through.
+        self.assertIsNone(f.choose_role(channel, "Reaction: the Silksong discussion everyone is having"))
+
+    def test_a_discussion_keeps_no_part_number_and_no_series(self):
+        channel = self.compiled()
+        video = {"id": "disc0000001", "title": "Why Hades II is the one to beat", "published": "2026-12-06"}
+        entry = f.sort_video(video, channel, INDEX, KNOWN, GAMES, "2026-12-06")
+        self.assertEqual(entry["role"], "discussion")
+        self.assertEqual(entry["kind"], "discussion")
+        # part/series belong to playthroughs only; a discussion must not pick them up.
+        self.assertNotIn("part", entry)
+        self.assertNotIn("series", entry)
+
+    def test_the_channel_is_listed_once_so_its_feed_is_read_once(self):
+        channels = f.read_channels()
+        ids = [c.get("id") for c in channels if c.get("id")]
+        self.assertEqual(len(ids), len(set(ids)))
+        # `roles` is keyed by channel ID, so a channel listed twice would lose a role silently.
+        roles = {c["id"]: c["role"] for c in channels if c.get("id")}
+        self.assertEqual(roles[self.compiled()["id"]], "playthrough")
+
+    def test_the_loader_refuses_a_rules_list_that_cannot_work(self):
+        def load(rules, **extra):
+            row = {"id": IGN, "name": "X", "role": "playthrough", "rules": rules, **extra}
+            with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as handle:
+                json.dump({"channels": [row], "format": 1}, handle)
+                path = Path(handle.name)
+            self.addCleanup(path.unlink)
+            return path
+
+        for rules, why in (
+            ([], "an empty list says nothing"),
+            ([{"role": "discussion"}, {"role": "playthrough"}], "two catch-alls: the second is unreachable"),
+            ([{"role": "playthrough", "title_pattern": "x"}], "no catch-all, so most uploads fall through"),
+            ([{"role": "discussion", "title_pattern": "x"}, {"role": "discussion"}],
+             "no rule uses the channel's own role, which the playlist step reads"),
+            ([{"role": "official"}], "official is not hand-picked"),
+            ([{"role": "nonsense"}], "unknown role"),
+            ("not a list", "rules must be a list"),
+        ):
+            with self.subTest(why=why):
+                with self.assertRaises(SystemExit):
+                    f.read_channels(load(rules))
+        # A broken exclude_pattern stops the run too, rather than silently keeping everything.
+        with self.assertRaises(SystemExit):
+            f.read_channels(load([{"role": "playthrough"}], exclude_pattern="("))
+
+    def test_every_other_channel_is_untouched(self):
+        for channel in f.read_channels():
+            if channel["name"] == "HollowPoiint":
+                continue
+            self.assertIsNone(channel["rules"], channel["name"])
+            self.assertIsNone(channel["exclude"], channel["name"])
+            # Same answer as the old single-role path.
+            for title in ("Official Launch Trailer", "Before You Buy", "News Wave", "Part 3"):
+                kind = f.classify(channel["role"], title, channel.get("pattern"))
+                chosen = f.choose_role(channel, title)
+                self.assertEqual(chosen, (channel["role"], kind) if kind else None, channel["name"])
+
 
 if __name__ == "__main__":
     unittest.main()
