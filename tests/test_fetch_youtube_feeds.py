@@ -523,5 +523,51 @@ class ShortsCheck(unittest.TestCase):
         self.assertIs(merged["a"]["short"], True)
         self.assertEqual(merged["a"]["short_checked"], "2026-12-01")
 
+
+class NewsRole(unittest.TestCase):
+    """C145 (Vic, 6 Dec 2026): gaming news round-ups from GameLinked and Spawn Wave's "News Wave"."""
+
+    def test_a_whole_channel_or_only_its_news_videos(self):
+        self.assertEqual(f.classify("news", "Nintendo Direct reaction and more"), "news")
+        pattern = re.compile("news wave", re.I)
+        self.assertEqual(f.classify("news", "Big Sale Goes Live | News Wave", pattern), "news")
+        # Spawn Wave uploads plenty that is not news; only his News Wave videos are kept.
+        self.assertIsNone(f.classify("news", "Unboxing the new handheld", pattern))
+
+    def test_a_news_video_is_never_tied_to_one_game(self):
+        channel = {"id": IGN, "role": "news", "name": "GameLinked"}
+        video = {"id": "news0000001", "title": "Hades II sells well and more news", "published": "2026-12-05"}
+        entry = f.sort_video(video, channel, INDEX, KNOWN, GAMES, "2026-12-05")
+        # The title names a game we know, and it still must not become that game's video.
+        self.assertEqual(entry["match"], "news")
+        self.assertEqual(entry["kind"], "news")
+        self.assertNotIn("game", entry)
+        self.assertNotIn("candidates", entry)
+
+    def test_the_tags_give_a_rough_list_of_games_mentioned(self):
+        squeezed = f.tag_index(INDEX)
+        found = f.games_from_tags(["Hades II", "Baldur's Gate 3", "nonsense tag"], squeezed, KNOWN)
+        # Two different games in one round-up is the normal case, and both are listed.
+        self.assertEqual(found, {"Q2", "Q5"})
+        # The single-game matcher still behaves as before: several different games means no match.
+        self.assertIsNone(f.game_from_tags(["totally unknown"], squeezed, KNOWN))
+
+    def test_the_mention_list_is_capped_and_survives_a_merge(self):
+        stored = {"n1": {"first_seen": "2026-12-01", "match": "news", "games": ["Q1", "Q2"]}}
+        fresh = {"n1": {"first_seen": "2026-12-05", "match": "news"}}
+        merged = f.merge(stored, fresh, dt.date(2026, 12, 5))
+        self.assertEqual(merged["n1"]["games"], ["Q1", "Q2"])
+        self.assertLessEqual(f.NEWS_GAMES, 12)
+
+    def test_news_is_an_allowed_role_and_the_two_channels_are_configured(self):
+        self.assertIn("news", f.ROLES)
+        data = json.loads((f.FOLDER / "channels.json").read_text(encoding="utf-8"))
+        news = [c for c in data["channels"] if c.get("role") == "news"]
+        self.assertEqual({c["name"] for c in news}, {"GameLinked", "Spawn Wave"})
+        spawn = next(c for c in news if c["name"] == "Spawn Wave")
+        self.assertEqual(spawn["title_pattern"], "news wave")
+        # GameLinked is news throughout, so it must not carry a pattern.
+        self.assertNotIn("title_pattern", next(c for c in news if c["name"] == "GameLinked"))
+
 if __name__ == "__main__":
     unittest.main()

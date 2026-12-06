@@ -1,88 +1,99 @@
 {
- "channels": [
-  {
-   "id": "UCKy1dAqELo0zrOtPkf0eTMw",
-   "name": "IGN",
-   "role": "ign"
-  },
-  {
-   "id": "UCNvzD7Z-g64bPXxGzaQaa4g",
-   "name": "gameranx",
-   "role": "reviewer",
-   "title_pattern": "before you buy"
-  },
-  {
-   "handle": "acgreviews",
-   "id": "UCK9_x1DImhU-eolIay5rb2Q",
-   "name": "ACG",
-   "resolved": "2026-12-03",
-   "role": "reviewer"
-  },
-  {
-   "handle": "girlfriendreviews",
-   "id": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "name": "Girlfriend Reviews",
-   "resolved": "2026-12-03",
-   "role": "reviewer",
-   "title_pattern": "."
-  },
-  {
-   "handle": "gabsmolders",
-   "id": "UCYLHs-NR2le96KKqXofUOXg",
-   "name": "Gab Smolders",
-   "resolved": "2026-12-03",
-   "role": "playthrough"
-  },
-  {
-   "handle": "coryxkenshin",
-   "id": "UCiYcA0gJzg855iSKMrX3oHg",
-   "name": "CoryxKenshin",
-   "resolved": "2026-12-03",
-   "role": "playthrough"
-  },
-  {
-   "handle": "jacksepticeye",
-   "id": "UCYzPXprvl5Y-Sf0g4vX-m6g",
-   "name": "jacksepticeye",
-   "resolved": "2026-12-03",
-   "role": "playthrough"
-  },
-  {
-   "handle": "nemesislacroix",
-   "id": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "name": "Nemesis",
-   "resolved": "2026-12-03",
-   "role": "playthrough"
-  },
-  {
-   "handle": "agirlandagame",
-   "id": "UCyyeZSHERu1QUzNvxXIh9Aw",
-   "name": "AGirlAndAGame",
-   "resolved": "2026-12-03",
-   "role": "playthrough"
-  },
-  {
-   "handle": "marzz",
-   "id": "UC4oo36VSTk5fH6YJSICEDMA",
-   "name": "Marz",
-   "resolved": "2026-12-03",
-   "role": "playthrough"
-  },
-  {
-   "handle": "fandomgames",
-   "id": "UCf6J9yokPS0ys456jvjLBGQ",
-   "name": "Honest Game Trailers",
-   "resolved": "2026-12-03",
-   "role": "spoiler",
-   "title_pattern": "honest game trailers"
-  },
-  {
-   "handle": "jakebaldino",
-   "id": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "name": "Jake Baldino",
-   "resolved": "2026-12-03",
-   "role": "discussion"
-  }
- ],
- "format": 1
+  "channels": [
+    {
+      "id": "UCKy1dAqELo0zrOtPkf0eTMw",
+      "name": "IGN",
+      "role": "ign"
+    },
+    {
+      "id": "UCNvzD7Z-g64bPXxGzaQaa4g",
+      "name": "gameranx",
+      "role": "reviewer",
+      "title_pattern": "before you buy"
+    },
+    {
+      "handle": "acgreviews",
+      "id": "UCK9_x1DImhU-eolIay5rb2Q",
+      "name": "ACG",
+      "resolved": "2026-12-03",
+      "role": "reviewer"
+    },
+    {
+      "handle": "girlfriendreviews",
+      "id": "UC2eEGT06FrWFU6VBnPOR9lg",
+      "name": "Girlfriend Reviews",
+      "resolved": "2026-12-03",
+      "role": "reviewer",
+      "title_pattern": "."
+    },
+    {
+      "handle": "gabsmolders",
+      "id": "UCYLHs-NR2le96KKqXofUOXg",
+      "name": "Gab Smolders",
+      "resolved": "2026-12-03",
+      "role": "playthrough"
+    },
+    {
+      "handle": "coryxkenshin",
+      "id": "UCiYcA0gJzg855iSKMrX3oHg",
+      "name": "CoryxKenshin",
+      "resolved": "2026-12-03",
+      "role": "playthrough"
+    },
+    {
+      "handle": "jacksepticeye",
+      "id": "UCYzPXprvl5Y-Sf0g4vX-m6g",
+      "name": "jacksepticeye",
+      "resolved": "2026-12-03",
+      "role": "playthrough"
+    },
+    {
+      "handle": "nemesislacroix",
+      "id": "UC-2rqtDXf3rPG_S8AqvWhCA",
+      "name": "Nemesis",
+      "resolved": "2026-12-03",
+      "role": "playthrough"
+    },
+    {
+      "handle": "agirlandagame",
+      "id": "UCyyeZSHERu1QUzNvxXIh9Aw",
+      "name": "AGirlAndAGame",
+      "resolved": "2026-12-03",
+      "role": "playthrough"
+    },
+    {
+      "handle": "marzz",
+      "id": "UC4oo36VSTk5fH6YJSICEDMA",
+      "name": "Marz",
+      "resolved": "2026-12-03",
+      "role": "playthrough"
+    },
+    {
+      "handle": "fandomgames",
+      "id": "UCf6J9yokPS0ys456jvjLBGQ",
+      "name": "Honest Game Trailers",
+      "resolved": "2026-12-03",
+      "role": "spoiler",
+      "title_pattern": "honest game trailers"
+    },
+    {
+      "handle": "jakebaldino",
+      "id": "UC7s6t5KCNwRkb7U_3-E1Tpw",
+      "name": "Jake Baldino",
+      "resolved": "2026-12-03",
+      "role": "discussion"
+    },
+    {
+      "handle": "gamelinked",
+      "name": "GameLinked",
+      "role": "news"
+    },
+    {
+      "handle": "spawnwave",
+      "name": "Spawn Wave",
+      "role": "news",
+      "title_pattern": "news wave"
+    }
+  ],
+  "format": 1
 }
