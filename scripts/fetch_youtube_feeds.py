@@ -101,6 +101,7 @@ PLAYLIST_CHANNELS_PER_RUN = 40   # channels whose playlists are (re)read per run
 MAX_PLAYLISTS = 200          # per channel
 BACKLOG_DAYS = 60           # a playthrough playlist brings in its earlier parts only if it had an upload this recently
 TAG_CHECKS_PER_RUN = 200     # unsure videos whose tags are read per run (50 per API call)
+NEWS_GAMES = 8               # at most this many games listed as mentioned by one news video
 HASHTAG = re.compile(r"#([^\s#]{2,60})")
 MAX_ITEMS = 500              # per playlist
 PLAYLIST_ROLES = ("official", "playthrough", "discussion")   # channels whose playlists are read
@@ -108,7 +109,7 @@ STRONG = ("exact", "series", "playlist", "tags")   # matches DropSlate may show
 SHRINK_GUARD = 0.9           # never write a pool with fewer than 90 % of the stored videos (R11)
 CHANNEL_ID = re.compile(r"^UC[0-9A-Za-z_-]{22}$")
 VIDEO_ID = re.compile(r"^[0-9A-Za-z_-]{11}$")
-ROLES = ("official", "ign", "reviewer", "playthrough", "spoiler", "discussion")
+ROLES = ("official", "ign", "reviewer", "playthrough", "spoiler", "discussion", "news")
 ATOM = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
 
@@ -327,6 +328,11 @@ def classify(role: str, title: str, pattern: re.Pattern | None = None) -> str | 
         return "playthrough" if pattern is None or pattern.search(title) else None
     if role == "discussion":
         return "discussion" if pattern is None or pattern.search(title) else None
+    # C145 (Vic, 6 Dec 2026): gaming news round-ups. A whole channel can be news (GameLinked), or only
+    # the videos whose title matches a pattern ("news wave" for Spawn Wave), the same way gameranx's
+    # "before you buy" already works.
+    if role == "news":
+        return "news" if pattern is None or pattern.search(title) else None
     return None
 
 
@@ -505,8 +511,9 @@ def tag_index(index: dict[str, set[str]]) -> dict[str, set[str]]:
     return squeezed
 
 
-def game_from_tags(tags: list[str], squeezed: dict[str, set[str]], known: set[str]) -> str | None:
-    """The one game the uploader's tags and hashtags name, or None (none, or several different games)."""
+def games_from_tags(tags: list[str], squeezed: dict[str, set[str]], known: set[str]) -> set[str]:
+    """Every game the uploader's own tags and hashtags name. A tag matching several games counts only
+    when exactly one of them is well known, so "resident evil" does not pull in a dozen items."""
     found: set[str] = set()
     for tag in tags:
         games = squeezed.get(fold(tag).replace(" ", "")) or set()
@@ -515,14 +522,21 @@ def game_from_tags(tags: list[str], squeezed: dict[str, set[str]], known: set[st
             found |= games
         elif len(famous) == 1:
             found |= famous
+    return found
+
+
+def game_from_tags(tags: list[str], squeezed: dict[str, set[str]], known: set[str]) -> str | None:
+    """The one game the uploader's tags and hashtags name, or None (none, or several different games)."""
+    found = games_from_tags(tags, squeezed, known)
     return next(iter(found)) if len(found) == 1 else None
 
 
 def match_by_tags(pool: dict, api, index, known, games, today: str, limit: int = TAG_CHECKS_PER_RUN) -> list[str]:
     """Unsure videos not asked before get their tags and description hashtags read once; one game -> "tags"."""
-    due = sorted((v for v, e in pool.items() if e.get("match") == "unsure" and not e.get("tags_checked")),
+    due = sorted((v for v, e in pool.items()
+                  if e.get("match") in ("unsure", "news") and not e.get("tags_checked")),
                  key=lambda v: (pool[v].get("first_seen", ""), v))[:limit]
-    squeezed, matched, failed = tag_index(index), 0, 0
+    squeezed, matched, failed, mentioned = tag_index(index), 0, 0, 0
     for start in range(0, len(due), 50):
         batch = due[start:start + 50]
         try:
@@ -536,6 +550,14 @@ def match_by_tags(pool: dict, api, index, known, games, today: str, limit: int =
                 continue
             tags = [t for t in snippet.get("tags") or [] if isinstance(t, str)]
             tags += HASHTAG.findall(str(snippet.get("description") or ""))
+            if pool[video].get("match") == "news":
+                # A rough list of what the round-up talks about, from the uploader's own words. Never a
+                # claim that the video is about those games, and it never gives a news item one game.
+                named = sorted(g for g in games_from_tags(tags, squeezed, known) if g in games)[:NEWS_GAMES]
+                if named:
+                    pool[video]["games"] = named
+                    mentioned += 1
+                continue
             game = game_from_tags(tags, squeezed, known)
             if game in games:
                 pool[video].update(game=game, match="tags")
@@ -544,6 +566,8 @@ def match_by_tags(pool: dict, api, index, known, games, today: str, limit: int =
         for video in batch:
             pool[video]["tags_checked"] = today
     lines = [f"Tags: {len(due) - failed} waiting videos asked, {matched} matched to one game by their tags or hashtags."]
+    if mentioned:
+        lines.append(f"News: {mentioned} news videos list the games their tags mention.")
     if failed:
         lines.append(f"Warning: the tags of {failed} videos could not be read; asked again next run.")
     return lines
@@ -614,6 +638,11 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
     kind = classify(role, video["title"], channel.get("pattern"))
     if kind is None:
         return None
+    if role == "news":
+        # A news round-up names many games or none, so it is never matched to one. It is kept with no
+        # game at all; the tags step below adds the games it mentions, as a rough list (Vic, 6 Dec 2026).
+        return {"channel": channel["id"], "role": role, "kind": kind, "published": video["published"],
+                "match": "news", "first_seen": today}
     game, candidates = match_game(video["title"], index, known, parts_allowed=role == "playthrough")
     by_playlist = None
     if game is None and listed and listed.get(video["id"]) in games:
@@ -794,7 +823,7 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
             if old.get("match") in STRONG and entry.get("match") == "unsure":
                 continue
             kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked",
-                                        "short", "short_checked") if k in old}
+                                        "short", "short_checked", "games") if k in old}
             entry = {**entry, **kept}
         pool[video] = entry
     limit = (today - dt.timedelta(days=UNSURE_DAYS)).isoformat()
