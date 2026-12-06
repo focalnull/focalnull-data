@@ -81,6 +81,10 @@ LABELS = ROOT / "sources" / "wikidata-details" / "labels.json"
 PAGEVIEWS = ROOT / "sources" / "wikipedia-pageviews" / "pageviews.json"
 FOLDER = ROOT / "sources" / "youtube-feeds"
 CHANNELS = FOLDER / "channels.json"
+# The keys read_channels() derives from a channels.json row. They hold compiled patterns, which are not JSON,
+# so they are dropped before the rows are saved back (L154, 6 Dec 2026). The compiled rules live under
+# "compiled_rules" and never under "rules", so the write-back cannot replace the hand-written list with them.
+DERIVED_CHANNEL_KEYS = ("pattern", "exclude", "compiled_rules")
 OUT = FOLDER / "videos.json"
 
 FEED = "https://www.youtube.com/feeds/videos.xml?channel_id={id}"
@@ -350,14 +354,15 @@ def choose_role(channel: dict, title: str) -> tuple[str, str] | None:
     kept. A channel used to allow one `role` and one `title_pattern`; HollowPoiint needs two roles from one
     channel (playthroughs and game discussions) and an exclude for his trailer reactions.
 
-    `exclude_pattern` is checked first and drops the upload outright. Then the ordered `rules` are walked and
+    `exclude_pattern` is checked first and drops the upload outright. Then the ordered rules (compiled by
+    read_channels() into `compiled_rules`, leaving the source `rules` untouched) are walked and
     the first one whose own pattern matches wins (a rule with no pattern always matches, so it is the
     catch-all and goes last). With no `rules`, the entry's own `role` and `title_pattern` decide, exactly as
     before — every other channel is untouched.
     """
     if channel.get("exclude") is not None and channel["exclude"].search(title):
         return None
-    for rule in channel.get("rules") or []:
+    for rule in channel.get("compiled_rules") or []:
         pattern = rule.get("pattern")
         if pattern is not None and not pattern.search(title):
             continue
@@ -445,8 +450,17 @@ def read_channels(path: Path = CHANNELS) -> list[dict]:
                 raise SystemExit(f"channels.json: {name}: only the last rule may have no title_pattern")
             if not any(r["role"] == row["role"] for r in compiled_rules):
                 raise SystemExit(f"channels.json: {name}: one rule must use the channel's own role {row['role']!r}")
-        channels.append({**row, "pattern": compiled, "exclude": excluded, "rules": compiled_rules or None})
+        channels.append({**row, "pattern": compiled, "exclude": excluded,
+                         "compiled_rules": compiled_rules or None})
     return channels
+
+
+def channel_rows_for_file(channels: list[dict]) -> list[dict]:
+    """The channel rows as they are saved back to channels.json: the source fields only, so a row read and
+    written again is unchanged apart from the id and date the run resolved. read_channels() derives compiled
+    patterns, and dropping them here rather than at the call site means a newly derived key cannot be
+    forgotten there — which is exactly how the feed job broke on 6 Dec 2026 (L154)."""
+    return [{k: v for k, v in c.items() if k not in DERIVED_CHANNEL_KEYS} for c in channels]
 
 
 def official_channels(labels, games: dict[str, dict]) -> dict[str, list[str]]:
@@ -1081,8 +1095,7 @@ def main(argv=None) -> int:
             if json.dumps(cache, sort_keys=True) != before_cache:
                 write_json(PLAYLISTS, {"format": 1, "channels": cache})
             if any(c.get("resolved") == now.date().isoformat() for c in channels):
-                rows = [{k: v for k, v in c.items() if k != "pattern"} for c in channels]
-                write_json(CHANNELS, {"format": 1, "channels": rows})
+                write_json(CHANNELS, {"format": 1, "channels": channel_rows_for_file(channels)})
             saved = "saved" if pool != stored else "no change"
     text = f"## Video pool ({saved})\n\n" + "\n".join(f"- {line}" for line in lines) + "\n"
     print(text)

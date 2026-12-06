@@ -644,13 +644,53 @@ class MultiRoleChannel(unittest.TestCase):
         for channel in f.read_channels():
             if channel["name"] == "HollowPoiint":
                 continue
-            self.assertIsNone(channel["rules"], channel["name"])
+            self.assertIsNone(channel["compiled_rules"], channel["name"])
             self.assertIsNone(channel["exclude"], channel["name"])
             # Same answer as the old single-role path.
             for title in ("Official Launch Trailer", "Before You Buy", "News Wave", "Part 3"):
                 kind = f.classify(channel["role"], title, channel.get("pattern"))
                 chosen = f.choose_role(channel, title)
                 self.assertEqual(chosen, (channel["role"], kind) if kind else None, channel["name"])
+
+
+class ChannelWriteBack(unittest.TestCase):
+    """L154 (6 Dec 2026): read_channels() derives compiled patterns, and the run saves the channel rows back
+    to channels.json whenever it resolved a handle that day. That path had never run until HollowPoiint was
+    added, and it died on `TypeError: Object of type Pattern is not JSON serializable`. These tests walk the
+    real write-back, not a copy of it."""
+
+    def rows(self):
+        return f.channel_rows_for_file(f.read_channels())
+
+    def source(self):
+        return json.loads(f.CHANNELS.read_text(encoding="utf-8"))["channels"]
+
+    def test_the_rows_saved_back_are_json(self):
+        # The exact call the run makes on a day it resolved a channel.
+        json.dumps({"format": 1, "channels": self.rows()}, ensure_ascii=False, indent=1, sort_keys=True)
+
+    def test_a_row_read_and_saved_again_is_unchanged(self):
+        # No derived key survives, and no source field is dropped — saving must not edit the file's meaning.
+        self.assertEqual(self.rows(), self.source())
+
+    def test_a_hand_written_rules_list_is_never_replaced_by_the_compiled_one(self):
+        source = {c["name"]: c for c in self.source()}
+        checked = 0
+        for row in self.rows():
+            if "rules" not in row:
+                continue
+            checked += 1
+            self.assertEqual(row["rules"], source[row["name"]]["rules"], row["name"])
+            for rule in row["rules"]:
+                self.assertNotIn("pattern", rule, row["name"])
+                self.assertIsInstance(rule.get("title_pattern", ""), str, row["name"])
+        self.assertTrue(checked, "no channel carries a rules list, so this test proves nothing")
+
+    def test_every_derived_key_is_named_in_the_constant(self):
+        # A key derived in future is stripped only if it is added to DERIVED_CHANNEL_KEYS.
+        source_keys = {k for row in self.source() for k in row}
+        derived = {k for c in f.read_channels() for k in c} - source_keys
+        self.assertEqual(derived, set(f.DERIVED_CHANNEL_KEYS) - source_keys)
 
 
 if __name__ == "__main__":
