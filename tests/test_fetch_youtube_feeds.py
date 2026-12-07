@@ -774,3 +774,108 @@ class ResetOldTagMatchesTests(unittest.TestCase):
         f.reset_old_tag_matches(pool)
         pool["v1"].update(match="tags", game="Q1", tags_rule=f.TAGS_RULE)
         self.assertEqual(f.reset_old_tag_matches(pool), 0)
+
+
+class ChannelNames(unittest.TestCase):
+    """C161 (7 Dec 2026): DropSlate threw away 45 of the 7 Dec hub's 432 videos — 37 of the 40 official
+    trailers and every soundtrack, clip and behind-the-scenes — because it could not name the channel.
+    The Atom feed already answered with the name on every run and read_feed() dropped it."""
+
+    def pages(self, table):
+        def get(url):
+            for key, value in table.items():
+                if key in url:
+                    if isinstance(value, Exception):
+                        raise value
+                    return value
+            raise LookupError("404")
+        return get
+
+    def run_with(self, table, names, channels=None, official=None, stored=None):
+        get = self.pages(table)
+        pool, _, lines = f.run(channels if channels is not None else [],
+                               official if official is not None else {STUDIO: ["Q900"]},
+                               GAMES, INDEX, KNOWN, stored or {}, NOW,
+                               get=get, check=None, shorts=None, names=names)
+        return pool, lines
+
+    def test_a_discovered_studio_channel_is_named_from_its_own_feed(self):
+        names = {}
+        pool, lines = self.run_with(
+            {f"channel_id={STUDIO}": feed("Supergiant Games",
+                                          [("sup00000001", "Hades II - Launch Trailer", "2026-11-30")])},
+            names)
+        self.assertEqual(names, {STUDIO: "Supergiant Games"})
+        self.assertEqual(pool["sup00000001"]["channel"], STUDIO)
+        self.assertIn("Channel names: 1 known (1 new).", lines)
+
+    def test_a_hand_picked_channel_with_the_wrong_feed_name_is_never_recorded(self):
+        # The HollowPoiint failure (L157): he renamed himself and the guard skipped him every run. The
+        # name must not be learned from the feed here, or the warning would be silently papered over.
+        names = {}
+        _, lines = self.run_with(
+            {f"channel_id={IGN}": feed("Some Other Channel",
+                                       [("ign00000001", "Hades II - Official Trailer", "2026-12-02")])},
+            names, channels=[{"id": IGN, "name": "IGN", "role": "ign"}], official={})
+        self.assertEqual(names, {})
+        self.assertTrue(any(line.startswith("Warning:") and "Some Other Channel" in line for line in lines))
+
+    def test_a_hand_picked_channel_whose_name_matches_is_recorded(self):
+        names = {}
+        self.run_with({f"channel_id={IGN}": feed("IGN", [("ign00000001", "Hades II - Official Trailer",
+                                                          "2026-12-02")])},
+                      names, channels=[{"id": IGN, "name": "IGN", "role": "ign"}], official={})
+        self.assertEqual(names, {IGN: "IGN"})
+
+    def test_a_renamed_channel_gets_its_new_name_and_the_line_says_so(self):
+        names = {STUDIO: "Supergiant"}
+        _, lines = self.run_with(
+            {f"channel_id={STUDIO}": feed("Supergiant Games",
+                                          [("sup00000001", "Hades II - Launch Trailer", "2026-11-30")])},
+            names)
+        self.assertEqual(names, {STUDIO: "Supergiant Games"})
+        self.assertIn("Channel names: 1 known (1 changed).", lines)
+
+    def test_a_channel_we_no_longer_follow_is_forgotten_but_an_unread_one_is_kept(self):
+        gone, quiet = "UC" + "z" * 22, "UC" + "q" * 22
+        names = {STUDIO: "Supergiant Games", gone: "Dropped Studio", quiet: "Quiet Studio"}
+        # `quiet` is still a studio channel but its feed fails this run; `gone` is in neither list.
+        _, lines = self.run_with(
+            {f"channel_id={STUDIO}": feed("Supergiant Games", []),
+             f"channel_id={quiet}": f.Transient("HTTP 503")},
+            names, official={STUDIO: ["Q900"], quiet: ["Q901"]})
+        self.assertEqual(names, {STUDIO: "Supergiant Games", quiet: "Quiet Studio"})
+        self.assertIn("Channel names: 2 known (1 no longer followed).", lines)
+
+    def test_a_name_is_cut_to_the_stored_limit_and_stripped(self):
+        names = {}
+        self.run_with({f"channel_id={STUDIO}": feed("  " + "N" * 200 + "  ", [])}, names)
+        self.assertEqual(names[STUDIO], "N" * f.MAX_NAME)
+
+    def test_a_feed_with_no_name_records_nothing_and_does_not_lose_the_old_one(self):
+        blank = feed("Supergiant Games", []).replace("<author><name>Supergiant Games</name>",
+                                                     "<author><name></name>")
+        names = {STUDIO: "Supergiant Games"}
+        self.run_with({f"channel_id={STUDIO}": blank}, names)
+        self.assertEqual(names, {STUDIO: "Supergiant Games"})
+
+    def test_the_run_still_works_with_no_name_map_at_all(self):
+        # A missing or unreadable channel-names.json must cost the names and nothing else (L30).
+        get = self.pages({f"channel_id={STUDIO}": feed("Supergiant Games",
+                                                       [("sup00000001", "Hades II - Launch Trailer",
+                                                         "2026-11-30")])})
+        pool, _, lines = f.run([], {STUDIO: ["Q900"]}, GAMES, INDEX, KNOWN, {}, NOW,
+                               get=get, check=None, shorts=None)
+        self.assertIn("sup00000001", pool)
+        self.assertIn("Channel names: 1 known (1 new).", lines)
+
+    def test_the_committed_name_file_is_valid_if_it_exists(self):
+        if not f.NAMES.exists():
+            self.skipTest("channel-names.json is written by the first run after this merge")
+        data = json.loads(f.NAMES.read_text(encoding="utf-8"))
+        self.assertEqual(data["format"], 1)
+        for channel, name in data["channels"].items():
+            self.assertRegex(channel, f.CHANNEL_ID)
+            self.assertIsInstance(name, str)
+            self.assertTrue(name.strip())
+            self.assertLessEqual(len(name), f.MAX_NAME)
