@@ -99,11 +99,11 @@
    "title_pattern": "news wave"
   },
   {
+   "exclude_pattern": "reaction|reacts|reacting",
    "handle": "hollowpoiint",
    "id": "UCmp5y07YIV6i2jPX4x82hVQ",
-   "name": "HollowPoiint",
+   "name": "Hollow",
    "role": "playthrough",
-   "exclude_pattern": "reaction|reacts|reacting",
    "rules": [
     {
      "role": "discussion",
