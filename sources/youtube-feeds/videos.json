@@ -1785,6 +1785,19 @@
    "short": false,
    "short_checked": "2026-12-06"
   },
+  "HHDDhWk206g": {
+   "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
+   "checked": "2026-12-07",
+   "first_seen": "2026-12-07",
+   "kind": "news",
+   "match": "news",
+   "playable": true,
+   "published": "2026-12-07",
+   "role": "news",
+   "short": false,
+   "short_checked": "2026-12-07",
+   "tags_checked": "2026-12-07"
+  },
   "HHGjjV0OLGI": {
    "channel": "UCSP5bAmRzaAXPcxnJablgYw",
    "checked": "2026-12-06",
@@ -4986,6 +4999,23 @@
    "tags_checked": "2026-12-07",
    "tags_rule": 2
   },
+  "l6ZeZxSKDM0": {
+   "candidates": [
+    "Q137363888"
+   ],
+   "channel": "UCKy1dAqELo0zrOtPkf0eTMw",
+   "checked": "2026-12-07",
+   "first_seen": "2026-12-07",
+   "kind": "trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-07",
+   "role": "ign",
+   "short": false,
+   "short_checked": "2026-12-07",
+   "tags_checked": "2026-12-07",
+   "via": "IGN"
+  },
   "lgcXFEb-p7c": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
    "checked": "2026-12-03",
@@ -5807,6 +5837,24 @@
    "short": false,
    "short_checked": "2026-12-06",
    "studio": true
+  },
+  "v56OOxJrKNI": {
+   "candidates": [
+    "Q795399",
+    "Q118645622"
+   ],
+   "channel": "UCKy1dAqELo0zrOtPkf0eTMw",
+   "checked": "2026-12-07",
+   "first_seen": "2026-12-07",
+   "kind": "trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-07",
+   "role": "ign",
+   "short": false,
+   "short_checked": "2026-12-07",
+   "tags_checked": "2026-12-07",
+   "via": "IGN"
   },
   "vFn-9WbYPWw": {
    "channel": "UCnh0ZgQvKkbjGV5xHe6xbfQ",
