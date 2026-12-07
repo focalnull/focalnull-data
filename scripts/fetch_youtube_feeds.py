@@ -86,6 +86,18 @@ CHANNELS = FOLDER / "channels.json"
 # "compiled_rules" and never under "rules", so the write-back cannot replace the hand-written list with them.
 DERIVED_CHANNEL_KEYS = ("pattern", "exclude", "compiled_rules")
 OUT = FOLDER / "videos.json"
+# C161 (7 Dec 2026): DropSlate's card has to name the channel (B101), so a video whose channel it cannot
+# name is thrown away — 45 of the 7 Dec hub's 432, among them 37 of the 40 official trailers and every
+# soundtrack, clip and behind-the-scenes. channels.json names only Vic's 15 hand-picked channels, while
+# the exact and playlist steps collect from the studios' own channels (21 of the 84 in labels.json had a
+# video in the pool on 7 Dec). parse_feed() already returns each channel's own Atom title on every run
+# and read_feed() used it only to warn about a rename, so the name is free: no API key, no quota, and it
+# covers every channel whose feed is read. Kept in its own file rather than as a field on a
+# playlists.json channel, because refresh_playlists() replaces that whole entry (cache[channel] = {...})
+# and would wipe it — the L154 shape. Keyed on the channel ID; the name is a refreshed label, never a
+# key (L157), and never recorded for a hand-picked channel whose feed name does not match channels.json.
+NAMES = FOLDER / "channel-names.json"
+MAX_NAME = 80                # a channel name is stored cut to this, the same limit DropSlate shows
 
 FEED = "https://www.youtube.com/feeds/videos.xml?channel_id={id}"
 PAGE = "https://www.youtube.com/@{handle}"
@@ -967,11 +979,14 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
 
 def run(channels: list[dict], official: dict[str, list[str]], games, index, known, stored: dict,
         now: dt.datetime, get=http_get, check=check_playable, playlists: dict | None = None,
-        api=None, shorts=check_shorts) -> tuple[dict, list[dict], list[str]]:
+        api=None, shorts=check_shorts, names: dict | None = None) -> tuple[dict, list[dict], list[str]]:
     """(new pool, channels with any newly resolved id, summary lines). `playlists` = the stored playlist
-    cache (updated in place); `api` = an API caller, None without a key (the playlist step is skipped)."""
+    cache (updated in place); `api` = an API caller, None without a key (the playlist step is skipped);
+    `names` = the stored channel-name map (updated in place, C161)."""
     today, lines, fresh = now.date().isoformat(), [], {}
     cache = playlists if playlists is not None else {}
+    found_names = names if names is not None else {}
+    named = renamed = 0
     roles = {c["id"]: c["role"] for c in channels if c.get("id")}
     roles.update({cid: "official" for cid in official if cid not in roles})
     playlist_lines = []
@@ -999,7 +1014,7 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         return text
 
     def read_feed(channel: dict) -> list[dict] | None:
-        nonlocal read, failed
+        nonlocal read, failed, named, renamed
         try:
             name, videos = parse_feed(get_counted(FEED.format(id=channel["id"])))
         except LookupError:
@@ -1016,6 +1031,18 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
             failed += 1
             return None
         read += 1
+        # C161: the feed's own channel title, recorded only now that the feed has been accepted — a
+        # hand-picked channel whose name does not match returned above, so a rename can never be
+        # papered over here (L157). It is the only free source that reaches a channel with no public
+        # playlists, and the one the playlists and videos API calls both miss.
+        if isinstance(name, str) and name.strip():
+            label = name.strip()[:MAX_NAME]
+            was = found_names.get(channel["id"])
+            if was is None:
+                named += 1
+            elif was != label:
+                renamed += 1
+            found_names[channel["id"]] = label
         return videos
 
     # 1. hand-picked channels, every run
@@ -1089,6 +1116,19 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     lines.insert(1, f"New videos: {len(new)} ({exact} matched to one game, {len(new) - exact} waiting for Vic). "
                     f"Pool: {len(pool)} videos.")
     lines.extend(playlist_lines)
+    # C161: forget the name of a channel we no longer follow at all. This is a positive answer ("not in
+    # channels.json and not in labels.json"), never a failed or deferred check, so it cannot delete on a
+    # bad day the way the studio logos did (L140); a tracked channel whose feed was not read this run
+    # keeps the name it had.
+    tracked = picked | set(official)
+    dropped = [c for c in found_names if c not in tracked]
+    for channel in dropped:
+        del found_names[channel]
+    name_line = f"Channel names: {len(found_names)} known"
+    extra = [f"{named} new" if named else "", f"{renamed} changed" if renamed else "",
+             f"{len(dropped)} no longer followed" if dropped else ""]
+    extra = [part for part in extra if part]
+    lines.append(name_line + (f" ({', '.join(extra)})." if extra else "."))
     if not ids:
         lines.append("Studio channels: none yet (labels.json gains them with the Sunday details run).")
     if cycle * SLOT_HOURS > MAX_CYCLE_HOURS:
@@ -1140,10 +1180,18 @@ def main(argv=None) -> int:
     stored_lists = read_json(PLAYLISTS, "Video pool playlists") if PLAYLISTS.exists() else None
     cache = dict(stored_lists.get("channels") or {}) if isinstance(stored_lists, dict) else {}
     before_cache = json.dumps(cache, sort_keys=True)
+    # C161: a missing or unreadable name file only costs the extra names, never the run — the same rule
+    # the pool itself follows (L30). Only well-formed entries are carried over, so one bad line cannot
+    # put a number or a list where DropSlate expects a channel's name.
+    stored_names = read_json(NAMES, "Video pool channel names") if NAMES.exists() else None
+    name_map = stored_names.get("channels") if isinstance(stored_names, dict) else None
+    names = {c: n.strip()[:MAX_NAME] for c, n in (name_map or {}).items()
+             if CHANNEL_ID.match(str(c)) and isinstance(n, str) and n.strip()} if isinstance(name_map, dict) else {}
+    before_names = json.dumps(names, sort_keys=True)
     key = os.environ.get("YOUTUBE_API_KEY", "").strip()
     api = (lambda endpoint, params: api_get(endpoint, params, key)) if key else None
     pool, channels, lines = run(channels, official_channels(labels, games), games, build_index(games), known,
-                                stored, now, playlists=cache, api=api)
+                                stored, now, playlists=cache, api=api, names=names)
     saved = "nothing saved (dry run)"
     if not args.dry_run:
         # Old playlist parts taken out on purpose (the clean-up above) don't count as shrinking.
@@ -1158,6 +1206,8 @@ def main(argv=None) -> int:
                 write_json(OUT, {"format": 1, "as_of": now.date().isoformat(), "videos": pool})
             if json.dumps(cache, sort_keys=True) != before_cache:
                 write_json(PLAYLISTS, {"format": 1, "channels": cache})
+            if json.dumps(names, sort_keys=True) != before_names:
+                write_json(NAMES, {"format": 1, "as_of": now.date().isoformat(), "channels": names})
             if any(c.get("resolved") == now.date().isoformat() for c in channels):
                 write_json(CHANNELS, {"format": 1, "channels": channel_rows_for_file(channels)})
             saved = "saved" if pool != stored else "no change"
