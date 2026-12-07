@@ -577,7 +577,7 @@ class MultiRoleChannel(unittest.TestCase):
 
     def compiled(self):
         """The committed HollowPoiint entry, compiled by the real loader."""
-        return next(c for c in f.read_channels() if c["name"] == "HollowPoiint")
+        return next(c for c in f.read_channels() if c.get("handle") == "hollowpoiint")
 
     def test_the_committed_entry_splits_his_uploads_three_ways(self):
         channel = self.compiled()
@@ -642,7 +642,7 @@ class MultiRoleChannel(unittest.TestCase):
 
     def test_every_other_channel_is_untouched(self):
         for channel in f.read_channels():
-            if channel["name"] == "HollowPoiint":
+            if channel.get("handle") == "hollowpoiint":
                 continue
             self.assertIsNone(channel["compiled_rules"], channel["name"])
             self.assertIsNone(channel["exclude"], channel["name"])
