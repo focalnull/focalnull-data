@@ -695,3 +695,82 @@ class ChannelWriteBack(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TagMatchGuardTests(unittest.TestCase):
+    """C157 / L161: a franchise hashtag must not overturn a refusal the title matcher already made.
+
+    The real case: IGN's "Final Fantasy 14 - Official Evercold Benchmark Trailer" was left unsure on
+    purpose -- the bare "14" after "final fantasy" means a different game -- and was then matched to
+    Final Fantasy (1987, Q1415970) on the single hashtag "Final Fantasy", because the first game of a
+    series carries the series' name.
+    """
+
+    def setUp(self):
+        # Q1415970 = Final Fantasy (1987); Q1417 = a game whose name is not in the title at all.
+        self.index = {
+            "final fantasy": {"Q1415970"},
+            "final fantasy xiv": {"Q1414444"},
+            "evercold": {"Q1417"},
+        }
+
+    def test_the_real_final_fantasy_case_is_refused(self):
+        title = "Final Fantasy 14 - Official Evercold Benchmark Trailer"
+        self.assertFalse(f.tag_match_allowed(title, "Q1415970", self.index))
+
+    def test_the_title_matcher_really_does_refuse_that_title(self):
+        # The guard is only worth anything because this is a refusal, not an oversight.
+        self.assertFalse(f.names_only_the_game(f.fold(title := "Final Fantasy 14 Official Trailer"), "final fantasy", False))
+        self.assertTrue(title)
+
+    def test_roman_numerals_are_refused_too(self):
+        self.assertFalse(f.tag_match_allowed("Final Fantasy XIV - Official Trailer", "Q1415970", self.index))
+
+    def test_a_tag_still_fills_a_gap_when_the_name_is_not_in_the_title(self):
+        # This is the whole point of the tags step and must keep working.
+        self.assertTrue(f.tag_match_allowed("EVERCOLD Benchmark - Official Trailer", "Q1414444", self.index))
+
+    def test_a_plain_title_naming_only_the_game_is_still_allowed(self):
+        self.assertTrue(f.tag_match_allowed("Final Fantasy - Official Trailer", "Q1415970", self.index))
+
+    def test_a_missing_title_never_blocks_a_match(self):
+        self.assertTrue(f.tag_match_allowed("", "Q1415970", self.index))
+
+    def test_title_contains_name_matches_whole_words_only(self):
+        self.assertTrue(f.title_contains_name("Final Fantasy 14 trailer", "final fantasy"))
+        self.assertFalse(f.title_contains_name("Finality Fantasying trailer", "final fantasy"))
+
+    def test_names_of_game_finds_every_name_the_index_knows(self):
+        self.assertEqual(f.names_of_game(self.index, "Q1415970"), ["final fantasy"])
+
+
+class ResetOldTagMatchesTests(unittest.TestCase):
+    """The matches made before the guard existed are asked again, once."""
+
+    def test_an_old_tag_match_goes_back_to_waiting(self):
+        pool = {"v1": {"match": "tags", "game": "Q1415970", "tags_checked": "2026-12-04"}}
+        self.assertEqual(f.reset_old_tag_matches(pool), 1)
+        self.assertEqual(pool["v1"]["match"], "unsure")
+        self.assertNotIn("game", pool["v1"])
+        self.assertNotIn("tags_checked", pool["v1"])
+
+    def test_a_match_made_under_the_new_rule_is_left_alone(self):
+        pool = {"v1": {"match": "tags", "game": "Q1", "tags_checked": "2026-12-08", "tags_rule": f.TAGS_RULE}}
+        self.assertEqual(f.reset_old_tag_matches(pool), 0)
+        self.assertEqual(pool["v1"]["match"], "tags")
+
+    def test_other_kinds_of_match_are_never_touched(self):
+        pool = {
+            "a": {"match": "exact", "game": "Q1"},
+            "b": {"match": "playlist", "game": "Q2"},
+            "c": {"match": "series", "game": "Q3"},
+            "d": {"match": "news"},
+        }
+        self.assertEqual(f.reset_old_tag_matches(pool), 0)
+        self.assertEqual([e.get("game") for e in pool.values()], ["Q1", "Q2", "Q3", None])
+
+    def test_it_runs_only_once(self):
+        pool = {"v1": {"match": "tags", "game": "Q1", "tags_checked": "2026-12-04"}}
+        f.reset_old_tag_matches(pool)
+        pool["v1"].update(match="tags", game="Q1", tags_rule=f.TAGS_RULE)
+        self.assertEqual(f.reset_old_tag_matches(pool), 0)

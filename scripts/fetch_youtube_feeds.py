@@ -114,6 +114,7 @@ PLAYLIST_CHANNELS_PER_RUN = 40   # channels whose playlists are (re)read per run
 MAX_PLAYLISTS = 200          # per channel
 BACKLOG_DAYS = 60           # a playthrough playlist brings in its earlier parts only if it had an upload this recently
 TAG_CHECKS_PER_RUN = 200     # unsure videos whose tags are read per run (50 per API call)
+TAGS_RULE = 2                # C157: tag matches made before this rule are asked again (see reset_old_tag_matches)
 NEWS_GAMES = 8               # at most this many games listed as mentioned by one news video
 HASHTAG = re.compile(r"#([^\s#]{2,60})")
 MAX_ITEMS = 500              # per playlist
@@ -600,10 +601,65 @@ def games_from_tags(tags: list[str], squeezed: dict[str, set[str]], known: set[s
     return found
 
 
+def title_contains_name(title: str, name: str) -> bool:
+    """True when the game's folded name appears in the title as whole words."""
+    words, wanted = fold(title).split(), name.split()
+    if not wanted:
+        return False
+    return any(words[i:i + len(wanted)] == wanted for i in range(len(words) - len(wanted) + 1))
+
+
+def names_of_game(index: dict[str, set[str]], game: str) -> list[str]:
+    """Every folded name the index knows for one game."""
+    return [name for name, games in index.items() if game in games]
+
+
+def tag_match_allowed(title: str, game: str, index: dict[str, set[str]]) -> bool:
+    """C157 / L161 (Vic, 7 Dec 2026): a tag may fill a gap the title left, but it must never reverse a
+    refusal the title matcher already made.
+
+    IGN's "Final Fantasy 14 - Official Evercold Benchmark Trailer" was left unsure on purpose:
+    names_only_the_game() saw the bare "14" after "final fantasy" and said, correctly, that this is a
+    different game. The tags step then matched it to Final Fantasy (1987) on the single franchise
+    hashtag "Final Fantasy", because the first game of a series carries the series' name -- and the
+    1987 game got a trailer for a game released 23 years later.
+
+    So: when the matched game's own name IS in the title and the rest of the title does not merely
+    describe the video, the title matcher has already said no, and a hashtag does not overturn it.
+    When the name is NOT in the title, the tag is adding something the title never had, which is the
+    whole point of the step, and it is allowed through as before.
+    """
+    if not title:
+        return True
+    for name in names_of_game(index, game):
+        if title_contains_name(title, name) and not names_only_the_game(title, name, False):
+            return False
+    return True
+
+
 def game_from_tags(tags: list[str], squeezed: dict[str, set[str]], known: set[str]) -> str | None:
     """The one game the uploader's tags and hashtags name, or None (none, or several different games)."""
     found = games_from_tags(tags, squeezed, known)
     return next(iter(found)) if len(found) == 1 else None
+
+
+def reset_old_tag_matches(pool: dict) -> int:
+    """C157, one off: every tag match made before the guard existed is asked again.
+
+    47 videos were matched on their tags alone, with nothing checking the tag against the title, so none
+    of them is trustworthy -- the Final Fantasy one was simply the one Vic happened to see. Each goes back
+    to "unsure" with its game removed and tags_checked cleared, so the next run asks its tags again under
+    the new rule. One videos.list call covers 50 of them, so the whole re-check costs about one unit of
+    API quota. Entries already carrying the current TAGS_RULE are left alone, so this runs once.
+    """
+    reset = 0
+    for entry in pool.values():
+        if entry.get("match") == "tags" and entry.get("tags_rule") != TAGS_RULE:
+            entry["match"] = "unsure"
+            entry.pop("game", None)
+            entry.pop("tags_checked", None)
+            reset += 1
+    return reset
 
 
 def match_by_tags(pool: dict, api, index, known, games, today: str, limit: int = TAG_CHECKS_PER_RUN) -> list[str]:
@@ -611,7 +667,7 @@ def match_by_tags(pool: dict, api, index, known, games, today: str, limit: int =
     due = sorted((v for v, e in pool.items()
                   if e.get("match") in ("unsure", "news") and not e.get("tags_checked")),
                  key=lambda v: (pool[v].get("first_seen", ""), v))[:limit]
-    squeezed, matched, failed, mentioned = tag_index(index), 0, 0, 0
+    squeezed, matched, failed, mentioned, refused = tag_index(index), 0, 0, 0, 0
     for start in range(0, len(due), 50):
         batch = due[start:start + 50]
         try:
@@ -634,13 +690,17 @@ def match_by_tags(pool: dict, api, index, known, games, today: str, limit: int =
                     mentioned += 1
                 continue
             game = game_from_tags(tags, squeezed, known)
-            if game in games:
-                pool[video].update(game=game, match="tags")
+            if game in games and tag_match_allowed(str(snippet.get("title") or ""), game, index):
+                pool[video].update(game=game, match="tags", tags_rule=TAGS_RULE)
                 pool[video].pop("candidates", None)
                 matched += 1
+            elif game in games:
+                refused += 1
         for video in batch:
             pool[video]["tags_checked"] = today
     lines = [f"Tags: {len(due) - failed} waiting videos asked, {matched} matched to one game by their tags or hashtags."]
+    if refused:
+        lines.append(f"Tags: {refused} tag matches refused because the title already said a different game (C157).")
     if mentioned:
         lines.append(f"News: {mentioned} news videos list the games their tags mention.")
     if failed:
@@ -1009,6 +1069,10 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     by_list, parts = apply_playlists(pool, cache, roles, games, today)
     if by_list or parts:
         playlist_lines.append(f"Playlists matched {by_list} waiting videos and brought in {parts} earlier playthrough parts.")
+    stale_tags = reset_old_tag_matches(pool)
+    if stale_tags:
+        playlist_lines.append(f"Tags: {stale_tags} matches made before the C157 rule were put back to "
+                              "waiting and will be asked again.")
     if api is not None:
         playlist_lines.extend(match_by_tags(pool, api, index, known, games, today))
     followed = follow_series(pool)
