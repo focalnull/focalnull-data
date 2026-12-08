@@ -77,6 +77,43 @@ BG3 = {
 }
 
 
+class SoundtrackTests(unittest.TestCase):
+    """C153 (Vic, 8 Dec 2026): a game's music, so an official soundtrack can be identified rather than
+    searched for. Both claims sit on the game entity the run already fetches, so they cost no request."""
+
+    def record(self, claims):
+        entity = {"id": "Q1", "lastrevid": 1, "modified": "2026-12-08T00:00:00Z",
+                  "claims": {"P31": [item("P31", "Q7889")], **claims}}
+        return d.game_record(entity, {"Q7889"}, set())
+
+    def test_the_composer_and_the_soundtrack_album_are_kept(self):
+        record = self.record({"P86": [item("P86", "Q573455")],
+                              "P406": [item("P406", "Q123456")]})
+        self.assertEqual(record["composers"], ["Q573455"])
+        self.assertEqual(record["soundtracks"], ["Q123456"])
+
+    def test_a_game_with_no_music_carries_neither_key(self):
+        record = self.record({})
+        self.assertNotIn("composers", record)
+        self.assertNotIn("soundtracks", record)
+
+    def test_both_are_resolved_to_names_so_the_album_can_be_shown(self):
+        # Without this, DropSlate would hold bare Q-IDs and have nothing to print.
+        self.assertIn("composers", d.ITEM_FIELDS)
+        self.assertIn("soundtracks", d.ITEM_FIELDS)
+        items, companies = d.referenced_items(
+            {"composers": ["Q573455"], "soundtracks": ["Q123456"]})
+        self.assertEqual(items, {"Q573455", "Q123456"})
+        # Neither is a company, so neither reaches the Commons-logo step.
+        self.assertEqual(companies, set())
+
+    def test_an_album_is_never_mistaken_for_a_linked_game(self):
+        # P406 deliberately stays out of RELATIONS: focalnull-web reads that field as links between
+        # games (series, based on, follows), and an album id there would be imported as a game.
+        self.assertNotIn("P406", d.RELATIONS)
+        self.assertNotIn("P86", d.RELATIONS)
+
+
 class DetailTests(unittest.TestCase):
     def setUp(self):
         self.record = d.game_record(BG3, {"Q7889"}, {"Q1066707"})
