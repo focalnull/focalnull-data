@@ -66,11 +66,16 @@ TRUTHY = {
     "P8084": "eshop",
     "P18": "commons_images",   # file names on Wikimedia Commons, for the Commons step (no image files here)
     "P154": "commons_logos",
+    # C153 (Vic, 8 Dec 2026): what a game's music actually is, so DropSlate can identify an official
+    # soundtrack instead of searching for one. Both are claims on the game entity this run already
+    # fetches, so they cost no extra Wikidata request.
+    "P86": "composers",        # who wrote the music
+    "P406": "soundtracks",     # the soundtrack album released for this game
 }
 # Links between games: every statement that isn't deprecated, with its series ordinal (P1545).
 RELATIONS = ("P179", "P155", "P156", "P144", "P747", "P629", "P4969")
 ITEM_FIELDS = ("instance_of", "platforms", "developers", "publishers", "genres", "series",
-               "game_modes", "engines", "pegi", "esrb")
+               "game_modes", "engines", "pegi", "esrb", "composers", "soundtracks")
 COMPANY_FIELDS = ("developers", "publishers")
 QID = re.compile(r"^Q[1-9][0-9]*$")
 
