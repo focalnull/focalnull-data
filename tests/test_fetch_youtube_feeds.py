@@ -879,3 +879,104 @@ class ChannelNames(unittest.TestCase):
             self.assertIsInstance(name, str)
             self.assertTrue(name.strip())
             self.assertLessEqual(len(name), f.MAX_NAME)
+
+
+def paging_api(pages_by_playlist, fail=()):
+    """A YouTube Data API stand-in that pages: {playlist: [[(id, title, day), ...], ...]} one list a page."""
+    calls = []
+
+    def api(endpoint, params):
+        calls.append((endpoint, dict(params)))
+        if endpoint in fail:
+            raise f.Transient("API answered with an error")
+        if endpoint == "playlists":
+            return {"items": []}
+        if endpoint == "playlistItems":
+            pages = pages_by_playlist.get(params["playlistId"], [])
+            at = int(params.get("pageToken") or 0)
+            rows = pages[at] if at < len(pages) else []
+            out = {"items": [{"contentDetails": {"videoId": vid, "videoPublishedAt": f"{day}T10:00:00Z"},
+                              "snippet": {"title": title, "position": n}}
+                             for n, (vid, title, day) in enumerate(rows)]}
+            if at + 1 < len(pages):
+                out["nextPageToken"] = str(at + 1)
+            return out
+        if endpoint == "videos":
+            return {"items": []}
+        raise AssertionError(endpoint)
+    api.calls = calls
+    return api
+
+
+class UploadsBackfillTests(unittest.TestCase):
+    """C164 (8 Dec 2026): the Atom feed stops at a channel's 15 newest uploads, so a channel's back
+    catalogue is reached through its uploads playlist, a few capped pages a run."""
+
+    CHANNELS = [{"id": GAB, "name": "Gab Smolders", "role": "playthrough"}]
+
+    def refresh(self, api, state, pages=2, per_run=4):
+        return f.refresh_uploads(state, self.CHANNELS, api, INDEX, KNOWN, GAMES, "2026-12-08",
+                                 per_run=per_run, pages=pages)
+
+    def test_the_uploads_playlist_is_the_channel_id_with_uu(self):
+        self.assertEqual(f.uploads_playlist(GAB), "UU" + GAB[2:])
+        self.assertEqual(f.uploads_playlist(GAB)[2:], GAB[2:], "only the prefix changes")
+        for bad in ("", "UUg", "PLhades00001", None):
+            with self.assertRaises(ValueError):
+                f.uploads_playlist(bad)
+
+    def test_the_backfill_is_capped_per_run_and_resumes_where_it_stopped(self):
+        uu = f.uploads_playlist(GAB)
+        api = paging_api({uu: [[("gab0000000a", "Hades", "2026-12-01")],
+                               [("gab0000000b", "Doom", "2026-11-01")],
+                               [("gab0000000c", "Halo", "2026-10-01")]]})
+        state = {}
+        found, lines = self.refresh(api, state, pages=2)
+        self.assertEqual(len(api.calls), 2, "the cap is two pages, not the whole catalogue")
+        self.assertEqual(state[GAB]["cursor"], "2", "the cursor is kept so the next run carries on")
+        self.assertFalse(state[GAB]["done"])
+        self.assertIn("gab0000000a", found)
+        self.assertTrue(any("1 channels read past the feed's 15" in line for line in lines))
+        self.assertTrue(any("1 still to go" in line for line in lines))
+
+        again = paging_api({uu: [[("gab0000000a", "Hades", "2026-12-01")],
+                                 [("gab0000000b", "Doom", "2026-11-01")],
+                                 [("gab0000000c", "Halo", "2026-10-01")]]})
+        found, lines = self.refresh(again, state, pages=2)
+        self.assertEqual(again.calls[0][1].get("pageToken"), "2", "it resumes, it does not start again")
+        self.assertEqual(len(again.calls), 1, "one page was left")
+        self.assertTrue(state[GAB]["done"])
+        self.assertEqual(state[GAB]["rounds"], 2)
+        self.assertIn("gab0000000c", found)
+        self.assertTrue(any("0 still to go" in line for line in lines))
+
+    def test_a_finished_channel_is_never_read_again(self):
+        state = {GAB: {"checked": "2026-12-01", "cursor": "", "done": True, "rounds": 3}}
+        api = paging_api({f.uploads_playlist(GAB): [[("gab0000000a", "Hades", "2026-12-01")]]})
+        found, lines = self.refresh(api, state)
+        self.assertEqual(api.calls, [], "the 3-hourly feed carries everything newer, so this costs nothing")
+        self.assertEqual(found, {})
+        self.assertTrue(any("0 channels read past the feed's 15" in line for line in lines))
+
+    def test_a_channel_that_fails_keeps_what_it_had_and_is_tried_again(self):
+        state = {GAB: {"checked": "2026-12-01", "cursor": "2", "done": False, "rounds": 1}}
+        api = paging_api({}, fail=("playlistItems",))
+        found, lines = self.refresh(api, state)
+        self.assertEqual(found, {})
+        self.assertEqual(state[GAB]["cursor"], "2", "the cursor survives a failure")
+        self.assertFalse(state[GAB]["done"], "a failure never counts as finished")
+        self.assertTrue(any(line.startswith("Warning: the uploads playlist of 1 channels") for line in lines))
+
+    def test_the_run_summary_states_the_quota_it_spent(self):
+        channels = [{"id": GAB, "name": "Gab Smolders", "role": "playthrough"}]
+        pages = {f"channel_id={GAB}": feed("Gab Smolders", [("gab00000002", "I CAN'T LOOK", "2026-12-02")])}
+        api = paging_api({f.uploads_playlist(GAB): [[("gab0000000a", "Hades", "2026-12-01")]]})
+        _, _, lines = f.run(channels, {}, GAMES, INDEX, KNOWN, {}, NOW,
+                            get=lambda url: next(t for k, t in pages.items() if k in url),
+                            check=None, shorts=None, playlists={}, api=api, uploads={})
+        quota = [line for line in lines if line.startswith("YouTube API:")]
+        self.assertEqual(len(quota), 1, "exactly one quota line, every run with a key")
+        self.assertRegex(quota[0], r"^YouTube API: \d+ units this run, about \d+ a day at \d+ runs - \d+% "
+                                   r"of the free 10,000 a day\.$")
+        self.assertFalse([line for line in lines if line.startswith("Warning: the YouTube API quota")],
+                         "a handful of units a run is nowhere near the free quota")

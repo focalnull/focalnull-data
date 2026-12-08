@@ -131,6 +131,19 @@ NEWS_GAMES = 8               # at most this many games listed as mentioned by on
 HASHTAG = re.compile(r"#([^\s#]{2,60})")
 MAX_ITEMS = 500              # per playlist
 PLAYLIST_ROLES = ("official", "playthrough", "discussion")   # channels whose playlists are read
+# C164 (8 Dec 2026): the Atom feed gives only a channel's newest 15 uploads, and refresh_playlists()
+# reaches past that solely through playlists whose title names exactly one game -- which reviewer and
+# spoiler channels do not have. Honest Game Trailers organises by season, and Jake Baldino is role
+# "discussion", already in PLAYLIST_ROLES, and was still stuck at exactly 15. Every channel does have an
+# uploads playlist, its ID being the channel's with UC swapped for UU, and playlistItems.list pages it
+# 50 at a time for one quota unit a page. The backfill is capped per run and resumable, and a channel
+# that has finished is never read again: the 3-hourly feed already carries everything newer.
+UPLOADS = FOLDER / "uploads.json"
+UPLOADS_CHANNELS_PER_RUN = 4   # channels backfilled per run
+UPLOADS_PAGES_PER_RUN = 4      # pages of 50 per channel per run: 4 units, up to 200 videos
+DAILY_QUOTA = 10_000           # the YouTube Data API free quota a day, shared by every step here
+RUNS_A_DAY = 24 // SLOT_HOURS  # used only to project this run's units over a day
+QUOTA_WARN_SHARE = 0.5         # warn when the projected daily use passes this share of DAILY_QUOTA
 STRONG = ("exact", "series", "playlist", "tags")   # matches DropSlate may show
 SHRINK_GUARD = 0.9           # never write a pool with fewer than 90 % of the stored videos (R11)
 CHANNEL_ID = re.compile(r"^UC[0-9A-Za-z_-]{22}$")
@@ -538,20 +551,34 @@ def channel_playlists(channel: str, api) -> list[tuple[str, str]]:
     return found[:MAX_PLAYLISTS]
 
 
+def uploads_playlist(channel: str) -> str:
+    """A channel's uploads playlist. Every channel has one and its ID is the channel's, UC swapped for UU."""
+    if not CHANNEL_ID.match(channel or ""):
+        raise ValueError(f"not a channel ID: {channel!r}")
+    return "UU" + channel[2:]
+
+
+def playlist_page(playlist: str, api, token: str | None = None) -> tuple[list[dict], str | None]:
+    """One page of a playlist (up to 50 videos, one quota unit) and the token for the next, None at the end."""
+    params = {"part": "snippet,contentDetails", "playlistId": playlist, "maxResults": 50,
+              **({"pageToken": token} if token else {})}
+    data = api("playlistItems", params)
+    found = []
+    for item in data.get("items") or []:
+        details, snippet = item.get("contentDetails") or {}, item.get("snippet") or {}
+        video, day = details.get("videoId"), str(details.get("videoPublishedAt") or "")
+        if isinstance(video, str) and VIDEO_ID.match(video) and re.match(r"^\d{4}-\d{2}-\d{2}T", day):
+            found.append({"id": video, "title": str(snippet.get("title") or ""), "published": day[:10],
+                          "position": snippet.get("position")})
+    return found, (data.get("nextPageToken") or None)
+
+
 def playlist_videos(playlist: str, api) -> list[dict]:
     """[{"id", "title", "published", "position"}] of a playlist's public videos, in playlist order."""
     found, token = [], None
     while len(found) < MAX_ITEMS:
-        params = {"part": "snippet,contentDetails", "playlistId": playlist, "maxResults": 50,
-                  **({"pageToken": token} if token else {})}
-        data = api("playlistItems", params)
-        for item in data.get("items") or []:
-            details, snippet = item.get("contentDetails") or {}, item.get("snippet") or {}
-            video, day = details.get("videoId"), str(details.get("videoPublishedAt") or "")
-            if isinstance(video, str) and VIDEO_ID.match(video) and re.match(r"^\d{4}-\d{2}-\d{2}T", day):
-                found.append({"id": video, "title": str(snippet.get("title") or ""), "published": day[:10],
-                              "position": snippet.get("position")})
-        token = data.get("nextPageToken")
+        page, token = playlist_page(playlist, api, token)
+        found.extend(page)
         if not token:
             break
     return found[:MAX_ITEMS]
@@ -589,6 +616,52 @@ def refresh_playlists(cache: dict, channels: list[str], api, index, known, today
     if failed:
         lines.append(f"Warning: the playlists of {failed} channels could not be read; they are tried again next run.")
     return lines
+
+
+def refresh_uploads(state: dict, channels: list[dict], api, index, known, games, today: str,
+                    listed: dict[str, str] | None = None,
+                    per_run: int = UPLOADS_CHANNELS_PER_RUN,
+                    pages: int = UPLOADS_PAGES_PER_RUN) -> tuple[dict[str, dict], list[str]]:
+    """C164: read a channel's uploads playlist, so its back catalogue is reachable past the 15 newest
+    uploads the Atom feed gives. Capped at `pages` pages a channel a run with a stored cursor, so a long
+    backfill arrives in batches a person can realistically approve. A channel that has finished is never
+    read again -- the 3-hourly feed carries everything newer -- so this spends quota only while catching
+    up. Returns (pool entries found, summary lines); `state` is updated in place and a channel that fails
+    keeps what it had and is tried again next run."""
+    due = [c for c in channels if c.get("id") and not (state.get(c["id"]) or {}).get("done")]
+    due.sort(key=lambda c: ((state.get(c["id"]) or {}).get("checked", ""), c["id"]))
+    found: dict[str, dict] = {}
+    read = seen = kept = failed = finished = 0
+    for channel in due[:per_run]:
+        cid = channel["id"]
+        was = dict(state.get(cid) or {})
+        token = was.get("cursor") or None
+        try:
+            for _ in range(max(1, pages)):
+                videos, token = playlist_page(uploads_playlist(cid), api, token)
+                seen += len(videos)
+                for video in videos:
+                    entry = sort_video(video, channel, index, known, games, today, listed)
+                    if entry:
+                        found[video["id"]] = entry
+                        kept += 1
+                if not token:
+                    break
+        except (Transient, ValueError) as error:
+            failed += 1
+            state[cid] = {**was, "checked": today, "error": str(error)[:80]}
+            continue
+        state[cid] = {"checked": today, "cursor": token or "", "done": not token,
+                      "rounds": int(was.get("rounds") or 0) + 1}
+        read += 1
+        finished += 0 if token else 1
+    left = sum(1 for c in channels if c.get("id") and not (state.get(c["id"]) or {}).get("done"))
+    lines = [f"Uploads: {read} channels read past the feed's 15, {seen} videos seen, {kept} kept; "
+             f"{finished} finished their backfill, {left} still to go."]
+    if failed:
+        lines.append(f"Warning: the uploads playlist of {failed} channels could not be read; "
+                     "they keep what they had and are tried again next run.")
+    return found, lines
 
 
 def tag_index(index: dict[str, set[str]]) -> dict[str, set[str]]:
@@ -979,10 +1052,12 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
 
 def run(channels: list[dict], official: dict[str, list[str]], games, index, known, stored: dict,
         now: dt.datetime, get=http_get, check=check_playable, playlists: dict | None = None,
-        api=None, shorts=check_shorts, names: dict | None = None) -> tuple[dict, list[dict], list[str]]:
+        api=None, shorts=check_shorts, names: dict | None = None,
+        uploads: dict | None = None) -> tuple[dict, list[dict], list[str]]:
     """(new pool, channels with any newly resolved id, summary lines). `playlists` = the stored playlist
     cache (updated in place); `api` = an API caller, None without a key (the playlist step is skipped);
-    `names` = the stored channel-name map (updated in place, C161)."""
+    `names` = the stored channel-name map (updated in place, C161); `uploads` = the stored uploads-playlist
+    backfill state (updated in place, C164)."""
     today, lines, fresh = now.date().isoformat(), [], {}
     cache = playlists if playlists is not None else {}
     found_names = names if names is not None else {}
@@ -990,11 +1065,19 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     roles = {c["id"]: c["role"] for c in channels if c.get("id")}
     roles.update({cid: "official" for cid in official if cid not in roles})
     playlist_lines = []
+    # C164: every YouTube Data API call this run goes through one counter, so the summary can state the
+    # quota it spent. playlists.list, playlistItems.list and videos.list are 1 unit each.
+    units = [0]
+    counted = None
+    if api is not None:
+        def counted(endpoint, params, _api=api):
+            units[0] += 1
+            return _api(endpoint, params)
     if api is not None:
         wanted = sorted(c for c, role in roles.items() if role in PLAYLIST_ROLES)
         # hand-picked channels first, so their playlists are never starved by hundreds of studio channels
         wanted.sort(key=lambda c: roles[c] == "official")
-        playlist_lines = refresh_playlists(cache, wanted, api, index, known, now.date())
+        playlist_lines = refresh_playlists(cache, wanted, counted, index, known, now.date())
     elif playlists is not None:
         playlist_lines = ["Playlists: not read (no YOUTUBE_API_KEY); stored playlists still used."]
     listed = listed_games(cache)
@@ -1074,6 +1157,19 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
             if entry:
                 fresh[video["id"]] = entry
 
+    # C164: the feed stops at a channel's 15 newest uploads, so the hand-picked channels' back
+    # catalogues are reached through their uploads playlist instead, a few pages a run until each is
+    # caught up. Studio channels are left out on purpose: their playlists already work, and backfilling
+    # 84 of them would bury the Studio approval queue.
+    if counted is not None:
+        up_found, up_lines = refresh_uploads(uploads if uploads is not None else {}, channels, counted,
+                                             index, known, games, today, listed)
+        for video_id, entry in up_found.items():
+            fresh.setdefault(video_id, entry)
+        playlist_lines.extend(up_lines)
+    elif uploads is not None:
+        playlist_lines.append("Uploads: not read (no YOUTUBE_API_KEY); the feed's newest 15 a channel only.")
+
     # 2. studios' official channels, a share of them per run
     picked = {c["id"] for c in channels if c.get("id")}
     ids = sorted(c for c in official if c not in picked)
@@ -1101,7 +1197,7 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         playlist_lines.append(f"Tags: {stale_tags} matches made before the C157 rule were put back to "
                               "waiting and will be asked again.")
     if api is not None:
-        playlist_lines.extend(match_by_tags(pool, api, index, known, games, today))
+        playlist_lines.extend(match_by_tags(pool, counted, index, known, games, today))
     followed = follow_series(pool)
     if followed:
         lines.append(f"Series: {followed} playthrough parts took the game of an already matched part.")
@@ -1115,6 +1211,15 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
                     f"channels this run; a full round takes {cycle * SLOT_HOURS} h). Not read: {failed}.")
     lines.insert(1, f"New videos: {len(new)} ({exact} matched to one game, {len(new) - exact} waiting for Vic). "
                     f"Pool: {len(pool)} videos.")
+    if api is not None:
+        projected = units[0] * RUNS_A_DAY
+        share = projected / DAILY_QUOTA if DAILY_QUOTA else 0
+        playlist_lines.append(f"YouTube API: {units[0]} units this run, about {projected} a day at "
+                              f"{RUNS_A_DAY} runs - {share:.0%} of the free {DAILY_QUOTA:,} a day.")
+        if share > QUOTA_WARN_SHARE:
+            playlist_lines.append(f"Warning: the YouTube API quota is projected at {share:.0%} of the free "
+                                  f"{DAILY_QUOTA:,} a day; lower UPLOADS_CHANNELS_PER_RUN or "
+                                  "UPLOADS_PAGES_PER_RUN.")
     lines.extend(playlist_lines)
     # C161: forget the name of a channel we no longer follow at all. This is a positive answer ("not in
     # channels.json and not in labels.json"), never a failed or deferred check, so it cannot delete on a
@@ -1188,10 +1293,17 @@ def main(argv=None) -> int:
     names = {c: n.strip()[:MAX_NAME] for c, n in (name_map or {}).items()
              if CHANNEL_ID.match(str(c)) and isinstance(n, str) and n.strip()} if isinstance(name_map, dict) else {}
     before_names = json.dumps(names, sort_keys=True)
+    # C164: the backfill state lives in its own file, never inside playlists.json, because
+    # refresh_playlists() replaces a channel's whole entry there and would wipe it (the L154 shape).
+    stored_uploads = read_json(UPLOADS, "Video pool uploads backfill") if UPLOADS.exists() else None
+    upload_map = stored_uploads.get("channels") if isinstance(stored_uploads, dict) else None
+    uploads = {c: v for c, v in (upload_map or {}).items()
+               if CHANNEL_ID.match(str(c)) and isinstance(v, dict)} if isinstance(upload_map, dict) else {}
+    before_uploads = json.dumps(uploads, sort_keys=True)
     key = os.environ.get("YOUTUBE_API_KEY", "").strip()
     api = (lambda endpoint, params: api_get(endpoint, params, key)) if key else None
     pool, channels, lines = run(channels, official_channels(labels, games), games, build_index(games), known,
-                                stored, now, playlists=cache, api=api, names=names)
+                                stored, now, playlists=cache, api=api, names=names, uploads=uploads)
     saved = "nothing saved (dry run)"
     if not args.dry_run:
         # Old playlist parts taken out on purpose (the clean-up above) don't count as shrinking.
@@ -1208,6 +1320,8 @@ def main(argv=None) -> int:
                 write_json(PLAYLISTS, {"format": 1, "channels": cache})
             if json.dumps(names, sort_keys=True) != before_names:
                 write_json(NAMES, {"format": 1, "as_of": now.date().isoformat(), "channels": names})
+            if json.dumps(uploads, sort_keys=True) != before_uploads:
+                write_json(UPLOADS, {"format": 1, "as_of": now.date().isoformat(), "channels": uploads})
             if any(c.get("resolved") == now.date().isoformat() for c in channels):
                 write_json(CHANNELS, {"format": 1, "channels": channel_rows_for_file(channels)})
             saved = "saved" if pool != stored else "no change"
