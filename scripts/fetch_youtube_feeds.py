@@ -286,9 +286,65 @@ def title_candidates(title: str) -> list[str]:
     return sorted(found, key=lambda c: (-len(c), c))
 
 
+LEADING_THE = re.compile(r"^the ")
+
+
+def usable_name(folded: str) -> bool:
+    """A folded name worth putting in the index: either two or more words with some substance in them,
+    or one word long enough not to be an everyday one. "z a" (from "Pokemon Legends: Z-A") fails both."""
+    words = folded.split()
+    if len(words) >= 2:
+        return any(len(w) >= 3 for w in words)
+    return len(words) == 1 and len(words[0]) >= 6
+
+
+def derived_names(name: str, series_prefixes: set[str]) -> list[str]:
+    """Other names the same game answers to, worked out from its own label. C168 measurement, 8 Dec 2026:
+    of 40 unmatched titles, 27 named a game DropSlate already holds under a name the index could not see.
+
+    These are only ever ADDED to the index, and a name held by several games already falls out of
+    match_game() as several_games -- so a derived name can never silently pick the wrong game, only ask
+    Vic. That is what makes this safe to do in code rather than one Wikidata alias at a time (L182)."""
+    folded = fold(name)
+    if not folded:
+        return []
+    out: list[str] = []
+
+    def add(value: str) -> None:
+        if value and value != folded and usable_name(value) and value not in out:
+            out.append(value)
+
+    # "The Planet Crafter" -> "planet crafter": speakers drop a leading "The".
+    add(LEADING_THE.sub("", folded))
+
+    if ":" in name:
+        before, _, after = name.partition(":")
+        # "Death Stranding 2: On the Beach" -> "death stranding 2": the subtitle is usually left off.
+        add(fold(before))
+        add(LEADING_THE.sub("", fold(before)))
+        # "The Legend of Zelda: Ocarina of Time" -> "ocarina of time", but ONLY when the part before the
+        # colon is a series shared by other games. Otherwise a generic subtitle such as "On the Beach"
+        # would become a name of its own and catch videos that have nothing to do with the game.
+        if fold(before) in series_prefixes:
+            add(fold(after))
+            add(LEADING_THE.sub("", fold(after)))
+
+    # "R.E.P.O." folds to "r e p o"; people type "repo". Only for initialisms -- every word one letter --
+    # so ordinary titles are never squeezed into one word.
+    words = folded.split()
+    if len(words) > 1 and all(len(w) == 1 for w in words):
+        squeezed = "".join(words)
+        if len(squeezed) >= 3 and squeezed not in out:
+            out.append(squeezed)
+    return out
+
+
 def build_index(games: dict[str, dict]) -> dict[str, set[str]]:
-    """Folded English / multilingual name or English alias -> the games that answer to it."""
+    """Folded English / multilingual name or English alias -> the games that answer to it, plus the
+    names derived from each by derived_names()."""
     index: dict[str, set[str]] = {}
+    seen: list[tuple[str, str]] = []
+    prefix_games: dict[str, set[str]] = {}
     for qid, game in games.items():
         if game.get("is_game") is False:
             continue
@@ -298,6 +354,16 @@ def build_index(games: dict[str, dict]) -> dict[str, set[str]]:
         for name in names:
             if isinstance(name, str) and len(fold(name)) >= 2:
                 index.setdefault(fold(name), set()).add(qid)
+                seen.append((qid, name))
+                if ":" in name:
+                    before = fold(name.partition(":")[0])
+                    if usable_name(before):
+                        prefix_games.setdefault(before, set()).add(qid)
+    # A prefix is a series only when more than one game carries it.
+    series_prefixes = {p for p, qids in prefix_games.items() if len(qids) > 1}
+    for qid, name in seen:
+        for derived in derived_names(name, series_prefixes):
+            index.setdefault(derived, set()).add(qid)
     return index
 
 

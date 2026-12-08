@@ -1064,3 +1064,57 @@ class UploadsBackfillTests(unittest.TestCase):
                                    r"of the free 10,000 a day\.$")
         self.assertFalse([line for line in lines if line.startswith("Warning: the YouTube API quota")],
                          "a handful of units a run is nowhere near the free quota")
+
+
+class DerivedNameTests(unittest.TestCase):
+    """C168 follow-up, 8 Dec 2026: 27 of 40 unmatched titles named a game DropSlate already held, under a
+    name the index could not see. These names are derived from each game's own label and only ADDED to the
+    index, so a name held by several games still falls out as several_games rather than a wrong match."""
+
+    GAMES = {
+        "Q1": {"id": "Q1", "is_game": True, "labels": {"en": "The Planet Crafter"}},
+        "Q2": {"id": "Q2", "is_game": True, "labels": {"en": "inKONBINI: One Store. Many Stories"}},
+        "Q3": {"id": "Q3", "is_game": True, "labels": {"en": "Death Stranding 2: On the Beach"}},
+        "Q4": {"id": "Q4", "is_game": True, "labels": {"en": "The Legend of Zelda: Ocarina of Time"}},
+        "Q5": {"id": "Q5", "is_game": True, "labels": {"en": "The Legend of Zelda: Breath of the Wild"}},
+        "Q6": {"id": "Q6", "is_game": True, "labels": {"en": "R.E.P.O."}},
+        "Q7": {"id": "Q7", "is_game": True, "labels": {"mul": "Pokémon Legends: Z-A"}},
+    }
+
+    def setUp(self):
+        self.index = f.build_index(self.GAMES)
+
+    def key(self, name):
+        return sorted(self.index.get(f.fold(name), set()))
+
+    def test_a_leading_the_may_be_dropped(self):
+        self.assertEqual(self.key("Planet Crafter"), ["Q1"])
+        self.assertEqual(self.key("The Planet Crafter"), ["Q1"])
+
+    def test_a_subtitle_may_be_left_off(self):
+        self.assertEqual(self.key("inKONBINI"), ["Q2"])
+        self.assertEqual(self.key("Death Stranding 2"), ["Q3"])
+
+    def test_a_series_prefix_may_be_left_off_only_when_it_is_a_series(self):
+        # "The Legend of Zelda" names two games here, so the part after it is a real short name.
+        self.assertEqual(self.key("Ocarina of Time"), ["Q4"])
+        self.assertEqual(self.key("Breath of the Wild"), ["Q5"])
+        # "Death Stranding 2" names one game, so its subtitle must NOT become a name of its own:
+        # a video called "On the Beach" has nothing to do with it.
+        self.assertEqual(self.key("On the Beach"), [])
+
+    def test_an_initialism_also_answers_without_its_full_stops(self):
+        self.assertEqual(self.key("REPO"), ["Q6"])
+        self.assertEqual(self.key("R.E.P.O."), ["Q6"])
+
+    def test_a_short_or_meaningless_part_is_never_a_name(self):
+        self.assertEqual(self.key("Z-A"), [])          # from "Pokémon Legends: Z-A"
+        self.assertEqual(self.key("Legends"), [])      # single short word
+
+    def test_a_derived_name_shared_by_two_games_asks_rather_than_guesses(self):
+        self.assertEqual(self.key("Legend of Zelda"), ["Q4", "Q5"])
+
+    def test_nothing_the_index_already_had_is_lost(self):
+        plain = f.build_index(GAMES)
+        self.assertEqual(sorted(plain.get(f.fold("Hades"), set())), ["Q1"])
+        self.assertEqual(sorted(plain.get(f.fold("Hades 2"), set())), ["Q2"])
