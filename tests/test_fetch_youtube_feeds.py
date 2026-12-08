@@ -50,7 +50,73 @@ STUDIO = "UC" + "s" * 22
 
 
 def match(title, parts=False):
-    return f.match_game(title, INDEX, KNOWN, parts)
+    """(game, candidates) — the pair these tests were written against, before C168 added a reason."""
+    game, candidates, _ = f.match_game(title, INDEX, KNOWN, parts)
+    return game, candidates
+
+
+def why(title, parts=False):
+    """C168: which gate refused, or None when the title matched one game."""
+    return f.match_game(title, INDEX, KNOWN, parts)[2]
+
+
+class WhyTests(unittest.TestCase):
+    """C168: an unsure video says which gate refused it, in our own words — never the video's (B101).
+
+    Every title below is one an existing MatchTests case already pins, so these name the reason for a
+    behaviour that is already specified rather than inventing new matcher behaviour.
+    """
+
+    def test_no_game_name_at_all(self):
+        self.assertEqual(match("The Best Games of 2026"), (None, []))
+        self.assertEqual(why("The Best Games of 2026"), f.NO_NAME)
+
+    def test_a_sequel_we_do_not_hold_reads_as_no_name_not_as_a_namesake(self):
+        """Worth pinning: the matcher never strips a trailing number unless "part" or "trailer" is in
+        front of it, so "Hades 3" produces no candidate that is in the index at all. The fix for these
+        is a Wikidata item or an alias, not a looser matcher."""
+        self.assertEqual(match("Hades 3 - Reveal Trailer"), (None, []))
+        self.assertEqual(why("Hades 3 - Reveal Trailer"), f.NO_NAME)
+
+    def test_a_name_several_known_games_answer_to(self):
+        self.assertEqual(match("Doom - Official Trailer"), (None, ["Q3", "Q4"]))
+        self.assertEqual(why("Doom - Official Trailer"), f.SEVERAL_GAMES)
+
+    def test_one_game_owns_the_name_but_the_title_carries_more(self):
+        self.assertEqual(match("THIS GAME IS TERRIFYING | Hades - Part 3", parts=True), (None, ["Q1"]))
+        self.assertEqual(why("THIS GAME IS TERRIFYING | Hades - Part 3", parts=True), f.EXTRA_WORDS)
+        self.assertEqual(why("Halo - Campaign Evolved - Official Trailer"), f.EXTRA_WORDS)
+
+    def test_the_same_title_can_change_reason_with_parts_allowed(self):
+        """A reviewer's "Hades - Part 3" is extra words; the same title on a playthrough channel is a
+        match. The reason is a property of the gate that refused, not of the title alone."""
+        self.assertEqual(why("Hades - Part 3"), f.EXTRA_WORDS)
+        self.assertIsNone(why("Hades - Part 3", parts=True))
+
+    def test_a_matched_title_carries_no_reason(self):
+        self.assertEqual(match("Hades II Review"), ("Q2", []))
+        self.assertIsNone(why("Hades II Review"))
+
+    def test_the_entry_carries_the_reason_and_still_no_title(self):
+        video = {"id": "aaaaaaaaaaa", "title": "The Best Games of 2026", "published": "2026-12-05"}
+        entry = f.sort_video(video, {"id": GAB, "role": "playthrough", "name": "Gab Smolders"},
+                             INDEX, KNOWN, GAMES, "2026-12-05")
+        self.assertEqual(entry["match"], "unsure")
+        self.assertEqual(entry["why"], f.NO_NAME)
+        self.assertIn(entry["why"], f.WHY)
+        self.assertNotIn("title", entry)        # B101: our words, never the video's
+
+    def test_resolving_an_entry_strips_the_reason_with_the_candidates(self):
+        """The L154 shape: a derived key left behind outlives the state it described."""
+        pool = {"v1": {"channel": GAB, "role": "playthrough", "kind": "playthrough",
+                       "published": "2026-12-01", "match": "unsure", "series": "k",
+                       "candidates": ["Q1"], "why": f.EXTRA_WORDS},
+                "v2": {"channel": GAB, "role": "playthrough", "kind": "playthrough",
+                       "published": "2026-12-02", "match": "exact", "game": "Q1", "series": "k"}}
+        f.follow_series(pool)
+        self.assertEqual(pool["v1"]["match"], "series")
+        self.assertNotIn("why", pool["v1"])
+        self.assertNotIn("candidates", pool["v1"])
 
 
 class FeedTests(unittest.TestCase):
@@ -186,8 +252,13 @@ class RunTests(unittest.TestCase):
         self.assertEqual(channels[1]["resolved"], "2026-12-03")
         self.assertTrue(lines[0].startswith("Channels read: 3"))
         self.assertTrue(any(line.startswith("Resolved @gabsmolders") for line in lines))
-        self.assertIn("Waiting for Vic: 1 name a game we know but with other words or a namesake, "
-                      "1 name no game we know (ign 1, playthrough 1).", lines)
+        # C168: the old wording split the two by whether they had candidates, then printed a role
+        # breakdown counted over BOTH after the second number — a parenthetical that summed to the
+        # total while claiming to describe half of it. The breakdown now stands on its own total.
+        self.assertIn("Waiting for Vic: 2 new (ign 1, playthrough 1).", lines)
+        self.assertIn("Unsure by reason: no name 1, several games 1.", lines)
+        self.assertIn("New videos: 5 (3 matched to one game, 2 waiting for Vic, "
+                      "0 news round-ups, which need none). Pool: 5 videos.", lines)
         for entry in pool.values():
             self.assertNotIn("title", entry)           # titles are never stored
 
@@ -545,6 +616,19 @@ class NewsRole(unittest.TestCase):
         self.assertEqual(entry["kind"], "news")
         self.assertNotIn("game", entry)
         self.assertNotIn("candidates", entry)
+        self.assertNotIn("why", entry)   # C168: a reason is for a video a human must resolve
+
+    def test_a_news_round_up_is_not_counted_as_waiting_for_vic(self):
+        """C168, the bug this fixes: on 8 Dec the 18:20 run reported 252 waiting where 60 were true,
+        because every new video that was not a STRONG match was counted as waiting — and 192 of them
+        were news round-ups, which are kept deliberately with no game and need nothing from Vic."""
+        news = {"id": "news0000002", "title": "Three things happened and more news",
+                "published": "2026-12-05"}
+        entry = f.sort_video(news, {"id": IGN, "role": "news", "name": "GameLinked"},
+                             INDEX, KNOWN, GAMES, "2026-12-05")
+        self.assertEqual(entry["match"], "news")
+        self.assertNotIn(entry["match"], f.STRONG)   # so "not STRONG" must not mean "waiting"
+
 
     def test_the_tags_give_a_rough_list_of_games_mentioned(self):
         squeezed = f.tag_index(INDEX)
