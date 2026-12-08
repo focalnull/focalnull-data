@@ -34,7 +34,7 @@ game is not kept at all. Nothing here publishes anything: DropSlate reads the po
 Output: sources/youtube-feeds/videos.json
   {"format": 1, "as_of": "YYYY-MM-DD",
    "videos": {"<video id>": {"channel", "role", "kind", "published", "match": "exact"|"series"|"unsure",
-                             "game"?, "candidates"?, "part"?, "series"?, "via"?, "studio"?, "first_seen",
+                             "game"?, "candidates"?, "why"?, "part"?, "series"?, "via"?, "studio"?, "first_seen",
                              "checked"?, "playable"?, "dead"?}}}
 "series" = a playthrough part whose title is vague but whose series (same channel, same title before the
 part number) already has an exactly matched part. "playlist" (Vic, 4 Dec 2026 17:17) = the video sits in one
@@ -145,6 +145,17 @@ DAILY_QUOTA = 10_000           # the YouTube Data API free quota a day, shared b
 RUNS_A_DAY = 24 // SLOT_HOURS  # used only to project this run's units over a day
 QUOTA_WARN_SHARE = 0.5         # warn when the projected daily use passes this share of DAILY_QUOTA
 STRONG = ("exact", "series", "playlist", "tags")   # matches DropSlate may show
+
+# C168 (8 Dec 2026): why a video was left unsure, in our own words -- never the video's (B101).
+# "unsure" alone says a human must look; these say what to fix, and the run summary counts them.
+# A gate with no name of its own hides exactly the systemic failures worth seeing (L167).
+NO_NAME = "no_name"            # no part of the title is a game name we hold
+SEVERAL_GAMES = "several_games"  # the name is held by several games and none is the well-known one
+EXTRA_WORDS = "extra_words"      # one game owns the name, but the title carries more than describing
+                                 # words -- a leftover number ("Hades 3") or another title
+WHY = (NO_NAME, SEVERAL_GAMES, EXTRA_WORDS)
+# Derived, so every step that resolves an entry strips it in one place (the L154 shape).
+RESOLVED_KEYS = ("candidates", "why")
 SHRINK_GUARD = 0.9           # never write a pool with fewer than 90 % of the stored videos (R11)
 CHANNEL_ID = re.compile(r"^UC[0-9A-Za-z_-]{22}$")
 VIDEO_ID = re.compile(r"^[0-9A-Za-z_-]{11}$")
@@ -311,10 +322,11 @@ def names_only_the_game(title: str, name: str, parts_allowed: bool) -> bool:
 
 
 def match_game(title: str, index: dict[str, set[str]], known: set[str],
-               parts_allowed: bool = False) -> tuple[str | None, list[str]]:
-    """(game, candidates). A game only when the longest name found in the title belongs to one game (or to
-    one well-known game — it has English Wikipedia page views — among lesser-known namesakes) AND the rest
-    of the title only describes the video. Otherwise the games it might be are returned as candidates."""
+               parts_allowed: bool = False) -> tuple[str | None, list[str], str | None]:
+    """(game, candidates, why). A game only when the longest name found in the title belongs to one game
+    (or to one well-known game — it has English Wikipedia page views — among lesser-known namesakes) AND
+    the rest of the title only describes the video. Otherwise the games it might be are returned as
+    candidates, and `why` names which of the two gates refused (C168); `why` is None on a match."""
     for candidate in title_candidates(title):
         games = index.get(candidate)
         if not games:
@@ -322,9 +334,10 @@ def match_game(title: str, index: dict[str, set[str]], known: set[str],
         famous = games & known
         one = next(iter(games)) if len(games) == 1 else next(iter(famous)) if len(famous) == 1 else None
         if one and names_only_the_game(title, candidate, parts_allowed):
-            return one, []
-        return None, sorted(famous or games, key=lambda q: int(q[1:]))[:8]
-    return None, []
+            return one, [], None
+        return None, sorted(famous or games, key=lambda q: int(q[1:]))[:8], (
+            EXTRA_WORDS if one else SEVERAL_GAMES)
+    return None, [], NO_NAME
 
 
 # --------------------------------------------------------------------------------------------
@@ -597,7 +610,7 @@ def refresh_playlists(cache: dict, channels: list[str], api, index, known, today
         try:
             kept = {}
             for pid, title in channel_playlists(channel, api):
-                game, _ = match_game(title, index, known, parts_allowed=True)
+                game, _, _ = match_game(title, index, known, parts_allowed=True)
                 if not game:
                     continue
                 videos = playlist_videos(pid, api)
@@ -777,7 +790,8 @@ def match_by_tags(pool: dict, api, index, known, games, today: str, limit: int =
             game = game_from_tags(tags, squeezed, known)
             if game in games and tag_match_allowed(str(snippet.get("title") or ""), game, index):
                 pool[video].update(game=game, match="tags", tags_rule=TAGS_RULE)
-                pool[video].pop("candidates", None)
+                for key in RESOLVED_KEYS:
+                    pool[video].pop(key, None)
                 matched += 1
             elif game in games:
                 refused += 1
@@ -816,7 +830,8 @@ def apply_playlists(pool: dict, cache: dict, roles: dict[str, str], games, today
         game = listed.get(video)
         if entry.get("match") == "unsure" and game in games:
             entry["game"], entry["match"] = game, "playlist"
-            entry.pop("candidates", None)
+            for key in RESOLVED_KEYS:
+                entry.pop(key, None)
             matched += 1
     # Clean-up (4 Dec 2026): parts an earlier run brought in from a playlist that is not being played now
     # leave again, so a run made before this limit existed is undone by the next one.
@@ -863,7 +878,7 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
         # game at all; the tags step below adds the games it mentions, as a rough list (Vic, 6 Dec 2026).
         return {"channel": channel["id"], "role": role, "kind": kind, "published": video["published"],
                 "match": "news", "first_seen": today}
-    game, candidates = match_game(video["title"], index, known, parts_allowed=role == "playthrough")
+    game, candidates, why = match_game(video["title"], index, known, parts_allowed=role == "playthrough")
     by_playlist = None
     if game is None and listed and listed.get(video["id"]) in games:
         game = by_playlist = listed[video["id"]]
@@ -874,8 +889,10 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
              "match": ("playlist" if by_playlist else "exact") if game else "unsure", "first_seen": today}
     if game:
         entry["game"] = game
-    elif candidates:
-        entry["candidates"] = candidates
+    else:
+        entry["why"] = why                    # C168: which gate refused, so the summary can rank them
+        if candidates:
+            entry["candidates"] = candidates
     if kind == "playthrough":
         part = part_number(video["title"])
         if part is not None:
@@ -903,7 +920,8 @@ def follow_series(pool: dict) -> int:
         games = known.get(entry.get("series") or "")
         if entry.get("match") == "unsure" and games and len(games) == 1:
             entry["game"], entry["match"] = next(iter(games)), "series"
-            entry.pop("candidates", None)
+            for key in RESOLVED_KEYS:
+                entry.pop(key, None)
             changed += 1
     return changed
 
@@ -1207,10 +1225,15 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     lines.extend(shorts(pool, now.date()) if shorts else [])
     new = [v for v in fresh if v not in stored]
     exact = sum(1 for v in new if pool.get(v, {}).get("match") in STRONG)
+    # C168: "everything not matched" is not "waiting for Vic" — a news round-up is kept deliberately
+    # with no game and needs nothing from him. Counting it as waiting made the 8 Dec 18:20 run report
+    # 252 where 60 were true, because 192 of the new videos were news.
+    unsure_new = sum(1 for v in new if pool.get(v, {}).get("match") == "unsure")
+    news_new = len(new) - exact - unsure_new
     lines.insert(0, f"Channels read: {read} ({len(channels)} hand-picked, {len(due)} of {len(ids)} studio "
                     f"channels this run; a full round takes {cycle * SLOT_HOURS} h). Not read: {failed}.")
-    lines.insert(1, f"New videos: {len(new)} ({exact} matched to one game, {len(new) - exact} waiting for Vic). "
-                    f"Pool: {len(pool)} videos.")
+    lines.insert(1, f"New videos: {len(new)} ({exact} matched to one game, {unsure_new} waiting for Vic, "
+                    f"{news_new} news round-ups, which need none). Pool: {len(pool)} videos.")
     if api is not None:
         projected = units[0] * RUNS_A_DAY
         share = projected / DAILY_QUOTA if DAILY_QUOTA else 0
@@ -1241,17 +1264,30 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
                      f"(limit {MAX_CYCLE_HOURS} h): raise OFFICIAL_PER_RUN or narrow the channel list.")
     waiting = [pool[v] for v in fresh if v not in stored and pool.get(v, {}).get("match") == "unsure"]
     if waiting:
-        named = sum(1 for e in waiting if e.get("candidates"))
+        # C168: the role breakdown used to be counted over ALL of `waiting` and printed after the
+        # second number, so on 8 Dec it read "30 name no game we know (ign 13, official 1, reviewer 46)"
+        # — a parenthetical summing to 60 attached to a 30. It now stands on its own total.
         roles: dict[str, int] = {}
         for e in waiting:
             roles[e["role"]] = roles.get(e["role"], 0) + 1
-        lines.append(f"Waiting for Vic: {named} name a game we know but with other words or a namesake, "
-                     f"{len(waiting) - named} name no game we know ("
+        lines.append(f"Waiting for Vic: {len(waiting)} new ("
                      + ", ".join(f"{r} {n}" for r, n in sorted(roles.items())) + ").")
     by_match: dict[str, int] = {}
     for entry in pool.values():
         by_match[entry.get("match", "?")] = by_match.get(entry.get("match", "?"), 0) + 1
     lines.append("By match: " + ", ".join(f"{k} {n}" for k, n in sorted(by_match.items())) + ".")
+    # C168: the whole backlog split by which gate refused it, so the next fix can be aimed rather than
+    # guessed. Entries stored before C168 carry no reason and are counted honestly as unclassified
+    # rather than folded into one of the three.
+    unsure_why: dict[str, int] = {}
+    for entry in pool.values():
+        if entry.get("match") == "unsure":
+            reason = entry.get("why") if entry.get("why") in WHY else "not yet classified"
+            unsure_why[reason] = unsure_why.get(reason, 0) + 1
+    if unsure_why:
+        ordered = sorted(unsure_why.items(), key=lambda kv: (-kv[1], kv[0]))
+        lines.append("Unsure by reason: "
+                     + ", ".join(f"{k.replace('_', ' ')} {n}" for k, n in ordered) + ".")
     by_kind: dict[str, int] = {}
     for entry in pool.values():
         by_kind[entry["kind"]] = by_kind.get(entry["kind"], 0) + 1
