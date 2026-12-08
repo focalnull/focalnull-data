@@ -8,10 +8,14 @@ on:
   # here still restarts the job if a run is missed.
   workflow_dispatch:
     inputs:
+      # 🔴 This default must stay "0" (L178). The scheduler Worker starts this job by
+      # workflow_dispatch and sends no inputs, and GitHub substitutes the declared default
+      # before the step's expression is evaluated — so the `|| '0'` below never fires and
+      # THIS NUMBER is what actually runs. It is guarded by tests/test_workflow_inputs.py.
       limit:
         description: "Only fetch the first N games (0 = all)"
         required: false
-        default: "500"
+        default: "0"
 
 permissions:
   contents: write
