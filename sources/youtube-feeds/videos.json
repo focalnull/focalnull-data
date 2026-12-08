@@ -175,6 +175,20 @@
    "short_checked": "2026-12-06",
    "studio": false
   },
+  "1ka_rslTJWo": {
+   "channel": "UC-4nr6o9xNtpFvzvTWeQ7-g",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "game": "Q5508155",
+   "kind": "trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-12-08",
+   "role": "official",
+   "short": false,
+   "short_checked": "2026-12-08",
+   "studio": false
+  },
   "1kuEY1R_AWE": {
    "channel": "UC9437V2Bv2_Fxfsb7ZmkwzQ",
    "checked": "2026-12-06",
@@ -3361,6 +3375,23 @@
    "short": false,
    "short_checked": "2026-12-06",
    "studio": true
+  },
+  "WDSYD1Huy4c": {
+   "candidates": [
+    "Q123510507"
+   ],
+   "channel": "UCKy1dAqELo0zrOtPkf0eTMw",
+   "checked": "2026-12-08",
+   "first_seen": "2026-12-08",
+   "kind": "trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-08",
+   "role": "ign",
+   "short": false,
+   "short_checked": "2026-12-08",
+   "tags_checked": "2026-12-08",
+   "via": "IGN"
   },
   "WJF6y0yvz10": {
    "candidates": [
