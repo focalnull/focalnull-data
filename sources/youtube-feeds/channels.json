@@ -52,7 +52,16 @@
    "id": "UC-2rqtDXf3rPG_S8AqvWhCA",
    "name": "Nemesis",
    "resolved": "2026-12-03",
-   "role": "playthrough"
+   "role": "playthrough",
+   "rules": [
+    {
+     "role": "reviewer",
+     "title_pattern": "review"
+    },
+    {
+     "role": "playthrough"
+    }
+   ]
   },
   {
    "handle": "agirlandagame",
