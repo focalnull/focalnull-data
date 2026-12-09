@@ -64,6 +64,15 @@ TRUTHY = {
     "P5794": "igdb",
     "P2725": "gog",
     "P8084": "eshop",
+    # C191 (Vic, 9 Dec 2026): where to buy beyond Steam, GOG and the eShop. Property numbers read live
+    # on Wikidata on 9 Dec 2026, with the video games carrying each: Epic Games Store ID 4,776,
+    # Microsoft Store product ID 5,890 (also the Xbox store), PlayStation Store *concept* ID 6,067 --
+    # the concept ID because its link (store.playstation.com/concept/<id>) works in every region,
+    # unlike the regional product IDs P5944 / P5971 / P5999. Plain identifiers: nothing copied from a
+    # store page, they only point to it.
+    "P6278": "epic",
+    "P5885": "msstore",
+    "P12332": "psstore",
     "P18": "commons_images",   # file names on Wikimedia Commons, for the Commons step (no image files here)
     "P154": "commons_logos",
     # C153 (Vic, 8 Dec 2026): what a game's music actually is, so DropSlate can identify an official

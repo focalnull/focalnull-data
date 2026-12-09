@@ -77,6 +77,34 @@ BG3 = {
 }
 
 
+class StoreIdTests(unittest.TestCase):
+    """C191 (Vic, 9 Dec 2026): Epic, Microsoft Store and PlayStation Store IDs, so DropSlate's Where to
+    buy reaches beyond Steam, GOG and the eShop. Identifiers only -- they point to the store's page."""
+
+    def record(self, claims):
+        entity = {"id": "Q1", "lastrevid": 1, "modified": "2026-12-09T00:00:00Z",
+                  "claims": {"P31": [item("P31", "Q7889")], **claims}}
+        return d.game_record(entity, {"Q7889"}, set())
+
+    def test_the_three_store_ids_are_kept(self):
+        record = self.record({"P6278": [string("P6278", "fortnite")],
+                              "P5885": [string("P5885", "9nblggh4r315")],
+                              "P12332": [string("P12332", "10002694"), string("P12332", "201930", rank="deprecated")]})
+        self.assertEqual(record["epic"], ["fortnite"])
+        self.assertEqual(record["msstore"], ["9nblggh4r315"])
+        self.assertEqual(record["psstore"], ["10002694"])     # a deprecated ID is never a link
+
+    def test_the_regional_playstation_product_ids_are_not_read(self):
+        # P5944 / P5971 / P5999 are per-region product IDs; the concept ID's link works everywhere.
+        record = self.record({"P5971": [string("P5971", "EP0001-CUSA00001_00-0000000000000001")]})
+        self.assertNotIn("psstore", record)
+
+    def test_a_game_on_no_such_store_carries_no_key(self):
+        record = self.record({})
+        for key in ("epic", "msstore", "psstore"):
+            self.assertNotIn(key, record)
+
+
 class SoundtrackTests(unittest.TestCase):
     """C153 (Vic, 8 Dec 2026): a game's music, so an official soundtrack can be identified rather than
     searched for. Both claims sit on the game entity the run already fetches, so they cost no request."""
