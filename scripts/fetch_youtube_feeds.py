@@ -135,6 +135,9 @@ SHAPES_PER_RUN = 1_000       # shape checks a run at most (20 units), oldest bac
 SHAPE_BATCH = 50             # ids per videos.list call, the API's maximum and one quota unit
 SHAPE_WIDTH = 640            # maxWidth for the player; the height comes back in the video's own shape
 UNSURE_DAYS = 120            # an unsure video nobody matched is dropped after this long
+# C199 (Vic, 9 Dec 2026): the kinds whose freshness matters most. They jump the playable-check queue
+# so a backlog of old parts can never hold a new trailer or the day's news back (`awards` once C140 is in).
+FAST_KINDS = ("news", "trailer", "awards")
 API = "https://www.googleapis.com/youtube/v3/"
 PLAYLISTS = FOLDER / "playlists.json"
 PLAYLIST_DAYS = 7            # a channel's playlists are read again after this many days
@@ -179,9 +182,6 @@ STRONG = ("exact", "series", "playlist", "tags")   # matches DropSlate may show
 # focalnull-web, which bills (L202).
 NOT_A_GAME = "not_a_game"
 KEEP = STRONG + (NOT_A_GAME,)
-# C199 (Vic, 9 Dec 2026): the kinds whose freshness matters most. They jump the playable-check queue
-# so a backlog of old parts can never hold a new trailer or the day's news back (`awards` once C140 is in).
-FAST_KINDS = ("news", "trailer", "awards")
 
 # C168 (8 Dec 2026): why a video was left unsure, in our own words -- never the video's (B101).
 # "unsure" alone says a human must look; these say what to fix, and the run summary counts them.
