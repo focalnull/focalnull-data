@@ -1303,3 +1303,72 @@ class AbbreviationTests(unittest.TestCase):
             self.assertIsInstance(value, str)
             self.assertGreaterEqual(len(f.fold(short)), f.ABBREVIATION_FLOOR, short)
             self.assertTrue(value.strip(), short)
+class NotAGameTests(unittest.TestCase):
+    """C170 (Vic, 8 Dec 2026): Vic's verdict that a video names no game in this catalogue.
+
+    The verdict has two traps in merge(), both found by reading the code rather than by running it: a
+    stored verdict would be overwritten by the next run's fresh `unsure`, and then dropped by the
+    UNSURE_DAYS sweep, because both tested `match in STRONG`. KEEP covers both while NOT_A_GAME stays
+    out of STRONG, which means "matches DropSlate may show"."""
+
+    def entry(self, **extra):
+        return {"channel": GAB, "role": "playthrough", "kind": "playthrough", "match": "unsure",
+                "published": "2026-12-01", "first_seen": "2026-12-01", **extra}
+
+    def test_the_verdict_is_never_a_match_dropslate_may_show(self):
+        self.assertNotIn(f.NOT_A_GAME, f.STRONG)
+        self.assertIn(f.NOT_A_GAME, f.KEEP)
+        for match in f.STRONG:
+            self.assertIn(match, f.KEEP)
+
+    def test_only_a_waiting_video_takes_the_verdict(self):
+        pool = {"gab00000001": self.entry(why="no_name", candidates=["Q1"]),
+                "gab00000002": self.entry(match="exact", game="Q1"),
+                "gab00000003": self.entry(match=f.NOT_A_GAME)}
+        lines = f.apply_not_a_game(pool, ["gab00000001", "gab00000002", "gab00000003", "gab00000009"])
+        self.assertEqual(pool["gab00000001"]["match"], f.NOT_A_GAME)
+        # The reason and the candidate list were about being unsure; the verdict settles it.
+        self.assertNotIn("why", pool["gab00000001"])
+        self.assertNotIn("candidates", pool["gab00000001"])
+        # A video that has since matched is left alone and reported, because the match is the newer fact.
+        self.assertEqual(pool["gab00000002"]["match"], "exact")
+        self.assertTrue(any("have since matched a game" in line for line in lines), lines)
+        # An id the pool no longer holds is not an error.
+        self.assertIn("Not a game: 2 videos held as Vic's verdict (4 on the list).", lines)
+
+    def test_the_verdict_survives_a_fresh_unsure_and_the_unsure_sweep(self):
+        today = dt.date(2026, 12, 9)
+        stored = {"gab00000001": self.entry(match=f.NOT_A_GAME, first_seen="2026-01-01")}
+        # A later run sees the same video again and calls it unsure, as it always will.
+        pool = f.merge(stored, {"gab00000001": self.entry()}, today)
+        self.assertEqual(pool["gab00000001"]["match"], f.NOT_A_GAME, "not overwritten by a fresh unsure")
+        # And first_seen is far older than UNSURE_DAYS, which drops a plain unsure.
+        self.assertIn("gab00000001", pool, "not dropped by the UNSURE_DAYS sweep")
+        plain = f.merge({"gab00000002": self.entry(first_seen="2026-01-01")}, {}, today)
+        self.assertNotIn("gab00000002", plain, "a plain unsure of the same age still leaves")
+
+    def test_the_three_public_checks_stop_spending_time_on_it(self):
+        pool = {"gab00000001": self.entry(match=f.NOT_A_GAME),
+                "gab00000002": self.entry()}
+        asked = []
+        f.check_shorts(pool, dt.date(2026, 12, 9), status=lambda v: asked.append(("short", v)) or False)
+        f.check_playable(pool, dt.date(2026, 12, 9), status=lambda v: asked.append(("playable", v)) or 200)
+        f.check_shapes(pool, dt.date(2026, 12, 9), lambda endpoint, params: (
+            asked.extend(("shape", v) for v in params["id"].split(",")) or {"items": []}))
+        self.assertTrue(asked, "the ordinary video is still checked")
+        self.assertFalse([a for a in asked if a[1] == "gab00000001"], asked)
+
+    def test_a_broken_or_missing_list_costs_only_the_verdicts(self):
+        pool = {"gab00000001": self.entry()}
+        self.assertTrue(any(line.startswith("Warning:") for line in f.apply_not_a_game(pool, "nope")))
+        self.assertEqual(pool["gab00000001"]["match"], "unsure")
+        lines = f.apply_not_a_game(pool, ["not an id", 7, "gab00000001"])
+        self.assertEqual(pool["gab00000001"]["match"], f.NOT_A_GAME)
+        self.assertTrue(any("are not video ids" in line for line in lines), lines)
+
+    def test_the_shipped_file_is_well_formed(self):
+        rows = json.loads((f.FOLDER / "not-a-game.json").read_text(encoding="utf-8"))
+        self.assertEqual(rows["format"], 1)
+        self.assertIsInstance(rows["videos"], list)
+        for video in rows["videos"]:
+            self.assertRegex(video, f.VIDEO_ID)
