@@ -136,6 +136,9 @@ SHAPES_PER_RUN = 1_000       # shape checks a run at most (20 units), oldest bac
 SHAPE_BATCH = 50             # ids per videos.list call, the API's maximum and one quota unit
 SHAPE_WIDTH = 640            # maxWidth for the player; the height comes back in the video's own shape
 UNSURE_DAYS = 120            # an unsure video nobody matched is dropped after this long
+# C199 (Vic, 9 Dec 2026): the kinds whose freshness matters most. They jump the playable-check queue
+# so a backlog of old parts can never hold a new trailer or the day's news back (`awards` once C140 is in).
+FAST_KINDS = ("news", "trailer", "awards")
 API = "https://www.googleapis.com/youtube/v3/"
 PLAYLISTS = FOLDER / "playlists.json"
 PLAYLIST_DAYS = 7            # a channel's playlists are read again after this many days
@@ -1399,8 +1402,12 @@ def check_playable(pool: dict, today: dt.date, status=oembed_status, limit: int 
     # C188 (Vic, 9 Dec 2026): videos never checked go first, NEWEST published first. They used to go in
     # video-id order, which is random, so when C185 brought in ~4,100 old playthrough parts at once a trailer
     # uploaded today could wait ~15 runs (about two days) behind them before DropSlate could show it.
+    # C199 (Vic, 9 Dec 2026): news round-ups, trailers and award shows are never slowed down by other
+    # work. A backfill can bring thousands of old playthrough parts in at once (C185: ~4,100), so these
+    # three kinds go to the front of the never-checked queue whatever their date, then newest first.
     fresh = sorted((v for v in due if not pool[v].get("checked")),
-                   key=lambda v: (pool[v].get("published") or pool[v].get("first_seen") or "", v), reverse=True)
+                   key=lambda v: (pool[v].get("kind") in FAST_KINDS,
+                                  pool[v].get("published") or pool[v].get("first_seen") or "", v), reverse=True)
     rechecks = sorted((v for v in due if pool[v].get("checked")), key=lambda v: (pool[v]["checked"], v))
     due = fresh + rechecks
     checked = dead = back = failed = 0
