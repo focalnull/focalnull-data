@@ -1225,3 +1225,81 @@ class ReviewPatternGuard(unittest.TestCase):
         self.assertEqual(f.choose_role(channel, "Review - Mika and The Witch's Mountain"), ("reviewer", "review"))
         self.assertEqual(f.choose_role(channel, "Mika and the Witch's Mountain part 3"), ("playthrough", "playthrough"))
         self.assertIsNone(f.choose_role(channel, "Year in review 2026"))
+
+
+class AbbreviationTests(unittest.TestCase):
+    """C169 (Vic, 8 Dec 2026): hand-kept abbreviations the index cannot derive from any label.
+
+    Measured against the real catalogue on 9 Dec 2026: of 30 common abbreviations, 14 already resolve
+    through an existing alias (FNAF, MGS, BOTW, TOTK, RDR2, FF7 …) and **16 do not** — GTA, OoT, TLOU,
+    BG3, MK1 and the rest. The ones people abbreviate are also the ambiguous ones, which is why a value
+    may be a Q-id and not only a label: "Ocarina of Time" names 2 games, "Resident Evil 4" names 4 and
+    "God of War" names 8."""
+
+    GAMES = {
+        "Q1": {"labels": {"en": "Grand Theft Auto V"}},
+        "Q2": {"labels": {"en": "The Legend of Zelda: Ocarina of Time"}},
+        "Q3": {"labels": {"en": "The Legend of Zelda: Ocarina of Time"}},   # the remake, same label
+        "Q4": {"labels": {"en": "Baldur's Gate 3"}},
+        "Q5": {"labels": {"en": "Hades"}, "is_game": False},
+    }
+
+    def index(self, abbreviations):
+        warn: list[str] = []
+        return f.build_index(self.GAMES, abbreviations, warn), warn
+
+    def test_a_label_that_names_one_game_becomes_a_key(self):
+        index, warn = self.index({"GTA": "Grand Theft Auto V"})
+        self.assertEqual(index["gta"], {"Q1"})
+        self.assertEqual(warn, [])
+
+    def test_a_q_id_says_which_game_when_the_label_cannot(self):
+        index, warn = self.index({"OoT": "Q2"})
+        self.assertEqual(index["oot"], {"Q2"})
+        self.assertEqual(warn, [])
+        # The same abbreviation by label is refused, because the label names two games.
+        index, warn = self.index({"OoT": "The Legend of Zelda: Ocarina of Time"})
+        self.assertNotIn("oot", index)
+        self.assertTrue(any("2 games answer to" in line and "give a Q-id" in line for line in warn), warn)
+
+    def test_a_q_id_may_take_a_key_another_name_derived_and_always_says_so(self):
+        plain = f.build_index(self.GAMES)
+        self.assertEqual(plain["baldurs gate 3"], {"Q4"})
+        index, warn = self.index({"Baldurs Gate 3": "Q1"})      # deliberately pointed elsewhere
+        self.assertEqual(index["baldurs gate 3"], {"Q1"})
+        self.assertTrue(any("now names Q1 alone" in line for line in warn), warn)
+        # A label never takes a key that already names something else.
+        index, warn = self.index({"Baldurs Gate 3": "Grand Theft Auto V"})
+        self.assertEqual(index["baldurs gate 3"], {"Q4"})
+        self.assertTrue(any("already answers to" in line for line in warn), warn)
+
+    def test_everything_that_cannot_be_used_warns_and_is_skipped(self):
+        index, warn = self.index({
+            "ER": "Q1",                       # two characters: under the floor, on purpose
+            "ZZZ": "Q999",                    # not in the catalogue
+            "YYY": "Q5",                      # in the catalogue but is_game False
+            "XXX": "No Such Game",            # no label matches
+            "WWW": 7,                         # not a string
+        })
+        for key in ("er", "zzz", "yyy", "xxx", "www"):
+            self.assertNotIn(key, index, key)
+        self.assertEqual(len(warn), 5, warn)
+        self.assertTrue(any("under 3 characters" in line for line in warn), warn)
+        self.assertTrue(any("not a game in the catalogue" in line for line in warn), warn)
+        self.assertTrue(any("in no catalogue label" in line for line in warn), warn)
+        self.assertTrue(any("not two strings" in line for line in warn), warn)
+
+    def test_no_file_means_exactly_the_index_there_was_before(self):
+        self.assertEqual(f.build_index(self.GAMES), self.index({})[0])
+        self.assertEqual(f.build_index(self.GAMES), self.index(None)[0])
+
+    def test_the_shipped_file_is_well_formed_and_every_entry_is_used(self):
+        rows = json.loads((f.FOLDER / "abbreviations.json").read_text(encoding="utf-8"))
+        self.assertEqual(rows["format"], 1)
+        entries = rows["abbreviations"]
+        self.assertTrue(entries)
+        for short, value in entries.items():
+            self.assertIsInstance(short, str)
+            self.assertIsInstance(value, str)
+            self.assertGreaterEqual(len(f.fold(short)), f.ABBREVIATION_FLOOR, short)
+            self.assertTrue(value.strip(), short)
