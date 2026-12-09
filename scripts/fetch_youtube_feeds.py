@@ -118,6 +118,15 @@ OEMBED = "https://www.youtube.com/oembed?format=json&url=https://www.youtube.com
 # video 00ij3qt3t2I both come back 200 x 113 with a 480 x 360 thumbnail.
 SHORTS = "https://www.youtube.com/shorts/{id}"
 SHORTS_PER_RUN = 400         # Shorts checks a run at most, oldest backlog first
+# C175 (Vic, 9 Dec 2026): a vertical video that is not a registered Short still reached DropSlate, so
+# the Shorts flag alone was never the right question — "is it vertical" is. The Data API answers it
+# outright: videos.list with part=player and a maxWidth returns embedWidth and embedHeight sized to the
+# video's own shape, 50 ids for one quota unit. oEmbed cannot (L148: it returns the player's default
+# landscape box for a Short and an ordinary video alike). Vic's rule: drop only taller than wide, so a
+# square or 4:3 upload is never caught by mistake.
+SHAPES_PER_RUN = 1_000       # shape checks a run at most (20 units), oldest backlog first
+SHAPE_BATCH = 50             # ids per videos.list call, the API's maximum and one quota unit
+SHAPE_WIDTH = 640            # maxWidth for the player; the height comes back in the video's own shape
 UNSURE_DAYS = 120            # an unsure video nobody matched is dropped after this long
 API = "https://www.googleapis.com/youtube/v3/"
 PLAYLISTS = FOLDER / "playlists.json"
@@ -139,8 +148,13 @@ PLAYLIST_ROLES = ("official", "playthrough", "discussion")   # channels whose pl
 # 50 at a time for one quota unit a page. The backfill is capped per run and resumable, and a channel
 # that has finished is never read again: the 3-hourly feed already carries everything newer.
 UPLOADS = FOLDER / "uploads.json"
-UPLOADS_CHANNELS_PER_RUN = 4   # channels backfilled per run
-UPLOADS_PAGES_PER_RUN = 4      # pages of 50 per channel per run: 4 units, up to 200 videos
+# C175 (Vic, 9 Dec 2026): the backfill was reaching 4 channels by 4 pages a run, and on 9 Dec only
+# 2 of the 15 hand-picked channels were `done` after days of running. That is what makes a playthrough
+# look wrong in DropSlate: its parts are ordered oldest-first correctly, but the oldest part we hold is
+# already late in the real playthrough, so the card opens near the end. Raised to 6 channels by 10
+# pages = 60 units a run, about 480 a day at 8 runs, which the summary states and the warning watches.
+UPLOADS_CHANNELS_PER_RUN = 6   # channels backfilled per run
+UPLOADS_PAGES_PER_RUN = 10     # pages of 50 per channel per run: 10 units, up to 500 videos
 DAILY_QUOTA = 10_000           # the YouTube Data API free quota a day, shared by every step here
 RUNS_A_DAY = 24 // SLOT_HOURS  # used only to project this run's units over a day
 QUOTA_WARN_SHARE = 0.5         # warn when the projected daily use passes this share of DAILY_QUOTA
@@ -437,9 +451,15 @@ def classify(role: str, title: str, pattern: re.Pattern | None = None) -> str | 
             return "review"
         return None
     if role == "reviewer":
+        # C175 (9 Dec 2026): NOT_A_REVIEW is checked whatever decided this is a reviewer upload. It used
+        # to apply only where the channel had no `title_pattern`, so a pattern — gameranx's "before you
+        # buy", Girlfriend Reviews' "." which matches every title, and any rule written with one — let
+        # "year in review", "review in progress" and review round-ups through as reviews.
+        if NOT_A_REVIEW.search(title):
+            return None
         if pattern is not None:
             return "review" if pattern.search(title) else None
-        return "review" if REVIEW.search(title) and not NOT_A_REVIEW.search(title) else None
+        return "review" if REVIEW.search(title) else None
     if role == "spoiler":
         return "spoiler_trailer" if pattern is None or pattern.search(title) else None
     if role == "playthrough":
@@ -680,7 +700,14 @@ def refresh_playlists(cache: dict, channels: list[str], api, index, known, today
                 if not game:
                     continue
                 videos = playlist_videos(pid, api)
-                kept[pid] = {"game": game, "videos": [[v["id"], v["published"], part_number(v["title"])] for v in videos]}
+                # C175: the fourth column is the video's place in the playlist, which playlist_page()
+                # already reads and this line used to drop. It is the only exact statement of part
+                # order we can get: a part number in a title is often missing and an upload date only
+                # guesses. Rows written before C175 have three columns and are read as position None.
+                kept[pid] = {"game": game,
+                             "videos": [[v["id"], v["published"], part_number(v["title"]),
+                                         v["position"] if isinstance(v["position"], int) else None]
+                                        for v in videos]}
                 games += 1
         except Transient as error:
             failed += 1
@@ -905,7 +932,7 @@ def apply_playlists(pool: dict, cache: dict, roles: dict[str, str], games, today
     for channel, entry in cache.items():
         for playlist in (entry or {}).get("playlists", {}).values():
             rows = playlist.get("videos") or []
-            if not any(isinstance(day, str) and day >= recent for _, day, _ in rows):
+            if not any(isinstance(row[1], str) and row[1] >= recent for row in rows):
                 stale.update(row[0] for row in rows)
     for video in [v for v, e in pool.items() if v in stale and e.get("match") == "playlist" and e.get("role") == "playthrough"
                   and e.get("published", "") < recent]:
@@ -916,14 +943,17 @@ def apply_playlists(pool: dict, cache: dict, roles: dict[str, str], games, today
         for playlist in (entry or {}).get("playlists", {}).values():
             game = playlist.get("game")
             rows = playlist.get("videos") or []
-            if game not in games or not any(isinstance(day, str) and day >= recent for _, day, _ in rows):
+            if game not in games or not any(isinstance(row[1], str) and row[1] >= recent for row in rows):
                 continue
-            for video, published, part in rows:
+            for row in rows:
+                video, published, part = row[0], row[1], row[2]
+                position = row[3] if len(row) > 3 else None
                 if video in pool or listed.get(video) != game:
                     continue
                 pool[video] = {"channel": channel, "role": "playthrough", "kind": "playthrough", "published": published,
                                "match": "playlist", "game": game, "first_seen": today,
-                               **({"part": part} if isinstance(part, int) else {})}
+                               **({"part": part} if isinstance(part, int) else {}),
+                               **({"position": position} if isinstance(position, int) else {})}
                 added += 1
     return matched, added
 
@@ -1080,6 +1110,64 @@ def check_shorts(pool: dict, today: dt.date, status=shorts_status, limit: int = 
     return lines
 
 
+def video_shapes(videos: list[str], api) -> dict[str, tuple[int, int]]:
+    """{video: (width, height)} from one videos.list call of up to SHAPE_BATCH ids, one quota unit.
+    part=player with a maxWidth makes the API size the player to the video's own shape, so the numbers
+    it returns are the answer. A video the API does not return (private, gone, region-blocked) simply
+    has no entry and is asked again on a later run."""
+    params = {"part": "player", "id": ",".join(videos[:SHAPE_BATCH]), "maxWidth": SHAPE_WIDTH}
+    data = api("videos", params)
+    found = {}
+    for item in data.get("items") or []:
+        video, player = item.get("id"), item.get("player") or {}
+        width, height = player.get("embedWidth"), player.get("embedHeight")
+        # The API documents these as longs but has been seen to send them as strings; both are accepted,
+        # and anything else is no answer rather than a guess.
+        try:
+            width, height = int(width), int(height)
+        except (TypeError, ValueError):
+            continue
+        if isinstance(video, str) and VIDEO_ID.match(video) and width > 0 and height > 0:
+            found[video] = (width, height)
+    return found
+
+
+def check_shapes(pool: dict, today: dt.date, api, limit: int = SHAPES_PER_RUN,
+                 shapes=video_shapes) -> list[str]:
+    """C175: mark each video `vertical` once, oldest backlog first, so DropSlate can leave vertical
+    videos out whether or not YouTube calls them Shorts. Vic's rule of 9 Dec 2026: taller than wide and
+    nothing else, so a square or 4:3 upload stays. A video is asked about once; a run that gets no
+    answer leaves it unmarked and it is retried. Never stops the run (L30)."""
+    if api is None:
+        return ["Shapes: not checked (no YOUTUBE_API_KEY); videos keep the marks they had."]
+    due = [v for v, e in pool.items() if "vertical" not in e]
+    due.sort(key=lambda v: (pool[v].get("first_seen", ""), v))
+    checked = vertical = failed = 0
+    for start in range(0, min(len(due), limit), SHAPE_BATCH):
+        batch = due[start:start + SHAPE_BATCH]
+        try:
+            found = shapes(batch, api)
+        except Transient:
+            failed += len(batch)
+            break
+        for video in batch:
+            size = found.get(video)
+            if size is None:
+                failed += 1
+                continue
+            pool[video]["vertical"] = size[1] > size[0]
+            pool[video]["shape_checked"] = today.isoformat()
+            checked += 1
+            vertical += size[1] > size[0]
+    left = len(due) - checked - failed
+    lines = [f"Shapes check: {checked} checked, {vertical} are taller than wide ({len(due)} were unmarked)."]
+    if left > 0:
+        lines.append(f"{left} shape checks wait for the next run.")
+    if failed:
+        lines.append(f"Warning: {failed} shape checks got no answer from YouTube; they are retried next run.")
+    return lines
+
+
 def check_playable(pool: dict, today: dt.date, status=oembed_status, limit: int = CHECK_PER_RUN) -> list[str]:
     """Step 2b (B98): new videos are checked the day they arrive, every video again weekly. A dead video is
     kept with playable false (DropSlate hides it) and comes back by itself when it plays again."""
@@ -1127,7 +1215,8 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
             if old.get("match") in STRONG and entry.get("match") == "unsure":
                 continue
             kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked",
-                                        "short", "short_checked", "games") if k in old}
+                                        "short", "short_checked", "vertical", "shape_checked",
+                                        "position", "games") if k in old}
             entry = {**entry, **kept}
         pool[video] = entry
     limit = (today - dt.timedelta(days=UNSURE_DAYS)).isoformat()
@@ -1137,7 +1226,7 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
 def run(channels: list[dict], official: dict[str, list[str]], games, index, known, stored: dict,
         now: dt.datetime, get=http_get, check=check_playable, playlists: dict | None = None,
         api=None, shorts=check_shorts, names: dict | None = None,
-        uploads: dict | None = None) -> tuple[dict, list[dict], list[str]]:
+        uploads: dict | None = None, shapes=check_shapes) -> tuple[dict, list[dict], list[str]]:
     """(new pool, channels with any newly resolved id, summary lines). `playlists` = the stored playlist
     cache (updated in place); `api` = an API caller, None without a key (the playlist step is skipped);
     `names` = the stored channel-name map (updated in place, C161); `uploads` = the stored uploads-playlist
@@ -1289,6 +1378,9 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     # C143: mark Shorts so DropSlate can leave them out. Capped and retried like the playable check, and
     # a failure only warns — it never stops the run or the publication.
     lines.extend(shorts(pool, now.date()) if shorts else [])
+    # C175: and mark vertical videos, which the Shorts flag alone never caught. Through the same
+    # counter as every other API call, so its units show up in the run's quota line.
+    lines.extend(shapes(pool, now.date(), counted) if shapes else [])
     new = [v for v in fresh if v not in stored]
     exact = sum(1 for v in new if pool.get(v, {}).get("match") in STRONG)
     # C168: "everything not matched" is not "waiting for Vic" — a news round-up is kept deliberately

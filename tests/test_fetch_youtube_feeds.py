@@ -439,11 +439,13 @@ class PlaylistAndTagTests(unittest.TestCase):
         self.assertEqual((pool["gab00000002"]["match"], pool["gab00000002"]["game"]), ("playlist", "Q1"))
         self.assertEqual(pool["gab00000001"], {"channel": GAB, "role": "playthrough", "kind": "playthrough",
                                                "published": "2026-11-20", "match": "playlist", "game": "Q1",
-                                               "first_seen": "2026-12-03", "part": 1})
+                                               "first_seen": "2026-12-03", "part": 1, "position": 0})
         self.assertEqual(pool["gab00000003"]["match"], "unsure")
         # only the one-game playlist is kept (Doom has two games, the mixed one none); no titles stored
         self.assertEqual(list(cache[GAB]["playlists"]), ["PLhades00001"])
-        self.assertEqual(cache[GAB]["playlists"]["PLhades00001"]["videos"][0], ["gab00000001", "2026-11-20", 1])
+        # C175: the fourth column is the video's own place in the playlist, the only exact part order.
+        self.assertEqual(cache[GAB]["playlists"]["PLhades00001"]["videos"][0], ["gab00000001", "2026-11-20", 1, 0])
+        self.assertEqual(cache[GAB]["playlists"]["PLhades00001"]["videos"][1][3], 1)
         self.assertNotIn("Hades Full Playthrough", json.dumps(cache))
         self.assertIn("Playlists matched 0 waiting videos and brought in 1 earlier playthrough parts.", lines)   # the feed video took it while sorted
 
@@ -497,7 +499,8 @@ class PlaylistAndTagTests(unittest.TestCase):
         # asked once only
         again = fake_api()
         self.run_with(again, stored=pool)
-        self.assertFalse([c for c in again.calls if c[0] == "videos" and "gab00000003" in c[1]["id"]])
+        self.assertFalse([c for c in again.calls if c[0] == "videos" and "gab00000003" in c[1]["id"]
+                          and c[1].get("part") != "player"])   # C175's shape check uses videos.list too
 
     def test_hashtags_without_spaces_find_the_game(self):
         squeezed = f.tag_index(INDEX)
@@ -726,7 +729,7 @@ class MultiRoleChannel(unittest.TestCase):
 
     def test_every_other_channel_is_untouched(self):
         for channel in f.read_channels():
-            if channel.get("handle") == "hollowpoiint":
+            if channel.get("handle") in ("hollowpoiint", "nemesislacroix"):
                 continue
             self.assertIsNone(channel["compiled_rules"], channel["name"])
             self.assertIsNone(channel["exclude"], channel["name"])
@@ -1118,3 +1121,107 @@ class DerivedNameTests(unittest.TestCase):
         plain = f.build_index(GAMES)
         self.assertEqual(sorted(plain.get(f.fold("Hades"), set())), ["Q1"])
         self.assertEqual(sorted(plain.get(f.fold("Hades 2"), set())), ["Q2"])
+
+
+class VideoShapeTests(unittest.TestCase):
+    """C175 (Vic, 9 Dec 2026): drop vertical videos, whether or not YouTube calls them Shorts.
+
+    The Shorts flag only ever answered "is this a registered Short", so a tall upload that is not one
+    reached DropSlate — the Nemesis Lacroix review in Vic's screenshot of 9 Dec. videos.list with
+    part=player and a maxWidth returns the player sized to the video's own shape, so the numbers it
+    sends back are the answer. Vic's rule: taller than wide and nothing else, so a square or a 4:3
+    upload is never caught by mistake."""
+
+    def shape_api(self, sizes, fail=False):
+        calls = []
+
+        def api(endpoint, params):
+            calls.append((endpoint, dict(params)))
+            if fail:
+                raise f.Transient("API answered with an error")
+            self.assertEqual(endpoint, "videos")
+            self.assertEqual(params["part"], "player")
+            ids = params["id"].split(",")
+            self.assertLessEqual(len(ids), f.SHAPE_BATCH)
+            return {"items": [{"id": v, "player": {"embedWidth": w, "embedHeight": h}}
+                              for v in ids if (size := sizes.get(v)) for w, h in [size]]}
+        api.calls = calls
+        return api
+
+    def test_taller_than_wide_is_vertical_and_nothing_else_is(self):
+        pool = {"vid00000001": {"first_seen": "2026-12-01"}, "vid00000002": {"first_seen": "2026-12-02"},
+                "vid00000003": {"first_seen": "2026-12-03"}, "vid00000004": {"first_seen": "2026-12-04"}}
+        api = self.shape_api({"vid00000001": (640, 1138), "vid00000002": (640, 360), "vid00000003": (640, 640), "vid00000004": (640, 480)})
+        lines = f.check_shapes(pool, dt.date(2026, 12, 9), api)
+        self.assertTrue(pool["vid00000001"]["vertical"])   # 9:16, the one to drop
+        self.assertFalse(pool["vid00000002"]["vertical"])  # 16:9
+        self.assertFalse(pool["vid00000003"]["vertical"])  # square stays (Vic, 9 Dec)
+        self.assertFalse(pool["vid00000004"]["vertical"])  # 4:3 stays
+        for video in pool:
+            self.assertEqual(pool[video]["shape_checked"], "2026-12-09")
+        self.assertIn("Shapes check: 4 checked, 1 are taller than wide (4 were unmarked).", lines)
+
+    def test_one_call_per_fifty_and_only_the_unmarked_oldest_first(self):
+        pool = {f"vid{n:08d}": {"first_seen": f"2026-11-{n % 28 + 1:02d}"} for n in range(120)}
+        pool["vid00000000"]["vertical"] = True                 # already answered: never asked again
+        api = self.shape_api({v: (640, 360) for v in pool})
+        f.check_shapes(pool, dt.date(2026, 12, 9), api)
+        self.assertEqual(len(api.calls), 3)             # 119 unmarked over batches of 50
+        asked = [v for call in api.calls for v in call[1]["id"].split(",")]
+        self.assertNotIn("vid00000000", asked)
+        self.assertEqual(len(asked), 119)
+        self.assertEqual(asked, sorted(asked, key=lambda v: (pool[v].get("first_seen", ""), v)))
+
+    def test_no_answer_leaves_it_unmarked_for_the_next_run_and_never_stops_the_run(self):
+        pool = {"vid00000001": {"first_seen": "2026-12-01"}, "vid00000002": {"first_seen": "2026-12-02"}}
+        lines = f.check_shapes(pool, dt.date(2026, 12, 9), self.shape_api({"vid00000001": (640, 360)}))
+        self.assertFalse(pool["vid00000001"]["vertical"])
+        self.assertNotIn("vertical", pool["vid00000002"])         # the API did not return it: asked again later
+        self.assertTrue(any(line.startswith("Warning: 1 shape checks got no answer") for line in lines))
+        # A whole call failing warns and leaves everything unmarked (L30).
+        pool = {"vid00000001": {"first_seen": "2026-12-01"}}
+        lines = f.check_shapes(pool, dt.date(2026, 12, 9), self.shape_api({}, fail=True))
+        self.assertNotIn("vertical", pool["vid00000001"])
+        self.assertTrue(any(line.startswith("Warning:") for line in lines))
+        # Without a key the step is skipped, like every other API step here.
+        lines = f.check_shapes(pool, dt.date(2026, 12, 9), None)
+        self.assertNotIn("vertical", pool["vid00000001"])
+        self.assertIn("Shapes: not checked (no YOUTUBE_API_KEY); videos keep the marks they had.", lines)
+
+    def test_a_size_that_is_not_a_number_is_no_answer_rather_than_a_guess(self):
+        calls = []
+
+        def api(endpoint, params):
+            calls.append(params)
+            return {"items": [{"id": "vid00000001", "player": {"embedWidth": "640", "embedHeight": "1138"}},
+                              {"id": "vid00000002", "player": {"embedWidth": None, "embedHeight": 360}},
+                              {"id": "vid00000003", "player": {}},
+                              {"id": "vid00000004", "player": {"embedWidth": 0, "embedHeight": 0}}]}
+        pool = {f"vid{n:08d}": {"first_seen": "2026-12-01"} for n in range(1, 5)}
+        f.check_shapes(pool, dt.date(2026, 12, 9), api)
+        self.assertTrue(pool["vid00000001"]["vertical"])   # strings are accepted
+        for n in range(2, 5):
+            self.assertNotIn("vertical", pool[f"vid{n:08d}"])  # anything else is asked again, never guessed
+
+
+class ReviewPatternGuard(unittest.TestCase):
+    """C175: NOT_A_REVIEW applies whatever decided an upload is a reviewer's.
+
+    It used to be checked only where the channel had no `title_pattern`, so gameranx's "before you buy"
+    and Girlfriend Reviews' "." — which matches every title — let "year in review" and "review in
+    progress" through as reviews."""
+
+    def test_a_pattern_no_longer_skips_the_guard(self):
+        for pattern in (None, re.compile("review", re.I), re.compile(".")):
+            self.assertIsNone(f.classify("reviewer", "Our year in review", pattern), pattern)
+            self.assertIsNone(f.classify("reviewer", "Review in progress: Mika", pattern), pattern)
+        self.assertEqual(f.classify("reviewer", "Mika review", re.compile("review", re.I)), "review")
+        self.assertEqual(f.classify("reviewer", "Mika review", None), "review")
+        # gameranx keeps working: "Before You Buy" holds no review word for the guard to catch.
+        self.assertEqual(f.classify("reviewer", "Before You Buy - Mika", re.compile("before you buy", re.I)), "review")
+
+    def test_nemesis_reviews_stop_being_playthroughs(self):
+        channel = [c for c in f.read_channels() if c.get("handle") == "nemesislacroix"][0]
+        self.assertEqual(f.choose_role(channel, "Review - Mika and The Witch's Mountain"), ("reviewer", "review"))
+        self.assertEqual(f.choose_role(channel, "Mika and the Witch's Mountain part 3"), ("playthrough", "playthrough"))
+        self.assertIsNone(f.choose_role(channel, "Year in review 2026"))
