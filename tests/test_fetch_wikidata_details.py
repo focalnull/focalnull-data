@@ -167,6 +167,26 @@ class DetailTests(unittest.TestCase):
         items, _ = d.referenced_items(record)
         self.assertIn("Q65963104", items)  # its label goes into labels.json
 
+    def test_series_qualifiers_give_the_story_order(self):
+        # C189 (Vic, 9 Dec 2026): GTA VI (Q23648408) states "follows GTA V" and "follows GTA Online" only as
+        # qualifiers on "part of the series"; 2,338 catalogue games were in the same position on 9 Dec.
+        entity = json.loads(json.dumps(BG3))
+        entity["claims"]["P179"] = [item("P179", "Q132730", quals={
+            "P155": [qual("P155", "Q17452"), qual("P155", "Q14594724"), qual("P155", "Q804859")],
+            "P156": [qual("P156", "Q999")]})]
+        record = d.game_record(entity, {"Q7889"}, set())
+        self.assertEqual(record["relations"]["P179"], [{"id": "Q132730"}])
+        self.assertEqual(record["relations"]["P155"], [{"id": "Q804859"},          # stated on its own: kept once
+                                                       {"id": "Q17452", "via": "P179"},
+                                                       {"id": "Q14594724", "via": "P179"}])
+        self.assertEqual(record["relations"]["P156"], [{"id": "Q999", "via": "P179"}])
+        items, _ = d.referenced_items(record)
+        self.assertIn("Q17452", items)                                           # its name goes into labels.json
+
+    def test_a_game_without_series_qualifiers_is_unchanged(self):
+        record = d.game_record(json.loads(json.dumps(BG3)), {"Q7889"}, set())
+        self.assertNotIn("via", json.dumps(record["relations"]))
+
     def test_expansions_are_not_games(self):
         entity = json.loads(json.dumps(BG3))
         entity["claims"]["P31"].append(item("P31", "Q1066707"))

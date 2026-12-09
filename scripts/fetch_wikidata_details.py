@@ -217,6 +217,20 @@ def relations(claims: dict) -> dict:
             items.append(entry)
         if items:
             found[prop] = items
+    # C189 (Vic, 9 Dec 2026): Wikidata often records a game's place in its series as "follows" / "followed by"
+    # QUALIFIERS on its "part of the series" (P179) statement rather than as statements of their own: Grand Theft
+    # Auto VI carries "follows GTA V" only there. Measured 9 Dec on the live catalogue: 2,338 of the 6,598 games
+    # in a series (814 of 1,852 series) have their story order only this way, so "In the series", the story order
+    # and the family tree saw none of it. Each qualifier joins the P155 / P156 list once, marked "via": "P179";
+    # DropSlate already reads those lists, and a link the item also states on its own is not repeated.
+    for s in statements(claims, "P179"):
+        quals = qualifiers(s)
+        for prop in ("P155", "P156"):
+            have = {entry["id"] for entry in found.get(prop, [])}
+            for target in quals.get(prop, []):
+                if isinstance(target, str) and QID.match(target) and target not in have:
+                    found.setdefault(prop, []).append({"id": target, "via": "P179"})
+                    have.add(target)
     return found
 
 
