@@ -1414,3 +1414,22 @@ class PlaylistOwnerNameTests(unittest.TestCase):
     def test_nothing_left_means_the_title_as_it_was_and_no_owner_means_no_change(self):
         self.assertEqual(f.playlist_match_title("AGirlAndAGame", ["AGirlAndAGame"]), "AGirlAndAGame")
         self.assertEqual(f.playlist_match_title("Dispatch | AGirlAndAGame", None), "Dispatch | AGirlAndAGame")
+
+
+class FastKindsFirst(unittest.TestCase):
+    """C199 (Vic, 9 Dec 2026): news, trailers and award shows are never slowed down by a backlog."""
+
+    def test_new_trailers_and_news_are_checked_before_a_newer_backlog_of_parts(self):
+        pool = {f"part{n:07d}": {"kind": "playthrough", "published": "2026-12-09", "match": "playlist"} for n in range(5)}
+        pool["trail000001"] = {"kind": "trailer", "published": "2026-12-01", "match": "exact"}
+        pool["news0000001"] = {"kind": "news", "published": "2026-11-30", "match": "news"}
+        asked = []
+
+        def status(video, **_):
+            asked.append(video)
+            return 200
+        f.check_playable(pool, dt.date(2026, 12, 9), status=status, limit=2)
+        self.assertEqual(asked, ["trail000001", "news0000001"])
+
+    def test_the_fast_kinds_are_the_three_vic_named(self):
+        self.assertEqual(set(f.FAST_KINDS), {"news", "trailer", "awards"})

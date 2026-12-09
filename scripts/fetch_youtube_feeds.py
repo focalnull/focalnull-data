@@ -179,6 +179,9 @@ STRONG = ("exact", "series", "playlist", "tags")   # matches DropSlate may show
 # focalnull-web, which bills (L202).
 NOT_A_GAME = "not_a_game"
 KEEP = STRONG + (NOT_A_GAME,)
+# C199 (Vic, 9 Dec 2026): the kinds whose freshness matters most. They jump the playable-check queue
+# so a backlog of old parts can never hold a new trailer or the day's news back (`awards` once C140 is in).
+FAST_KINDS = ("news", "trailer", "awards")
 
 # C168 (8 Dec 2026): why a video was left unsure, in our own words -- never the video's (B101).
 # "unsure" alone says a human must look; these say what to fix, and the run summary counts them.
@@ -1283,8 +1286,12 @@ def check_playable(pool: dict, today: dt.date, status=oembed_status, limit: int 
     # C188 (Vic, 9 Dec 2026): videos never checked go first, NEWEST published first. They used to go in
     # video-id order, which is random, so when C185 brought in ~4,100 old playthrough parts at once a trailer
     # uploaded today could wait ~15 runs (about two days) behind them before DropSlate could show it.
+    # C199 (Vic, 9 Dec 2026): news round-ups, trailers and award shows are never slowed down by other
+    # work. A backfill can bring thousands of old playthrough parts in at once (C185: ~4,100), so these
+    # three kinds go to the front of the never-checked queue whatever their date, then newest first.
     fresh = sorted((v for v in due if not pool[v].get("checked")),
-                   key=lambda v: (pool[v].get("published") or pool[v].get("first_seen") or "", v), reverse=True)
+                   key=lambda v: (pool[v].get("kind") in FAST_KINDS,
+                                  pool[v].get("published") or pool[v].get("first_seen") or "", v), reverse=True)
     rechecks = sorted((v for v in due if pool[v].get("checked")), key=lambda v: (pool[v]["checked"], v))
     due = fresh + rechecks
     checked = dead = back = failed = 0
