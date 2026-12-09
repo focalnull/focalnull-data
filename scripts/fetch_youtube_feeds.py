@@ -16,6 +16,7 @@ studio's official channel from Wikidata P2397 (`labels.json` `youtube`):
   spoiler       spoiler trailers                                           spoiler_trailer
   discussion    every upload                                               discussion
   news          gaming news round-ups, never tied to one game              news
+  awards        an awards show's own ceremony stream, never tied to a game awards
 
 A channel entry carries one `role` and may add `title_pattern` (only uploads whose title matches it are
 kept). C147 (Vic, 6 Dec 2026) adds two optional fields for a channel that does more than one thing:
@@ -178,7 +179,19 @@ STRONG = ("exact", "series", "playlist", "tags")   # matches DropSlate may show
 # GitHub's web editor — the script has no hand-resolution route of its own, and Studio is in
 # focalnull-web, which bills (L202).
 NOT_A_GAME = "not_a_game"
-KEEP = STRONG + (NOT_A_GAME,)
+# C140 (Vic, 4 + 9 Dec 2026): an awards ceremony names dozens of games, so like a news round-up it is kept
+# with no game of its own, and its `match` equals its kind -- focalnull-web's scripts/video_pool.py drops
+# an entry whose kind and match disagree. Unlike news, a ceremony is kept for good: it is in KEEP, so the
+# UNSURE_DAYS sweep never drops last year's show.
+AWARDS = "awards"
+GAMELESS = {"news": "news", AWARDS: AWARDS}   # role -> the match a gameless entry carries
+KEEP = STRONG + (NOT_A_GAME, AWARDS)
+# C140: a live stream's page is often created weeks before the show -- The Game Awards 2026's was
+# published on 20 Oct 2026 for a show on 10 Dec -- so the upload date would head the card with the wrong
+# day. The ceremony's own start time comes from videos.list part=liveStreamingDetails (one unit per 50
+# ids) and is turned into the day in the show's own time zone (`time_zone` in channels.json), because
+# the show is billed by its local day: 10 December in Los Angeles is 00:30 UTC on 11 December.
+CEREMONY_BATCH = 50
 
 # C168 (8 Dec 2026): why a video was left unsure, in our own words -- never the video's (B101).
 # "unsure" alone says a human must look; these say what to fix, and the run summary counts them.
@@ -194,7 +207,7 @@ SHRINK_GUARD = 0.9           # never write a pool with fewer than 90 % of the st
 CHANNEL_ID = re.compile(r"^UC[0-9A-Za-z_-]{22}$")
 VIDEO_ID = re.compile(r"^[0-9A-Za-z_-]{11}$")
 QID = re.compile(r"Q[1-9][0-9]*")              # C169: an abbreviation may name its game by Wikidata id
-ROLES = ("official", "ign", "reviewer", "playthrough", "spoiler", "discussion", "news")
+ROLES = ("official", "ign", "reviewer", "playthrough", "spoiler", "discussion", "news", AWARDS)
 ATOM = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
 
@@ -262,7 +275,13 @@ def channel_id_from_page(text: str) -> str | None:
 
 
 def same_name(expected: str, got: str) -> bool:
-    return bool(expected) and fold(expected) in fold(got)
+    """The feed's channel title contains the name we expect. Compared once as folded words and once with
+    the spaces taken out, because some channels title themselves as their handle: The Game Awards' feed
+    is called "thegameawards" (read 9 Dec 2026). Still a real check -- a different channel fails both."""
+    if not expected:
+        return False
+    want, have = fold(expected), fold(got)
+    return want in have or (len(want) >= 6 and want.replace(" ", "") in have.replace(" ", ""))
 
 
 # --------------------------------------------------------------------------------------------
@@ -554,6 +573,11 @@ def classify(role: str, title: str, pattern: re.Pattern | None = None) -> str | 
     # "before you buy" already works.
     if role == "news":
         return "news" if pattern is None or pattern.search(title) else None
+    # C140: an awards show's channel uploads far more than the ceremony -- world-premiere trailers,
+    # showcases, nominee reveals -- so only a title matching the channel's pattern is the ceremony, and a
+    # channel with no pattern keeps nothing rather than everything.
+    if role == AWARDS:
+        return AWARDS if pattern is not None and pattern.search(title) else None
     return None
 
 
@@ -638,6 +662,13 @@ def read_channels(path: Path = CHANNELS) -> list[dict]:
             excluded = re.compile(exclude, re.I) if isinstance(exclude, str) and exclude else None
         except re.error as error:
             raise SystemExit(f"channels.json: {name}: exclude_pattern is not a valid pattern ({error})") from None
+        # C140: an awards channel names its show's time zone, so a ceremony is dated by its local day, and
+        # it must carry a title pattern -- without one the channel's trailers would be filed as the show.
+        zone = row.get("time_zone")
+        if zone is not None and not (isinstance(zone, str) and re.match(r"^[A-Za-z_]+(?:/[A-Za-z_+-]+)+$", zone)):
+            raise SystemExit(f"channels.json: {name}: time_zone must be an IANA name such as America/Los_Angeles")
+        if row.get("role") == AWARDS and compiled is None:
+            raise SystemExit(f"channels.json: {name}: an awards channel needs a title_pattern for its ceremony")
         rules = row.get("rules")
         compiled_rules = []
         if rules is not None:
@@ -1075,11 +1106,12 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
     if chosen is None:
         return None
     role, kind = chosen
-    if role == "news":
+    if role in GAMELESS:
         # A news round-up names many games or none, so it is never matched to one. It is kept with no
         # game at all; the tags step below adds the games it mentions, as a rough list (Vic, 6 Dec 2026).
+        # C140: an awards ceremony likewise, and its day is set by date_ceremonies() below.
         return {"channel": channel["id"], "role": role, "kind": kind, "published": video["published"],
-                "match": "news", "first_seen": today}
+                "match": GAMELESS[role], "first_seen": today}
     game, candidates, why = match_game(video["title"], index, known, parts_allowed=role == "playthrough")
     by_playlist = None
     if game is None and listed and listed.get(video["id"]) in games:
@@ -1274,6 +1306,90 @@ def check_shapes(pool: dict, today: dt.date, api, limit: int = SHAPES_PER_RUN,
     return lines
 
 
+def ceremony_starts(videos: list[str], api) -> dict[str, tuple[str, str]]:
+    """{video: (start time, "actual" | "scheduled" | "upload")} from one videos.list call of up to
+    CEREMONY_BATCH ids, one quota unit. A video that was never a live stream answers with no
+    liveStreamingDetails and is marked "upload"; one the API does not return has no entry and is asked
+    again on a later run."""
+    data = api("videos", {"part": "liveStreamingDetails", "id": ",".join(videos[:CEREMONY_BATCH])})
+    found = {}
+    for item in data.get("items") or []:
+        video, live = item.get("id"), item.get("liveStreamingDetails")
+        if not (isinstance(video, str) and VIDEO_ID.match(video)):
+            continue
+        if not isinstance(live, dict):
+            found[video] = ("", "upload")
+            continue
+        for key, how in (("actualStartTime", "actual"), ("scheduledStartTime", "scheduled")):
+            when = live.get(key)
+            if isinstance(when, str) and re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}", when):
+                found[video] = (when, how)
+                break
+        else:
+            found[video] = ("", "upload")
+    return found
+
+
+def local_day(when: str, zone: str | None) -> tuple[str, bool]:
+    """(the day `when` falls on in `zone`, True) -- or its UTC day and False when the zone is missing or
+    unknown to this machine, so the caller can warn instead of guessing."""
+    moment = dt.datetime.fromisoformat(when.replace("Z", "+00:00"))
+    if zone:
+        try:
+            from zoneinfo import ZoneInfo
+            return moment.astimezone(ZoneInfo(zone)).date().isoformat(), True
+        except Exception:   # zoneinfo raises several types for an unknown or unavailable zone
+            pass
+    return moment.astimezone(dt.timezone.utc).date().isoformat(), False
+
+
+def date_ceremonies(pool: dict, today: dt.date, api, zones: dict[str, str],
+                    starts=ceremony_starts) -> list[str]:
+    """C140: give every awards video the day its ceremony was held, in the show's own time zone. A show
+    that has not started yet is asked again every run, because a schedule can move; one that has started,
+    or was never a live stream, is settled and never asked again. Never stops the run (L30)."""
+    due = [v for v, e in pool.items() if e.get("match") == AWARDS and e.get("held_from") not in ("actual", "upload")]
+    if not due:
+        return []
+    if api is None:
+        return [f"Warning: {len(due)} awards videos have no ceremony day yet and none can be read without "
+                "YOUTUBE_API_KEY; their cards carry the upload date until a run with the key."]
+    settled = scheduled = failed = 0
+    no_zone = set()
+    for start in range(0, len(due), CEREMONY_BATCH):
+        batch = due[start:start + CEREMONY_BATCH]
+        try:
+            found = starts(batch, api)
+        except Transient:
+            failed += len(batch)
+            continue
+        for video in batch:
+            entry = pool[video]
+            if video not in found:
+                failed += 1
+                continue
+            when, how = found[video]
+            entry["held_checked"] = today.isoformat()
+            entry["held_from"] = how
+            if how == "upload":
+                entry.pop("held", None)    # an ordinary upload keeps its own date
+                settled += 1
+                continue
+            day, zoned = local_day(when, zones.get(entry.get("channel")))
+            if not zoned:
+                no_zone.add(entry.get("channel"))
+            entry["held"] = entry["published"] = day
+            settled += how == "actual"
+            scheduled += how == "scheduled"
+    lines = [f"Awards: {len(due)} ceremony videos dated ({settled} settled, {scheduled} still to start)."]
+    if no_zone:
+        lines.append(f"Warning: {len(no_zone)} awards channels have no usable time_zone in channels.json; "
+                     "their ceremonies are dated by the UTC day.")
+    if failed:
+        lines.append(f"Warning: {failed} ceremony dates got no answer from YouTube; they are retried next run.")
+    return lines
+
+
 def check_playable(pool: dict, today: dt.date, status=oembed_status, limit: int = CHECK_PER_RUN) -> list[str]:
     """Step 2b (B98): new videos are checked the day they arrive, every video again weekly. A dead video is
     kept with playable false (DropSlate hides it) and comes back by itself when it plays again."""
@@ -1329,8 +1445,13 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
                 continue
             kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked",
                                         "short", "short_checked", "vertical", "shape_checked",
-                                        "position", "games") if k in old}
+                                        "position", "games", "held", "held_from", "held_checked")
+                    if k in old}
             entry = {**entry, **kept}
+        # C140: a ceremony's day replaces the date its stream page was created; the feed sends the
+        # creation date again every run, so the stored day is put back here.
+        if isinstance(entry.get("held"), str):
+            entry["published"] = entry["held"]
         pool[video] = entry
     limit = (today - dt.timedelta(days=UNSURE_DAYS)).isoformat()
     return {v: e for v, e in pool.items() if e.get("match") in KEEP or e.get("first_seen", "9") >= limit}
@@ -1376,7 +1497,7 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         now: dt.datetime, get=http_get, check=check_playable, playlists: dict | None = None,
         api=None, shorts=check_shorts, names: dict | None = None,
         uploads: dict | None = None, shapes=check_shapes,
-        not_a_game: list | None = None) -> tuple[dict, list[dict], list[str]]:
+        not_a_game: list | None = None, ceremonies=date_ceremonies) -> tuple[dict, list[dict], list[str]]:
     """(new pool, channels with any newly resolved id, summary lines). `playlists` = the stored playlist
     cache (updated in place); `api` = an API caller, None without a key (the playlist step is skipped);
     `names` = the stored channel-name map (updated in place, C161); `uploads` = the stored uploads-playlist
@@ -1526,6 +1647,10 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
                               "waiting and will be asked again.")
     if api is not None:
         playlist_lines.extend(match_by_tags(pool, counted, index, known, games, today))
+    # C140: before the playable check, which takes never-checked videos newest published first.
+    if ceremonies:
+        zones = {c["id"]: c.get("time_zone") for c in channels if c.get("id") and c.get("role") == AWARDS}
+        lines.extend(ceremonies(pool, now.date(), counted, zones))
     followed = follow_series(pool)
     if followed:
         lines.append(f"Series: {followed} playthrough parts took the game of an already matched part.")
@@ -1542,11 +1667,11 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     # with no game and needs nothing from him. Counting it as waiting made the 8 Dec 18:20 run report
     # 252 where 60 were true, because 192 of the new videos were news.
     unsure_new = sum(1 for v in new if pool.get(v, {}).get("match") == "unsure")
-    news_new = len(new) - exact - unsure_new
+    news_new = len(new) - exact - unsure_new   # news round-ups and awards ceremonies (C140)
     lines.insert(0, f"Channels read: {read} ({len(channels)} hand-picked, {len(due)} of {len(ids)} studio "
                     f"channels this run; a full round takes {cycle * SLOT_HOURS} h). Not read: {failed}.")
     lines.insert(1, f"New videos: {len(new)} ({exact} matched to one game, {unsure_new} waiting for Vic, "
-                    f"{news_new} news round-ups, which need none). Pool: {len(pool)} videos.")
+                    f"{news_new} news round-ups or award shows, which need none). Pool: {len(pool)} videos.")
     if api is not None:
         projected = units[0] * RUNS_A_DAY
         share = projected / DAILY_QUOTA if DAILY_QUOTA else 0

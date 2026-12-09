@@ -122,6 +122,15 @@
      "role": "playthrough"
     }
    ]
+  },
+  {
+   "handle": "thegameawards",
+   "id": "UCqDS7KWjAPKv-7ZSlro9OiQ",
+   "name": "The Game Awards",
+   "resolved": "2026-12-09",
+   "role": "awards",
+   "time_zone": "America/Los_Angeles",
+   "title_pattern": "^the game awards (?:19|20)[0-9]{2}\\s*:?\\s*official\\b.*\\blivestream\\b"
   }
  ],
  "format": 1

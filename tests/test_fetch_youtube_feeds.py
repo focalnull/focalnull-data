@@ -258,7 +258,7 @@ class RunTests(unittest.TestCase):
         self.assertIn("Waiting for Vic: 2 new (ign 1, playthrough 1).", lines)
         self.assertIn("Unsure by reason: no name 1, several games 1.", lines)
         self.assertIn("New videos: 5 (3 matched to one game, 2 waiting for Vic, "
-                      "0 news round-ups, which need none). Pool: 5 videos.", lines)
+                      "0 news round-ups or award shows, which need none). Pool: 5 videos.", lines)
         for entry in pool.values():
             self.assertNotIn("title", entry)           # titles are never stored
 
@@ -673,6 +673,129 @@ class NewsRole(unittest.TestCase):
         self.assertEqual(spawn["title_pattern"], "news wave")
         # GameLinked is news throughout, so it must not carry a pattern.
         self.assertNotIn("title_pattern", next(c for c in news if c["name"] == "GameLinked"))
+
+class AwardsRole(unittest.TestCase):
+    """C140 (Vic, 4 + 9 Dec 2026): an awards show's own ceremony stream, kept with no game, dated by the
+    day the show was held in its own time zone. Titles below are The Game Awards' real feed of 9 Dec."""
+
+    TGA = "UCqDS7KWjAPKv-7ZSlro9OiQ"
+    STREAM = "THE GAME AWARDS 2026: Official 4K60 Livestream (Thursday, Dec 10 - 7:30p ET/4:30p PT/12:30a GMT)"
+
+    def channel(self):
+        return next(c for c in f.read_channels() if c.get("role") == f.AWARDS)
+
+    def test_the_game_awards_is_configured_with_its_zone_and_pattern(self):
+        tga = self.channel()
+        self.assertEqual((tga["id"], tga["name"], tga["time_zone"]), (self.TGA, "The Game Awards", "America/Los_Angeles"))
+        self.assertIn(f.AWARDS, f.ROLES)
+
+    def test_only_the_ceremony_stream_is_kept_from_the_channel(self):
+        tga = self.channel()
+        self.assertEqual(f.choose_role(tga, self.STREAM), (f.AWARDS, f.AWARDS))
+        self.assertEqual(f.choose_role(tga, "The Game Awards 2024: Official 4K Livestream"), (f.AWARDS, f.AWARDS))
+        # Everything else the channel posted that week, read from the live feed on 9 Dec 2026.
+        for title in ("The Game Awards 2026: Live Thursday!", "Day of the Devs: The Game Awards Edition",
+                      "Hype Trailer: The Game Awards 2026", "THE GAME AWARDS: 2026 Nominee Reveal! (Game of the Year)",
+                      "Wholesome Snack 2026 (The Game Awards Edition)", "#TheGameAwards: Live, Thursday December 10",
+                      "Latin American Games Showcase Awards 2026", "DIABLO V Teaser - Announcement for Spring 2029 from Blizzcon"):
+            self.assertIsNone(f.choose_role(tga, title), title)
+
+    def test_an_awards_channel_with_no_pattern_keeps_nothing(self):
+        self.assertIsNone(f.classify(f.AWARDS, self.STREAM))
+
+    def test_the_loader_refuses_an_awards_channel_without_a_pattern_or_with_a_bad_zone(self):
+        for row in ({"id": self.TGA, "name": "The Game Awards", "role": "awards"},
+                    {"id": self.TGA, "name": "The Game Awards", "role": "awards", "title_pattern": "x",
+                     "time_zone": "Pacific Time"}):
+            with tempfile.TemporaryDirectory() as folder:
+                path = Path(folder) / "channels.json"
+                path.write_text(json.dumps({"format": 1, "channels": [row]}), encoding="utf-8")
+                with self.assertRaises(SystemExit):
+                    f.read_channels(path)
+
+    def test_a_ceremony_is_kept_with_no_game_and_its_match_equals_its_kind(self):
+        video = {"id": "2BzzL39yxYU", "title": self.STREAM, "published": "2026-10-20"}
+        entry = f.sort_video(video, self.channel(), INDEX, KNOWN, GAMES, "2026-12-09")
+        # focalnull-web's video_pool.py drops an entry whose kind and match disagree.
+        self.assertEqual((entry["kind"], entry["match"]), ("awards", "awards"))
+        for key in ("game", "candidates", "why"):
+            self.assertNotIn(key, entry)
+
+    def test_a_ceremony_survives_the_unsure_sweep_and_keeps_its_day(self):
+        stored = {"v": {"match": "awards", "kind": "awards", "first_seen": "2025-01-01", "published": "2025-12-11",
+                        "held": "2025-12-11", "held_from": "actual", "held_checked": "2025-12-12"}}
+        # The feed sends the stream page's creation date again on every run.
+        fresh = {"v": {"match": "awards", "kind": "awards", "first_seen": "2026-12-09", "published": "2025-10-01"}}
+        merged = f.merge(stored, fresh, dt.date(2026, 12, 9))
+        self.assertEqual(merged["v"]["published"], "2025-12-11")
+        self.assertEqual(merged["v"]["held_from"], "actual")
+        # And a year-old ceremony is not swept like an old unsure video.
+        self.assertIn("v", f.merge(stored, {}, dt.date(2027, 6, 1)))
+
+    def test_the_feed_name_thegameawards_is_accepted_and_others_still_refused(self):
+        self.assertTrue(f.same_name("The Game Awards", "thegameawards"))
+        self.assertFalse(f.same_name("The Game Awards", "IGN"))
+        self.assertFalse(f.same_name("GameLinked", "Game Link Daily"))
+        self.assertTrue(f.same_name("Hollow", "Hollow"))
+
+    def test_the_day_is_the_show_s_local_day_not_the_utc_day(self):
+        # 7:30 pm ET on Thursday 10 December is 00:30 UTC on Friday 11 December.
+        self.assertEqual(f.local_day("2026-12-11T00:30:00Z", "America/Los_Angeles"), ("2026-12-10", True))
+        self.assertEqual(f.local_day("2026-12-11T00:30:00Z", None), ("2026-12-11", False))
+        self.assertEqual(f.local_day("2026-12-11T00:30:00Z", "Nowhere/Atlantis"), ("2026-12-11", False))
+
+    def pool(self):
+        return {"sched000001": {"match": "awards", "channel": self.TGA, "published": "2026-10-20"},
+                "actual00001": {"match": "awards", "channel": self.TGA, "published": "2024-10-01"},
+                "upload00001": {"match": "awards", "channel": self.TGA, "published": "2026-12-12"},
+                "missing0001": {"match": "awards", "channel": self.TGA, "published": "2026-01-01"},
+                "other000001": {"match": "exact", "game": "Q1", "published": "2026-10-20"}}
+
+    def test_ceremonies_are_dated_settled_or_asked_again(self):
+        pool, asked = self.pool(), []
+
+        def starts(batch, api):
+            asked.append(list(batch))
+            return {"sched000001": ("2026-12-11T00:30:00Z", "scheduled"),
+                    "actual00001": ("2024-12-13T00:37:12Z", "actual"),
+                    "upload00001": ("", "upload")}
+
+        lines = f.date_ceremonies(pool, dt.date(2026, 12, 9), object(), {self.TGA: "America/Los_Angeles"}, starts)
+        self.assertNotIn("other000001", asked[0])
+        self.assertEqual((pool["sched000001"]["published"], pool["sched000001"]["held_from"]), ("2026-12-10", "scheduled"))
+        self.assertEqual(pool["actual00001"]["published"], "2024-12-12")
+        self.assertEqual(pool["upload00001"]["published"], "2026-12-12")   # an ordinary upload keeps its date
+        self.assertNotIn("held", pool["upload00001"])
+        self.assertNotIn("held_from", pool["missing0001"])                  # no answer: asked next run
+        self.assertTrue(any("1 ceremony dates got no answer" in line for line in lines))
+        # Next run: only the not-yet-started show and the unanswered one are asked again.
+        f.date_ceremonies(pool, dt.date(2026, 12, 10), object(), {self.TGA: "America/Los_Angeles"}, starts)
+        self.assertEqual(sorted(asked[1]), ["missing0001", "sched000001"])
+
+    def test_no_key_or_a_failed_call_only_warns(self):
+        pool = self.pool()
+        lines = f.date_ceremonies(pool, dt.date(2026, 12, 9), None, {})
+        self.assertTrue(lines[0].startswith("Warning: 4 awards videos have no ceremony day"))
+
+        def broken(batch, api):
+            raise f.Transient("503")
+        lines = f.date_ceremonies(pool, dt.date(2026, 12, 9), object(), {}, broken)
+        self.assertTrue(any(line.startswith("Warning: 4 ceremony dates got no answer") for line in lines))
+        self.assertEqual(pool["sched000001"]["published"], "2026-10-20")
+
+    def test_ceremony_starts_reads_the_api_answer(self):
+        def api(endpoint, params):
+            self.assertEqual((endpoint, params["part"]), ("videos", "liveStreamingDetails"))
+            return {"items": [
+                {"id": "aaaaaaaaaaa", "liveStreamingDetails": {"scheduledStartTime": "2026-12-11T00:30:00Z"}},
+                {"id": "bbbbbbbbbbb", "liveStreamingDetails": {"scheduledStartTime": "2025-12-12T00:30:00Z",
+                                                                "actualStartTime": "2025-12-12T00:31:05Z"}},
+                {"id": "ccccccccccc"}]}
+        self.assertEqual(f.ceremony_starts(["aaaaaaaaaaa", "bbbbbbbbbbb", "ccccccccccc"], api),
+                         {"aaaaaaaaaaa": ("2026-12-11T00:30:00Z", "scheduled"),
+                          "bbbbbbbbbbb": ("2025-12-12T00:31:05Z", "actual"),
+                          "ccccccccccc": ("", "upload")})
+
 
 class MultiRoleChannel(unittest.TestCase):
     """C147 (Vic, 6 Dec 2026): HollowPoiint — playthroughs yes, trailer reactions no, discussions to
