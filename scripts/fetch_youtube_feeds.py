@@ -100,6 +100,10 @@ NAMES = FOLDER / "channel-names.json"
 # C169 (Vic, 8 Dec 2026): abbreviations people type that no rule can derive from a label — GTA, FNAF,
 # OoT, MGS. Hand-kept, one abbreviation to one exact catalogue label, resolved in build_index().
 ABBREVIATIONS = FOLDER / "abbreviations.json"
+# C170 (Vic, 8 Dec 2026): the videos Vic has judged to name no game in this catalogue. A plain list of
+# ids he edits in GitHub's web editor — the script has no hand-resolution route of its own, and the
+# obvious one, Studio, lives in focalnull-web, which bills (L202).
+NOT_A_GAME_FILE = FOLDER / "not-a-game.json"
 MAX_NAME = 80                # a channel name is stored cut to this, the same limit DropSlate shows
 
 FEED = "https://www.youtube.com/feeds/videos.xml?channel_id={id}"
@@ -162,6 +166,15 @@ DAILY_QUOTA = 10_000           # the YouTube Data API free quota a day, shared b
 RUNS_A_DAY = 24 // SLOT_HOURS  # used only to project this run's units over a day
 QUOTA_WARN_SHARE = 0.5         # warn when the projected daily use passes this share of DAILY_QUOTA
 STRONG = ("exact", "series", "playlist", "tags")   # matches DropSlate may show
+# C170 (Vic, 8 Dec 2026): Vic's verdict that a video names no game in the catalogue and never will — a
+# compilation, a podcast, a channel update. It is deliberately NOT in STRONG, which means "matches
+# DropSlate may show": a not_a_game video is never published. KEEP is what survives a run, so the
+# verdict is not overwritten by the next fresh `unsure` and not dropped by the UNSURE_DAYS sweep.
+# The route in is sources/youtube-feeds/not-a-game.json, a plain list of video ids Vic edits in
+# GitHub's web editor — the script has no hand-resolution route of its own, and Studio is in
+# focalnull-web, which bills (L202).
+NOT_A_GAME = "not_a_game"
+KEEP = STRONG + (NOT_A_GAME,)
 
 # C168 (8 Dec 2026): why a video was left unsure, in our own words -- never the video's (B101).
 # "unsure" alone says a human must look; these say what to fix, and the run summary counts them.
@@ -1150,7 +1163,7 @@ def check_shorts(pool: dict, today: dt.date, status=shorts_status, limit: int = 
     """C143: mark each video `short` once, oldest backlog first, so DropSlate can leave Shorts out. A video
     is asked about only once; a run that gets no answer leaves it unmarked and it is retried next run.
     Never stops the run, and never changes a video that has already been answered."""
-    due = [v for v, e in pool.items() if "short" not in e]
+    due = [v for v, e in pool.items() if "short" not in e and e.get("match") != NOT_A_GAME]
     due.sort(key=lambda v: (pool[v].get("first_seen", ""), v))
     checked = shorts = failed = 0
     in_a_row = 0
@@ -1206,7 +1219,7 @@ def check_shapes(pool: dict, today: dt.date, api, limit: int = SHAPES_PER_RUN,
     answer leaves it unmarked and it is retried. Never stops the run (L30)."""
     if api is None:
         return ["Shapes: not checked (no YOUTUBE_API_KEY); videos keep the marks they had."]
-    due = [v for v, e in pool.items() if "vertical" not in e]
+    due = [v for v, e in pool.items() if "vertical" not in e and e.get("match") != NOT_A_GAME]
     due.sort(key=lambda v: (pool[v].get("first_seen", ""), v))
     checked = vertical = failed = 0
     for start in range(0, min(len(due), limit), SHAPE_BATCH):
@@ -1238,7 +1251,8 @@ def check_playable(pool: dict, today: dt.date, status=oembed_status, limit: int 
     """Step 2b (B98): new videos are checked the day they arrive, every video again weekly. A dead video is
     kept with playable false (DropSlate hides it) and comes back by itself when it plays again."""
     due_by = (today - dt.timedelta(days=RECHECK_DAYS)).isoformat()
-    due = [v for v, e in pool.items() if not e.get("checked") or e["checked"] <= due_by]
+    due = [v for v, e in pool.items()
+           if (not e.get("checked") or e["checked"] <= due_by) and e.get("match") != NOT_A_GAME]
     due.sort(key=lambda v: (bool(pool[v].get("checked")), pool[v].get("checked", ""), v))
     checked = dead = back = failed = 0
     in_a_row = 0
@@ -1278,7 +1292,7 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
     for video, entry in fresh.items():
         old = pool.get(video)
         if old:
-            if old.get("match") in STRONG and entry.get("match") == "unsure":
+            if old.get("match") in KEEP and entry.get("match") == "unsure":
                 continue
             kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked",
                                         "short", "short_checked", "vertical", "shape_checked",
@@ -1286,13 +1300,50 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
             entry = {**entry, **kept}
         pool[video] = entry
     limit = (today - dt.timedelta(days=UNSURE_DAYS)).isoformat()
-    return {v: e for v, e in pool.items() if e.get("match") in STRONG or e.get("first_seen", "9") >= limit}
+    return {v: e for v, e in pool.items() if e.get("match") in KEEP or e.get("first_seen", "9") >= limit}
+
+
+def apply_not_a_game(pool: dict, verdicts) -> list[str]:
+    """C170: mark the videos Vic has judged to name no game in this catalogue. Applied straight after
+    merge() and before the checks, so the same run already stops spending time on them.
+
+    Only a waiting video can be given the verdict: a video that has since matched a game is left alone
+    and reported, because the verdict was written when it was unsure and the match is the newer fact.
+    An id the pool does not hold is not an error — a video leaves the pool for other reasons, and the
+    list is hand-kept."""
+    if not isinstance(verdicts, list):
+        return ["Warning: not-a-game list is not a list; no verdicts applied."]
+    wanted = {v for v in verdicts if isinstance(v, str) and VIDEO_ID.match(v)}
+    bad = len(verdicts) - len(wanted)
+    marked = matched = 0
+    for video in sorted(wanted):
+        entry = pool.get(video)
+        if entry is None:
+            continue
+        if entry.get("match") == NOT_A_GAME:
+            marked += 1
+            continue
+        if entry.get("match") != "unsure":
+            matched += 1
+            continue
+        entry["match"] = NOT_A_GAME
+        entry.pop("why", None)
+        entry.pop("candidates", None)
+        marked += 1
+    lines = [f"Not a game: {marked} videos held as Vic's verdict ({len(wanted)} on the list)."]
+    if matched:
+        lines.append(f"Warning: {matched} on the not-a-game list have since matched a game and were "
+                     "left as they are; take them off the list.")
+    if bad:
+        lines.append(f"Warning: {bad} entries on the not-a-game list are not video ids; ignored.")
+    return lines
 
 
 def run(channels: list[dict], official: dict[str, list[str]], games, index, known, stored: dict,
         now: dt.datetime, get=http_get, check=check_playable, playlists: dict | None = None,
         api=None, shorts=check_shorts, names: dict | None = None,
-        uploads: dict | None = None, shapes=check_shapes) -> tuple[dict, list[dict], list[str]]:
+        uploads: dict | None = None, shapes=check_shapes,
+        not_a_game: list | None = None) -> tuple[dict, list[dict], list[str]]:
     """(new pool, channels with any newly resolved id, summary lines). `playlists` = the stored playlist
     cache (updated in place); `api` = an API caller, None without a key (the playlist step is skipped);
     `names` = the stored channel-name map (updated in place, C161); `uploads` = the stored uploads-playlist
@@ -1428,6 +1479,9 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         lines.append(f"Warning: {GIVE_UP_AFTER} channels in a row could not be read, so the run stopped early; "
                      "the stored pool is kept and the next run tries again.")
     pool = merge(stored, fresh, now.date())
+    # C170: before anything else reads the pool, so the checks below skip these in this very run.
+    if not_a_game is not None:
+        lines.extend(apply_not_a_game(pool, not_a_game))
     by_list, parts = apply_playlists(pool, cache, roles, games, today)
     if by_list or parts:
         playlist_lines.append(f"Playlists matched {by_list} waiting videos and brought in {parts} earlier playthrough parts.")
@@ -1548,6 +1602,9 @@ def main(argv=None) -> int:
     # C161: a missing or unreadable name file only costs the extra names, never the run — the same rule
     # the pool itself follows (L30). Only well-formed entries are carried over, so one bad line cannot
     # put a number or a list where DropSlate expects a channel's name.
+    # C170: a missing or unreadable file costs only the verdicts, never the run (L30).
+    stored_verdicts = read_json(NOT_A_GAME_FILE, "Video pool not-a-game list") if NOT_A_GAME_FILE.exists() else None
+    verdicts = stored_verdicts.get("videos") if isinstance(stored_verdicts, dict) else None
     stored_names = read_json(NAMES, "Video pool channel names") if NAMES.exists() else None
     name_map = stored_names.get("channels") if isinstance(stored_names, dict) else None
     names = {c: n.strip()[:MAX_NAME] for c, n in (name_map or {}).items()
@@ -1569,7 +1626,8 @@ def main(argv=None) -> int:
     index_warnings: list[str] = []
     index = build_index(games, short_names, index_warnings)
     pool, channels, lines = run(channels, official_channels(labels, games), games, index, known,
-                                stored, now, playlists=cache, api=api, names=names, uploads=uploads)
+                                stored, now, playlists=cache, api=api, names=names, uploads=uploads,
+                                not_a_game=verdicts)
     # C169: say how many abbreviations are in use, and warn about every one that is not, so a typo in
     # the hand-kept file reaches the summary instead of failing quietly.
     if short_names:
