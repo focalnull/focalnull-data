@@ -281,7 +281,7 @@ review reviews preview impressions hands on first look overview showcase deep di
 lets let s play full part episode ep day pt final finale ending endings intro
 new the a an of in on for and with from is our my
 4k 8k hd uhd 60fps ps5 ps4 xbox switch pc nintendo playstation steam
-story cinematic extended exclusive world premiere dlc update accolades soundtrack ost original score theme
+story mode cinematic extended exclusive world premiere dlc update accolades soundtrack ost original score theme
 behind scenes making documentary developer dev diary interview before you buy honest game trailers
 buy wait sale never touch livestream live stream blind reaction album games inside studio
 should your boyfriend girlfriend
