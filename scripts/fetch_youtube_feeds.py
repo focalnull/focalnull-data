@@ -1280,7 +1280,13 @@ def check_playable(pool: dict, today: dt.date, status=oembed_status, limit: int 
     due_by = (today - dt.timedelta(days=RECHECK_DAYS)).isoformat()
     due = [v for v, e in pool.items()
            if (not e.get("checked") or e["checked"] <= due_by) and e.get("match") != NOT_A_GAME]
-    due.sort(key=lambda v: (bool(pool[v].get("checked")), pool[v].get("checked", ""), v))
+    # C188 (Vic, 9 Dec 2026): videos never checked go first, NEWEST published first. They used to go in
+    # video-id order, which is random, so when C185 brought in ~4,100 old playthrough parts at once a trailer
+    # uploaded today could wait ~15 runs (about two days) behind them before DropSlate could show it.
+    fresh = sorted((v for v in due if not pool[v].get("checked")),
+                   key=lambda v: (pool[v].get("published") or pool[v].get("first_seen") or "", v), reverse=True)
+    rechecks = sorted((v for v in due if pool[v].get("checked")), key=lambda v: (pool[v]["checked"], v))
+    due = fresh + rechecks
     checked = dead = back = failed = 0
     in_a_row = 0
     for video in due[:limit]:

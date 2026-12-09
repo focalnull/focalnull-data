@@ -370,6 +370,20 @@ class SeriesAndPlayableTests(unittest.TestCase):
         self.assertNotIn("dead", pool["old00000002"])
         self.assertEqual(lines[0], "Playable check: 3 checked (3 were due), 2 newly hidden as private or deleted, 1 back again.")
 
+    def test_new_videos_are_checked_newest_first_whatever_their_id(self):
+        # C188 (Vic, 9 Dec 2026): C185 brought in ~4,100 old playthrough parts at once. Checked in id order, a
+        # trailer uploaded today could wait about two days behind them; newest-published first, it goes next.
+        pool = {"aaaaaaaaaa1": {"first_seen": "2026-12-09", "published": "2019-03-01"},   # old part, sorts first by id
+                "aaaaaaaaaa2": {"first_seen": "2026-12-09", "published": "2021-06-01"},
+                "zzzzzzzzzz1": {"first_seen": "2026-12-09", "published": "2026-12-09"},   # today's trailer
+                "mmmmmmmmmm1": {"first_seen": "2026-12-01", "checked": "2026-11-20", "playable": True}}   # recheck
+        asked = []
+        f.check_playable(pool, NOW.date(), status=lambda v: asked.append(v) or 200, limit=2)
+        self.assertEqual(asked, ["zzzzzzzzzz1", "aaaaaaaaaa2"])
+        asked.clear()
+        f.check_playable(pool, NOW.date(), status=lambda v: asked.append(v) or 200, limit=5)
+        self.assertEqual(asked, ["aaaaaaaaaa1", "mmmmmmmmmm1"])        # the oldest new one, then the weekly recheck
+
     def test_no_answer_is_retried_and_a_silent_youtube_stops_the_checks(self):
         pool = {f"v{n:010d}": {"first_seen": "2026-12-03"} for n in range(9)}
         asked = []
