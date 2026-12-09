@@ -576,7 +576,7 @@ class ShortsCheck(unittest.TestCase):
             raise urllib.error.HTTPError("u", 404, "Not Found", {}, None)
         self.assertIsNone(f.shorts_status("c", opener=gone, sleep=lambda *_: None))
 
-    def test_marks_each_video_once_oldest_first(self):
+    def test_marks_each_video_once_in_the_playable_order(self):
         pool = {
             "new": {"first_seen": "2026-12-05"},
             "old": {"first_seen": "2026-11-01"},
@@ -589,8 +589,9 @@ class ShortsCheck(unittest.TestCase):
             return video == "old"
 
         lines = f.check_shorts(pool, dt.date(2026, 12, 5), status=status)
-        # Oldest unmarked first, and a video already answered is never asked again.
-        self.assertEqual(asked, ["old", "new"])
+        # C199: newest first, in the playable check's order (it used to be oldest first, which let a
+        # new Short be published before it was asked); a video already answered is never asked again.
+        self.assertEqual(asked, ["new", "old"])
         self.assertIs(pool["old"]["short"], True)
         self.assertIs(pool["new"]["short"], False)
         self.assertEqual(pool["done"]["short_checked"], "2026-12-01")
@@ -1433,3 +1434,22 @@ class FastKindsFirst(unittest.TestCase):
 
     def test_the_fast_kinds_are_the_three_vic_named(self):
         self.assertEqual(set(f.FAST_KINDS), {"news", "trailer", "awards"})
+
+
+class ChecksKeepUp(unittest.TestCase):
+    """C199: the two checks move in step and in the same order, inside the job's time limit."""
+
+    def test_playable_and_shorts_caps_match_and_fit_the_job_limit(self):
+        self.assertEqual(f.CHECK_PER_RUN, f.SHORTS_PER_RUN)
+        text = (Path(f.__file__).resolve().parents[1] / ".github/workflows/youtube-feeds.yml").read_text(encoding="utf-8")
+        limit = int(re.search(r"timeout-minutes: (\d+)", text).group(1))
+        # ~0.5 s a check, two checks a video, plus up to 14 min measured for everything else.
+        self.assertLess((f.CHECK_PER_RUN * 2 * 0.5) / 60 + 14, limit - 10)
+        self.assertLessEqual(limit, 120)       # never near the 3-hour gap between runs
+
+    def test_shorts_are_asked_in_the_playable_order(self):
+        pool = {"old00000001": {"kind": "playthrough", "published": "2020-01-01", "first_seen": "2026-12-01"},
+                "news0000001": {"kind": "news", "published": "2026-12-09", "first_seen": "2026-12-09"}}
+        asked = []
+        f.check_shorts(pool, dt.date(2026, 12, 9), status=lambda v, **_: asked.append(v) or False, limit=1)
+        self.assertEqual(asked, ["news0000001"])
