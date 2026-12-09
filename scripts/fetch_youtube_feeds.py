@@ -97,6 +97,9 @@ OUT = FOLDER / "videos.json"
 # and would wipe it — the L154 shape. Keyed on the channel ID; the name is a refreshed label, never a
 # key (L157), and never recorded for a hand-picked channel whose feed name does not match channels.json.
 NAMES = FOLDER / "channel-names.json"
+# C169 (Vic, 8 Dec 2026): abbreviations people type that no rule can derive from a label — GTA, FNAF,
+# OoT, MGS. Hand-kept, one abbreviation to one exact catalogue label, resolved in build_index().
+ABBREVIATIONS = FOLDER / "abbreviations.json"
 MAX_NAME = 80                # a channel name is stored cut to this, the same limit DropSlate shows
 
 FEED = "https://www.youtube.com/feeds/videos.xml?channel_id={id}"
@@ -173,6 +176,7 @@ RESOLVED_KEYS = ("candidates", "why")
 SHRINK_GUARD = 0.9           # never write a pool with fewer than 90 % of the stored videos (R11)
 CHANNEL_ID = re.compile(r"^UC[0-9A-Za-z_-]{22}$")
 VIDEO_ID = re.compile(r"^[0-9A-Za-z_-]{11}$")
+QID = re.compile(r"Q[1-9][0-9]*")              # C169: an abbreviation may name its game by Wikidata id
 ROLES = ("official", "ign", "reviewer", "playthrough", "spoiler", "discussion", "news")
 ATOM = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
@@ -353,9 +357,17 @@ def derived_names(name: str, series_prefixes: set[str]) -> list[str]:
     return out
 
 
-def build_index(games: dict[str, dict]) -> dict[str, set[str]]:
+ABBREVIATION_FLOOR = 3       # C169: the same floor derived_names() uses for a squeezed initialism
+
+
+def build_index(games: dict[str, dict], abbreviations: dict | None = None,
+                warn: list[str] | None = None) -> dict[str, set[str]]:
     """Folded English / multilingual name or English alias -> the games that answer to it, plus the
-    names derived from each by derived_names()."""
+    names derived from each by derived_names(), plus the hand-kept abbreviations (C169).
+
+    `abbreviations` maps an abbreviation people type to **one exact catalogue label**; `warn` collects
+    a line for each entry that could not be used. Both default to nothing, so a caller that passes
+    neither gets exactly the index it got before."""
     index: dict[str, set[str]] = {}
     seen: list[tuple[str, str]] = []
     prefix_games: dict[str, set[str]] = {}
@@ -378,6 +390,60 @@ def build_index(games: dict[str, dict]) -> dict[str, set[str]]:
     for qid, name in seen:
         for derived in derived_names(name, series_prefixes):
             index.setdefault(derived, set()).add(qid)
+    # C169 (Vic, 8 Dec 2026): abbreviations nobody can derive from a label — GTA, OoT, TLOU, BG3.
+    # Resolved LAST, against the finished index, so an abbreviation may point at a game through a
+    # derived name as well as its own label.
+    #
+    # A value is **a Q-id or a label**. The label form was the original plan; measured against the real
+    # catalogue on 9 Dec 2026 it is not enough on its own, because the labels people abbreviate are the
+    # ambiguous ones: "The Legend of Zelda: Ocarina of Time" names 2 games, "Resident Evil 4" names 4,
+    # "God of War" names 8. A Q-id says which, and is the only form that can disambiguate.
+    #
+    # `usable_name()` is deliberately bypassed: it exists to keep accidental two-letter fragments out,
+    # and these are vouched for by hand. The one floor kept is three characters, exactly what
+    # derived_names() already applies to a squeezed initialism, so "vouched-for short key with a
+    # three-character floor" is a rule this file already follows rather than a new exception.
+    for short, value in sorted((abbreviations or {}).items()):
+        lines = warn if warn is not None else []
+        if not isinstance(short, str) or not isinstance(value, str):
+            lines.append(f"Warning: abbreviation {short!r} is not two strings; skipped.")
+            continue
+        key = fold(short)
+        if len(key) < ABBREVIATION_FLOOR:
+            lines.append(f"Warning: abbreviation {short!r} folds to {key!r}, under {ABBREVIATION_FLOOR} "
+                         "characters; skipped.")
+            continue
+        if QID.fullmatch(value):
+            # A Q-id is explicit and vouched for, so it may take a key that something else derived —
+            # which is the whole point for an abbreviation that today answers to the wrong game. The
+            # swap is always printed, so it can never happen quietly.
+            if value not in games or games[value].get("is_game") is False:
+                lines.append(f"Warning: abbreviation {short!r} names {value}, which is not a game in "
+                             "the catalogue; skipped.")
+                continue
+            held = index.get(key)
+            if held and held != {value}:
+                lines.append(f"Abbreviations: {short!r} now names {value} alone "
+                             f"(it answered to {len(held)} other game(s)).")
+            index[key] = {value}
+            continue
+        found = index.get(fold(value))
+        if not found:
+            lines.append(f"Warning: abbreviation {short!r} names {value!r}, which is in no catalogue "
+                         "label; skipped.")
+            continue
+        if len(found) > 1:
+            lines.append(f"Warning: abbreviation {short!r} names {value!r}, which {len(found)} games "
+                         "answer to; give a Q-id instead; skipped.")
+            continue
+        # A label never takes a key that already names something else: it carries no evidence of which
+        # game was meant, so widening the key would only turn it into match_game()'s several_games.
+        held = index.get(key)
+        if held and held != found:
+            lines.append(f"Warning: abbreviation {short!r} already answers to {len(held)} other "
+                         "game(s); give a Q-id to override; skipped.")
+            continue
+        index.setdefault(key, set()).update(found)
     return index
 
 
@@ -1496,8 +1562,20 @@ def main(argv=None) -> int:
     before_uploads = json.dumps(uploads, sort_keys=True)
     key = os.environ.get("YOUTUBE_API_KEY", "").strip()
     api = (lambda endpoint, params: api_get(endpoint, params, key)) if key else None
-    pool, channels, lines = run(channels, official_channels(labels, games), games, build_index(games), known,
+    # C169: a missing or unreadable file costs only the abbreviations, never the run (L30).
+    stored_short = read_json(ABBREVIATIONS, "Video pool abbreviations") if ABBREVIATIONS.exists() else None
+    short_names = stored_short.get("abbreviations") if isinstance(stored_short, dict) else None
+    short_names = short_names if isinstance(short_names, dict) else {}
+    index_warnings: list[str] = []
+    index = build_index(games, short_names, index_warnings)
+    pool, channels, lines = run(channels, official_channels(labels, games), games, index, known,
                                 stored, now, playlists=cache, api=api, names=names, uploads=uploads)
+    # C169: say how many abbreviations are in use, and warn about every one that is not, so a typo in
+    # the hand-kept file reaches the summary instead of failing quietly.
+    if short_names:
+        used = len(short_names) - len(index_warnings)
+        lines.append(f"Abbreviations: {used} of {len(short_names)} in use.")
+    lines.extend(index_warnings)
     saved = "nothing saved (dry run)"
     if not args.dry_run:
         # Old playlist parts taken out on purpose (the clean-up above) don't count as shrinking.
