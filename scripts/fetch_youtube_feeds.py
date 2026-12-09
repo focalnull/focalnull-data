@@ -116,7 +116,13 @@ OFFICIAL_PER_RUN = 300       # studio channels read per run; the rest wait for t
 SLOT_HOURS = 3               # the schedule's interval: one rotation slot per run
 MAX_CYCLE_HOURS = 72         # warn when a studio channel would be read less often than this
 GIVE_UP_AFTER = 5            # this many unreadable channels in a row: YouTube is not answering, stop the run early
-CHECK_PER_RUN = 400          # oEmbed checks a run at most (new videos first, then the oldest weekly rechecks)
+# C199 (Vic, 9 Dec 2026: "the highest amount that would not stop our website and repo and github from
+# working"). 400 -> 1,500. Measured on the eight runs of 9 Dec: "Read the feeds" took 452-842 s with 400
+# playable + 400 Shorts checks, about 0.5 s a check (PAUSE included), so 1,500 of each adds ~25 min and
+# a worst run lands near 40 min, inside the job's 60-minute limit (youtube-feeds.yml) and far inside the
+# 3-hour gap between runs. Neither check uses YouTube Data API quota. Raise together with SHORTS_PER_RUN:
+# a video checked playable but not yet for Shorts is published, so the two must move in step.
+CHECK_PER_RUN = 1_500        # oEmbed checks a run at most (new videos first, then the oldest weekly rechecks)
 RECHECK_DAYS = 7             # every pool video is checked again after this many days
 OEMBED = "https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch%3Fv%3D{id}"
 # C143 (Vic, 5 Dec 2026): a 15-second vertical Short was showing on DropSlate as a playthrough.
@@ -125,7 +131,7 @@ OEMBED = "https://www.youtube.com/oembed?format=json&url=https://www.youtube.com
 # and no quota. oEmbed cannot do this: checked on 5 Dec, the Short 73nq4ZiagTM and the ordinary
 # video 00ij3qt3t2I both come back 200 x 113 with a 480 x 360 thumbnail.
 SHORTS = "https://www.youtube.com/shorts/{id}"
-SHORTS_PER_RUN = 400         # Shorts checks a run at most, oldest backlog first
+SHORTS_PER_RUN = 1_500       # Shorts checks a run at most, in the playable check's order (C199)
 # C175 (Vic, 9 Dec 2026): a vertical video that is not a registered Short still reached DropSlate, so
 # the Shorts flag alone was never the right question — "is it vertical" is. The Data API answers it
 # outright: videos.list with part=player and a maxWidth returns embedWidth and embedHeight sized to the
@@ -1226,7 +1232,11 @@ def check_shorts(pool: dict, today: dt.date, status=shorts_status, limit: int = 
     is asked about only once; a run that gets no answer leaves it unmarked and it is retried next run.
     Never stops the run, and never changes a video that has already been answered."""
     due = [v for v, e in pool.items() if "short" not in e and e.get("match") != NOT_A_GAME]
-    due.sort(key=lambda v: (pool[v].get("first_seen", ""), v))
+    # C199: the same order as the playable check (news, trailers and award shows first, then newest),
+    # because DropSlate publishes a playable video whose `short` is still unknown. Oldest-first let a
+    # new news Short -- GameLinked posts them -- be checked playable and published before this asked.
+    due.sort(key=lambda v: (pool[v].get("kind") in FAST_KINDS,
+                            pool[v].get("published") or pool[v].get("first_seen") or "", v), reverse=True)
     checked = shorts = failed = 0
     in_a_row = 0
     for video in due[:limit]:

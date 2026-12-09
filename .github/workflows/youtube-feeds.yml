@@ -23,7 +23,9 @@ permissions:
 jobs:
   feeds:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # C199: 1,500 playable + 1,500 Shorts checks a run (~0.5 s each) need more than 20 minutes; the
+    # longest run before it was 14 min with 400 of each. 60 leaves ~20 min spare and the 3-hour gap intact.
+    timeout-minutes: 60
     # Its own group: it runs 8 times a day and must never take the one waiting place of the "refresh"
     # group from a weekly job (audit F4). Pushes still rebase first.
     concurrency:
