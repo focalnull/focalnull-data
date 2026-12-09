@@ -141,7 +141,10 @@ PLAYLIST_DAYS = 7            # a channel's playlists are read again after this m
 PLAYLIST_CHANNELS_PER_RUN = 40   # channels whose playlists are (re)read per run: ~1-3 API units each + items
 MAX_PLAYLISTS = 1000         # per channel (C183, Vic 9 Dec 2026: was 200, which left jacksepticeye's Far Cry 4 and
                              # Hollow's Kingdom Hearts 3 unread; 20 pages of 50 = at most 20 quota units a channel a week)
-BACKLOG_DAYS = 60           # a playthrough playlist brings in its earlier parts only if it had an upload this recently
+BACKLOG_DAYS = 36500        # C185 (Vic, 9 Dec 2026): EVERY playthrough playlist brings in all of its parts, not only
+                            # those with an upload in the last 60 days (the 4 Dec limit). Measured 9 Dec: ~4,100 parts
+                            # from the playlists already kept on the 7 playthrough channels. Merge only after DropSlate
+                            # loads a playthrough's parts on demand (videos.json would grow from 0.32 MB to ~3 MB).
 TAG_CHECKS_PER_RUN = 200     # unsure videos whose tags are read per run (50 per API call)
 TAGS_RULE = 2                # C157: tag matches made before this rule are asked again (see reset_old_tag_matches)
 NEWS_GAMES = 8               # at most this many games listed as mentioned by one news video
