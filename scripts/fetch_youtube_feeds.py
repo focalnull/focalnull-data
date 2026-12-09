@@ -139,7 +139,8 @@ API = "https://www.googleapis.com/youtube/v3/"
 PLAYLISTS = FOLDER / "playlists.json"
 PLAYLIST_DAYS = 7            # a channel's playlists are read again after this many days
 PLAYLIST_CHANNELS_PER_RUN = 40   # channels whose playlists are (re)read per run: ~1-3 API units each + items
-MAX_PLAYLISTS = 200          # per channel
+MAX_PLAYLISTS = 1000         # per channel (C183, Vic 9 Dec 2026: was 200, which left jacksepticeye's Far Cry 4 and
+                             # Hollow's Kingdom Hearts 3 unread; 20 pages of 50 = at most 20 quota units a channel a week)
 BACKLOG_DAYS = 60           # a playthrough playlist brings in its earlier parts only if it had an upload this recently
 TAG_CHECKS_PER_RUN = 200     # unsure videos whose tags are read per run (50 per API call)
 TAGS_RULE = 2                # C157: tag matches made before this rule are asked again (see reset_old_tag_matches)
@@ -281,7 +282,7 @@ review reviews preview impressions hands on first look overview showcase deep di
 lets let s play full part episode ep day pt final finale ending endings intro
 new the a an of in on for and with from is our my
 4k 8k hd uhd 60fps ps5 ps4 xbox switch pc nintendo playstation steam
-story cinematic extended exclusive world premiere dlc update accolades soundtrack ost original score theme
+story mode cinematic extended exclusive world premiere dlc update accolades soundtrack ost original score theme
 behind scenes making documentary developer dev diary interview before you buy honest game trailers
 buy wait sale never touch livestream live stream blind reaction album games inside studio
 should your boyfriend girlfriend
@@ -762,8 +763,30 @@ def playlist_videos(playlist: str, api) -> list[dict]:
     return found[:MAX_ITEMS]
 
 
+def playlist_match_title(title: str, owner_names) -> str:
+    """C183 (Vic, 9 Dec 2026): a playlist title without the segments that only name the channel itself.
+    AGirlAndAGame ends every playlist with "| AGirlAndAGame", CoryxKenshin writes "[CoryxKenshin]" or
+    "| CoryxKenshin Gameplay" and Gab Smolders adds "(2023)"; matched whole, those words made ~20 single-game
+    playlists "extra words", her current Black Flag Resynced among them, so their parts never arrived. A segment
+    is left out only when it is the channel's own name followed by nothing but video words, so "Hollow Knight"
+    on Hollow's channel is never touched. A year in brackets is NOT dropped: "Modern Warfare 2 (2022)" then
+    matched the 2009 game, so a year can name the version and stays for Vic. If nothing would be left, the
+    title is used as it was."""
+    owners = {fold(n).replace(" ", "") for n in (owner_names or []) if isinstance(n, str) and fold(n)}
+    kept = []
+    for part in (p for p in SPLIT.split(title) if p and p.strip()):
+        words = fold(part).split()
+        if not words:
+            continue
+        owner_words = next((k for k in range(len(words), 0, -1) if "".join(words[:k]) in owners), 0)
+        if owner_words and all(w in VIDEO_WORDS for w in words[owner_words:]):
+            continue
+        kept.append(part.strip())
+    return " | ".join(kept) if kept else title
+
+
 def refresh_playlists(cache: dict, channels: list[str], api, index, known, today: dt.date,
-                      per_run: int = PLAYLIST_CHANNELS_PER_RUN) -> list[str]:
+                      per_run: int = PLAYLIST_CHANNELS_PER_RUN, owners: dict | None = None) -> list[str]:
     """Reads the playlists of channels not read for PLAYLIST_DAYS (oldest first, `per_run` a run) and keeps,
     per channel, every playlist whose title names exactly one game: its game and its videos as
     [id, published, part]. A channel that fails keeps what was stored and is tried again next run."""
@@ -775,7 +798,8 @@ def refresh_playlists(cache: dict, channels: list[str], api, index, known, today
         try:
             kept = {}
             for pid, title in channel_playlists(channel, api):
-                game, _, _ = match_game(title, index, known, parts_allowed=True)
+                game, _, _ = match_game(playlist_match_title(title, (owners or {}).get(channel)), index, known,
+                                        parts_allowed=True)
                 if not game:
                     continue
                 videos = playlist_videos(pid, api)
@@ -1367,7 +1391,9 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         wanted = sorted(c for c, role in roles.items() if role in PLAYLIST_ROLES)
         # hand-picked channels first, so their playlists are never starved by hundreds of studio channels
         wanted.sort(key=lambda c: roles[c] == "official")
-        playlist_lines = refresh_playlists(cache, wanted, counted, index, known, now.date())
+        # C183: each channel's own names, so a playlist's "| AGirlAndAGame" tag is not read as part of its title.
+        owners = {c["id"]: [c.get("name"), c.get("handle"), found_names.get(c["id"])] for c in channels if c.get("id")}
+        playlist_lines = refresh_playlists(cache, wanted, counted, index, known, now.date(), owners=owners)
     elif playlists is not None:
         playlist_lines = ["Playlists: not read (no YOUTUBE_API_KEY); stored playlists still used."]
     listed = listed_games(cache)

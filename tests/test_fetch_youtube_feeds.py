@@ -1372,3 +1372,29 @@ class NotAGameTests(unittest.TestCase):
         self.assertIsInstance(rows["videos"], list)
         for video in rows["videos"]:
             self.assertRegex(video, f.VIDEO_ID)
+
+
+class PlaylistOwnerNameTests(unittest.TestCase):
+    """C183 (Vic, 9 Dec 2026): a playlist's own channel tag is not part of the game's name. Measured on six
+    channels' playlist pages: AGirlAndAGame ends every title with "| AGirlAndAGame", so ~20 single-game
+    playlists, her current one among them, were refused as extra words and their parts never arrived."""
+
+    def test_the_channels_own_name_is_left_out(self):
+        self.assertEqual(f.playlist_match_title("Clair Obscur: Expedition 33 | AGirlAndAGame", ["AGirlAndAGame"]),
+                         "Clair Obscur: Expedition 33")
+        self.assertEqual(f.playlist_match_title("God Of War Ragnarok [CoryxKenshin]", ["CoryxKenshin"]),
+                         "God Of War Ragnarok")
+        self.assertEqual(f.playlist_match_title("Sifu | CoryxKenshin Gameplay", ["CoryxKenshin", "coryxkenshin"]), "Sifu")
+        self.assertEqual(f.playlist_match_title("Doom | Gab Smolders", ["Gab Smolders"]), "Doom")
+
+    def test_a_game_that_starts_with_the_channels_name_is_never_touched(self):
+        self.assertEqual(f.playlist_match_title("Hollow Knight", ["Hollow"]), "Hollow Knight")
+        self.assertEqual(f.playlist_match_title("Hollow Knight | Hollow", ["Hollow"]), "Hollow Knight")
+
+    def test_a_year_stays_because_it_can_name_the_version(self):
+        # "Modern Warfare 2 (2022)" with the year dropped matched the 2009 game.
+        self.assertIn("2022", f.playlist_match_title("Modern Warfare 2 (2022)", ["Hollow"]))
+
+    def test_nothing_left_means_the_title_as_it_was_and_no_owner_means_no_change(self):
+        self.assertEqual(f.playlist_match_title("AGirlAndAGame", ["AGirlAndAGame"]), "AGirlAndAGame")
+        self.assertEqual(f.playlist_match_title("Dispatch | AGirlAndAGame", None), "Dispatch | AGirlAndAGame")
