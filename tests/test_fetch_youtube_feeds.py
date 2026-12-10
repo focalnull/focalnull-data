@@ -705,6 +705,28 @@ class AwardsRole(unittest.TestCase):
                       "Latin American Games Showcase Awards 2026", "DIABLO V Teaser - Announcement for Spring 2029 from Blizzcon"):
             self.assertIsNone(f.choose_role(tga, title), title)
 
+    def test_a_red_dot_before_the_name_does_not_hide_the_ceremony(self):
+        # Vic, 10 Dec 2026: The Game Awards 2024's main stream, real title read through oEmbed.
+        tga = self.channel()
+        title = "🔴 The Game Awards 2024: Official 4K Livestream - The Witcher 4, Snoop Dogg, Twenty One Pilots"
+        self.assertEqual(f.choose_role(tga, title), (f.AWARDS, f.AWARDS))
+        self.assertIsNone(f.choose_role(tga, "🔴 Hype Trailer: The Game Awards 2026"))
+
+    def test_an_awards_channel_walks_its_uploads_again_once(self):
+        tga = {**self.channel()}
+        uu = f.uploads_playlist(self.TGA)
+        rows = [("LfnUQ-qKsdQ", "🔴 The Game Awards 2024: Official 4K Livestream - The Witcher 4", "2024-12-13"),
+                ("UFONsXYNzKA", "The Game Awards 2024: Official Vertical Livestream", "2024-12-13"),
+                ("oHdX5pxrWYU", "The Game Awards 2024: Official Descriptive Audio Livestream", "2024-12-13"),
+                ("eqOVJw4Hi6A", "The Game Awards 2024: Official ASL Livestream - Live, Thursday, December 12", "2024-12-13")]
+        state = {self.TGA: {"checked": "2026-12-10", "cursor": "deep", "done": True, "rounds": 1}}
+        found, _lines = f.refresh_uploads(state, [tga], paging_api({uu: [rows]}), INDEX, KNOWN, GAMES, "2026-12-11")
+        self.assertEqual(sorted(found), ["LfnUQ-qKsdQ"])           # the main stream only
+        self.assertEqual(state[self.TGA]["awards_rule"], f.AWARDS_UPLOADS_RULE)
+        self.assertTrue(state[self.TGA]["done"])
+        again, _ = f.refresh_uploads(state, [tga], paging_api({uu: [rows]}), INDEX, KNOWN, GAMES, "2026-12-12")
+        self.assertEqual(again, {})                                 # once only: the walk is finished
+
     def test_an_awards_channel_with_no_pattern_keeps_nothing(self):
         self.assertIsNone(f.classify(f.AWARDS, self.STREAM))
 
@@ -1431,11 +1453,14 @@ class HookAndFeedTests(unittest.TestCase):
         self.assertEqual(f.games_from_tags(["skip"], squeezed, {"Q10"}), {"Q10"})
         self.assertEqual(f.games_from_tags(["#GrandTheftAutoVI"], squeezed, set()), {"Q23648408"})
 
-    def test_second_feeds_are_recognised_and_the_vertical_title_is_left_to_the_shape_check(self):
+    def test_second_feeds_are_recognised_including_the_vertical_stream(self):
         self.assertTrue(f.ALT_FEED.search("The Game Awards 2024: Official ASL Livestream - Live, Thursday, December 12"))
         self.assertTrue(f.ALT_FEED.search("The Game Awards 2024: Official Descriptive Audio Livestream"))
         self.assertTrue(f.ALT_FEED.search("Trailer (Audio Described)"))
-        self.assertFalse(f.ALT_FEED.search("The Game Awards 2024: Official Vertical Livestream"))
+        # Vic, 10 Dec 2026: only the normal stream of a show, so the vertical one goes too (real title).
+        self.assertTrue(f.ALT_FEED.search("The Game Awards 2024: Official Vertical Livestream"))
+        self.assertFalse(f.ALT_FEED.search("🔴 The Game Awards 2024: Official 4K Livestream - The Witcher 4, Snoop Dogg, Twenty One Pilots"))
+        self.assertFalse(f.ALT_FEED.search("Vertical Slice | Hades II Developer Diary"))   # not a stream
         self.assertFalse(f.ALT_FEED.search("Haslam's last stand | Basel"))      # no whole-word match
 
     def test_recheck_drops_second_feeds_once(self):
