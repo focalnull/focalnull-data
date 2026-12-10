@@ -198,6 +198,14 @@ STRONG = ("exact", "series", "playlist", "tags")   # matches DropSlate may show
 # GitHub's web editor — the script has no hand-resolution route of its own, and Studio is in
 # focalnull-web, which bills (L202).
 NOT_A_GAME = "not_a_game"
+# Vic (10 Dec 2026, checked live on Wikidata): a few real games are named after an event, so every video
+# about the event matched the game. Q126696958 is a genuine 2024 Steam game (app 2819190, P138 "named
+# after" The Game Awards Q18642757), and 12 Nemesis Lacroix ceremony streams plus a Fandom video were held
+# as playthroughs of it. Wikidata is right, so nothing is fixed there: these games are simply never matched
+# from a title, a tag or a playlist name, and videos already held for them go back to waiting.
+NAMED_AFTER_AN_EVENT = {
+    "Q126696958": "The Game Awards (2024 Steam game named after the ceremony)",
+}
 # C140 (Vic, 4 + 9 Dec 2026): an awards ceremony names dozens of games, so like a news round-up it is kept
 # with no game of its own, and its `match` equals its kind -- focalnull-web's scripts/video_pool.py drops
 # an entry whose kind and match disagree. Unlike news, a ceremony is kept for good: it is in KEEP, so the
@@ -1722,6 +1730,20 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
     return {v: e for v, e in pool.items() if e.get("match") in KEEP or e.get("first_seen", "9") >= limit}
 
 
+def release_event_named(pool: dict) -> int:
+    """Videos held for a game in NAMED_AFTER_AN_EVENT go back to waiting with their game removed. Runs
+    every time (cheap), so a match made by any route before or after this rule is undone."""
+    released = 0
+    for entry in pool.values():
+        if entry.get("game") in NAMED_AFTER_AN_EVENT and entry.get("match") in STRONG:
+            entry["match"] = "unsure"
+            entry.pop("game", None)
+            for key in RESOLVED_KEYS:
+                entry.pop(key, None)
+            released += 1
+    return released
+
+
 def apply_not_a_game(pool: dict, verdicts) -> list[str]:
     """C170: mark the videos Vic has judged to name no game in this catalogue. Applied straight after
     merge() and before the checks, so the same run already stops spending time on them.
@@ -1906,6 +1928,10 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     by_list, parts = apply_playlists(pool, cache, roles, games, today)
     if by_list or parts:
         playlist_lines.append(f"Playlists matched {by_list} waiting videos and brought in {parts} earlier playthrough parts.")
+    event_named = release_event_named(pool)
+    if event_named:
+        playlist_lines.append(f"Event names: {event_named} videos held for a game named after an event "
+                              "(e.g. The Game Awards) went back to waiting.")
     stale_tags = reset_old_tag_matches(pool)
     if stale_tags:
         playlist_lines.append(f"Tags: {stale_tags} matches made before the C157 rule were put back to "
@@ -2021,6 +2047,10 @@ def main(argv=None) -> int:
 
     channels = read_channels()
     games = read_details(DETAILS)
+    # A game named after an event is never matched (NAMED_AFTER_AN_EVENT): out of the index, the playlist
+    # step and the tag step alike, because all three read this mapping.
+    for qid in NAMED_AFTER_AN_EVENT:
+        games.pop(qid, None)
     if not games:
         print("::error::No game details found; the video pool is left as it is.")
         return 1
