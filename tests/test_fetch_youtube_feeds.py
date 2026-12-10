@@ -545,7 +545,9 @@ class ChannelFileTests(unittest.TestCase):
         for video, entry in data["videos"].items():
             self.assertRegex(video, f.VIDEO_ID)
             # "news" is a real match that DropSlate does not show yet, so it is not in STRONG (data #30).
-            self.assertIn(entry["match"], (*f.STRONG, "unsure", "news"))
+            # C140 added "awards" rows to the committed pool and this list was never told; read the
+            # gameless kinds from the one constant that defines them, so the next one cannot do the same.
+            self.assertIn(entry["match"], (*f.STRONG, "unsure", *f.GAMELESS.values()))
             self.assertNotIn("title", entry)
 
     def test_the_workflow_is_watched(self):
