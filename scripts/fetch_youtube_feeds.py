@@ -355,8 +355,15 @@ PART = re.compile(r"(?:\bpart|\bepisode|\bep\.?|\bday|\bpt\.?|#)\s*(\d{1,4})\b",
 HASH_PART = re.compile(r"#\s*(\d{1,4})\b")
 # C212: a sign-language or audio-described feed is the same show on a second stream (The Game Awards 2024
 # had both). Only the title says so; such a video is never kept, in any category (Vic, card 10 Dec 08:10).
-ALT_FEED = re.compile(r"\b(?:asl|bsl|sign language|descriptive audio|audio[- ]described|audio description)\b",
-                      re.I)
+# Vic, 10 Dec 2026 (20:33): "just one main video of the award itself, the normal one" -- the vertical
+# livestream is a second feed too, dropped by its title as well as by the shape check (C175).
+ALT_FEED = re.compile(r"\b(?:asl|bsl|sign language|descriptive audio|audio[- ]described|audio description|"
+                      r"vertical (?:live ?stream|stream|feed|version|cut))\b", re.I)
+# Vic, 10 Dec 2026: The Game Awards 2024's main stream is titled "🔴 The Game Awards 2024: Official 4K
+# Livestream ...", and the red dot before the name kept it from matching the channel's anchored pattern.
+# Leading symbols and emoji are ignored when a title is matched against a channel's patterns.
+LEADING_DECOR = re.compile(r"^[^\w]+")
+AWARDS_UPLOADS_RULE = 1      # an awards channel whose uploads were walked under an older rule walks again once
 # C212: words that number or divide a game rather than name it. A title segment whose name is only these
 # and numbers ("Chapter 5") names no game on its own; "Azurael's Circle: Chapter 5" was matched that way.
 STRUCTURE_WORDS = frozenset("chapter chapters season act acts volume vol book part episode ep pt".split())
@@ -677,6 +684,7 @@ def choose_role(channel: dict, title: str) -> tuple[str, str] | None:
     catch-all and goes last). With no `rules`, the entry's own `role` and `title_pattern` decide, exactly as
     before — every other channel is untouched.
     """
+    title = LEADING_DECOR.sub("", title)
     if channel.get("exclude") is not None and channel["exclude"].search(title):
         return None
     for rule in channel.get("compiled_rules") or []:
@@ -959,6 +967,13 @@ def refresh_uploads(state: dict, channels: list[dict], api, index, known, games,
     read again -- the 3-hourly feed carries everything newer -- so this spends quota only while catching
     up. Returns (pool entries found, summary lines); `state` is updated in place and a channel that fails
     keeps what it had and is tried again next run."""
+    # Vic, 10 Dec 2026: an awards channel walked before its titles were matched emoji-safe walks its
+    # uploads again once from the newest, so a ceremony refused for a leading "🔴" is found. Each upload is
+    # still kept only by the channel's own pattern, and known videos are merged, never duplicated.
+    for channel in channels:
+        cid = channel.get("id")
+        if cid and channel.get("role") == AWARDS and (state.get(cid) or {}).get("awards_rule") != AWARDS_UPLOADS_RULE:
+            state[cid] = {"awards_rule": AWARDS_UPLOADS_RULE}
     due = [c for c in channels if c.get("id") and not (state.get(c["id"]) or {}).get("done")]
     due.sort(key=lambda c: ((state.get(c["id"]) or {}).get("checked", ""), c["id"]))
     found: dict[str, dict] = {}
@@ -983,7 +998,8 @@ def refresh_uploads(state: dict, channels: list[dict], api, index, known, games,
             state[cid] = {**was, "checked": today, "error": str(error)[:80]}
             continue
         state[cid] = {"checked": today, "cursor": token or "", "done": not token,
-                      "rounds": int(was.get("rounds") or 0) + 1}
+                      "rounds": int(was.get("rounds") or 0) + 1,
+                      **({"awards_rule": was["awards_rule"]} if "awards_rule" in was else {})}
         read += 1
         finished += 0 if token else 1
     left = sum(1 for c in channels if c.get("id") and not (state.get(c["id"]) or {}).get("done"))
