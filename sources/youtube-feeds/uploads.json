@@ -39,9 +39,9 @@
   },
   "UCKy1dAqELo0zrOtPkf0eTMw": {
    "checked": "2026-12-10",
-   "cursor": "EAAaH1BUOkNKZ3FJaEExTURSRlJFSkVNa1JGT1VKQlFVUTA",
+   "cursor": "EAAaH1BUOkNJd3VJaEJHTURSRlFVTkZORU15TkRJNU9EYzM",
    "done": false,
-   "rounds": 12
+   "rounds": 13
   },
   "UCNvzD7Z-g64bPXxGzaQaa4g": {
    "checked": "2026-12-10",
@@ -51,15 +51,15 @@
   },
   "UCYLHs-NR2le96KKqXofUOXg": {
    "checked": "2026-12-10",
-   "cursor": "EAAaH1BUOkNMQWlJaEEwTXpnMFFUUTFNemt4UlVZd01FWXo",
-   "done": false,
-   "rounds": 10
+   "cursor": "",
+   "done": true,
+   "rounds": 11
   },
   "UCYzPXprvl5Y-Sf0g4vX-m6g": {
    "checked": "2026-12-10",
-   "cursor": "EAAaH1BUOkNMQWlJaEF4UmpOR1EwVTFNRE14T1RNeU5UZ3g",
+   "cursor": "EAAaH1BUOkNLUW1JaEF4UmpsRFJVRTNSRVpETlRJNFJFRkM",
    "done": false,
-   "rounds": 10
+   "rounds": 11
   },
   "UCf6J9yokPS0ys456jvjLBGQ": {
    "checked": "2026-12-10",
@@ -75,19 +75,20 @@
   },
   "UCmp5y07YIV6i2jPX4x82hVQ": {
    "checked": "2026-12-10",
-   "cursor": "EAAaH1BUOkNKZ1JJaEJHTWpGRU5qSTNORGM1TWtaQ05qRkI",
+   "cursor": "EAAaH1BUOkNJd1ZJaEF5TkRNNE56ZzFOVFl5T0VZek1rTkI",
    "done": false,
-   "rounds": 5
+   "rounds": 6
   },
   "UCoIXnB865l9Ex9zs4OIXTdQ": {
    "checked": "2026-12-10",
-   "cursor": "EAAaH1BUOkNKZ1JJaEJFT1RJNE9UVTNPRGxGUlRZelFUSkI",
+   "cursor": "EAAaH1BUOkNJd1ZJaEJFTmpGR1FVRkJNVFJCTlRoQ1EwWXo",
    "done": false,
-   "rounds": 5
+   "rounds": 6
   },
   "UCqDS7KWjAPKv-7ZSlro9OiQ": {
+   "awards_rule": 1,
    "checked": "2026-12-10",
-   "cursor": "EAAaH1BUOkNQUURJaEF3TlVFeE9ESkZSRVU1UTBNNVF6ZzI",
+   "cursor": "EAAaH1BUOkNQUURJaEJCTVRrNVFqWkJRVVJGUlRjNE9FVTQ",
    "done": false,
    "rounds": 1
   },
