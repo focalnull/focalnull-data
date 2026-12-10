@@ -895,7 +895,8 @@ class MultiRoleChannel(unittest.TestCase):
 
     def test_every_other_channel_is_untouched(self):
         for channel in f.read_channels():
-            if channel.get("handle") in ("hollowpoiint", "nemesislacroix"):
+            # C226: The Game Awards' channel also streams Summer Game Fest, so it carries rules too.
+            if channel.get("handle") in ("hollowpoiint", "nemesislacroix", "thegameawards"):
                 continue
             self.assertIsNone(channel["compiled_rules"], channel["name"])
             self.assertIsNone(channel["exclude"], channel["name"])
@@ -1778,8 +1779,9 @@ class FastKindsFirst(unittest.TestCase):
         f.check_playable(pool, dt.date(2026, 12, 9), status=status, limit=2)
         self.assertEqual(asked, ["trail000001", "news0000001"])
 
-    def test_the_fast_kinds_are_the_three_vic_named(self):
-        self.assertEqual(set(f.FAST_KINDS), {"news", "trailer", "awards"})
+    def test_the_fast_kinds_are_the_ones_vic_named(self):
+        # C226 (10 Dec 2026): showcases are shows too, so they jump the queue with awards.
+        self.assertEqual(set(f.FAST_KINDS), {"news", "trailer", "awards", "showcase"})
 
 
 class ChecksKeepUp(unittest.TestCase):
@@ -1900,3 +1902,91 @@ class EventNamedGames(unittest.TestCase):
         for qid in f.NAMED_AFTER_AN_EVENT:
             games.pop(qid, None)
         self.assertNotIn("the game awards", f.build_index(games))
+
+
+class ShowsAndPlatforms(unittest.TestCase):
+    """C225/C226/C228/C231 (Vic, 10 Dec 2026). Every title below is a real one, read on 10 Dec 2026 from the
+    channels' own Live tabs (L280: anchored patterns are tested with real titles, decorations included)."""
+
+    TGA = "UCqDS7KWjAPKv-7ZSlro9OiQ"
+    GR = "UCk2ipH2l8RvLG0dr-rsBiZw"
+
+    def channels(self):
+        return {c.get("id"): c for c in f.read_channels()}
+
+    def test_the_game_awards_channel_keeps_the_ceremony_and_summer_game_fest_and_nothing_else(self):
+        tga = self.channels()[self.TGA]
+        keep = {
+            "THE GAME AWARDS 2026: Official 4K60 Livestream (TODAY - 7:30p ET/4:30p PT/12:30a GMT)": ("awards", "The Game Awards"),
+            "🔴 The Game Awards 2024: Official 4K Livestream - The Witcher 4, Snoop Dogg": ("awards", "The Game Awards"),
+            "SUMMER GAME FEST 2026: Official 4K60FPS Livestream, (Resident Evil Veronica, FINAL FANTASY": ("showcase", "Summer Game Fest"),
+        }
+        for title, (kind, show) in keep.items():
+            self.assertEqual(f.choose_role(tga, title), (kind, kind), title)
+            entry = f.sort_video({"id": "x" * 11, "title": title, "published": "2026-06-05"}, tga, INDEX, KNOWN, GAMES, "2026-12-10")
+            self.assertEqual((entry["kind"], entry["match"], entry["show"]), (kind, kind, show), title)
+            self.assertNotIn("game", entry)
+        for title in ("#TheGameAwards: 2026 Official Vertical Livestream", "Descriptive Audio Feed - The Game Awards 2026",
+                      "Official ASL Feed: The Game Awards 2026", "THE GAME AWARDS: 2026 Nominee Reveal! (Game of the Year)",
+                      "SUMMER GAME FEST 2026: Vertical Live Feed (9x16 Aspect)", "SUMMER GAME FEST 2026: Mandarin Live Stream",
+                      "SUMMER GAME FEST 2026: ASL Livestream (Live Today)",
+                      "SUMMER GAME FEST: XBOX Games Showcase 2026 (4K60FPS) - Live Now!",
+                      "🔴 gamescom Opening Night Live 2026 ONL Official Feed (Final Fantasy VII Revelation, The W"):
+            entry = f.sort_video({"id": "y" * 11, "title": title, "published": "2026-06-05"}, tga, INDEX, KNOWN, GAMES, "2026-12-10")
+            self.assertIsNone(entry, title)
+
+    def test_golden_joysticks_come_from_gamesradar_with_their_own_name(self):
+        gr = self.channels()[self.GR]
+        self.assertEqual((gr["role"], gr["show"], gr["time_zone"]), ("awards", "Golden Joystick Awards", "Europe/London"))
+        for title in ("Golden Joystick Awards 2026", "The Golden Joystick Awards 2020 - LiveStream",
+                      "Golden Joystick Awards 2019 - full show", "Golden Joystick Awards 2016 - Livestream"):
+            entry = f.sort_video({"id": "g" * 11, "title": title, "published": "2026-11-11"}, gr, INDEX, KNOWN, GAMES, "2026-12-10")
+            self.assertEqual((entry["kind"], entry["show"]), ("awards", "Golden Joystick Awards"), title)
+        for title in ("Golden Joystick Awards 2026 nominees revealed", "Golden Joystick Awards 2026 winners: every award",
+                      "The Witcher 4 trailer"):
+            self.assertIsNone(f.sort_video({"id": "h" * 11, "title": title, "published": "2026-11-11"}, gr,
+                                           INDEX, KNOWN, GAMES, "2026-12-10"), title)
+
+    def test_platform_channels_give_trailers_via_their_name_and_are_never_backfilled(self):
+        rows = {c["handle"]: c for c in f.read_channels() if c.get("role") == f.PLATFORM}
+        self.assertEqual(sorted(rows), ["NintendoUK", "PlayStation", "Xbox"])
+        self.assertEqual(f.classify(f.PLATFORM, "Hades II - Launch Trailer | PS5 Games"), "trailer")
+        self.assertIsNone(f.classify(f.PLATFORM, "State of Play | September 2026"))
+        entry = f.sort_video({"id": "p" * 11, "title": "Hades - Launch Trailer", "published": "2026-12-01"},
+                             rows["PlayStation"], INDEX, KNOWN, GAMES, "2026-12-10")
+        self.assertEqual((entry["kind"], entry["match"], entry["game"], entry["via"]), ("trailer", "exact", "Q1", "PlayStation"))
+        # A platform trailer that names no game, or several, is dropped, never queued for Vic.
+        self.assertIsNone(f.sort_video({"id": "q" * 11, "title": "Some Unknown Game - Reveal Trailer", "published": "2026-12-01"},
+                                       rows["PlayStation"], INDEX, KNOWN, GAMES, "2026-12-10"))
+        state = {}
+        found, lines = f.refresh_uploads(state, list(rows.values()), api=None, index=INDEX, known=KNOWN, games=GAMES,
+                                         today="2026-12-10")
+        self.assertEqual(found, {})
+        self.assertEqual(state, {}, "platform channels are read from their feed only")
+
+    def test_the_main_stream_list_is_valid_and_every_row_is_kept_with_its_show_and_day(self):
+        rows = f.read_main_streams()
+        ids = [r["id"] for r in rows]
+        self.assertEqual(len(ids), len(set(ids)))
+        tga_years = sorted(r["held"][:4] for r in rows if r["show"] == "The Game Awards")
+        self.assertEqual(tga_years, [str(y) for y in range(2014, 2027)], "one main stream for every TGA year")
+        self.assertIn("LfnUQ-qKsdQ", ids)
+        for copy in ("eqOVJw4Hi6A", "UFONsXYNzKA", "oHdX5pxrWYU", "JwnIia1VOjw", "rjkrsislSxA"):
+            self.assertNotIn(copy, ids, "never an ASL, vertical or audio-described copy")
+        pool = {"LfnUQ-qKsdQ": {"match": "awards", "kind": "awards", "channel": self.TGA, "published": "2024-12-12",
+                                "first_seen": "2026-12-10", "playable": True, "held_from": "actual"}}
+        lines = f.apply_main_streams(pool, rows, "2026-12-10")
+        self.assertTrue(lines[0].startswith("Main streams (C231):"))
+        self.assertEqual(pool["LfnUQ-qKsdQ"]["show"], "The Game Awards")
+        self.assertTrue(pool["LfnUQ-qKsdQ"]["playable"], "an existing check is kept")
+        old = pool["KlLvCLP2h84"]
+        self.assertEqual((old["kind"], old["match"], old["published"], old["held_from"]), ("awards", "awards", "2014-12-05", "list"))
+        self.assertNotIn("playable", old, "a listed video is still oEmbed-checked before DropSlate shows it")
+        sgf = pool["QdNmVWXuYec"]
+        self.assertEqual((sgf["kind"], sgf["match"], sgf["show"]), ("showcase", "showcase", "Summer Game Fest"))
+        # A listed day is final: the ceremony step never asks YouTube again.
+        self.assertEqual(f.date_ceremonies({"KlLvCLP2h84": old}, dt.date(2026, 12, 10), api=None, zones={}), [])
+        # And a listed entry survives the next merge with its show and day.
+        merged = f.merge(pool, {"KlLvCLP2h84": {"match": "awards", "kind": "awards", "first_seen": "2026-12-11",
+                                               "published": "2014-12-01"}}, dt.date(2026, 12, 11))
+        self.assertEqual((merged["KlLvCLP2h84"]["published"], merged["KlLvCLP2h84"]["show"]), ("2014-12-05", "The Game Awards"))

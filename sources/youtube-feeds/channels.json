@@ -129,8 +129,55 @@
    "name": "The Game Awards",
    "resolved": "2026-12-09",
    "role": "awards",
+   "rules": [
+    {
+     "role": "showcase",
+     "show": "Summer Game Fest",
+     "title_pattern": "^summer game fest (?:19|20)[0-9]{2}\\s*:?\\s*official\\b.*\\blivestream\\b"
+    },
+    {
+     "role": "awards",
+     "show": "The Game Awards",
+     "title_pattern": "^the game awards (?:19|20)[0-9]{2}\\s*:?\\s*official\\b.*\\blivestream\\b"
+    },
+    {
+     "role": "awards"
+    }
+   ],
+   "show": "The Game Awards",
    "time_zone": "America/Los_Angeles",
    "title_pattern": "^the game awards (?:19|20)[0-9]{2}\\s*:?\\s*official\\b.*\\blivestream\\b"
+  },
+  {
+   "handle": "GamesRadar",
+   "id": "UCk2ipH2l8RvLG0dr-rsBiZw",
+   "name": "GamesRadar+",
+   "resolved": "2026-12-10",
+   "role": "awards",
+   "show": "Golden Joystick Awards",
+   "time_zone": "Europe/London",
+   "title_pattern": "^(?:the )?golden joystick awards (?:19|20)[0-9]{2}(?:\\s*[-:]\\s*(?:live ?stream|full show))?\\s*$"
+  },
+  {
+   "handle": "PlayStation",
+   "id": "UC-2Y8dQb0S6DtpxNgAKoJKA",
+   "name": "PlayStation",
+   "resolved": "2026-12-10",
+   "role": "platform"
+  },
+  {
+   "handle": "Xbox",
+   "id": "UCjBp_7RuDBUYbd1LegWEJ8g",
+   "name": "Xbox",
+   "resolved": "2026-12-10",
+   "role": "platform"
+  },
+  {
+   "handle": "NintendoUK",
+   "id": "UCEG4fd9DERXPzziMo3WgYMA",
+   "name": "Nintendo UK",
+   "resolved": "2026-12-10",
+   "role": "platform"
   }
  ],
  "format": 1

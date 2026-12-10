@@ -144,7 +144,7 @@ SHAPE_WIDTH = 640            # maxWidth for the player; the height comes back in
 UNSURE_DAYS = 120            # an unsure video nobody matched is dropped after this long
 # C199 (Vic, 9 Dec 2026): the kinds whose freshness matters most. They jump the playable-check queue
 # so a backlog of old parts can never hold a new trailer or the day's news back (`awards` once C140 is in).
-FAST_KINDS = ("news", "trailer", "awards")
+FAST_KINDS = ("news", "trailer", "awards", "showcase")
 API = "https://www.googleapis.com/youtube/v3/"
 PLAYLISTS = FOLDER / "playlists.json"
 PLAYLIST_DAYS = 7            # a channel's playlists are read again after this many days
@@ -211,8 +211,17 @@ NAMED_AFTER_AN_EVENT = {
 # an entry whose kind and match disagree. Unlike news, a ceremony is kept for good: it is in KEEP, so the
 # UNSURE_DAYS sweep never drops last year's show.
 AWARDS = "awards"
-GAMELESS = {"news": "news", AWARDS: AWARDS}   # role -> the match a gameless entry carries
-KEEP = STRONG + (NOT_A_GAME, AWARDS)
+# C226 (Vic, 10 Dec 2026): a showcase stream (Summer Game Fest) announces dozens of games, so it is kept
+# with no game like an awards ceremony, in its own category. focalnull-web learned the kind in web #409.
+SHOWCASE = "showcase"
+GAMELESS = {"news": "news", AWARDS: AWARDS, SHOWCASE: SHOWCASE}   # role -> the match a gameless entry carries
+SHOWS = (AWARDS, SHOWCASE)   # kept for good and dated by the show's own day
+KEEP = STRONG + (NOT_A_GAME, AWARDS, SHOWCASE)
+# C228 (Vic, 10 Dec 2026): the platform holders' channels (PlayStation, Xbox, Nintendo UK) are the fourth
+# trailer source, after Wikidata/Studio, the studio's own channel and IGN. Their trailers carry "via <name>"
+# and focalnull-web drops one as soon as a better source has a trailer for the game. Their back catalogues
+# are tens of thousands of uploads, so they are never backfilled: only the feed's newest 15 are read.
+PLATFORM = "platform"
 # C140: a live stream's page is often created weeks before the show -- The Game Awards 2026's was
 # published on 20 Oct 2026 for a show on 10 Dec -- so the upload date would head the card with the wrong
 # day. The ceremony's own start time comes from videos.list part=liveStreamingDetails (one unit per 50
@@ -234,7 +243,7 @@ SHRINK_GUARD = 0.9           # never write a pool with fewer than 90 % of the st
 CHANNEL_ID = re.compile(r"^UC[0-9A-Za-z_-]{22}$")
 VIDEO_ID = re.compile(r"^[0-9A-Za-z_-]{11}$")
 QID = re.compile(r"Q[1-9][0-9]*")              # C169: an abbreviation may name its game by Wikidata id
-ROLES = ("official", "ign", "reviewer", "playthrough", "spoiler", "discussion", "news", AWARDS)
+ROLES = ("official", "ign", "reviewer", "playthrough", "spoiler", "discussion", "news", AWARDS, SHOWCASE, PLATFORM)
 ATOM = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
 
@@ -668,9 +677,23 @@ def classify(role: str, title: str, pattern: re.Pattern | None = None) -> str | 
     # C140: an awards show's channel uploads far more than the ceremony -- world-premiere trailers,
     # showcases, nominee reveals -- so only a title matching the channel's pattern is the ceremony, and a
     # channel with no pattern keeps nothing rather than everything.
-    if role == AWARDS:
-        return AWARDS if pattern is not None and pattern.search(title) else None
+    if role in SHOWS:
+        return role if pattern is not None and pattern.search(title) else None
+    if role == PLATFORM:
+        return "trailer" if TRAILER.search(title) else None
     return None
+
+
+def show_name(channel: dict, title: str) -> str | None:
+    """C225/C226: the show a gameless stream belongs to, from our own channel rule (`show` on the rule that
+    kept it, else on the channel) — one channel can stream several shows. Never from the video's title."""
+    title = LEADING_DECOR.sub("", title)
+    for rule in channel.get("compiled_rules") or []:
+        pattern = rule.get("pattern")
+        if pattern is not None and not pattern.search(title):
+            continue
+        return rule.get("show") or channel.get("show")
+    return channel.get("show")
 
 
 def choose_role(channel: dict, title: str) -> tuple[str, str] | None:
@@ -763,7 +786,7 @@ def read_channels(path: Path = CHANNELS) -> list[dict]:
         zone = row.get("time_zone")
         if zone is not None and not (isinstance(zone, str) and re.match(r"^[A-Za-z_]+(?:/[A-Za-z_+-]+)+$", zone)):
             raise SystemExit(f"channels.json: {name}: time_zone must be an IANA name such as America/Los_Angeles")
-        if row.get("role") == AWARDS and compiled is None:
+        if row.get("role") in SHOWS and compiled is None:
             raise SystemExit(f"channels.json: {name}: an awards channel needs a title_pattern for its ceremony")
         rules = row.get("rules")
         compiled_rules = []
@@ -974,7 +997,9 @@ def refresh_uploads(state: dict, channels: list[dict], api, index, known, games,
         cid = channel.get("id")
         if cid and channel.get("role") == AWARDS and (state.get(cid) or {}).get("awards_rule") != AWARDS_UPLOADS_RULE:
             state[cid] = {"awards_rule": AWARDS_UPLOADS_RULE}
-    due = [c for c in channels if c.get("id") and not (state.get(c["id"]) or {}).get("done")]
+    # C228: platform channels are read from their feed only, never backfilled.
+    due = [c for c in channels if c.get("id") and c.get("role") != PLATFORM
+           and not (state.get(c["id"]) or {}).get("done")]
     due.sort(key=lambda c: ((state.get(c["id"]) or {}).get("checked", ""), c["id"]))
     found: dict[str, dict] = {}
     read = seen = kept = failed = finished = 0
@@ -1002,7 +1027,8 @@ def refresh_uploads(state: dict, channels: list[dict], api, index, known, games,
                       **({"awards_rule": was["awards_rule"]} if "awards_rule" in was else {})}
         read += 1
         finished += 0 if token else 1
-    left = sum(1 for c in channels if c.get("id") and not (state.get(c["id"]) or {}).get("done"))
+    left = sum(1 for c in channels if c.get("id") and c.get("role") != PLATFORM
+               and not (state.get(c["id"]) or {}).get("done"))
     lines = [f"Uploads: {read} channels read past the feed's 15, {seen} videos seen, {kept} kept; "
              f"{finished} finished their backfill, {left} still to go."]
     if failed:
@@ -1327,8 +1353,12 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
         # A news round-up names many games or none, so it is never matched to one. It is kept with no
         # game at all; the tags step below adds the games it mentions, as a rough list (Vic, 6 Dec 2026).
         # C140: an awards ceremony likewise, and its day is set by date_ceremonies() below.
-        return {"channel": channel["id"], "role": role, "kind": kind, "published": video["published"],
-                "match": GAMELESS[role], "first_seen": today}
+        entry = {"channel": channel["id"], "role": role, "kind": kind, "published": video["published"],
+                 "match": GAMELESS[role], "first_seen": today}
+        show = show_name(channel, video["title"]) if role in SHOWS else None
+        if isinstance(show, str) and show.strip():
+            entry["show"] = show.strip()[:80]
+        return entry
     owners = [channel.get("name"), channel.get("handle")]
     game, candidates, why = match_title(video["title"], index, known, role, owners, video["published"], games)
     by_playlist = None
@@ -1337,6 +1367,8 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
         candidates = []
     if game is None and role in ("official", "ign") and not candidates:
         return None                      # names no game: not something Vic should have to look at
+    if game is None and role == PLATFORM:
+        return None                      # C228: a fallback source keeps exact matches only, never a review queue
     entry = {"channel": channel["id"], "role": role, "kind": kind, "published": video["published"],
              "match": ("playlist" if by_playlist else "exact") if game else "unsure", "first_seen": today}
     if game:
@@ -1355,6 +1387,8 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
         entry["series_rule"] = SERIES_RULE
     if role == "ign" and kind == "trailer":
         entry["via"] = "IGN"
+    if role == PLATFORM and kind == "trailer":
+        entry["via"] = (channel.get("name") or "")[:80]
     if role == "official" and game:
         makers = set(games.get(game, {}).get("developers") or []) | set(games.get(game, {}).get("publishers") or [])
         entry["studio"] = bool(makers & set(channel.get("companies") or []))
@@ -1631,7 +1665,7 @@ def date_ceremonies(pool: dict, today: dt.date, api, zones: dict[str, str],
     """C140: give every awards video the day its ceremony was held, in the show's own time zone. A show
     that has not started yet is asked again every run, because a schedule can move; one that has started,
     or was never a live stream, is settled and never asked again. Never stops the run (L30)."""
-    due = [v for v, e in pool.items() if e.get("match") == AWARDS and e.get("held_from") not in ("actual", "upload")]
+    due = [v for v, e in pool.items() if e.get("match") in SHOWS and e.get("held_from") not in ("actual", "upload", "list")]
     if not due:
         return []
     if api is None:
@@ -1721,6 +1755,48 @@ def check_playable(pool: dict, today: dt.date, status=oembed_status, limit: int 
     return lines
 
 
+# C231 (Vic, 10 Dec 2026): the main stream of every show year, checked by hand on the show's own channel.
+# The Game Awards titled its early streams "Official Stream" or "Full Show", which no pattern for today's
+# "Official ... Livestream" titles should accept, and the uploads walk takes days to reach them. Each row is
+# kept like a ceremony found by the feed (its kind, its match, its own day) and is still oEmbed-checked.
+MAIN_STREAMS_FILE = "sources/youtube-feeds/main-streams.json"
+DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def read_main_streams(path=None) -> list[dict]:
+    path = Path(path or ROOT / MAIN_STREAMS_FILE)
+    if not path.exists():
+        return []
+    data = json.loads(path.read_text(encoding="utf-8"))
+    rows = data.get("streams") if isinstance(data, dict) and data.get("format") == 1 else None
+    if not isinstance(rows, list):
+        raise SystemExit(f"{MAIN_STREAMS_FILE}: expected format 1 with a streams list")
+    for row in rows:
+        if not (isinstance(row, dict) and VIDEO_ID.match(str(row.get("id", ""))) and CHANNEL_ID.match(str(row.get("channel", "")))
+                and row.get("kind") in SHOWS and DAY.match(str(row.get("held", "")))
+                and isinstance(row.get("show"), str) and row["show"].strip() and isinstance(row.get("note"), str)):
+            raise SystemExit(f"{MAIN_STREAMS_FILE}: bad row {row!r} (id, channel, kind, show, held, note)")
+    return rows
+
+
+def apply_main_streams(pool: dict, rows: list[dict], today: str) -> list[str]:
+    """Every listed main stream is in the pool as its show's video for that day. Nothing else is touched:
+    a vertical, ASL or audio-described copy is never listed, so it stays wherever the feed left it."""
+    added = 0
+    for row in rows:
+        old = pool.get(row["id"]) or {}
+        entry = {**old, "channel": row["channel"], "role": row["kind"], "kind": row["kind"],
+                 "match": GAMELESS[row["kind"]], "published": row["held"], "held": row["held"],
+                 "held_from": "list", "show": row["show"].strip()[:80],
+                 "first_seen": old.get("first_seen") or today}
+        for key in ("game", *RESOLVED_KEYS):
+            entry.pop(key, None)
+        if entry != old:
+            added += 0 if old.get("held_from") == "list" else 1
+            pool[row["id"]] = entry
+    return [f"Main streams (C231): {len(rows)} listed, {added} added or corrected."] if rows else []
+
+
 def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
     """Stored pool + this run's entries. An entry keeps its first_seen; an exact match is never replaced
     by a weaker one; unsure entries nobody matched leave after UNSURE_DAYS."""
@@ -1736,6 +1812,9 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
                                         "title_rule", "feed_rule", "series_rule", "short", "short_checked", "vertical", "shape_checked",
                                         "position", "games", "held", "held_from", "held_checked")
                     if k in old}
+            # C225: a show name comes from today's rule; an older entry keeps its own only if the rule gives none.
+            if "show" in old and "show" not in entry:
+                kept["show"] = old["show"]
             entry = {**entry, **kept}
         # C140: a ceremony's day replaces the date its stream page was created; the feed sends the
         # creation date again every run, so the stored day is put back here.
@@ -1800,7 +1879,8 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         now: dt.datetime, get=http_get, check=check_playable, playlists: dict | None = None,
         api=None, shorts=check_shorts, names: dict | None = None,
         uploads: dict | None = None, shapes=check_shapes,
-        not_a_game: list | None = None, ceremonies=date_ceremonies) -> tuple[dict, list[dict], list[str]]:
+        not_a_game: list | None = None, ceremonies=date_ceremonies,
+        main_streams: list | None = None) -> tuple[dict, list[dict], list[str]]:
     """(new pool, channels with any newly resolved id, summary lines). `playlists` = the stored playlist
     cache (updated in place); `api` = an API caller, None without a key (the playlist step is skipped);
     `names` = the stored channel-name map (updated in place, C161); `uploads` = the stored uploads-playlist
@@ -1938,6 +2018,8 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         lines.append(f"Warning: {GIVE_UP_AFTER} channels in a row could not be read, so the run stopped early; "
                      "the stored pool is kept and the next run tries again.")
     pool = merge(stored, fresh, now.date())
+    if main_streams:
+        lines.extend(apply_main_streams(pool, main_streams, today))
     # C170: before anything else reads the pool, so the checks below skip these in this very run.
     if not_a_game is not None:
         lines.extend(apply_not_a_game(pool, not_a_game))
@@ -1965,7 +2047,7 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         playlist_lines.extend(recheck_alt_feeds(pool, counted))
     # C140: before the playable check, which takes never-checked videos newest published first.
     if ceremonies:
-        zones = {c["id"]: c.get("time_zone") for c in channels if c.get("id") and c.get("role") == AWARDS}
+        zones = {c["id"]: c.get("time_zone") for c in channels if c.get("id") and c.get("role") in SHOWS}
         lines.extend(ceremonies(pool, now.date(), counted, zones))
     followed = follow_series(pool)
     if followed:
@@ -2107,7 +2189,7 @@ def main(argv=None) -> int:
     index = build_index(games, short_names, index_warnings)
     pool, channels, lines = run(channels, official_channels(labels, games), games, index, known,
                                 stored, now, playlists=cache, api=api, names=names, uploads=uploads,
-                                not_a_game=verdicts)
+                                not_a_game=verdicts, main_streams=read_main_streams())
     # C169: say how many abbreviations are in use, and warn about every one that is not, so a typo in
     # the hand-kept file reaches the summary instead of failing quietly.
     if short_names:
