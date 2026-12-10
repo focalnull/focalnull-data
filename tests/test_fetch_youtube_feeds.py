@@ -453,7 +453,8 @@ class PlaylistAndTagTests(unittest.TestCase):
         self.assertEqual((pool["gab00000002"]["match"], pool["gab00000002"]["game"]), ("playlist", "Q1"))
         self.assertEqual(pool["gab00000001"], {"channel": GAB, "role": "playthrough", "kind": "playthrough",
                                                "published": "2026-11-20", "match": "playlist", "game": "Q1",
-                                               "first_seen": "2026-12-03", "part": 1, "position": 0})
+                                               "first_seen": "2026-12-03", "part": 1, "position": 0,
+                                               "feed_rule": f.FEED_RULE})   # C212: its title was read once
         self.assertEqual(pool["gab00000003"]["match"], "unsure")
         # only the one-game playlist is kept (Doom has two games, the mixed one none); no titles stored
         self.assertEqual(list(cache[GAB]["playlists"]), ["PLhades00001"])
@@ -1376,6 +1377,90 @@ class TitleRematchTests(unittest.TestCase):
         self.assertGreaterEqual(f.TAG_CHECKS_PER_RUN * f.RUNS_A_DAY, 7_318)
         # ...while one run stays a small share of the free quota (50 ids per unit).
         self.assertLessEqual(f.TAG_CHECKS_PER_RUN // 50 * f.RUNS_A_DAY, f.DAILY_QUOTA * 0.05)
+
+
+class HookAndFeedTests(unittest.TestCase):
+    """C212 (Vic, 10 Dec 2026): playthrough hooks, #N parts, one-word tags and second feeds. Titles are real
+    ones from the hand-picked channels' newest uploads, replayed on the full catalogue: 30 found, 0 wrong."""
+
+    GAMES = {
+        "Q23648408": {"id": "Q23648408", "is_game": True, "labels": {"en": "Grand Theft Auto VI"},
+                      "release_dates": [{"time": "2026-11-19T00:00:00Z"}]},
+        "Q213911": {"id": "Q213911", "is_game": True, "labels": {"en": "The Legend of Zelda: Ocarina of Time"},
+                    "release_dates": [{"time": "1998-11-21T00:00:00Z"}, {"time": "+2011-06-16T00:00:00Z"}]},
+        "Q9": {"id": "Q9", "is_game": True, "labels": {"en": "Azurael's Circle: Chapter 5"},
+               "release_dates": [{"time": "2026-01-01T00:00:00Z"}]},
+        "Q10": {"id": "Q10", "is_game": True, "labels": {"en": "SKIP"}, "release_dates": []},
+    }
+
+    def setUp(self):
+        self.index = f.build_index(self.GAMES)
+
+    def title(self, text, published="2026-11-25"):
+        return f.match_title(text, self.index, set(), "playthrough", ["AGirlAndAGame"], published, self.GAMES)
+
+    def test_hash_numbers_are_parts(self):
+        self.assertEqual(self.title("GTA 6 #3")[0], None)            # "GTA 6" is no label in this toy index
+        f_index = f.build_index(self.GAMES, {"GTA 6": "Q23648408"})
+        self.assertEqual(f.match_game("GTA 6 #3", f_index, set(), parts_allowed=True)[0], "Q23648408")
+
+    def test_a_hook_before_the_game_segment_is_allowed(self):
+        for text in ("So I Met Mandy... | Grand Theft Auto VI Part 2 | First Playthrough | AGirlAndAGame",
+                     "IT'S FINALLY HERE | Grand Theft Auto 6 - Part 1", "Here we GO! | Grand Theft Auto 6 (Pt. 1)"):
+            self.assertEqual(self.title(text)[0], "Q23648408", text)
+
+    def test_a_segment_that_is_only_numbers_and_dividing_words_names_nothing(self):
+        text = "Playing Telltale's The Walking Dead: Season Two For The First Time!! (Chapter 5) FINALE"
+        self.assertIsNone(self.title(text)[0])
+
+    def test_a_game_far_from_any_release_is_not_hooked(self):
+        # Marz's 2026 Ocarina of Time *Remake* playthrough; the Remake has no English label yet.
+        text = "I LOVED this game | The Legend of Zelda: Ocarina of Time (ENDING)  | Live"
+        self.assertIsNone(self.title(text, "2026-11-19")[0])
+        self.assertEqual(self.title(text, "2012-03-01")[0], "Q213911")   # within 3 years of the 3DS release
+
+    def test_two_segments_naming_games_ask_vic(self):
+        self.assertIsNone(self.title("Grand Theft Auto VI | The Legend of Zelda: Ocarina of Time")[0])
+
+    def test_only_playthroughs_use_the_hook_rule(self):
+        game = f.match_title("UTTER CHAOS | Grand Theft Auto VI", self.index, set(), "reviewer", [], "2026-11-25",
+                             self.GAMES)[0]
+        self.assertIsNone(game)
+
+    def test_a_short_one_word_tag_needs_a_well_known_game(self):
+        squeezed = f.tag_index(self.index)
+        self.assertEqual(f.games_from_tags(["skip"], squeezed, set()), set())
+        self.assertEqual(f.games_from_tags(["skip"], squeezed, {"Q10"}), {"Q10"})
+        self.assertEqual(f.games_from_tags(["#GrandTheftAutoVI"], squeezed, set()), {"Q23648408"})
+
+    def test_second_feeds_are_recognised_and_the_vertical_title_is_left_to_the_shape_check(self):
+        self.assertTrue(f.ALT_FEED.search("The Game Awards 2024: Official ASL Livestream - Live, Thursday, December 12"))
+        self.assertTrue(f.ALT_FEED.search("The Game Awards 2024: Official Descriptive Audio Livestream"))
+        self.assertTrue(f.ALT_FEED.search("Trailer (Audio Described)"))
+        self.assertFalse(f.ALT_FEED.search("The Game Awards 2024: Official Vertical Livestream"))
+        self.assertFalse(f.ALT_FEED.search("Haslam's last stand | Basel"))      # no whole-word match
+
+    def test_recheck_drops_second_feeds_once(self):
+        pool = {"asl": {"match": "awards", "kind": "awards", "first_seen": "2026-12-10"},
+                "main": {"match": "awards", "kind": "awards", "first_seen": "2026-12-10"},
+                "old": {"match": "exact", "game": "Q1", "first_seen": "2026-01-01", "feed_rule": f.FEED_RULE}}
+        api = fake_api(videos={"asl": {"title": "The Game Awards 2024: Official ASL Livestream"},
+                               "main": {"title": "The Game Awards 2024: Official Livestream"}})
+        lines = f.recheck_alt_feeds(pool, api)
+        self.assertNotIn("asl", pool)
+        self.assertEqual(pool["main"]["feed_rule"], f.FEED_RULE)
+        self.assertEqual(lines, ["Second feeds: 2 kept videos checked, 1 sign-language or audio-described dropped."])
+
+    def test_award_shows_are_shape_checked_first(self):
+        pool = {"old": {"match": "exact", "first_seen": "2020-01-01"},
+                "show": {"match": "awards", "kind": "awards", "first_seen": "2026-12-10"}}
+        seen = []
+        f.check_shapes(pool, dt.date(2026, 12, 10), api=object(), limit=1,
+                       shapes=lambda videos, api: (seen.extend(videos), {v: (640, 360) for v in videos})[1])
+        self.assertEqual(seen[0], "show")                       # batches of 50; the order is the point
+
+    def test_merge_carries_the_feed_marker(self):
+        self.assertIn('"feed_rule"', Path(f.__file__).read_text(encoding="utf-8").split("def merge", 1)[1][:2000])
 
 
 class VideoShapeTests(unittest.TestCase):

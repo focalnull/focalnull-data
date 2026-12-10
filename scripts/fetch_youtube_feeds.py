@@ -162,7 +162,10 @@ TAG_CHECKS_PER_RUN = 1_000   # unsure videos whose tags AND title are read per r
                              # only pass here on the 10,000/day Data API quota; 20 units x 8 runs =
                              # 160 a day, 1.6 % of it, and the run summary states the real figure.
 TAGS_RULE = 2                # C157: tag matches made before this rule are asked again (see reset_old_tag_matches)
-TITLE_RULE = 1               # C211: every unsure video is asked once more under the numeral names
+TITLE_RULE = 2               # C211: every unsure video is asked once more under the numeral names;
+                             # C212 raised it to 2 for the #N parts and the hook rule.
+FEED_RULE = 1                # C212: every kept video's title is read once for ALT_FEED (recheck_alt_feeds)
+FEED_CHECKS_PER_RUN = 1_000  # 20 quota units a run; the ~7,000 kept clear in about 7 runs, a day
                              # (see reset_title_checks). Raise it again only for another index change.
 NEWS_GAMES = 8               # at most this many games listed as mentioned by one news video
 HASHTAG = re.compile(r"#([^\s#]{2,60})")
@@ -328,11 +331,26 @@ should your boyfriend girlfriend
 SPLIT = re.compile(r"\s+[-–—|]\s+|\s*[|｜]\s*|\s+[•·]\s+|\s*[\[\]()]\s*|\s*[\"“”]\s*")
 PART_WORDS = ("part", "episode", "ep", "day", "pt")
 PART = re.compile(r"(?:\bpart|\bepisode|\bep\.?|\bday|\bpt\.?|#)\s*(\d{1,4})\b", re.I)
+# C212 (Vic, 10 Dec 2026): "GTA 6 #3" folded to "gta 6 3", and a bare number after "6" is not a part, so
+# CoryxKenshin's parts named no game. "#3" is written as "part 3" first, which the part rule already drops.
+HASH_PART = re.compile(r"#\s*(\d{1,4})\b")
+# C212: a sign-language or audio-described feed is the same show on a second stream (The Game Awards 2024
+# had both). Only the title says so; such a video is never kept, in any category (Vic, card 10 Dec 08:10).
+ALT_FEED = re.compile(r"\b(?:asl|bsl|sign language|descriptive audio|audio[- ]described|audio description)\b",
+                      re.I)
+# C212: words that number or divide a game rather than name it. A title segment whose name is only these
+# and numbers ("Chapter 5") names no game on its own; "Azurael's Circle: Chapter 5" was matched that way.
+STRUCTURE_WORDS = frozenset("chapter chapters season act acts volume vol book part episode ep pt".split())
+HOOK_YEARS = 3         # C212: the hook rule names a game only for a video within this many years of one of
+                       # its releases. Marz's 2026 Ocarina of Time *Remake* playthrough matched the 1998
+                       # game: the Remake has no English label yet, and the title never says "Remake".
+SHORT_TAG = 8          # C212: a one-word tag shorter than this matches only a well-known game ("skip")
 
 
 def title_candidates(title: str) -> list[str]:
     """Folded strings from a video title that may be a game's name, longest first."""
     found: set[str] = set()
+    title = HASH_PART.sub(r" part \1", title)
     whole = fold(title)
     parts = [fold(p) for p in SPLIT.split(title) if p and p.strip()]
     for text in [whole, *parts]:
@@ -556,6 +574,7 @@ def match_game(title: str, index: dict[str, set[str]], known: set[str],
     (or to one well-known game — it has English Wikipedia page views — among lesser-known namesakes) AND
     the rest of the title only describes the video. Otherwise the games it might be are returned as
     candidates, and `why` names which of the two gates refused (C168); `why` is None on a match."""
+    title = HASH_PART.sub(r" part \1", title)        # C212: "GTA 6 #3" is part 3 for every gate below
     for candidate in title_candidates(title):
         games = index.get(candidate)
         if not games:
@@ -967,8 +986,13 @@ def games_from_tags(tags: list[str], squeezed: dict[str, set[str]], known: set[s
     when exactly one of them is well known, so "resident evil" does not pull in a dozen items."""
     found: set[str] = set()
     for tag in tags:
-        games = squeezed.get(fold(tag).replace(" ", "")) or set()
+        key = fold(tag).replace(" ", "")
+        games = squeezed.get(key) or set()
         famous = games & known
+        if len(key) < SHORT_TAG:
+            # C212: 13 ACG reviews matched "SKIP" (a 2024 game) on the common word "skip". A short one-word
+            # tag counts only for a well-known game, where it is far more likely to be meant.
+            games = famous
         if len(games) == 1:
             found |= games
         elif len(famous) == 1:
@@ -1037,6 +1061,33 @@ def reset_old_tag_matches(pool: dict) -> int:
     return reset
 
 
+def recheck_alt_feeds(pool: dict, api, limit: int = FEED_CHECKS_PER_RUN) -> list[str]:
+    """C212, once per video: read the title of every kept video and drop sign-language and audio-described
+    feeds, which arrived before ALT_FEED existed. Award shows, news and trailers first, then oldest.
+    50 titles per unit of quota. A failed call leaves the rest for the next run (L30, L156)."""
+    due = [v for v, e in pool.items()
+           if e.get("match") in STRONG + (AWARDS, "news") and e.get("feed_rule") != FEED_RULE]
+    due.sort(key=lambda v: (pool[v].get("kind") not in FAST_KINDS, pool[v].get("first_seen", ""), v))
+    dropped = asked = 0
+    for start in range(0, min(len(due), limit), 50):
+        batch = due[start:start + 50]
+        try:
+            data = api("videos", {"part": "snippet", "id": ",".join(batch), "maxResults": 50})
+        except Exception as error:  # noqa: BLE001 -- any failure only defers
+            return [f"Warning: second-feed check stopped ({type(error).__name__}); the rest is asked next run."]
+        titles = {item.get("id"): (item.get("snippet") or {}).get("title", "") for item in data.get("items") or []}
+        for video in batch:
+            asked += 1
+            if ALT_FEED.search(titles.get(video, "")):
+                del pool[video]
+                dropped += 1
+            else:
+                pool[video]["feed_rule"] = FEED_RULE
+    left = max(0, len(due) - asked)
+    return [f"Second feeds: {asked} kept videos checked, {dropped} sign-language or audio-described dropped"
+            + (f", {left} left for later runs." if left else ".")] if asked else []
+
+
 def reset_title_checks(pool: dict) -> int:
     """C211, one off: every unsure video is asked once more, now that the index knows numeral names.
 
@@ -1085,8 +1136,8 @@ def match_by_tags(pool: dict, api, index, known, games, today: str, limit: int =
             # C211: the title is asked again before the tags, because the index may have learnt a name
             # since this video was sorted. Its own verdict is re-recorded either way, so the run summary
             # keeps counting the real reason rather than the reason of an older index.
-            again, candidates, why = match_game(title, index, known,
-                                                parts_allowed=entry.get("role") == "playthrough")
+            again, candidates, why = match_title(title, index, known, entry.get("role") or "",
+                                                 published=entry.get("published", ""), games=games)
             if again in games:
                 entry.update(game=again, match="exact")
                 for key in RESOLVED_KEYS:
@@ -1187,6 +1238,8 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
                listed: dict[str, str] | None = None) -> dict | None:
     """The pool entry for one upload, or None when it is not kept. `listed` = video -> the game of the
     channel playlist it sits in (one game only)."""
+    if ALT_FEED.search(video["title"]):
+        return None                      # C212: a sign-language or audio-described second feed
     chosen = choose_role(channel, video["title"])
     if chosen is None:
         return None
@@ -1197,7 +1250,8 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
         # C140: an awards ceremony likewise, and its day is set by date_ceremonies() below.
         return {"channel": channel["id"], "role": role, "kind": kind, "published": video["published"],
                 "match": GAMELESS[role], "first_seen": today}
-    game, candidates, why = match_game(video["title"], index, known, parts_allowed=role == "playthrough")
+    owners = [channel.get("name"), channel.get("handle")]
+    game, candidates, why = match_title(video["title"], index, known, role, owners, video["published"], games)
     by_playlist = None
     if game is None and listed and listed.get(video["id"]) in games:
         game = by_playlist = listed[video["id"]]
@@ -1225,6 +1279,64 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
         makers = set(games.get(game, {}).get("developers") or []) | set(games.get(game, {}).get("publishers") or [])
         entry["studio"] = bool(makers & set(channel.get("companies") or []))
     return entry
+
+
+def match_hooked(title: str, index, known, owners=()) -> str | None:
+    """C212 (Vic, 10 Dec 2026): playthrough channels title their parts "<hook> | <game> Part N | <channel>".
+    match_game() rightly refuses the whole title (the hook is more than describing words), so AGirlAndAGame,
+    Nemesis, Marz and jacksepticeye arrived only through playlists, when they had one. Here each segment is
+    matched alone; the title names a game only when exactly one segment names exactly one game, that segment's
+    name is more than numbers and dividing words ("Chapter 5" is not a name), and every other segment names
+    no game at all (no candidates), so "Elden Ring | Dark Souls" can never pass. Measured on the newest 15
+    uploads of all 16 hand-picked channels: 25 found, 0 wrong (the one wrong in the first prototype,
+    "Azurael's Circle: Chapter 5", is what the name rule closes)."""
+    title = playlist_match_title(HASH_PART.sub(r" part \1", title), list(owners))
+    segments = [s for s in SPLIT.split(title) if s and s.strip()]
+    if len(segments) < 2:
+        return None
+    found = None
+    for segment in segments:
+        game, candidates, why = match_game(segment, index, known, parts_allowed=True)
+        if game:
+            if found is not None or not substantive_name(segment, game, index):
+                return None
+            found = game
+        elif candidates or why != NO_NAME:
+            return None
+    return found
+
+
+def substantive_name(segment: str, game: str, index) -> bool:
+    """The part of the segment that named the game holds at least one word that is not a number, a video
+    word or a dividing word."""
+    for name in names_of_game(index, game):
+        if title_contains_name(segment, name):
+            if any(w not in VIDEO_WORDS and w not in STRUCTURE_WORDS and not w.isdigit() for w in name.split()):
+                return True
+    return False
+
+
+def match_title(title: str, index, known, role: str, owners=(), published: str = "",
+                games: dict | None = None) -> tuple[str | None, list, str | None]:
+    """match_game(), then the hook rule for playthroughs it refused for extra words (C212)."""
+    game, candidates, why = match_game(title, index, known, parts_allowed=role == "playthrough")
+    if game is None and role == "playthrough" and why == EXTRA_WORDS:
+        hooked = match_hooked(title, index, known, owners)
+        if hooked and near_a_release(hooked, published, games or {}):
+            return hooked, [], None
+    return game, candidates, why
+
+
+def near_a_release(game: str, published: str, games: dict) -> bool:
+    """True when the video came out within HOOK_YEARS of one of the game's release dates (any platform,
+    re-releases included). Unknown dates refuse: the hook rule never guesses."""
+    try:
+        when = int(published[:4])
+    except (TypeError, ValueError):
+        return False
+    stamps = (str(r.get("time", "")).lstrip("+")[:4] for r in (games.get(game) or {}).get("release_dates") or [])
+    years = {int(y) for y in stamps if y.isdigit()}      # Wikidata writes "1998-11-21T…", sometimes "+1998-…"
+    return any(year - 1 <= when <= year + HOOK_YEARS for year in years)
 
 
 def follow_series(pool: dict) -> int:
@@ -1368,7 +1480,9 @@ def check_shapes(pool: dict, today: dt.date, api, limit: int = SHAPES_PER_RUN,
     if api is None:
         return ["Shapes: not checked (no YOUTUBE_API_KEY); videos keep the marks they had."]
     due = [v for v, e in pool.items() if "vertical" not in e and e.get("match") != NOT_A_GAME]
-    due.sort(key=lambda v: (pool[v].get("first_seen", ""), v))
+    # C212: award shows, news and trailers first, as in the playable queue (C199): The Game Awards' vertical
+    # livestream sat behind 4,368 older videos on 10 Dec.
+    due.sort(key=lambda v: (pool[v].get("kind") not in FAST_KINDS, pool[v].get("first_seen", ""), v))
     checked = vertical = failed = 0
     for start in range(0, min(len(due), limit), SHAPE_BATCH):
         batch = due[start:start + SHAPE_BATCH]
@@ -1539,7 +1653,7 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
             # C211: title_rule rides with tags_checked. Without it, a waiting video still in the feed's
             # newest 15 lost its marker every run and was asked again every 3 hours.
             kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked",
-                                        "title_rule", "short", "short_checked", "vertical", "shape_checked",
+                                        "title_rule", "feed_rule", "short", "short_checked", "vertical", "shape_checked",
                                         "position", "games", "held", "held_from", "held_checked")
                     if k in old}
             entry = {**entry, **kept}
@@ -1748,6 +1862,7 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
             playlist_lines.append(f"Titles: {stale_titles} waiting videos are queued to be asked again under "
                                   "the numeral names (C211), oldest first.")
         playlist_lines.extend(match_by_tags(pool, counted, index, known, games, today))
+        playlist_lines.extend(recheck_alt_feeds(pool, counted))
     # C140: before the playable check, which takes never-checked videos newest published first.
     if ceremonies:
         zones = {c["id"]: c.get("time_zone") for c in channels if c.get("id") and c.get("role") == AWARDS}
