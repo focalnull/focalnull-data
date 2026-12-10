@@ -34,6 +34,7 @@ WATCHED = [
     ("pageviews.yml", 8 * 24, "Refresh Wikipedia page views (weekly)", "refresh", None),
     ("commons.yml", 8 * 24, "Refresh Commons metadata (weekly)", "refresh", None),
     ("differences.yml", 8 * 24, "Differences report (weekly)", "refresh", None),
+    ("soundtracks.yml", 8 * 24, "Soundtrack albums (weekly)", "soundtracks", None),
 ]
 
 

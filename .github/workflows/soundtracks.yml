@@ -1,0 +1,44 @@
+name: Refresh soundtrack albums
+
+# C153 Music (Vic, 10 Dec 2026). Weekly, started by focalnull-web's Cloudflare Worker focalnull-scheduler
+# (workers/scheduler/schedule.mjs, C133) once its entry lands there; until then the watchdog starts it
+# when its last success is over 8 days old (so the first run comes within 3 hours of merging). Its own group,
+# because it is small (~221 albums, a few minutes) and must not wait behind the Sunday refresh queue.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: soundtracks
+  cancel-in-progress: false
+
+jobs:
+  soundtracks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Run tests
+        run: python -m unittest tests.test_fetch_soundtracks -v
+      - name: Read soundtrack albums (Wikidata, MusicBrainz, YouTube oEmbed)
+        run: python scripts/fetch_soundtracks.py --summary "$GITHUB_STEP_SUMMARY"
+      - name: Save changed files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sources/soundtracks/albums.json
+          if git diff --cached --quiet; then
+            echo "No changes." >> "$GITHUB_STEP_SUMMARY"
+          else
+            git commit -m "Refresh soundtrack albums"
+            for attempt in 1 2 3; do
+              git pull --rebase && git push && exit 0
+              sleep 10
+            done
+            exit 1
+          fi
