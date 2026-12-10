@@ -1848,3 +1848,30 @@ class SeriesFillerTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class EventNamedGames(unittest.TestCase):
+    """Vic, 10 Dec 2026: Q126696958 is a real 2024 game called "The Game Awards"; ceremony videos are never it."""
+
+    def test_videos_held_for_an_event_named_game_go_back_to_waiting(self):
+        pool = {
+            "aaaaaaaaaaa": {"game": "Q126696958", "match": "playlist", "kind": "playthrough", "candidates": ["x"]},
+            "bbbbbbbbbbb": {"game": "Q126696958", "match": "exact", "kind": "spoiler_trailer"},
+            "ccccccccccc": {"game": "Q1", "match": "exact", "kind": "trailer"},
+            "ddddddddddd": {"match": "not_a_game"},
+        }
+        self.assertEqual(f.release_event_named(pool), 2)
+        self.assertEqual(pool["aaaaaaaaaaa"], {"match": "unsure", "kind": "playthrough"})
+        self.assertEqual(pool["bbbbbbbbbbb"]["match"], "unsure")
+        self.assertEqual(pool["ccccccccccc"]["game"], "Q1")
+        self.assertEqual(f.release_event_named(pool), 0, "running again changes nothing")
+
+    def test_main_takes_event_named_games_out_before_the_index_is_built(self):
+        source = (Path(__file__).resolve().parents[1] / "scripts" / "fetch_youtube_feeds.py").read_text(encoding="utf-8")
+        main = source[source.index("def main("):]
+        self.assertLess(main.index("for qid in NAMED_AFTER_AN_EVENT"), main.index("build_index(games"))
+        self.assertIn("Q126696958", f.NAMED_AFTER_AN_EVENT)
+        games = {"Q126696958": {"labels": {"en": "The Game Awards"}}, "Q2": {"labels": {"en": "Other Game"}}}
+        for qid in f.NAMED_AFTER_AN_EVENT:
+            games.pop(qid, None)
+        self.assertNotIn("the game awards", f.build_index(games))
