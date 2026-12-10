@@ -1265,6 +1265,119 @@ class DerivedNameTests(unittest.TestCase):
         self.assertEqual(sorted(plain.get(f.fold("Hades 2"), set())), ["Q2"])
 
 
+class NumeralNameTests(unittest.TestCase):
+    """C211 (Vic, 10 Dec 2026): "jacksepticye's playthrough of GTA 6 is missing". The catalogue writes
+    "Grand Theft Auto VI"; his 13 parts and his playlist say "Grand Theft Auto 6", and nothing equated the
+    two. The playlist "Grand Theft Auto 6 (FULL GAME)" was read on 4 Dec and dropped as naming no game."""
+
+    GAMES = {
+        "Q23648408": {"id": "Q23648408", "is_game": True, "labels": {"en": "Grand Theft Auto VI"}},
+        "Q2": {"id": "Q2", "is_game": True, "labels": {"en": "Hades 2"}},
+        "Q3": {"id": "Q3", "is_game": True, "labels": {"en": "Mega Man X"}},
+        "Q4": {"id": "Q4", "is_game": True, "labels": {"en": "Shadow Saga VI"}},
+        "Q5": {"id": "Q5", "is_game": True, "labels": {"en": "Shadow Saga 6"}},
+    }
+
+    def setUp(self):
+        self.index = f.build_index(self.GAMES)
+
+    def key(self, name):
+        return sorted(self.index.get(f.fold(name), set()))
+
+    def test_roman_numerals_answer_to_digits(self):
+        self.assertEqual(self.key("Grand Theft Auto 6"), ["Q23648408"])
+        self.assertEqual(self.key("Grand Theft Auto VI"), ["Q23648408"])
+
+    def test_digits_answer_to_roman_numerals(self):
+        self.assertEqual(self.key("Hades II"), ["Q2"])
+
+    def test_the_real_playlist_title_now_names_the_game(self):
+        title = f.playlist_match_title("Grand Theft Auto 6 (FULL GAME)", ["jacksepticeye"])
+        game, _, why = f.match_game(title, self.index, set(), parts_allowed=True)
+        self.assertEqual((game, why), ("Q23648408", None))
+
+    def test_single_letters_are_never_converted(self):
+        # "X" is a name on its own (Mega Man X, Final Fantasy X); "Mega Man 10" is a different game.
+        self.assertEqual(self.key("Mega Man 10"), [])
+        self.assertEqual(self.key("Mega Man X"), ["Q3"])
+
+    def test_a_variant_held_by_two_games_asks_rather_than_guesses(self):
+        self.assertEqual(self.key("Shadow Saga 6"), ["Q4", "Q5"])
+        game, candidates, why = f.match_game("Shadow Saga 6 - Part 1", self.index, set(), parts_allowed=True)
+        self.assertIsNone(game)
+        self.assertEqual((sorted(candidates), why), (["Q4", "Q5"], f.SEVERAL_GAMES))
+
+    def test_the_extra_words_gate_is_unchanged(self):
+        # The episode hook before the bar still counts as more than describing words. Deliberate: the
+        # playlist route above brings these parts in, so the gate that stops "Hades 3" matching "Hades"
+        # was not loosened for C211.
+        game, _, why = f.match_game("IT'S FINALLY HERE | Grand Theft Auto 6 - Part 1", self.index, set(),
+                                    parts_allowed=True)
+        self.assertEqual((game, why), (None, f.EXTRA_WORDS))
+
+    def test_years_and_large_numbers_are_left_alone(self):
+        self.assertEqual(f.numeral_variants("football manager 2024"), [])
+        self.assertEqual(f.numeral_variants("grand theft auto vi"), ["grand theft auto 6"])
+        self.assertEqual(f.numeral_variants("hades 2"), ["hades ii"])
+
+
+class ResetTitleChecksTests(unittest.TestCase):
+    """C211: every unsure video is asked once more under the numeral names, and only once."""
+
+    def test_an_unsure_video_goes_back_in_the_queue(self):
+        pool = {"v1": {"match": "unsure", "why": "no_name", "tags_checked": "2026-12-04"}}
+        self.assertEqual(f.reset_title_checks(pool), 1)
+        self.assertNotIn("tags_checked", pool["v1"])
+        self.assertEqual(pool["v1"]["why"], "no_name")      # the verdict stays until it is asked again
+
+    def test_a_video_already_asked_under_the_rule_is_left_alone(self):
+        pool = {"v1": {"match": "unsure", "tags_checked": "2026-12-10", "title_rule": f.TITLE_RULE}}
+        self.assertEqual(f.reset_title_checks(pool), 0)
+        self.assertEqual(pool["v1"]["tags_checked"], "2026-12-10")
+
+    def test_matched_videos_are_never_touched(self):
+        pool = {k: {"match": k, "game": "Q1", "tags_checked": "2026-12-04"}
+                for k in ("exact", "playlist", "series", "tags")}
+        pool["n"] = {"match": "news", "tags_checked": "2026-12-04"}
+        self.assertEqual(f.reset_title_checks(pool), 0)
+        self.assertTrue(all("tags_checked" in e for e in pool.values()))
+
+
+class TitleRematchTests(unittest.TestCase):
+    """C211: match_by_tags() asks the title again before the tags, with the index as it is now."""
+
+    GAMES = NumeralNameTests.GAMES
+
+    def setUp(self):
+        self.index = f.build_index(self.GAMES)
+
+    def test_a_waiting_video_whose_title_now_names_one_game_is_matched_exactly(self):
+        pool = {"gta00000001": {"match": "unsure", "why": "no_name", "role": "playthrough",
+                                "first_seen": "2026-12-03"}}
+        api = fake_api(videos={"gta00000001": {"title": "Grand Theft Auto 6 - Part 1"}})
+        lines = f.match_by_tags(pool, api, self.index, set(), self.GAMES, "2026-12-10")
+        entry = pool["gta00000001"]
+        self.assertEqual((entry["match"], entry["game"]), ("exact", "Q23648408"))
+        self.assertNotIn("why", entry)
+        self.assertNotIn("title_rule", entry)                # only waiting videos carry the marker
+        self.assertIn("Titles: 1 waiting videos now name a game the index holds (C211).", lines)
+
+    def test_a_video_still_waiting_records_todays_reason_and_is_not_asked_again(self):
+        pool = {"v1": {"match": "unsure", "why": "no_name", "role": "playthrough", "first_seen": "2026-12-03"}}
+        api = fake_api(videos={"v1": {"title": "IT'S FINALLY HERE | Grand Theft Auto 6 - Part 1"}})
+        f.match_by_tags(pool, api, self.index, set(), self.GAMES, "2026-12-10")
+        self.assertEqual(pool["v1"]["match"], "unsure")
+        self.assertEqual(pool["v1"]["why"], f.EXTRA_WORDS)     # the reason of today's index, not 4 Dec's
+        self.assertEqual(pool["v1"]["title_rule"], f.TITLE_RULE)
+        self.assertEqual(f.reset_title_checks(pool), 0)
+
+    def test_the_cap_is_large_enough_to_clear_the_backlog_within_a_day(self):
+        # 7,318 videos were waiting on 10 Dec 2026; 8 runs a day must get through them.
+        self.assertGreaterEqual(f.TAG_CHECKS_PER_RUN * f.RUNS_A_DAY, 7_318)
+        # ...while one run stays a small share of the free quota (50 ids per unit).
+        self.assertLessEqual(f.TAG_CHECKS_PER_RUN // 50 * f.RUNS_A_DAY, f.DAILY_QUOTA * 0.05)
+
+
 class VideoShapeTests(unittest.TestCase):
     """C175 (Vic, 9 Dec 2026): drop vertical videos, whether or not YouTube calls them Shorts.
 

@@ -155,8 +155,15 @@ BACKLOG_DAYS = 36500        # C185 (Vic, 9 Dec 2026): EVERY playthrough playlist
                             # those with an upload in the last 60 days (the 4 Dec limit). Measured 9 Dec: ~4,100 parts
                             # from the playlists already kept on the 7 playthrough channels. Merge only after DropSlate
                             # loads a playthrough's parts on demand (videos.json would grow from 0.32 MB to ~3 MB).
-TAG_CHECKS_PER_RUN = 200     # unsure videos whose tags are read per run (50 per API call)
+TAG_CHECKS_PER_RUN = 1_000   # unsure videos whose tags AND title are read per run (50 per API call,
+                             # so 20 units). Raised from 200 by C211: the one-off re-ask below puts
+                             # every unsure video back in this queue, and at 200 a run the 7,318
+                             # waiting on 10 Dec 2026 would have taken 37 runs. videos.list is the
+                             # only pass here on the 10,000/day Data API quota; 20 units x 8 runs =
+                             # 160 a day, 1.6 % of it, and the run summary states the real figure.
 TAGS_RULE = 2                # C157: tag matches made before this rule are asked again (see reset_old_tag_matches)
+TITLE_RULE = 1               # C211: every unsure video is asked once more under the numeral names
+                             # (see reset_title_checks). Raise it again only for another index change.
 NEWS_GAMES = 8               # at most this many games listed as mentioned by one news video
 HASHTAG = re.compile(r"#([^\s#]{2,60})")
 MAX_ITEMS = 500              # per playlist
@@ -351,6 +358,31 @@ def title_candidates(title: str) -> list[str]:
 
 LEADING_THE = re.compile(r"^the ")
 
+# C211 (Vic, 10 Dec 2026): the catalogue writes "Grand Theft Auto VI"; almost every playthrough channel
+# titles the same game "Grand Theft Auto 6". Nothing equated the two, so jacksepticeye's whole 13-part
+# series sat at match "unsure", why "no_name" -- as did 3,275 other videos measured the same day.
+# Only numerals of TWO letters or more are converted. "I", "V", "X", "C", "D" and "M" are ordinary
+# names on their own ("Mega Man X", "Final Fantasy X", a lone "I"), and converting those would invent
+# names that belong to no game. Both directions, because the catalogue holds some sequels in digits.
+ROMAN_TO_ARABIC = {
+    "ii": "2", "iii": "3", "iv": "4", "vi": "6", "vii": "7", "viii": "8", "ix": "9", "xi": "11",
+    "xii": "12", "xiii": "13", "xiv": "14", "xv": "15", "xvi": "16", "xvii": "17", "xviii": "18",
+    "xix": "19", "xx": "20",
+}
+ARABIC_TO_ROMAN = {digits: roman for roman, digits in ROMAN_TO_ARABIC.items()}
+
+
+def numeral_variants(folded: str) -> list[str]:
+    """The same folded name with its Roman numerals written in digits, and the other way round."""
+    words = folded.split()
+    out = []
+    for table in (ROMAN_TO_ARABIC, ARABIC_TO_ROMAN):
+        swapped = [table.get(word, word) for word in words]
+        if swapped != words:
+            out.append(" ".join(swapped))
+    return out
+
+
 
 def usable_name(folded: str) -> bool:
     """A folded name worth putting in the index: either two or more words with some substance in them,
@@ -391,6 +423,12 @@ def derived_names(name: str, series_prefixes: set[str]) -> list[str]:
         if fold(before) in series_prefixes:
             add(fold(after))
             add(LEADING_THE.sub("", fold(after)))
+
+    # "Grand Theft Auto VI" -> "grand theft auto 6" and back (C211). Only ever ADDED, so a variant that
+    # collides with another game falls out of match_game() as several_games and asks Vic, never guesses.
+    for variant in numeral_variants(folded):
+        add(variant)
+        add(LEADING_THE.sub("", variant))
 
     # "R.E.P.O." folds to "r e p o"; people type "repo". Only for initialisms -- every word one letter --
     # so ordinary titles are never squeezed into one word.
@@ -999,12 +1037,29 @@ def reset_old_tag_matches(pool: dict) -> int:
     return reset
 
 
+def reset_title_checks(pool: dict) -> int:
+    """C211, one off: every unsure video is asked once more, now that the index knows numeral names.
+
+    A video whose title named no game we held was marked `tags_checked` and never looked at again. The
+    index has since changed underneath it, so that verdict is stale, not final -- the same mistake as
+    treating a network failure as an answer about the content (L156). Clearing `tags_checked` puts the
+    video back in match_by_tags()'s oldest-first queue; `title_rule`, set there, stops a third asking.
+    """
+    reset = 0
+    for entry in pool.values():
+        if entry.get("match") == "unsure" and entry.get("title_rule") != TITLE_RULE:
+            entry.pop("tags_checked", None)
+            reset += 1
+    return reset
+
+
 def match_by_tags(pool: dict, api, index, known, games, today: str, limit: int = TAG_CHECKS_PER_RUN) -> list[str]:
-    """Unsure videos not asked before get their tags and description hashtags read once; one game -> "tags"."""
+    """Unsure videos not asked before get their title re-matched and their tags and description hashtags
+    read once: the title names one game -> "exact" (C211), otherwise the tags name one -> "tags"."""
     due = sorted((v for v, e in pool.items()
                   if e.get("match") in ("unsure", "news") and not e.get("tags_checked")),
                  key=lambda v: (pool[v].get("first_seen", ""), v))[:limit]
-    squeezed, matched, failed, mentioned, refused = tag_index(index), 0, 0, 0, 0
+    squeezed, matched, failed, mentioned, refused, retitled = tag_index(index), 0, 0, 0, 0, 0
     for start in range(0, len(due), 50):
         batch = due[start:start + 50]
         try:
@@ -1026,17 +1081,38 @@ def match_by_tags(pool: dict, api, index, known, games, today: str, limit: int =
                     pool[video]["games"] = named
                     mentioned += 1
                 continue
-            game = game_from_tags(tags, squeezed, known)
-            if game in games and tag_match_allowed(str(snippet.get("title") or ""), game, index):
-                pool[video].update(game=game, match="tags", tags_rule=TAGS_RULE)
+            title, entry = str(snippet.get("title") or ""), pool[video]
+            # C211: the title is asked again before the tags, because the index may have learnt a name
+            # since this video was sorted. Its own verdict is re-recorded either way, so the run summary
+            # keeps counting the real reason rather than the reason of an older index.
+            again, candidates, why = match_game(title, index, known,
+                                                parts_allowed=entry.get("role") == "playthrough")
+            if again in games:
+                entry.update(game=again, match="exact")
                 for key in RESOLVED_KEYS:
-                    pool[video].pop(key, None)
+                    entry.pop(key, None)
+                retitled += 1
+                continue
+            entry["why"] = why
+            if candidates:
+                entry["candidates"] = candidates
+            else:
+                entry.pop("candidates", None)
+            game = game_from_tags(tags, squeezed, known)
+            if game in games and tag_match_allowed(title, game, index):
+                entry.update(game=game, match="tags", tags_rule=TAGS_RULE)
+                for key in RESOLVED_KEYS:
+                    entry.pop(key, None)
                 matched += 1
             elif game in games:
                 refused += 1
         for video in batch:
             pool[video]["tags_checked"] = today
+            if pool[video].get("match") == "unsure":
+                pool[video]["title_rule"] = TITLE_RULE
     lines = [f"Tags: {len(due) - failed} waiting videos asked, {matched} matched to one game by their tags or hashtags."]
+    if retitled:
+        lines.append(f"Titles: {retitled} waiting videos now name a game the index holds (C211).")
     if refused:
         lines.append(f"Tags: {refused} tag matches refused because the title already said a different game (C157).")
     if mentioned:
@@ -1460,8 +1536,10 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
         if old:
             if old.get("match") in KEEP and entry.get("match") == "unsure":
                 continue
+            # C211: title_rule rides with tags_checked. Without it, a waiting video still in the feed's
+            # newest 15 lost its marker every run and was asked again every 3 hours.
             kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked",
-                                        "short", "short_checked", "vertical", "shape_checked",
+                                        "title_rule", "short", "short_checked", "vertical", "shape_checked",
                                         "position", "games", "held", "held_from", "held_checked")
                     if k in old}
             entry = {**entry, **kept}
@@ -1663,6 +1741,12 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         playlist_lines.append(f"Tags: {stale_tags} matches made before the C157 rule were put back to "
                               "waiting and will be asked again.")
     if api is not None:
+        # C211: only with the API, because only match_by_tags() can ask; without a key the line would
+        # promise a re-check on every run that never comes.
+        stale_titles = reset_title_checks(pool)
+        if stale_titles:
+            playlist_lines.append(f"Titles: {stale_titles} waiting videos are queued to be asked again under "
+                                  "the numeral names (C211), oldest first.")
         playlist_lines.extend(match_by_tags(pool, counted, index, known, games, today))
     # C140: before the playable check, which takes never-checked videos newest published first.
     if ceremonies:
