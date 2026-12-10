@@ -330,6 +330,17 @@ should your boyfriend girlfriend
 """.split())
 SPLIT = re.compile(r"\s+[-–—|]\s+|\s*[|｜]\s*|\s+[•·]\s+|\s*[\[\]()]\s*|\s*[\"“”]\s*")
 PART_WORDS = ("part", "episode", "ep", "day", "pt")
+# C216 (Vic, 10 Dec 2026): words that name the format of a stream, never its game. "Marvel Rivals - Stream
+# Replay #1" and "The Dark Pictures Anthology: The Devil In Me (Stream Replay #1)" both ended in "stream
+# replay", so Nemesis Lacroix's two series shared one key and the Devil in Me parts took Marvel Rivals.
+SERIES_FILLER = frozenset({"stream", "streams", "replay", "replays", "vod", "vods", "live", "livestream",
+                           "playthrough", "walkthrough", "gameplay", "lets", "play", "full", "game",
+                           "blind", "first", "time", "longplay", "no", "commentary", "highlights"})
+# Trailing format words are also dropped from the end of a game's piece ("Silent Hill f Blind Playthrough
+# Part 2" is the same series as "Silent Hill f - Part 3"). Only words that never end a game's name here.
+SERIES_TRAILING = frozenset({"stream", "streams", "replay", "replays", "vod", "vods", "livestream",
+                             "playthrough", "walkthrough", "gameplay", "blind", "longplay", "highlights"})
+SERIES_RULE = 1              # C216: every stored series key is worked out again once from the real title
 PART = re.compile(r"(?:\bpart|\bepisode|\bep\.?|\bday|\bpt\.?|#)\s*(\d{1,4})\b", re.I)
 # C212 (Vic, 10 Dec 2026): "GTA 6 #3" folded to "gta 6 3", and a bare number after "6" is not a part, so
 # CoryxKenshin's parts named no game. "#3" is written as "part 3" first, which the part rule already drops.
@@ -680,14 +691,17 @@ def series_key(channel: str, title: str) -> str | None:
     if not found:
         return None
     pieces = [fold(p) for p in SPLIT.split(title[:found.start()]) if fold(p)]
-    if not pieces:
-        return None
-    words = pieces[-1].split()
-    while words and words[-1] in PART_WORDS:
-        words.pop()
-    if not words:
-        return None
-    return hashlib.sha256(f"{channel}|{' '.join(words)}".encode()).hexdigest()[:12]
+    # C216: the piece nearest the number names the game unless it is only format words ("Stream Replay");
+    # then the piece before it does. A title made only of format words has no series.
+    while pieces:
+        words = pieces.pop().split()
+        if all(word in SERIES_FILLER or word in PART_WORDS for word in words):
+            continue
+        while words and (words[-1] in PART_WORDS or words[-1] in SERIES_TRAILING):
+            words.pop()
+        if words:
+            return hashlib.sha256(f"{channel}|{' '.join(words)}".encode()).hexdigest()[:12]
+    return None
 
 
 def part_number(title: str) -> int | None:
@@ -1088,6 +1102,47 @@ def recheck_alt_feeds(pool: dict, api, limit: int = FEED_CHECKS_PER_RUN) -> list
             + (f", {left} left for later runs." if left else ".")] if asked else []
 
 
+def rekey_series(pool: dict, api, limit: int = 2_500) -> list[str]:
+    """C216, once per video: work out each stored playthrough part's series key again from its real title
+    under the format-word rule. Titles are never stored, so they are read, 50 per unit of quota. A part
+    that took its game only from a series ("series") and now has another key goes back to waiting and is
+    asked again; a part matched by its own title or playlist keeps its game. A failed call leaves the rest
+    for the next run (L30, L156)."""
+    due = [v for v, e in pool.items() if e.get("kind") == "playthrough" and e.get("series_rule") != SERIES_RULE]
+    due.sort(key=lambda v: (pool[v].get("first_seen", ""), v))
+    moved = reset = asked = 0
+    for start in range(0, min(len(due), limit), 50):
+        batch = due[start:start + 50]
+        try:
+            data = api("videos", {"part": "snippet", "id": ",".join(batch), "maxResults": 50})
+        except Exception as error:  # noqa: BLE001 -- any failure only defers
+            return [f"Warning: series re-key stopped ({type(error).__name__}); the rest is asked next run."]
+        titles = {item.get("id"): (item.get("snippet") or {}).get("title") for item in data.get("items") or []}
+        for video in batch:
+            asked += 1
+            entry = pool[video]
+            if titles.get(video) is None:          # deleted or private: nothing to read, keep as is
+                entry["series_rule"] = SERIES_RULE
+                continue
+            key = series_key(entry["channel"], titles[video])
+            if key != entry.get("series"):
+                moved += 1
+                if key:
+                    entry["series"] = key
+                else:
+                    entry.pop("series", None)
+                if entry.get("match") == "series":
+                    entry["match"] = "unsure"
+                    entry.pop("game", None)
+                    entry.pop("tags_checked", None)
+                    entry.pop("title_rule", None)
+                    reset += 1
+            entry["series_rule"] = SERIES_RULE
+    left = max(0, len(due) - asked)
+    return [f"Series keys (C216): {asked} parts read, {moved} moved to their own series, {reset} put back to "
+            "waiting" + (f", {left} left for later runs." if left else ".")] if asked else []
+
+
 def reset_title_checks(pool: dict) -> int:
     """C211, one off: every unsure video is asked once more, now that the index knows numeral names.
 
@@ -1273,6 +1328,7 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
         key = series_key(channel["id"], video["title"])
         if key:
             entry["series"] = key
+        entry["series_rule"] = SERIES_RULE
     if role == "ign" and kind == "trailer":
         entry["via"] = "IGN"
     if role == "official" and game:
@@ -1653,7 +1709,7 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
             # C211: title_rule rides with tags_checked. Without it, a waiting video still in the feed's
             # newest 15 lost its marker every run and was asked again every 3 hours.
             kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked",
-                                        "title_rule", "feed_rule", "short", "short_checked", "vertical", "shape_checked",
+                                        "title_rule", "feed_rule", "series_rule", "short", "short_checked", "vertical", "shape_checked",
                                         "position", "games", "held", "held_from", "held_checked")
                     if k in old}
             entry = {**entry, **kept}
@@ -1857,6 +1913,8 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     if api is not None:
         # C211: only with the API, because only match_by_tags() can ask; without a key the line would
         # promise a re-check on every run that never comes.
+        # C216: before the title re-ask, so parts that lose a wrong series game are asked in the same run.
+        playlist_lines.extend(rekey_series(pool, counted))
         stale_titles = reset_title_checks(pool)
         if stale_titles:
             playlist_lines.append(f"Titles: {stale_titles} waiting videos are queued to be asked again under "

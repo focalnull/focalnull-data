@@ -454,7 +454,8 @@ class PlaylistAndTagTests(unittest.TestCase):
         self.assertEqual(pool["gab00000001"], {"channel": GAB, "role": "playthrough", "kind": "playthrough",
                                                "published": "2026-11-20", "match": "playlist", "game": "Q1",
                                                "first_seen": "2026-12-03", "part": 1, "position": 0,
-                                               "feed_rule": f.FEED_RULE})   # C212: its title was read once
+                                               "feed_rule": f.FEED_RULE,     # C212: its title was read once
+                                               "series_rule": f.SERIES_RULE})  # C216: and its series key
         self.assertEqual(pool["gab00000003"]["match"], "unsure")
         # only the one-game playlist is kept (Doom has two games, the mixed one none); no titles stored
         self.assertEqual(list(cache[GAB]["playlists"]), ["PLhades00001"])
@@ -922,9 +923,6 @@ class ChannelWriteBack(unittest.TestCase):
         derived = {k for c in f.read_channels() for k in c} - source_keys
         self.assertEqual(derived, set(f.DERIVED_CHANNEL_KEYS) - source_keys)
 
-
-if __name__ == "__main__":
-    unittest.main()
 
 
 class TagMatchGuardTests(unittest.TestCase):
@@ -1776,3 +1774,77 @@ class ChecksKeepUp(unittest.TestCase):
         asked = []
         f.check_shorts(pool, dt.date(2026, 12, 9), status=lambda v, **_: asked.append(v) or False, limit=1)
         self.assertEqual(asked, ["news0000001"])
+
+class SeriesFillerTests(unittest.TestCase):
+    """C216 (Vic, 10 Dec 2026): Nemesis Lacroix's Marvel Rivals card held The Devil in Me parts, because
+    "Stream Replay #N" was read as the series name of both."""
+    CHANNEL = "UC-2rqtDXf3rPG_S8AqvWhCA"
+
+    def test_format_words_never_name_a_series(self):
+        key = lambda title: f.series_key(self.CHANNEL, title)  # noqa: E731
+        self.assertNotEqual(key("Marvel Rivals - Stream Replay #1"),
+                            key("The Dark Pictures Anthology: The Devil In Me (Stream Replay #1)"))
+        self.assertEqual(key("Marvel Rivals - Stream Replay #1"), key("Marvel Rivals - Part 7"))
+        self.assertEqual(key("Silent Hill f Blind Playthrough Part 2"), key("Silent Hill f - Part 3"))
+        self.assertEqual(key("THIS GAME IS TERRIFYING | Silent Hill f - Part 3"), key("Silent Hill f - Part 3"))
+        self.assertIsNone(key("Stream Replay #4"))
+        self.assertIsNone(key("Live #3"))
+        # A game whose name ends in a common word keeps it: only format words are trailing filler.
+        self.assertNotEqual(key("A Hat in Time - Part 1"), key("A Hat in - Part 1"))
+
+    def test_rekey_moves_wrong_series_parts_back_to_waiting_once(self):
+        wrong = f.series_key(self.CHANNEL, "Stream Replay #9")  # what the old rule gave both: any shared key
+        old_key = "6a09eeb36c39"
+        pool = {
+            "devil0000001": {"channel": self.CHANNEL, "kind": "playthrough", "match": "series", "game": "Q125175413",
+                             "series": old_key, "part": 1, "first_seen": "2026-12-01", "tags_checked": "2026-12-02",
+                             "title_rule": f.TITLE_RULE},
+            "rivals000001": {"channel": self.CHANNEL, "kind": "playthrough", "match": "playlist", "game": "Q125175413",
+                             "series": old_key, "part": 1, "first_seen": "2026-12-01"},
+            "gone00000001": {"channel": self.CHANNEL, "kind": "playthrough", "match": "unsure", "series": old_key,
+                             "first_seen": "2026-12-01"},
+            "trailer00001": {"channel": self.CHANNEL, "kind": "trailer", "match": "exact", "game": "Q1",
+                             "first_seen": "2026-12-01"},
+        }
+        titles = {"devil0000001": "The Dark Pictures Anthology: The Devil In Me (Stream Replay #1)",
+                  "rivals000001": "Marvel Rivals - Stream Replay #1"}
+        calls = []
+
+        def api(resource, params):
+            calls.append(params["id"])
+            return {"items": [{"id": v, "snippet": {"title": titles[v]}} for v in params["id"].split(",") if v in titles]}
+        lines = f.rekey_series(pool, api)
+        self.assertIsNone(wrong)
+        devil, rivals = pool["devil0000001"], pool["rivals000001"]
+        self.assertEqual(devil["match"], "unsure")
+        self.assertNotIn("game", devil)
+        self.assertNotIn("tags_checked", devil)          # asked again by match_by_tags in the same run
+        self.assertNotIn("title_rule", devil)
+        self.assertNotEqual(devil["series"], rivals["series"])
+        self.assertEqual((rivals["match"], rivals["game"]), ("playlist", "Q125175413"))
+        self.assertEqual(pool["gone00000001"]["series"], old_key)   # no title to read: left as it was
+        self.assertNotIn("series_rule", pool["trailer00001"])
+        self.assertIn("1 put back to waiting", lines[0])
+        # Once per video: a second run asks nothing.
+        self.assertEqual(f.rekey_series(pool, api), [])
+        self.assertEqual(len(calls), 1)
+        # follow_series can no longer give the Devil in Me part Marvel Rivals.
+        f.follow_series(pool)
+        self.assertEqual(pool["devil0000001"]["match"], "unsure")
+
+    def test_a_failed_call_defers(self):
+        pool = {"v0000000001": {"channel": self.CHANNEL, "kind": "playthrough", "match": "unsure", "first_seen": "x"}}
+
+        def broken(resource, params):
+            raise OSError("offline")
+        self.assertIn("stopped", f.rekey_series(pool, broken)[0])
+        self.assertNotIn("series_rule", pool["v0000000001"])
+
+    def test_merge_carries_the_marker(self):
+        stored = {"v0000000001": {"match": "unsure", "first_seen": "2026-12-01", "series_rule": f.SERIES_RULE}}
+        fresh = {"v0000000001": {"match": "unsure", "first_seen": "2026-12-10", "published": "2026-12-01"}}
+        self.assertEqual(f.merge(stored, fresh, f.dt.date(2026, 12, 10))["v0000000001"]["series_rule"], f.SERIES_RULE)
+
+
+if __name__ == "__main__":
+    unittest.main()
