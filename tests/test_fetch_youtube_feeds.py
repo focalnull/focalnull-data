@@ -1964,6 +1964,24 @@ class ShowsAndPlatforms(unittest.TestCase):
         self.assertEqual(found, {})
         self.assertEqual(state, {}, "platform channels are read from their feed only")
 
+    def test_c242_the_game_awards_premiere_trailers_are_a_fallback_named_after_the_show(self):
+        """C242 (Vic, 11 Dec 2026). Titles in the shape the channel used on 10-11 Dec 2026 (read via oEmbed)."""
+        tga = self.channels()[self.TGA]
+        entry = f.sort_video({"id": "t" * 11, "title": "Hades II World Premiere Trailer from The Game Awards 2026",
+                              "published": "2026-12-11"}, tga, INDEX, KNOWN, GAMES, "2026-12-11")
+        self.assertEqual((entry["kind"], entry["match"], entry["game"], entry["via"], entry["role"]),
+                         ("trailer", "exact", "Q2", "The Game Awards", f.PLATFORM))
+        # A premiere for a game we do not hold yet is dropped, never queued for Vic (the C228 rule).
+        for title in ("C2135 World Premiere Trailer from The Game Awards 2026",
+                      "Street Fighter 6 with Tifa World Premiere Trailer from The Game Awards 2026"):
+            self.assertIsNone(f.sort_video({"id": "u" * 11, "title": title, "published": "2026-12-11"},
+                                           tga, INDEX, KNOWN, GAMES, "2026-12-11"), title)
+        # The ceremony is still the ceremony, and nothing else on the channel is kept.
+        self.assertEqual(f.choose_role(tga, "THE GAME AWARDS 2026: Official 4K60 Livestream (TODAY - 7:30p ET/4:30p PT/12:30a GMT)"),
+                         ("awards", "awards"))
+        self.assertIsNone(f.choose_role(tga, "THE GAME AWARDS: 2026 Nominee Reveal! (Game of the Year)"))
+        self.assertEqual(f.AWARDS_UPLOADS_RULE, 2, "the channel walks its uploads once more to read last night's premieres")
+
     def test_the_main_stream_list_is_valid_and_every_row_is_kept_with_its_show_and_day(self):
         rows = f.read_main_streams()
         ids = [r["id"] for r in rows]

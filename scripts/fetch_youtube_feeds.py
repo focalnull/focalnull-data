@@ -222,6 +222,11 @@ KEEP = STRONG + (NOT_A_GAME, AWARDS, SHOWCASE)
 # and focalnull-web drops one as soon as a better source has a trailer for the game. Their back catalogues
 # are tens of thousands of uploads, so they are never backfilled: only the feed's newest 15 are read.
 PLATFORM = "platform"
+# C242 (Vic, 11 Dec 2026): The Game Awards re-posts each premiere trailer as "<Game> World Premiere Trailer from The
+# Game Awards 2026". Its channel keeps those as a fallback source of the platform kind ("via The Game Awards"),
+# which focalnull-web drops once the studio's own upload or any better source has a trailer for the game. The
+# show's name at the end is not part of the game's name, so it is taken off before the title is matched.
+SHOW_SUFFIX = re.compile(r"\s+(?:from|at)\s+the game awards\s+(?:19|20)\d{2}\s*$", re.I)
 # C140: a live stream's page is often created weeks before the show -- The Game Awards 2026's was
 # published on 20 Oct 2026 for a show on 10 Dec -- so the upload date would head the card with the wrong
 # day. The ceremony's own start time comes from videos.list part=liveStreamingDetails (one unit per 50
@@ -372,7 +377,8 @@ ALT_FEED = re.compile(r"\b(?:asl|bsl|sign language|descriptive audio|audio[- ]de
 # Livestream ...", and the red dot before the name kept it from matching the channel's anchored pattern.
 # Leading symbols and emoji are ignored when a title is matched against a channel's patterns.
 LEADING_DECOR = re.compile(r"^[^\w]+")
-AWARDS_UPLOADS_RULE = 1      # an awards channel whose uploads were walked under an older rule walks again once
+AWARDS_UPLOADS_RULE = 2      # an awards channel whose uploads were walked under an older rule walks again once
+# (2 = C242, 11 Dec 2026: The Game Awards' premiere trailers, so last night's ~45 are read, not only the newest 15)
 # C212: words that number or divide a game rather than name it. A title segment whose name is only these
 # and numbers ("Chapter 5") names no game on its own; "Azurael's Circle: Chapter 5" was matched that way.
 STRUCTURE_WORDS = frozenset("chapter chapters season act acts volume vol book part episode ep pt".split())
@@ -1360,7 +1366,8 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
             entry["show"] = show.strip()[:80]
         return entry
     owners = [channel.get("name"), channel.get("handle")]
-    game, candidates, why = match_title(video["title"], index, known, role, owners, video["published"], games)
+    title = SHOW_SUFFIX.sub("", video["title"]) if role == PLATFORM else video["title"]
+    game, candidates, why = match_title(title, index, known, role, owners, video["published"], games)
     by_playlist = None
     if game is None and listed and listed.get(video["id"]) in games:
         game = by_playlist = listed[video["id"]]
