@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "channels": {
   "UC-2rqtDXf3rPG_S8AqvWhCA": {
    "checked": "2026-12-09",
@@ -38,10 +38,10 @@
    "rounds": 5
   },
   "UCKy1dAqELo0zrOtPkf0eTMw": {
-   "checked": "2026-12-10",
-   "cursor": "EAAaH1BUOkNJd3VJaEJHTURSRlFVTkZORU15TkRJNU9EYzM",
+   "checked": "2026-12-11",
+   "cursor": "EAAaH1BUOkNJQXlJaEJGUmtaR1JUZzVPRUZCTmpZMk5URXo",
    "done": false,
-   "rounds": 13
+   "rounds": 14
   },
   "UCNvzD7Z-g64bPXxGzaQaa4g": {
    "checked": "2026-12-10",
@@ -56,10 +56,10 @@
    "rounds": 11
   },
   "UCYzPXprvl5Y-Sf0g4vX-m6g": {
-   "checked": "2026-12-10",
-   "cursor": "EAAaH1BUOkNLUW1JaEF4UmpsRFJVRTNSRVpETlRJNFJFRkM",
-   "done": false,
-   "rounds": 11
+   "checked": "2026-12-11",
+   "cursor": "",
+   "done": true,
+   "rounds": 12
   },
   "UCf6J9yokPS0ys456jvjLBGQ": {
    "checked": "2026-12-10",
@@ -73,24 +73,31 @@
    "done": true,
    "rounds": 5
   },
-  "UCmp5y07YIV6i2jPX4x82hVQ": {
-   "checked": "2026-12-10",
-   "cursor": "EAAaH1BUOkNJd1ZJaEF5TkRNNE56ZzFOVFl5T0VZek1rTkI",
+  "UCk2ipH2l8RvLG0dr-rsBiZw": {
+   "awards_rule": 1,
+   "checked": "2026-12-11",
+   "cursor": "EAAaH1BUOkNQUURJaEJHT1VFd09EWkNRek15TkRkRk5qRkI",
    "done": false,
-   "rounds": 6
+   "rounds": 1
+  },
+  "UCmp5y07YIV6i2jPX4x82hVQ": {
+   "checked": "2026-12-11",
+   "cursor": "EAAaH1BUOkNJQVpJaEF5UXpaRlEwUXhNakpCUVRSRlJVRXg",
+   "done": false,
+   "rounds": 7
   },
   "UCoIXnB865l9Ex9zs4OIXTdQ": {
-   "checked": "2026-12-10",
-   "cursor": "EAAaH1BUOkNJd1ZJaEJFTmpGR1FVRkJNVFJCTlRoQ1EwWXo",
+   "checked": "2026-12-11",
+   "cursor": "EAAaH1BUOkNJQVpJaEEzUXpZNE9FTXdSRVkyTWtJME5qSkU",
    "done": false,
-   "rounds": 6
+   "rounds": 7
   },
   "UCqDS7KWjAPKv-7ZSlro9OiQ": {
    "awards_rule": 1,
-   "checked": "2026-12-10",
-   "cursor": "EAAaH1BUOkNQUURJaEJCTVRrNVFqWkJRVVJGUlRjNE9FVTQ",
+   "checked": "2026-12-11",
+   "cursor": "EAAaH1BUOkNPZ0hJaEF5TlRjMVJrRXpNemxEUVRRME1EVTM",
    "done": false,
-   "rounds": 1
+   "rounds": 2
   },
   "UCyyeZSHERu1QUzNvxXIh9Aw": {
    "checked": "2026-12-10",
