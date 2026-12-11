@@ -102,3 +102,19 @@ class ShrinkGuardTests(unittest.TestCase):
         ids.refuse_to_shrink(10, 0)
         with mock.patch.dict(ids.os.environ, {"ALLOW_SHRINK": "1"}):
             ids.refuse_to_shrink(1, 100_000)
+
+
+class PartialRunTests(unittest.TestCase):
+    # C240 (L289): a limited run must never drop the games it did not fetch.
+    def test_a_limited_run_keeps_the_other_games_in_each_bucket(self):
+        import json
+        import tempfile
+        with tempfile.TemporaryDirectory() as folder, mock.patch.object(f, "MATCHED", Path(folder)):
+            existing = [{"wikidata": "Q1001", "label_en": "Old A"}, {"wikidata": "Q2001", "label_en": "Old B"}]
+            (Path(folder) / "001.json").write_text(json.dumps(existing), encoding="utf-8")
+            f.write_buckets([{"wikidata": "Q1001", "label_en": "New A"}], merge=True)
+            stored = json.loads((Path(folder) / "001.json").read_text(encoding="utf-8"))
+            self.assertEqual([(r["wikidata"], r["label_en"]) for r in stored], [("Q1001", "New A"), ("Q2001", "Old B")])
+            self.assertEqual(f.stored_game_count(), 2)
+            f.write_buckets([{"wikidata": "Q1001", "label_en": "Full"}])            # a full run replaces the file
+            self.assertEqual(f.stored_game_count(), 1)
