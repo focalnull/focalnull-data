@@ -131,6 +131,10 @@
    "role": "awards",
    "rules": [
     {
+     "role": "platform",
+     "title_pattern": "\\btrailer (?:from|at) the game awards (?:19|20)[0-9]{2}\\s*$"
+    },
+    {
      "role": "showcase",
      "show": "Summer Game Fest",
      "title_pattern": "^summer game fest (?:19|20)[0-9]{2}\\s*:?\\s*official\\b.*\\blivestream\\b"
