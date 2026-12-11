@@ -138,12 +138,20 @@ def fetch_entities(qids: list[str]) -> list[dict]:
     return [rec for e in payload.get("entities", {}).values() if (rec := record_from_entity(e))]
 
 
-def write_buckets(records: list[dict]) -> int:
+def write_buckets(records: list[dict], merge: bool = False) -> int:
+    """Writes the records into their bucket files. A full run replaces each file; a partial run (`merge`, e.g.
+    --limit) only replaces the games it fetched and keeps every other game in the file (C240, L289: the 6 Dec
+    limited run rewrote whole buckets and `matched/` fell from ~141,000 to 84,495 games)."""
     groups: dict[str, list[dict]] = {}
     for rec in records:
         groups.setdefault(bucket(rec["wikidata"]), []).append(rec)
     MATCHED.mkdir(exist_ok=True)
     for name, items in groups.items():
+        path = MATCHED / f"{name}.json"
+        if merge and path.exists():
+            fresh = {rec["wikidata"] for rec in items}
+            kept = [rec for rec in json.loads(path.read_text(encoding="utf-8")) if rec.get("wikidata") not in fresh]
+            items = kept + items
         items.sort(key=lambda r: int(r["wikidata"][1:]))
         text = json.dumps(items, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
         (MATCHED / f"{name}.json").write_text(text, encoding="utf-8")
@@ -188,7 +196,9 @@ def main() -> int:
         if start and start % 5000 == 0:
             print(f"  fetched {start} / {len(qids)}", flush=True)
         time.sleep(args.pause)
-    files = write_buckets(records)
+    if not args.limit:
+        refuse_to_shrink(len(records), stored_game_count())   # C240: the games actually fetched, not only listed
+    files = write_buckets(records, merge=bool(args.limit))
     with_ids = sum(1 for r in records if r.get("ids"))
     print(f"Wrote {len(records)} games into {files} files; {with_ids} have at least one external ID.")
     summary = Path(__import__("os").environ.get("GITHUB_STEP_SUMMARY", "/dev/null"))
