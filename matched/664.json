@@ -446,6 +446,7 @@
  },
  {
   "ids": {
+   "igdb": "efootball-2023",
    "metacritic": "efootball-2023"
   },
   "label_en": "eFootball 2023",
@@ -1190,7 +1191,7 @@
    "igdb": "divine-pearl-survivors",
    "steam": "2378310"
   },
-  "label_en": "DIVINE PEARL™: Survivors",
+  "label_en": "DIVINE PEARL: Survivors",
   "wikidata": "Q135452664"
  },
  {
@@ -1203,6 +1204,9 @@
  },
  {
   "enwiki": "Xenoblade Genesis",
+  "ids": {
+   "igdb": "xenoblade-genesis"
+  },
   "label_en": "Xenoblade Genesis",
   "wikidata": "Q140139664"
  },

@@ -474,16 +474,6 @@
  },
  {
   "ids": {
-   "howlongtobeat": "138182",
-   "igdb": "efootball-2022",
-   "metacritic": "efootball-2024",
-   "steam": "1665460"
-  },
-  "label_en": "eFootball",
-  "wikidata": "Q120670173"
- },
- {
-  "ids": {
    "howlongtobeat": "41618",
    "igdb": "sora",
    "metacritic": "sora",
@@ -1355,5 +1345,9 @@
   },
   "label_en": "Pone",
   "wikidata": "Q142314173"
+ },
+ {
+  "label_en": "Contractor: The Clean Up Part II",
+  "wikidata": "Q142361173"
  }
 ]

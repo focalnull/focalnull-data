@@ -147,6 +147,9 @@
   "wikidata": "Q3522134"
  },
  {
+  "ids": {
+   "igdb": "action-pachio"
+  },
   "label_en": "Action Pachio",
   "wikidata": "Q4677134"
  },
@@ -1334,5 +1337,12 @@
   },
   "label_en": "Log Away",
   "wikidata": "Q142317134"
+ },
+ {
+  "ids": {
+   "mobygames": "262043"
+  },
+  "label_en": "Cyberika",
+  "wikidata": "Q142351134"
  }
 ]

@@ -1272,6 +1272,15 @@
   "wikidata": "Q138331836"
  },
  {
+  "enwiki": "Madden NFL 27",
+  "ids": {
+   "igdb": "madden-nfl-27",
+   "steam": "3940610"
+  },
+  "label_en": "Madden NFL 27",
+  "wikidata": "Q140190836"
+ },
+ {
   "ids": {
    "igdb": "late-order",
    "steam": "4147170"
@@ -1305,5 +1314,12 @@
   },
   "label_en": "Bastion Frontier",
   "wikidata": "Q142317836"
+ },
+ {
+  "ids": {
+   "steam": "3756910"
+  },
+  "label_en": "Catgirl Rage: Claws of Fury",
+  "wikidata": "Q142387836"
  }
 ]

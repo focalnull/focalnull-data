@@ -295,6 +295,7 @@
  },
  {
   "ids": {
+   "igdb": "postknight-2",
    "mobygames": "176464"
   },
   "label_en": "Postknight 2",
@@ -1166,6 +1167,10 @@
   },
   "label_en": "Desktop Bouncer",
   "wikidata": "Q141482151"
+ },
+ {
+  "label_en": "Altitude",
+  "wikidata": "Q142071151"
  },
  {
   "ids": {

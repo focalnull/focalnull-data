@@ -293,9 +293,12 @@
  {
   "enwiki": "The Witcher IV",
   "ids": {
+   "epic": "the-witcher-4-220277",
+   "gog": "game/the_witcher_4",
    "igdb": "the-witcher-iv",
    "metacritic": "the-witcher-4",
-   "pcgamingwiki": "The_Witcher_IV"
+   "pcgamingwiki": "The_Witcher_IV",
+   "steam": "5660540"
   },
   "label_en": "The Witcher IV",
   "wikidata": "Q111023388"

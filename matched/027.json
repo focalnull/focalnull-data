@@ -1174,6 +1174,7 @@
  },
  {
   "ids": {
+   "igdb": "theos-cities-of-myth",
    "steam": "3002130"
   },
   "label_en": "Theos: Cities of Myth",
@@ -1232,5 +1233,9 @@
   },
   "label_en": "Desert Blossom",
   "wikidata": "Q142317027"
+ },
+ {
+  "label_en": "How well do you know...",
+  "wikidata": "Q142449027"
  }
 ]

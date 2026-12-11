@@ -1353,7 +1353,7 @@
    "pcgamingwiki": "Ratshaker",
    "steam": "3290710"
   },
-  "label_en": "RATSHAKER™",
+  "label_en": "RATSHAKER",
   "wikidata": "Q135453765"
  },
  {
@@ -1397,5 +1397,12 @@
   },
   "label_en": "Guardian of the Sacred Seal",
   "wikidata": "Q142316765"
+ },
+ {
+  "ids": {
+   "igdb": "434159"
+  },
+  "label_en": "Infinity Lanes",
+  "wikidata": "Q142442765"
  }
 ]

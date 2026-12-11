@@ -129,6 +129,7 @@
  {
   "enwiki": "Chase the Express",
   "ids": {
+   "igdb": "covert-ops-nuclear-dawn",
    "mobygames": "32740"
   },
   "label_en": "Chase the Express",
@@ -1241,7 +1242,7 @@
    "igdb": "battle-rockets",
    "steam": "2499330"
   },
-  "label_en": "Battle Rockets™",
+  "label_en": "Battle Rockets",
   "wikidata": "Q135452820"
  },
  {
@@ -1318,5 +1319,9 @@
   },
   "label_en": "Push Push",
   "wikidata": "Q142316820"
+ },
+ {
+  "label_en": "Beezer",
+  "wikidata": "Q142377820"
  }
 ]

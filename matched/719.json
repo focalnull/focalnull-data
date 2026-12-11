@@ -149,6 +149,7 @@
  },
  {
   "ids": {
+   "igdb": "blazing-thunder",
    "mobygames": "8844"
   },
   "label_en": "Blazing Thunder",
@@ -965,6 +966,14 @@
   },
   "label_en": "LOCKDOWN Protocol",
   "wikidata": "Q130386719"
+ },
+ {
+  "ids": {
+   "igdb": "underworld-overseer",
+   "steam": "2909910"
+  },
+  "label_en": "Underworld Overseer",
+  "wikidata": "Q130722719"
  },
  {
   "enwiki": "Everhood 2",

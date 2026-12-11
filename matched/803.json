@@ -164,6 +164,7 @@
  {
   "enwiki": "Killer Is Dead",
   "ids": {
+   "gog": "game/killer_is_dead_nightmare_edition",
    "howlongtobeat": "4981",
    "igdb": "killer-is-dead",
    "metacritic": "killer-is-dead",
@@ -1321,5 +1322,12 @@
   },
   "label_en": "August Night",
   "wikidata": "Q142317803"
+ },
+ {
+  "ids": {
+   "igdb": "dont-pick-me-up"
+  },
+  "label_en": "Don't Pick Me Up",
+  "wikidata": "Q142343803"
  }
 ]

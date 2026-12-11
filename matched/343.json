@@ -1194,6 +1194,7 @@
  },
  {
   "ids": {
+   "igdb": "dumpster-gang",
    "steam": "2870790"
   },
   "label_en": "Dumpster Gang",
@@ -1222,5 +1223,12 @@
   },
   "label_en": "Keine's Expanding Class!",
   "wikidata": "Q142316343"
+ },
+ {
+  "ids": {
+   "mobygames": "179471"
+  },
+  "label_en": "Pachinko Time",
+  "wikidata": "Q142385343"
  }
 ]

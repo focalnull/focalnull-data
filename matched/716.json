@@ -1025,15 +1025,6 @@
  },
  {
   "ids": {
-   "howlongtobeat": "159640",
-   "igdb": "legends-of-boom",
-   "steam": "3199930"
-  },
-  "label_en": "Legends of Boom",
-  "wikidata": "Q135061716"
- },
- {
-  "ids": {
    "howlongtobeat": "161914",
    "igdb": "click-mage",
    "mobygames": "244419",
@@ -1195,5 +1186,12 @@
   },
   "label_en": "Arena Gods",
   "wikidata": "Q142317716"
+ },
+ {
+  "ids": {
+   "steam": "5645390"
+  },
+  "label_en": "Golem Paradox",
+  "wikidata": "Q142444716"
  }
 ]

@@ -823,6 +823,14 @@
   "wikidata": "Q127416185"
  },
  {
+  "ids": {
+   "igdb": "outbreak-overlord",
+   "steam": "2850890"
+  },
+  "label_en": "Outbreak Overlord",
+  "wikidata": "Q130710185"
+ },
+ {
   "label_en": "Demonic Soul",
   "wikidata": "Q130723185"
  },
@@ -1045,6 +1053,7 @@
  },
  {
   "ids": {
+   "gog": "game/breath_of_death_vii_the_beginning_reanimated",
    "igdb": "breath-of-death-vii-the-beginning-reanimated",
    "mobygames": "234707",
    "steam": "3184210"

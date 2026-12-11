@@ -1243,6 +1243,7 @@
  {
   "enwiki": "Dragon Quest Monsters: The Withered World",
   "ids": {
+   "igdb": "dragon-quest-monsters-the-withered-world",
    "pcgamingwiki": "Dragon_Quest_Monsters:_The_Withered_World",
    "steam": "3681610"
   },
@@ -1283,5 +1284,9 @@
   },
   "label_en": "Slime Trader",
   "wikidata": "Q142316667"
+ },
+ {
+  "label_en": "Living Room Moves",
+  "wikidata": "Q142339667"
  }
 ]

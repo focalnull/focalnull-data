@@ -52,6 +52,7 @@
  },
  {
   "ids": {
+   "igdb": "spyro-orange-the-cortex-conspiracy",
    "metacritic": "spyro-orange-the-cortex-conspiracy",
    "mobygames": "15742"
   },
@@ -1173,7 +1174,7 @@
  },
  {
   "ids": {
-   "igdb": "335042",
+   "igdb": "the-bards-tale-warlocks-of-largefearn",
    "mobygames": "253102"
   },
   "label_en": "The Bard’s Tale: Warlocks of Largefearn",
@@ -1227,5 +1228,12 @@
   },
   "label_en": "Toll Booth Simulator",
   "wikidata": "Q142317342"
+ },
+ {
+  "ids": {
+   "igdb": "trench-engr"
+  },
+  "label_en": "Trench Engr.",
+  "wikidata": "Q142385342"
  }
 ]

@@ -103,6 +103,9 @@
   "wikidata": "Q3979505"
  },
  {
+  "ids": {
+   "igdb": "heavy-weapons"
+  },
   "label_en": "Heavy Weapons",
   "wikidata": "Q4040505"
  },
@@ -1095,6 +1098,7 @@
  },
  {
   "ids": {
+   "igdb": "slotbound",
    "steam": "4459590"
   },
   "label_en": "Slotbound",

@@ -1142,6 +1142,7 @@
  {
   "enwiki": "Daba: Land of Water Scar",
   "ids": {
+   "igdb": "daba-land-of-water-scar",
    "pcgamingwiki": "Daba_Land_of_Water_Scar",
    "steam": "4810160"
   },
@@ -1171,5 +1172,9 @@
   },
   "label_en": "Mushroom Simulator Co-op",
   "wikidata": "Q142316694"
+ },
+ {
+  "label_en": "Fırtına Teknesi",
+  "wikidata": "Q142438694"
  }
 ]

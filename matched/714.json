@@ -1245,7 +1245,7 @@
    "igdb": "need-for-speed",
    "steam": "1262540"
   },
-  "label_en": "Need for Speed™",
+  "label_en": "Need for Speed",
   "wikidata": "Q135451714"
  },
  {
@@ -1342,5 +1342,15 @@
   },
   "label_en": "Touhou Defense Tale: AI Test in Touhou",
   "wikidata": "Q142317714"
+ },
+ {
+  "enwiki": "Bridge (video game)",
+  "ids": {
+   "howlongtobeat": "79043",
+   "igdb": "bridge--1",
+   "mobygames": "10415"
+  },
+  "label_en": "Bridge",
+  "wikidata": "Q142448714"
  }
 ]

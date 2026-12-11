@@ -359,6 +359,9 @@
   "wikidata": "Q109626416"
  },
  {
+  "ids": {
+   "igdb": "crazy-trucks"
+  },
   "label_en": "Crazy Trucks",
   "wikidata": "Q109942416"
  },
@@ -1191,6 +1194,7 @@
  {
   "enwiki": "Humankind 2",
   "ids": {
+   "igdb": "humankind-ii",
    "steam": "2581850"
   },
   "label_en": "Humankind II",

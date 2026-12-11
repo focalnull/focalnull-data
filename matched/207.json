@@ -1094,6 +1094,14 @@
  },
  {
   "ids": {
+   "igdb": "slow-roads",
+   "steam": "3431300"
+  },
+  "label_en": "Slow Roads",
+  "wikidata": "Q142313207"
+ },
+ {
+  "ids": {
    "igdb": "the-gate-must-stand",
    "steam": "3975750"
   },
@@ -1107,5 +1115,9 @@
   },
   "label_en": "My Military Life",
   "wikidata": "Q142317207"
+ },
+ {
+  "label_en": "Wild Water World",
+  "wikidata": "Q142404207"
  }
 ]

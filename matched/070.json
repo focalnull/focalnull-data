@@ -1252,7 +1252,7 @@
    "pcgamingwiki": "Zenerchi",
    "steam": "37290"
   },
-  "label_en": "Zenerchi®",
+  "label_en": "Zenerchi",
   "wikidata": "Q135454070"
  },
  {
@@ -1332,5 +1332,13 @@
   },
   "label_en": "Journey of Realm: Dawn Dew",
   "wikidata": "Q142313070"
+ },
+ {
+  "ids": {
+   "howlongtobeat": "194845",
+   "igdb": "curfew-multiplayer-horror"
+  },
+  "label_en": "Curfew: Multiplayer Horror",
+  "wikidata": "Q142366070"
  }
 ]

@@ -112,7 +112,7 @@
    "igdb": "mat-mania",
    "mobygames": "11256"
   },
-  "label_en": "Mat Mania – The Prowrestling Network",
+  "label_en": "Mat Mania",
   "wikidata": "Q3851682"
  },
  {
@@ -1346,5 +1346,12 @@
   },
   "label_en": "Hextreaming: Deep",
   "wikidata": "Q142316682"
+ },
+ {
+  "ids": {
+   "steam": "2658230"
+  },
+  "label_en": "Dream of Limbo",
+  "wikidata": "Q142407682"
  }
 ]

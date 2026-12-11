@@ -202,6 +202,7 @@
  },
  {
   "ids": {
+   "igdb": "power-f1",
    "mobygames": "14819",
    "pcgamingwiki": "Power_F1"
   },
@@ -1352,6 +1353,9 @@
   "wikidata": "Q141481510"
  },
  {
+  "ids": {
+   "igdb": "beyond-chaos-the-card-game"
+  },
   "label_en": "Beyond Chaos: The Card Game",
   "wikidata": "Q142262510"
  }

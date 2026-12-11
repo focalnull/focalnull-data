@@ -1018,6 +1018,14 @@
  },
  {
   "ids": {
+   "igdb": "little-cheese-works",
+   "steam": "2527940"
+  },
+  "label_en": "Little Cheese Works",
+  "wikidata": "Q135034360"
+ },
+ {
+  "ids": {
    "steam": "2560040"
   },
   "label_en": "Defend Earth: Xenos Survivors - Prelude",
@@ -1262,11 +1270,19 @@
   "wikidata": "Q141480360"
  },
  {
+  "label_en": "The Final Round",
+  "wikidata": "Q142095360"
+ },
+ {
   "ids": {
    "igdb": "maids-of-storm",
    "steam": "4020880"
   },
   "label_en": "Maids of Storm",
   "wikidata": "Q142316360"
+ },
+ {
+  "label_en": "Neon Strike",
+  "wikidata": "Q142449360"
  }
 ]

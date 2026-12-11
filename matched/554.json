@@ -281,6 +281,9 @@
   "wikidata": "Q105366554"
  },
  {
+  "ids": {
+   "igdb": "tetris-beat"
+  },
   "label_en": "Tetris Beat",
   "wikidata": "Q107611554"
  },
@@ -1190,5 +1193,12 @@
   },
   "label_en": "The Last Disease Z",
   "wikidata": "Q142317554"
+ },
+ {
+  "ids": {
+   "pcgamingwiki": "Steel_Giants"
+  },
+  "label_en": "Steel Giants",
+  "wikidata": "Q142416554"
  }
 ]

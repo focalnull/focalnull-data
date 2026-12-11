@@ -94,7 +94,7 @@
    "pcgamingwiki": "NiGHTS_into_Dreams...",
    "steam": "219950"
   },
-  "label_en": "Nights into Dreams",
+  "label_en": "NiGHTS into Dreams",
   "wikidata": "Q1855957"
  },
  {
@@ -1266,5 +1266,12 @@
   },
   "label_en": "ShellMobile: Titan Rampart",
   "wikidata": "Q142315957"
+ },
+ {
+  "ids": {
+   "igdb": "cashcities"
+  },
+  "label_en": "CashCities",
+  "wikidata": "Q142381957"
  }
 ]

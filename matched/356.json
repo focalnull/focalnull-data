@@ -64,6 +64,7 @@
  },
  {
   "ids": {
+   "igdb": "dan-dare-iii-the-escape",
    "mobygames": "34126"
   },
   "label_en": "Dan Dare III: The Escape",
@@ -1110,5 +1111,9 @@
   },
   "label_en": "Before the Silence",
   "wikidata": "Q141480356"
+ },
+ {
+  "label_en": "Neon//Dash",
+  "wikidata": "Q142449356"
  }
 ]

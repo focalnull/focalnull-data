@@ -124,6 +124,7 @@
  },
  {
   "ids": {
+   "igdb": "ad-2083",
    "mobygames": "129366"
   },
   "label_en": "A.D. 2083",
@@ -1386,5 +1387,12 @@
   },
   "label_en": "Exploding Judo Federation",
   "wikidata": "Q142317099"
+ },
+ {
+  "ids": {
+   "steam": "2784900"
+  },
+  "label_en": "Salt and Sacrilege",
+  "wikidata": "Q142454099"
  }
 ]

@@ -1365,6 +1365,7 @@
  },
  {
   "ids": {
+   "igdb": "wonder-garden-desktop-plants",
    "steam": "5441740"
   },
   "label_en": "Wonder Garden: Desktop Plants",
@@ -1377,5 +1378,17 @@
   },
   "label_en": "Pass the Fear",
   "wikidata": "Q142313031"
+ },
+ {
+  "ids": {
+   "igdb": "phantom-shapes",
+   "steam": "5581730"
+  },
+  "label_en": "Phantom Shapes",
+  "wikidata": "Q142343031"
+ },
+ {
+  "label_en": "Hectare Online",
+  "wikidata": "Q142448031"
  }
 ]

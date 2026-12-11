@@ -179,6 +179,9 @@
  },
  {
   "enwiki": "Jubeat ripples",
+  "ids": {
+   "igdb": "jubeat-ripples"
+  },
   "label_en": "Jubeat Ripples",
   "wikidata": "Q12609808"
  },
@@ -1378,6 +1381,13 @@
   },
   "label_en": "World Jockey",
   "wikidata": "Q141760808"
+ },
+ {
+  "ids": {
+   "igdb": "tekkai-jousai-no-haika"
+  },
+  "label_en": "Tekkai Jousai no Haika",
+  "wikidata": "Q141817808"
  },
  {
   "ids": {

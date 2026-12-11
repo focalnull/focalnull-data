@@ -1240,14 +1240,6 @@
  },
  {
   "ids": {
-   "mobygames": "104924",
-   "steam": "255163"
-  },
-  "label_en": "Call of Duty®: Ghosts - Digital Hardened Edition",
-  "wikidata": "Q135452878"
- },
- {
-  "ids": {
    "steam": "3412210"
   },
   "label_en": "Demon’s Soar",
@@ -1296,5 +1288,12 @@
   },
   "label_en": "Antrabhara",
   "wikidata": "Q142316878"
+ },
+ {
+  "ids": {
+   "steam": "5609230"
+  },
+  "label_en": "Dead Ride",
+  "wikidata": "Q142387878"
  }
 ]

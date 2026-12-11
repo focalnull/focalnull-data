@@ -914,6 +914,9 @@
   "wikidata": "Q127602903"
  },
  {
+  "ids": {
+   "igdb": "holy-horror-mansion"
+  },
   "label_en": "Holy Horror Mansion",
   "wikidata": "Q130358903"
  },
@@ -1206,7 +1209,7 @@
    "igdb": "keith-van-erons-pro-soccer",
    "steam": "1544740"
   },
-  "label_en": "MicroProse™ Soccer",
+  "label_en": "MicroProse Soccer",
   "wikidata": "Q135451903"
  },
  {
@@ -1230,6 +1233,8 @@
  },
  {
   "ids": {
+   "epic": "police-simulator-411fd2",
+   "igdb": "police-simulator--1",
    "steam": "2825550"
   },
   "label_en": "Police Simulator",

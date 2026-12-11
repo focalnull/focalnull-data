@@ -1150,7 +1150,7 @@
   "ids": {
    "steam": "29620"
   },
-  "label_en": "Guild Wars® Trilogy",
+  "label_en": "Guild Wars Trilogy",
   "wikidata": "Q135453357"
  },
  {
@@ -1199,5 +1199,13 @@
   },
   "label_en": "Mesorift Survival",
   "wikidata": "Q142316357"
+ },
+ {
+  "ids": {
+   "igdb": "clear-the-snow",
+   "steam": "3601810"
+  },
+  "label_en": "Clear the Snow",
+  "wikidata": "Q142351357"
  }
 ]

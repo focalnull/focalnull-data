@@ -122,7 +122,7 @@
    "igdb": "task-force-harrier-ex",
    "mobygames": "44487"
   },
-  "label_en": "Task Force Harrier EX",
+  "label_en": "Task Force Harrier",
   "wikidata": "Q3515950"
  },
  {
@@ -1351,6 +1351,9 @@
   "wikidata": "Q141981950"
  },
  {
+  "ids": {
+   "igdb": "football-manager-27-touch"
+  },
   "label_en": "Football Manager 27 Touch",
   "wikidata": "Q142110950"
  },

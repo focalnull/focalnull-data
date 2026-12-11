@@ -61,6 +61,9 @@
   "wikidata": "Q3516725"
  },
  {
+  "ids": {
+   "igdb": "suggoi-arcana-heart-2"
+  },
   "label_en": "Suggoi! Arcana Heart 2",
   "wikidata": "Q3976725"
  },
@@ -451,6 +454,7 @@
  },
  {
   "ids": {
+   "igdb": "disney-spellstruck",
    "pcgamingwiki": "Disney_SpellStruck"
   },
   "label_en": "Disney SpellStruck",
@@ -1311,6 +1315,14 @@
   },
   "label_en": "Nemunai",
   "wikidata": "Q141480725"
+ },
+ {
+  "ids": {
+   "igdb": "mossback",
+   "steam": "1283480"
+  },
+  "label_en": "Mossback",
+  "wikidata": "Q142122725"
  },
  {
   "ids": {

@@ -415,6 +415,9 @@
   "wikidata": "Q113027993"
  },
  {
+  "ids": {
+   "igdb": "laser-kitty-pow-pow"
+  },
   "label_en": "Laser Kitty Pow Pow",
   "wikidata": "Q115021993"
  },
@@ -1213,6 +1216,7 @@
  {
   "enwiki": "Pikuniku 2",
   "ids": {
+   "igdb": "pikuniku-2",
    "pcgamingwiki": "Pikuniku_2",
    "steam": "2676350"
   },
@@ -1239,6 +1243,7 @@
  },
  {
   "ids": {
+   "igdb": "agromatic",
    "steam": "4179990"
   },
   "label_en": "Agromatic",

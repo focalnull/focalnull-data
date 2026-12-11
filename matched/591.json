@@ -122,13 +122,6 @@
   "wikidata": "Q3683591"
  },
  {
-  "ids": {
-   "mobygames": "141749"
-  },
-  "label_en": "Pirate Pete",
-  "wikidata": "Q3905591"
- },
- {
   "enwiki": "Virtual Skipper 5: 32nd America's Cup: The Game",
   "ids": {
    "igdb": "32nd-americas-cup-the-game",
@@ -407,6 +400,14 @@
   "wikidata": "Q109336591"
  },
  {
+  "enwiki": "Riot (video game)",
+  "ids": {
+   "mobygames": "97293"
+  },
+  "label_en": "Riot",
+  "wikidata": "Q109357591"
+ },
+ {
   "ids": {
    "pcgamingwiki": "Battlestrike:_Shadow_of_Stalingrad"
   },
@@ -470,6 +471,7 @@
  },
  {
   "ids": {
+   "igdb": "spongebob-krusty-cook-off",
    "mobygames": "155678"
   },
   "label_en": "SpongeBob: Krusty Cook-Off",
