@@ -13,6 +13,7 @@ studio's official channel from Wikidata P2397 (`labels.json` `youtube`):
   ign           trailers (fallback, "via IGN") and reviews                 trailer / review
   reviewer      review uploads (each channel's own title pattern)          review
   playthrough   every upload, with its Part / Episode / Day number         playthrough
+                (C250: a reaction to a trailer, show or scene -> reaction / show_reaction)  reaction
   spoiler       spoiler trailers                                           spoiler_trailer
   discussion    every upload                                               discussion
   news          gaming news round-ups, never tied to one game              news
@@ -216,7 +217,33 @@ AWARDS = "awards"
 SHOWCASE = "showcase"
 GAMELESS = {"news": "news", AWARDS: AWARDS, SHOWCASE: SHOWCASE}   # role -> the match a gameless entry carries
 SHOWS = (AWARDS, SHOWCASE)   # kept for good and dated by the show's own day
-KEEP = STRONG + (NOT_A_GAME, AWARDS, SHOWCASE)
+# C250 (Vic, 11 Dec 2026, cards 19:2x): a let's-play channel's reaction to a trailer, an awards night or a scene
+# from a game is not a playthrough. It is kind "reaction", matched to its game like any title; a reaction to a
+# whole show names no single game, so it is kind "show_reaction", kept with no game and joined to the show
+# by name (our own words, from SHOW_REACTIONS). Shorts are left out downstream like every other Short.
+# focalnull-web learned both kinds in web #<C250 web PR>; it must merge first (L150).
+REACTION = re.compile(r"\breact(?:s|ed|ing|ion|ions)?\b", re.I)
+REACTION_KINDS = ("reaction", "show_reaction")
+REACTION_RULE = 1            # marker on a stored playthrough part whose title was asked for a reaction once
+REACTION_CHECKS_PER_RUN = 2_500
+SHOW_REACTIONS = (
+    (re.compile(r"\b(?:the\s+)?game\s+awards\b", re.I), "The Game Awards"),
+    (re.compile(r"\bgolden\s+joysticks?\b", re.I), "Golden Joystick Awards"),
+    (re.compile(r"\bsummer\s+game\s+fest\b", re.I), "Summer Game Fest"),
+    (re.compile(r"\bnintendo\s+direct\b", re.I), "Nintendo Direct"),
+    (re.compile(r"\bstate\s+of\s+play\b", re.I), "State of Play"),
+    (re.compile(r"\bxbox\s+(?:games\s+)?showcase\b", re.I), "Xbox Games Showcase"),
+    (re.compile(r"\bopening\s+night\s+live\b", re.I), "Gamescom Opening Night Live"),
+)
+
+
+def reacted_show(title: str) -> str | None:
+    """C250: the show a reaction video reacts to, in our own words, or None when it names none."""
+    for pattern, name in SHOW_REACTIONS:
+        if pattern.search(title):
+            return name
+    return None
+KEEP = STRONG + (NOT_A_GAME, AWARDS, SHOWCASE, "show_reaction")   # C250: a show reaction is kept for good too
 # C228 (Vic, 10 Dec 2026): the platform holders' channels (PlayStation, Xbox, Nintendo UK) are the fourth
 # trailer source, after Wikidata/Studio, the studio's own channel and IGN. Their trailers carry "via <name>"
 # and focalnull-web drops one as soon as a better source has a trailer for the game. Their back catalogues
@@ -1158,6 +1185,51 @@ def recheck_alt_feeds(pool: dict, api, limit: int = FEED_CHECKS_PER_RUN) -> list
             + (f", {left} left for later runs." if left else ".")] if asked else []
 
 
+def recheck_reactions(pool: dict, api, limit: int = REACTION_CHECKS_PER_RUN) -> list[str]:
+    """C250, once per video: read the title of every stored playthrough part sorted before reactions had a
+    category of their own, and move a reaction out of Playthroughs -- to "reaction" (it keeps its game, or
+    waits if it had none) or, when it reacts to a whole show, to "show_reaction" with no game. 50 titles per
+    unit of quota, oldest first. A failed call leaves the rest for the next run (L30, L156)."""
+    due = [v for v, e in pool.items() if e.get("kind") == "playthrough" and e.get("reaction_rule") != REACTION_RULE]
+    due.sort(key=lambda v: (pool[v].get("first_seen", ""), v))
+    moved = shows = asked = 0
+    for start in range(0, min(len(due), limit), 50):
+        batch = due[start:start + 50]
+        try:
+            data = api("videos", {"part": "snippet", "id": ",".join(batch), "maxResults": 50})
+        except Exception as error:  # noqa: BLE001 -- any failure only defers
+            return [f"Warning: reaction check stopped ({type(error).__name__}); the rest is asked next run."]
+        titles = {item.get("id"): (item.get("snippet") or {}).get("title", "") for item in data.get("items") or []}
+        for video in batch:
+            if video not in titles:
+                continue                  # no answer for this one: asked again next run
+            asked += 1
+            entry = pool[video]
+            entry["reaction_rule"] = REACTION_RULE
+            title = LEADING_DECOR.sub("", titles[video])
+            if not REACTION.search(title):
+                continue
+            for key in ("part", "series", "series_rule", "position"):
+                entry.pop(key, None)
+            show = reacted_show(title)
+            if show:
+                for key in ("game",) + RESOLVED_KEYS:
+                    entry.pop(key, None)
+                entry.update(kind="show_reaction", match="show_reaction", show=show)
+                shows += 1
+            else:
+                entry["kind"] = "reaction"
+                if entry.get("match") == "series":   # its game came only from a playthrough series
+                    entry.pop("game", None)
+                    entry["match"] = "unsure"
+                    entry["why"] = NO_NAME
+            moved += 1
+    left = max(0, len(due) - asked)
+    return [f"Reactions (C250): {asked} playthrough parts checked, {moved} were reactions"
+            + (f" ({shows} to a whole show)" if shows else "")
+            + (f", {left} left for later runs." if left else ".")] if asked else []
+
+
 def rekey_series(pool: dict, api, limit: int = 2_500) -> list[str]:
     """C216, once per video: work out each stored playthrough part's series key again from its real title
     under the format-word rule. Titles are never stored, so they are read, 50 per unit of quota. A part
@@ -1351,7 +1423,17 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
     channel playlist it sits in (one game only)."""
     if ALT_FEED.search(video["title"]):
         return None                      # C212: a sign-language or audio-described second feed
-    chosen = choose_role(channel, video["title"])
+    # C250: on a let's-play channel a reaction leaves Playthroughs for Reactions, before the channel's own
+    # rules (Hollow's discussion rule would otherwise take "my thoughts … reacting live").
+    if channel.get("role") == "playthrough" and REACTION.search(LEADING_DECOR.sub("", video["title"])):
+        show = reacted_show(video["title"])
+        if show:
+            return {"channel": channel["id"], "role": "playthrough", "kind": "show_reaction",
+                    "published": video["published"], "match": "show_reaction", "show": show,
+                    "first_seen": today, "reaction_rule": REACTION_RULE}
+        chosen = ("playthrough", "reaction")
+    else:
+        chosen = choose_role(channel, video["title"])
     if chosen is None:
         return None
     role, kind = chosen
@@ -1384,7 +1466,10 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
         entry["why"] = why                    # C168: which gate refused, so the summary can rank them
         if candidates:
             entry["candidates"] = candidates
+    if kind == "reaction":
+        entry["reaction_rule"] = REACTION_RULE
     if kind == "playthrough":
+        entry["reaction_rule"] = REACTION_RULE
         part = part_number(video["title"])
         if part is not None:
             entry["part"] = part
@@ -1816,7 +1901,7 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
             # C211: title_rule rides with tags_checked. Without it, a waiting video still in the feed's
             # newest 15 lost its marker every run and was asked again every 3 hours.
             kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked",
-                                        "title_rule", "feed_rule", "series_rule", "short", "short_checked", "vertical", "shape_checked",
+                                        "title_rule", "feed_rule", "series_rule", "reaction_rule", "short", "short_checked", "vertical", "shape_checked",
                                         "position", "games", "held", "held_from", "held_checked")
                     if k in old}
             # C225: a show name comes from today's rule; an older entry keeps its own only if the rule gives none.
@@ -2045,6 +2130,7 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         # C211: only with the API, because only match_by_tags() can ask; without a key the line would
         # promise a re-check on every run that never comes.
         # C216: before the title re-ask, so parts that lose a wrong series game are asked in the same run.
+        playlist_lines.extend(recheck_reactions(pool, counted))
         playlist_lines.extend(rekey_series(pool, counted))
         stale_titles = reset_title_checks(pool)
         if stale_titles:

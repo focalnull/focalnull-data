@@ -108,7 +108,7 @@
    "title_pattern": "news wave"
   },
   {
-   "exclude_pattern": "reaction|reacts|reacting",
+   "exclude_pattern": null,
    "handle": "hollowpoiint",
    "id": "UCmp5y07YIV6i2jPX4x82hVQ",
    "name": "Hollow",

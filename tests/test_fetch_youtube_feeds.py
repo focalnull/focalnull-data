@@ -455,7 +455,8 @@ class PlaylistAndTagTests(unittest.TestCase):
                                                "published": "2026-11-20", "match": "playlist", "game": "Q1",
                                                "first_seen": "2026-12-03", "part": 1, "position": 0,
                                                "feed_rule": f.FEED_RULE,     # C212: its title was read once
-                                               "series_rule": f.SERIES_RULE})  # C216: and its series key
+                                               "series_rule": f.SERIES_RULE,  # C216: and its series key
+                                           "reaction_rule": f.REACTION_RULE})  # C250: and asked for a reaction
         self.assertEqual(pool["gab00000003"]["match"], "unsure")
         # only the one-game playlist is kept (Doom has two games, the mixed one none); no titles stored
         self.assertEqual(list(cache[GAB]["playlists"]), ["PLhades00001"])
@@ -549,7 +550,7 @@ class ChannelFileTests(unittest.TestCase):
             # "news" is a real match that DropSlate does not show yet, so it is not in STRONG (data #30).
             # C140 added "awards" rows to the committed pool and this list was never told; read the
             # gameless kinds from the one constant that defines them, so the next one cannot do the same.
-            self.assertIn(entry["match"], (*f.STRONG, "unsure", *f.GAMELESS.values()))
+            self.assertIn(entry["match"], (*f.STRONG, "unsure", *f.GAMELESS.values(), f.REACTION_KINDS[1]))
             self.assertNotIn("title", entry)
 
     def test_the_workflow_is_watched(self):
@@ -838,15 +839,17 @@ class MultiRoleChannel(unittest.TestCase):
                          ("playthrough", "playthrough"))
         self.assertEqual(f.choose_role(channel, "Why Hollow Knight still works"),
                          ("discussion", "discussion"))
-        # A trailer reaction is dropped outright, whichever rule would otherwise have taken it.
-        self.assertIsNone(f.choose_role(channel, "Silksong trailer reaction"))
-        self.assertIsNone(f.choose_role(channel, "My thoughts on the new trailer - reacting live"))
+        # C250 (Vic, 11 Dec 2026): his reactions are no longer dropped; sort_video() moves them to Reactions.
+        self.assertIsNone(channel.get("exclude"))
+        entry = f.sort_video({"id": "react000001", "title": "My thoughts on the new trailer - reacting live",
+                              "published": "2026-12-06"}, channel, INDEX, KNOWN, GAMES, "2026-12-06")
+        self.assertEqual((entry["role"], entry["kind"]), ("playthrough", "reaction"))
 
     def test_the_exclude_beats_every_rule_and_the_last_rule_catches_the_rest(self):
-        channel = self.compiled()
+        channel = dict(self.compiled(), exclude=__import__("re").compile("reaction", __import__("re").I))
         # No pattern matches "discussion", so the catch-all playthrough rule takes it.
         self.assertEqual(f.choose_role(channel, "Blasphemous II blind run day 2")[0], "playthrough")
-        # The exclude is checked before the rules, so order inside `rules` cannot let a reaction through.
+        # An exclude is checked before the rules, so order inside `rules` cannot let a match through.
         self.assertIsNone(f.choose_role(channel, "Reaction: the Silksong discussion everyone is having"))
 
     def test_a_discussion_keeps_no_part_number_and_no_series(self):
@@ -2008,3 +2011,68 @@ class ShowsAndPlatforms(unittest.TestCase):
         merged = f.merge(pool, {"KlLvCLP2h84": {"match": "awards", "kind": "awards", "first_seen": "2026-12-11",
                                                "published": "2014-12-01"}}, dt.date(2026, 12, 11))
         self.assertEqual((merged["KlLvCLP2h84"]["published"], merged["KlLvCLP2h84"]["show"]), ("2014-12-05", "The Game Awards"))
+
+
+class Reactions(unittest.TestCase):
+    """C250 (Vic, 11 Dec 2026, cards 19:2x): a let's-play channel's reactions leave Playthroughs. A reaction
+    naming one game keeps the game; a reaction to a whole show joins the show with no game."""
+
+    def sort(self, title, role="playthrough"):
+        channel = {"id": GAB, "role": role, "name": "Gab Smolders"}
+        return f.sort_video({"id": "react000009", "title": title, "published": "2026-12-11"},
+                            channel, INDEX, KNOWN, GAMES, "2026-12-11")
+
+    def test_a_game_reaction_keeps_its_game(self):
+        entry = self.sort("Hades II Trailer Reaction")
+        self.assertEqual((entry["kind"], entry["match"], entry["game"]), ("reaction", "exact", "Q2"))
+        self.assertNotIn("part", entry)
+
+    def test_a_show_reaction_joins_the_show_with_no_game(self):
+        entry = self.sort("REACTING to The Game Awards 2026 LIVE")
+        self.assertEqual((entry["kind"], entry["match"], entry["show"]),
+                         ("show_reaction", "show_reaction", "The Game Awards"))
+        self.assertNotIn("game", entry)
+        self.assertEqual(self.sort("Nintendo Direct reaction!")["show"], "Nintendo Direct")
+
+    def test_playthroughs_stay_playthroughs(self):
+        for title in ("Hades II Part 4", "Let's Play Hades II - Episode 2", "Hades II blind playthrough day 3"):
+            self.assertEqual(self.sort(title)["kind"], "playthrough", title)
+        # "Reactor" is not a reaction.
+        self.assertEqual(self.sort("Hades II Part 5 - the reactor room")["kind"], "playthrough")
+
+    def test_only_lets_play_channels_split_off_reactions(self):
+        self.assertIsNone(self.sort("Hades II reaction", role="official"))
+
+    def test_stored_parts_are_asked_once_and_moved(self):
+        pool = {
+            "react000001": {"kind": "playthrough", "match": "exact", "game": "Q2", "part": 3, "first_seen": "2026-12-01"},
+            "react000002": {"kind": "playthrough", "match": "series", "game": "Q2", "first_seen": "2026-12-01"},
+            "react000003": {"kind": "playthrough", "match": "exact", "game": "Q1", "first_seen": "2026-12-01"},
+            "react000004": {"kind": "playthrough", "match": "exact", "game": "Q1", "first_seen": "2026-12-01"},
+        }
+        titles = {"react000001": "Hades II trailer reaction", "react000002": "reacting to this",
+                  "react000003": "The Game Awards 2026 reaction", "react000004": "Hades Part 9"}
+        calls = []
+        def api(path, params):
+            calls.append(params["id"])
+            return {"items": [{"id": v, "snippet": {"title": titles[v]}} for v in params["id"].split(",")]}
+        lines = f.recheck_reactions(pool, api)
+        self.assertEqual(pool["react000001"]["kind"], "reaction")
+        self.assertEqual(pool["react000001"]["game"], "Q2")
+        self.assertNotIn("part", pool["react000001"])
+        self.assertEqual((pool["react000002"]["kind"], pool["react000002"]["match"]), ("reaction", "unsure"))
+        self.assertNotIn("game", pool["react000002"], "a series game is not the reaction's game")
+        self.assertEqual(pool["react000003"]["kind"], "show_reaction")
+        self.assertNotIn("game", pool["react000003"])
+        self.assertEqual(pool["react000004"]["kind"], "playthrough")
+        self.assertTrue(all(e["reaction_rule"] == f.REACTION_RULE for e in pool.values()))
+        self.assertIn("3 were reactions", lines[0])
+        self.assertEqual(f.recheck_reactions(pool, api), [], "each video is asked once")
+        self.assertEqual(len(calls), 1)
+
+    def test_the_marker_survives_a_merge(self):
+        stored = {"react000001": {"kind": "playthrough", "match": "exact", "game": "Q2",
+                                  "first_seen": "2026-12-01", "reaction_rule": f.REACTION_RULE}}
+        fresh = {"react000001": {"kind": "playthrough", "match": "exact", "game": "Q2", "first_seen": "2026-12-11"}}
+        merged = f.merge(stored, fresh, __import__("datetime").date(2026, 12, 11))
+        self.assertEqual(merged["react000001"]["reaction_rule"], f.REACTION_RULE)
