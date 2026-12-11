@@ -221,7 +221,7 @@ SHOWS = (AWARDS, SHOWCASE)   # kept for good and dated by the show's own day
 # from a game is not a playthrough. It is kind "reaction", matched to its game like any title; a reaction to a
 # whole show names no single game, so it is kind "show_reaction", kept with no game and joined to the show
 # by name (our own words, from SHOW_REACTIONS). Shorts are left out downstream like every other Short.
-# focalnull-web learned both kinds in web #<C250 web PR>; it must merge first (L150).
+# focalnull-web learned both kinds in web #427; merging that first avoids one night of "an unwanted kind" warnings.
 REACTION = re.compile(r"\breact(?:s|ed|ing|ion|ions)?\b", re.I)
 REACTION_KINDS = ("reaction", "show_reaction")
 REACTION_RULE = 1            # marker on a stored playthrough part whose title was asked for a reaction once
