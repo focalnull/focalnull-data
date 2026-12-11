@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "about": "Songs from a game's soundtrack that are officially on YouTube, picked by hand (C247, Vic 11 Dec 2026). One entry per video. Only official uploads: the game's, its studio's or publisher's channel, the artist's own channel or the record label's. Never a fan upload or a stitched 'full soundtrack'. Each entry says how it was checked. Edit in GitHub's web editor; tests/test_songs.py checks the shape.",
+  "songs": [
+    {
+      "game": "Q23648408",
+      "youtube_id": "5dPwBWvmcbQ",
+      "song": "Flower In A Hurricane",
+      "artist": "Justice",
+      "channel": "@Justice",
+      "role": "artist",
+      "added": "2026-12-11",
+      "note": "Vic, 11 Dec 2026: main trailer song of Grand Theft Auto VI. oEmbed 11 Dec 2026: 200, author Justice (youtube.com/@Justice), the artist's own channel."
+    }
+  ]
+}
