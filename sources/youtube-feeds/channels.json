@@ -182,6 +182,14 @@
    "name": "Nintendo UK",
    "resolved": "2026-12-10",
    "role": "platform"
+  },
+  {
+   "exclude_pattern": "\\bLTPS\\b",
+   "handle": "MysticRyan",
+   "id": "UCPUjf6TfExQ-hOn51bklHcw",
+   "name": "Mystic",
+   "role": "discussion",
+   "reactions": true
   }
  ],
  "format": 1
