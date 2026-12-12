@@ -899,7 +899,8 @@ class MultiRoleChannel(unittest.TestCase):
     def test_every_other_channel_is_untouched(self):
         for channel in f.read_channels():
             # C226: The Game Awards' channel also streams Summer Game Fest, so it carries rules too.
-            if channel.get("handle") in ("hollowpoiint", "nemesislacroix", "thegameawards"):
+            # C267: Mystic drops his LTPS podcast with an exclude.
+            if channel.get("handle") in ("hollowpoiint", "nemesislacroix", "thegameawards", "MysticRyan"):
                 continue
             self.assertIsNone(channel["compiled_rules"], channel["name"])
             self.assertIsNone(channel["exclude"], channel["name"])
@@ -2157,3 +2158,30 @@ class C265MatchingTests(unittest.TestCase):
         for video, game in videos.items():
             self.assertRegex(video, f.VIDEO_ID)
             self.assertRegex(game, r"^Q[1-9][0-9]*$")
+
+
+class C267MysticTests(unittest.TestCase):
+    """C267 (Vic, 12 Dec 2026): Mystic's reactions go to Reactions, the rest to Discussions; LTPS podcasts never."""
+
+    def setUp(self):
+        self.channel = [c for c in f.read_channels() if c.get("handle") == "MysticRyan"][0]
+        self.games = {"Q23648408": {"labels": {"en": "Grand Theft Auto VI"}, "release_dates": [{"time": "2026-11-19T00:00:00Z"}]}}
+        self.index = f.build_index(self.games)
+
+    def sort(self, title):
+        return f.sort_video({"id": "aaaaaaaaaaa", "title": title, "published": "2026-12-12"}, self.channel,
+                            self.index, set(), self.games, "2026-12-12")
+
+    def test_real_titles(self):
+        show = self.sort("The Game Awards 2026 Reaction Highlights: This Show Was WILD")
+        self.assertEqual((show["kind"], show["show"]), ("show_reaction", "The Game Awards"))
+        self.assertIsNone(self.sort("Sony Is Up To Something With The Portal. The Game Awards 2026 Has Huge Reveals. - [LTPS #756]"))
+        talk = self.sort("My Impressions of GTA VI After 30 Hours")
+        self.assertEqual(talk["kind"], "discussion")
+        self.assertEqual(self.sort("Grand Theft Auto VI Trailer Reaction")["kind"], "reaction")
+
+    def test_the_opt_in_is_needed(self):
+        plain = dict(self.channel, reactions=None)
+        entry = f.sort_video({"id": "aaaaaaaaaaa", "title": "Grand Theft Auto VI Trailer Reaction", "published": "2026-12-12"},
+                             plain, self.index, set(), self.games, "2026-12-12")
+        self.assertNotEqual((entry or {}).get("kind"), "reaction")

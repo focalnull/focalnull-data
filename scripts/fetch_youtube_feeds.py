@@ -1516,7 +1516,10 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
         return None                      # C212: a sign-language or audio-described second feed
     # C250: on a let's-play channel a reaction leaves Playthroughs for Reactions, before the channel's own
     # rules (Hollow's discussion rule would otherwise take "my thoughts … reacting live").
-    if channel.get("role") == "playthrough" and REACTION.search(LEADING_DECOR.sub("", video["title"])):
+    # C267 (Vic, 12 Dec 2026): a discussion channel can opt in with `"reactions": true` (Mystic), so its reaction
+    # videos go to Reactions while everything else stays a discussion.
+    reacts = channel.get("role") == "playthrough" or channel.get("reactions") is True
+    if reacts and REACTION.search(LEADING_DECOR.sub("", video["title"])):
         show = reacted_show(video["title"])
         if show:
             return {"channel": channel["id"], "role": "playthrough", "kind": "show_reaction",
