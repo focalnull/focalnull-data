@@ -2185,3 +2185,63 @@ class C267MysticTests(unittest.TestCase):
         entry = f.sort_video({"id": "aaaaaaaaaaa", "title": "Grand Theft Auto VI Trailer Reaction", "published": "2026-12-12"},
                              plain, self.index, set(), self.games, "2026-12-12")
         self.assertNotEqual((entry or {}).get("kind"), "reaction")
+
+
+class TrailerDates(unittest.TestCase):
+    """C258 (Vic, 12 Dec 2026): Wikidata trailers get their YouTube publish date, 50 per quota unit."""
+
+    today = dt.date(2026, 12, 12)
+
+    def test_wikidata_trailers_reads_every_well_formed_id_once(self):
+        games = {"Q1": {"youtube": ["aaaaaaaaaaa", "bad", "bbbbbbbbbbb"]}, "Q2": {"youtube": "aaaaaaaaaaa"},
+                 "Q3": {}, "Q4": {"youtube": None}}
+        self.assertEqual(f.wikidata_trailers(games), ["aaaaaaaaaaa", "bbbbbbbbbbb"])
+
+    def test_published_reads_snippet_dates_only(self):
+        calls = []
+
+        def api(endpoint, params):
+            calls.append((endpoint, params))
+            return {"items": [{"id": "aaaaaaaaaaa", "snippet": {"publishedAt": "2025-06-07T17:30:01Z", "title": "x"}},
+                              {"id": "bbbbbbbbbbb", "snippet": {"publishedAt": "soon"}}, {"id": "nope"}]}
+        self.assertEqual(f.trailer_published(["aaaaaaaaaaa", "bbbbbbbbbbb"], api), {"aaaaaaaaaaa": "2025-06-07T17:30:01Z"})
+        self.assertEqual(calls, [("videos", {"part": "snippet", "id": "aaaaaaaaaaa,bbbbbbbbbbb"})])
+
+    def test_dates_new_ids_marks_missing_and_never_stores_titles(self):
+        def published(batch, api):
+            return {v: "2024-01-02T03:04:05Z" for v in batch if v != "ccccccccccc"}
+        dates, lines = f.date_trailers({}, ["aaaaaaaaaaa", "ccccccccccc"], self.today, object(), published=published)
+        self.assertEqual(dates, {"aaaaaaaaaaa": {"published": "2024-01-02T03:04:05Z", "checked": "2026-12-12"},
+                                 "ccccccccccc": {"published": "", "checked": "2026-12-12"}})
+        self.assertIn("1 of 2 Wikidata trailers dated", lines[0])
+
+    def test_every_answer_is_asked_again_after_thirty_days_oldest_first(self):
+        asked = []
+
+        def published(batch, api):
+            asked.extend(batch)
+            return {}
+        stored = {"aaaaaaaaaaa": {"published": "2024-01-02T03:04:05Z", "checked": "2026-12-01"},
+                  "bbbbbbbbbbb": {"published": "", "checked": "2026-12-01"},
+                  "ccccccccccc": {"published": "", "checked": "2026-11-01"},
+                  "eeeeeeeeeee": {"published": "2023-05-05T00:00:00Z", "checked": "2026-10-01"},
+                  "ddddddddddd": {"published": "2020-01-01T00:00:00Z", "checked": "2026-01-01"}}
+        dates, lines = f.date_trailers(stored, ["aaaaaaaaaaa", "bbbbbbbbbbb", "ccccccccccc", "eeeeeeeeeee"],
+                                       self.today, object(), published=published)
+        self.assertEqual(asked, ["eeeeeeeeeee", "ccccccccccc"], "only answers older than 30 days, oldest first")
+        self.assertEqual(dates["aaaaaaaaaaa"]["published"], "2024-01-02T03:04:05Z", "a recent answer is kept")
+        self.assertNotIn("ddddddddddd", dates, "ids no longer on Wikidata are dropped")
+        self.assertTrue(any("1 ids no longer on Wikidata" in line for line in lines))
+
+    def test_cap_failure_and_no_key_never_stop_the_run(self):
+        ids = [f"{n:011d}" for n in range(120)]
+
+        def broken(batch, api):
+            raise f.Transient("503")
+        dates, lines = f.date_trailers({}, ids, self.today, object(), published=broken, limit=100)
+        self.assertEqual(dates, {})
+        self.assertTrue(any(line.startswith("Warning: 100 trailer dates") for line in lines))
+        self.assertTrue(any("20 wait for the next run" in line for line in lines))
+        dates, lines = f.date_trailers({}, ids, self.today, None)
+        self.assertEqual(dates, {})
+        self.assertIn("wait for a run with YOUTUBE_API_KEY", lines[0])

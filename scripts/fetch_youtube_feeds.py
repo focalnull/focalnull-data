@@ -2367,6 +2367,93 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     return pool, channels, lines
 
 
+# C258 (Vic, 12 Dec 2026, 12:5x): the official trailers on Wikidata (P1651, "youtube" in the details
+# files) carry no date, so DropSlate's Trailers list could not sort them newest first. Their YouTube
+# publish time is read here: videos.list part=snippet, 50 ids for one quota unit, so all ~1,050 cost
+# about 22 units once and a few units a week after. Kept in its own file because the pool is keyed by
+# the feeds and a trailer that only Wikidata knows is not in it. A trailer YouTube does not return
+# (deleted or private) is stored with an empty date. Every stored date is asked again after
+# TRAILER_RECHECK_DAYS, as the YouTube API Services terms ask (LICENSE-DATA.md): ~22 units a month. A
+# failed call leaves the batch for the next run (L30, L156). Only the date and time are stored, never a title.
+TRAILER_DATES = FOLDER / "trailer-dates.json"
+TRAILER_BATCH = 50              # ids per videos.list call, the API's maximum and one quota unit
+TRAILERS_PER_RUN = 600          # 12 units a run: the first ~1,050 are dated in two runs
+TRAILER_RECHECK_DAYS = 30       # every stored answer is asked again after this many days (API terms)
+
+
+def wikidata_trailers(games: dict) -> list[str]:
+    """Every well-formed P1651 YouTube id of the games in the details files, sorted, each once."""
+    found = set()
+    for record in games.values():
+        values = record.get("youtube") if isinstance(record, dict) else None
+        for value in values if isinstance(values, list) else [values]:
+            if isinstance(value, str) and VIDEO_ID.match(value):
+                found.add(value)
+    return sorted(found)
+
+
+def trailer_published(videos: list[str], api) -> dict[str, str]:
+    """{video: publish time "YYYY-MM-DDTHH:MM:SSZ"} from one videos.list call of up to TRAILER_BATCH ids,
+    one quota unit. An id the API does not return has no entry."""
+    data = api("videos", {"part": "snippet", "id": ",".join(videos[:TRAILER_BATCH])})
+    found = {}
+    for item in data.get("items") or []:
+        video = item.get("id")
+        when = (item.get("snippet") or {}).get("publishedAt")
+        if (isinstance(video, str) and VIDEO_ID.match(video) and isinstance(when, str)
+                and re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}", when)):
+            found[video] = when[:19] + "Z"
+    return found
+
+
+def date_trailers(stored: dict, trailers: list[str], today: dt.date, api, published=trailer_published,
+                  limit: int = TRAILERS_PER_RUN) -> tuple[dict, list[str]]:
+    """(the new {video: {"published", "checked"}} map, summary lines). Never-asked ids first, then every
+    stored answer older than TRAILER_RECHECK_DAYS, oldest check first (the API terms' 30-day refresh). A
+    failed call keeps the stored answer. Ids no longer on Wikidata are dropped, because the file describes
+    today's trailers. Never stops the run (L30)."""
+    wanted = set(trailers)
+    dates = {v: dict(e) for v, e in stored.items() if v in wanted and isinstance(e, dict)}
+    dropped = sum(1 for v in stored if v not in wanted)
+    cutoff = (today - dt.timedelta(days=TRAILER_RECHECK_DAYS)).isoformat()
+    never = [v for v in trailers if v not in dates]
+    again = sorted((v for v, e in dates.items() if str(e.get("checked") or "") <= cutoff),
+                   key=lambda v: (str(dates[v].get("checked") or ""), v))
+    due = (never + again)[:limit]
+    dated = sum(1 for e in dates.values() if e.get("published"))
+    if not due:
+        return dates, [f"Trailer dates: {dated} of {len(trailers)} Wikidata trailers dated; nothing to ask."]
+    if api is None:
+        return dates, [f"Trailer dates: {dated} of {len(trailers)} dated; {len(due)} wait for a run with "
+                       "YOUTUBE_API_KEY."]
+    asked = failed = missing = 0
+    for start in range(0, len(due), TRAILER_BATCH):
+        batch = due[start:start + TRAILER_BATCH]
+        try:
+            found = published(batch, api)
+        except Transient:
+            failed += len(batch)
+            continue
+        for video in batch:
+            asked += 1
+            if video in found:
+                dates[video] = {"published": found[video], "checked": today.isoformat()}
+            else:
+                missing += 1
+                dates[video] = {"published": "", "checked": today.isoformat()}
+    dated = sum(1 for e in dates.values() if e.get("published"))
+    left = len(never) + len(again) - asked - failed
+    lines = [f"Trailer dates: {asked} asked, {asked - missing} dated, {missing} not on YouTube. {dated} of "
+             f"{len(trailers)} Wikidata trailers dated; each is asked again every {TRAILER_RECHECK_DAYS} days."]
+    if dropped:
+        lines.append(f"Trailer dates: {dropped} ids no longer on Wikidata were dropped.")
+    if left > 0:
+        lines.append(f"Trailer dates: {left} wait for the next run.")
+    if failed:
+        lines.append(f"Warning: {failed} trailer dates got no answer from YouTube; they are asked again next run.")
+    return dates, lines
+
+
 def write_json(path: Path, data) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
@@ -2426,6 +2513,17 @@ def main(argv=None) -> int:
                                 stored, now, playlists=cache, api=api, names=names, uploads=uploads,
                                 not_a_game=verdicts, main_streams=read_main_streams(),
                                 assigned=read_assigned())
+    # C258: after run(), so its API units are its own; a failure only warns (L30).
+    trailer_path = TRAILER_DATES
+    stored_trailers = read_json(trailer_path, "Trailer dates") if trailer_path.exists() else None
+    trailer_map = stored_trailers.get("videos") if isinstance(stored_trailers, dict) else None
+    trailer_map = trailer_map if isinstance(trailer_map, dict) else {}
+    try:
+        trailer_dates, trailer_lines = date_trailers(trailer_map, wikidata_trailers(games), now.date(), api)
+    except Exception as error:   # a side report never blocks the pool (L30)
+        trailer_dates, trailer_lines = trailer_map, [f"Warning: trailer dates not read ({type(error).__name__}); "
+                                                     "the stored file is kept."]
+    lines.extend(trailer_lines)
     # C169: say how many abbreviations are in use, and warn about every one that is not, so a typo in
     # the hand-kept file reaches the summary instead of failing quietly.
     if short_names:
@@ -2450,6 +2548,8 @@ def main(argv=None) -> int:
                 write_json(NAMES, {"format": 1, "as_of": now.date().isoformat(), "channels": names})
             if json.dumps(uploads, sort_keys=True) != before_uploads:
                 write_json(UPLOADS, {"format": 1, "as_of": now.date().isoformat(), "channels": uploads})
+            if trailer_dates != trailer_map:
+                write_json(trailer_path, {"format": 1, "as_of": now.date().isoformat(), "videos": trailer_dates})
             if any(c.get("resolved") == now.date().isoformat() for c in channels):
                 write_json(CHANNELS, {"format": 1, "channels": channel_rows_for_file(channels)})
             saved = "saved" if pool != stored else "no change"
