@@ -2076,3 +2076,84 @@ class Reactions(unittest.TestCase):
         fresh = {"react000001": {"kind": "playthrough", "match": "exact", "game": "Q2", "first_seen": "2026-12-11"}}
         merged = f.merge(stored, fresh, __import__("datetime").date(2026, 12, 11))
         self.assertEqual(merged["react000001"]["reaction_rule"], f.REACTION_RULE)
+
+
+class C265MatchingTests(unittest.TestCase):
+    """C265 (Vic, 12 Dec 2026): ordinary-word tags, namesakes by date, platform tails, hand verdicts."""
+
+    def setUp(self):
+        self.games = {
+            "Q213911": {"labels": {"en": "The Legend of Zelda: Ocarina of Time"},
+                        "release_dates": [{"time": "1998-11-21T00:00:00Z"}]},
+            "Q140140365": {"labels": {"en": "The Legend of Zelda: Ocarina of Time"},
+                           "release_dates": [{"time": "+2026-11-05T00:00:00Z"}]},
+            "Q122373700": {"labels": {"en": "The Reaction"}, "release_dates": [{"time": "2018-03-17T00:00:00Z"}]},
+            "Q30749509": {"labels": {"en": "Metroid Prime 4: Beyond"}, "release_dates": [{"time": "2025-12-04T00:00:00Z"}]},
+        }
+        self.index = f.build_index(self.games)
+        self.known = {"Q213911"}          # the 1998 game is the well-known one
+
+    def test_a_review_after_the_remake_came_out_is_the_remake(self):
+        game, _, _ = f.match_title("The Legend of Zelda: Ocarina of Time Review", self.index, self.known,
+                                   "ign", published="2026-11-04", games=self.games)
+        self.assertEqual(game, "Q140140365")    # 1 day before release: inside the 30-day window
+
+    def test_an_older_video_stays_on_the_original(self):
+        game, _, _ = f.match_title("The Legend of Zelda: Ocarina of Time Review", self.index, self.known,
+                                   "ign", published="2022-01-06", games=self.games)
+        self.assertEqual(game, "Q213911")
+
+    def test_namesakes_need_the_same_label_and_dates(self):
+        self.assertIsNone(f.namesake_by_date({"Q213911", "Q122373700"}, "2026-11-10", self.games))
+        undated = dict(self.games, Q140140365={"labels": {"en": "The Legend of Zelda: Ocarina of Time"}})
+        self.assertIsNone(f.namesake_by_date({"Q213911", "Q140140365"}, "2026-11-10", undated))
+
+    def test_a_stored_match_on_the_older_namesake_is_asked_again(self):
+        pool = {"g0ipZ6UoLac": {"match": "exact", "game": "Q213911", "published": "2026-11-04", "tags_checked": "x"},
+                "old": {"match": "exact", "game": "Q213911", "published": "2021-01-01"},
+                "hand": {"match": "exact", "game": "Q213911", "published": "2026-11-20", "assigned": "vic"}}
+        self.assertEqual(f.reset_namesake_matches(pool, self.games), 1)
+        self.assertEqual(pool["g0ipZ6UoLac"]["match"], "unsure")
+        self.assertNotIn("tags_checked", pool["g0ipZ6UoLac"])
+        self.assertEqual(pool["old"]["game"], "Q213911")
+        self.assertEqual(pool["hand"]["game"], "Q213911")
+
+    def test_an_ordinary_word_tag_needs_the_title_for_an_obscure_game(self):
+        title = "The Fire & Water Temple | The Legend of Zelda: Ocarina of Time Remake (Pt. 4) | Live | Marz"
+        self.assertFalse(f.tag_names_known_or_titled(title, "Q122373700", self.index, self.known))
+        self.assertTrue(f.tag_names_known_or_titled("The Reaction full game", "Q122373700", self.index, self.known))
+        self.assertTrue(f.tag_names_known_or_titled("anything", "Q213911", self.index, self.known))
+
+    def test_old_tag_matches_are_asked_again_under_rule_3(self):
+        pool = {"a": {"match": "tags", "game": "Q122373700", "tags_rule": 2}}
+        self.assertEqual(f.reset_old_tag_matches(pool), 1)
+        self.assertEqual(pool["a"]["match"], "unsure")
+
+    def test_platform_titles_lose_the_machine_at_the_end(self):
+        for title in ("Metroid Prime 4: Beyond – Launch Trailer – Nintendo Switch 2",
+                      "Metroid Prime 4: Beyond - Launch Trailer | PS5 Games",
+                      "Metroid Prime 4: Beyond – Launch Trailer – Xbox Series X|S, PC"):
+            clean = f.PLATFORM_TAIL.sub("", title)
+            game, _, _ = f.match_title(clean, self.index, set(), "platform", published="2025-12-04", games=self.games)
+            self.assertEqual(game, "Q30749509", title)
+        self.assertEqual(f.PLATFORM_TAIL.sub("", "Halo: The Master Chief Collection"), "Halo: The Master Chief Collection")
+
+    def test_hand_verdicts_win_and_wait_for_missing_videos(self):
+        pool = {"KLICb4ZMAtI": {"match": "tags", "game": "Q122373700", "why": "x"},
+                "OOjJGTVdpII": {"match": "unsure", "why": "no_name", "candidates": ["Q1"]}}
+        lines = f.apply_assigned(pool, {"KLICb4ZMAtI": "Q140140365", "OOjJGTVdpII": "Q140140365",
+                                        "zzzzzzzzzzz": "Q140140365", "bad": "Q1"})
+        for video in ("KLICb4ZMAtI", "OOjJGTVdpII"):
+            self.assertEqual(pool[video]["game"], "Q140140365")
+            self.assertEqual(pool[video]["match"], "exact")
+            self.assertEqual(pool[video]["assigned"], "vic")
+            self.assertNotIn("why", pool[video])
+        self.assertIn("1 listed videos are not in the pool yet", " ".join(lines))
+        self.assertIn("Warning: 1 hand-assigned", " ".join(lines))
+
+    def test_the_committed_hand_list_is_valid(self):
+        videos = f.read_assigned()
+        self.assertIsInstance(videos, dict)
+        for video, game in videos.items():
+            self.assertRegex(video, f.VIDEO_ID)
+            self.assertRegex(game, r"^Q[1-9][0-9]*$")

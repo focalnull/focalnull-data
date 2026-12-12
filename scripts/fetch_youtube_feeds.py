@@ -102,6 +102,10 @@ NAMES = FOLDER / "channel-names.json"
 # C169 (Vic, 8 Dec 2026): abbreviations people type that no rule can derive from a label — GTA, FNAF,
 # OoT, MGS. Hand-kept, one abbreviation to one exact catalogue label, resolved in build_index().
 ABBREVIATIONS = FOLDER / "abbreviations.json"
+# C265 (Vic, 12 Dec 2026): videos Vic has given a game by hand, `{"videos": {"<video id>": "Q…"}}`, edited in
+# GitHub's web editor like the not-a-game list. A hand verdict beats every rule, including a wrong tag or
+# title match, and is applied after every other step of a run so no later step can undo it.
+ASSIGNED_FILE = FOLDER / "assigned.json"
 # C170 (Vic, 8 Dec 2026): the videos Vic has judged to name no game in this catalogue. A plain list of
 # ids he edits in GitHub's web editor — the script has no hand-resolution route of its own, and the
 # obvious one, Studio, lives in focalnull-web, which bills (L202).
@@ -162,7 +166,12 @@ TAG_CHECKS_PER_RUN = 1_000   # unsure videos whose tags AND title are read per r
                              # waiting on 10 Dec 2026 would have taken 37 runs. videos.list is the
                              # only pass here on the 10,000/day Data API quota; 20 units x 8 runs =
                              # 160 a day, 1.6 % of it, and the run summary states the real figure.
-TAGS_RULE = 2                # C157: tag matches made before this rule are asked again (see reset_old_tag_matches)
+TAGS_RULE = 3                # C157: tag matches made before this rule are asked again (see reset_old_tag_matches)
+                             # 3 = C265 (Vic, 12 Dec 2026): a tag names a game that is not well known only when the
+                             # title names it too. Measured 12 Dec: 2,688 of the 2,700 tag matches pointed at games
+                             # with no page views, led by "The Reaction" (712 videos, from the tag "reaction"),
+                             # "Scary Game" (158), "Japanese: A-N" (111), "Asteroids: Multiplayer" (93), "Thug Life"
+                             # (92) -- ordinary words that happen to be some obscure game's name.
 TITLE_RULE = 2               # C211: every unsure video is asked once more under the numeral names;
                              # C212 raised it to 2 for the #N parts and the hook rule.
 FEED_RULE = 1                # C212: every kept video's title is read once for ALT_FEED (recheck_alt_feeds)
@@ -254,6 +263,11 @@ PLATFORM = "platform"
 # which focalnull-web drops once the studio's own upload or any better source has a trailer for the game. The
 # show's name at the end is not part of the game's name, so it is taken off before the title is matched.
 SHOW_SUFFIX = re.compile(r"\s+(?:from|at)\s+the game awards\s+(?:19|20)\d{2}\s*$", re.I)
+# C265 (Vic, 12 Dec 2026): a platform channel ends its titles with the machine ("Metroid Prime 4: Beyond –
+# Launch Trailer – Nintendo Switch 2", "… | PS5 Games"), and the "2" of Switch 2 left a number behind, so
+# names_only_the_game() refused the title as "a different game". The tail is taken off before matching.
+_MACHINE = r"(?:nintendo\s+switch(?:\s*2)?|switch\s*2|ps\s*[45]|playstation\s*[45]|xbox\s+series\s+x\s*[|/]?\s*s|xbox\s+one|pc|steam)"
+PLATFORM_TAIL = re.compile(r"\s*[-–—|:]\s*" + _MACHINE + r"(?:\s*(?:[,&/|]|and)\s*" + _MACHINE + r")*(?:\s+games)?\s*$", re.I)
 # C140: a live stream's page is often created weeks before the show -- The Game Awards 2026's was
 # published on 20 Oct 2026 for a show on 10 Dec -- so the upload date would head the card with the wrong
 # day. The ceremony's own start time comes from videos.list part=liveStreamingDetails (one unit per 50
@@ -409,6 +423,7 @@ AWARDS_UPLOADS_RULE = 2      # an awards channel whose uploads were walked under
 # C212: words that number or divide a game rather than name it. A title segment whose name is only these
 # and numbers ("Chapter 5") names no game on its own; "Azurael's Circle: Chapter 5" was matched that way.
 STRUCTURE_WORDS = frozenset("chapter chapters season act acts volume vol book part episode ep pt".split())
+NAMESAKE_EARLY_DAYS = 30   # C265: a video up to this many days before a namesake's first release may be about it
 HOOK_YEARS = 3         # C212: the hook rule names a game only for a video within this many years of one of
                        # its releases. Marz's 2026 Ocarina of Time *Remake* playthrough matched the 1998
                        # game: the Remake has no English label yet, and the title never says "Remake".
@@ -636,8 +651,71 @@ def names_only_the_game(title: str, name: str, parts_allowed: bool) -> bool:
     return False
 
 
+def first_release(game: dict) -> str | None:
+    """The game's earliest release date as YYYY-MM-DD, or None when Wikidata gives none."""
+    stamps = sorted(str(r.get("time", "")).lstrip("+")[:10] for r in (game or {}).get("release_dates") or []
+                    if str(r.get("time", "")).lstrip("+")[:4].isdigit())
+    return stamps[0] if stamps else None
+
+
+def namesake_by_date(qids: set[str], published: str, details: dict | None, early_days: int = NAMESAKE_EARLY_DAYS
+                     ) -> str | None:
+    """C265 (Vic, 12 Dec 2026): two games with the same English name -- a remake that kept the original's
+    title, as The Legend of Zelda: Ocarina of Time (1998, Q213911) and its 2026 remake (Q140140365) -- are
+    told apart by the video's own date. The newest namesake already out by then (or out within
+    `early_days`, so a launch trailer or a review a few days before release counts) is the one meant.
+
+    Only true namesakes: every game must carry the same English label and a release date, otherwise None
+    and the usual rules decide. A video older than every namesake also gives None."""
+    if not details or len(qids) < 2 or not published[:10]:
+        return None
+    labels = {fold(str(((details.get(q) or {}).get("labels") or {}).get("en") or "")) for q in qids}
+    if len(labels) != 1 or "" in labels:
+        return None
+    dated = {q: first_release(details.get(q) or {}) for q in qids}
+    if any(d is None for d in dated.values()):
+        return None
+    try:
+        limit = (dt.date.fromisoformat(published[:10]) + dt.timedelta(days=early_days)).isoformat()
+    except ValueError:
+        return None
+    out = sorted((d, q) for q, d in dated.items() if d <= limit)
+    if not out:
+        return None
+    if len(out) > 1 and out[-1][0] == out[-2][0]:
+        return None                      # two namesakes out on the same day: nothing to choose by
+    return out[-1][1]
+
+
+def reset_namesake_matches(pool: dict, details: dict) -> int:
+    """C265: a video matched to the OLDER of two namesakes although the newer one was already out when the
+    video was published (IGN's 4 Nov 2026 review of the Ocarina of Time remake sat on the 1998 game) goes
+    back to waiting with its tags unread, so the next run asks its title again under namesake_by_date().
+    Only title and tag matches: a playlist or a hand verdict says which game outright. Once re-asked the
+    video holds the newer game and the condition is false, so this never loops."""
+    by_label: dict[str, list[str]] = {}
+    for qid, game in details.items():
+        label = fold(str(((game or {}).get("labels") or {}).get("en") or ""))
+        if label:
+            by_label.setdefault(label, []).append(qid)
+    namesakes = {q: qs for qs in by_label.values() if len(qs) > 1 for q in qs}
+    reset = 0
+    for entry in pool.values():
+        game = entry.get("game")
+        if entry.get("match") not in ("exact", "tags") or entry.get("assigned") or game not in namesakes:
+            continue
+        meant = namesake_by_date(set(namesakes[game]), str(entry.get("published", "")), details)
+        if meant and meant != game:
+            entry["match"] = "unsure"
+            entry.pop("game", None)
+            entry.pop("tags_checked", None)
+            reset += 1
+    return reset
+
+
 def match_game(title: str, index: dict[str, set[str]], known: set[str],
-               parts_allowed: bool = False) -> tuple[str | None, list[str], str | None]:
+               parts_allowed: bool = False, published: str = "",
+               details: dict | None = None) -> tuple[str | None, list[str], str | None]:
     """(game, candidates, why). A game only when the longest name found in the title belongs to one game
     (or to one well-known game — it has English Wikipedia page views — among lesser-known namesakes) AND
     the rest of the title only describes the video. Otherwise the games it might be are returned as
@@ -648,7 +726,9 @@ def match_game(title: str, index: dict[str, set[str]], known: set[str],
         if not games:
             continue
         famous = games & known
-        one = next(iter(games)) if len(games) == 1 else next(iter(famous)) if len(famous) == 1 else None
+        dated = namesake_by_date(games, published, details)
+        one = (next(iter(games)) if len(games) == 1 else dated if dated
+               else next(iter(famous)) if len(famous) == 1 else None)
         if one and names_only_the_game(title, candidate, parts_allowed):
             return one, [], None
         return None, sorted(famous or games, key=lambda q: int(q[1:]))[:8], (
@@ -1110,6 +1190,16 @@ def names_of_game(index: dict[str, set[str]], game: str) -> list[str]:
     return [name for name, games in index.items() if game in games]
 
 
+def tag_names_known_or_titled(title: str, game: str, index: dict[str, set[str]], known: set[str]) -> bool:
+    """C265 (Vic, 12 Dec 2026): a tag alone names a game only when the game is well known (it has English
+    Wikipedia page views). For any other game the title must name it as well, because the tags of the
+    playthrough channels are ordinary words -- "reaction", "scary game", "japanese", "multiplayer" -- and
+    each of those is also the name of some obscure game in the catalogue."""
+    if game in known:
+        return True
+    return any(title_contains_name(title, name) for name in names_of_game(index, game))
+
+
 def tag_match_allowed(title: str, game: str, index: dict[str, set[str]]) -> bool:
     """C157 / L161 (Vic, 7 Dec 2026): a tag may fill a gap the title left, but it must never reverse a
     refusal the title matcher already made.
@@ -1333,7 +1423,8 @@ def match_by_tags(pool: dict, api, index, known, games, today: str, limit: int =
             else:
                 entry.pop("candidates", None)
             game = game_from_tags(tags, squeezed, known)
-            if game in games and tag_match_allowed(title, game, index):
+            if game in games and tag_match_allowed(title, game, index) and \
+                    tag_names_known_or_titled(title, game, index, known):
                 entry.update(game=game, match="tags", tags_rule=TAGS_RULE)
                 for key in RESOLVED_KEYS:
                     entry.pop(key, None)
@@ -1448,7 +1539,7 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
             entry["show"] = show.strip()[:80]
         return entry
     owners = [channel.get("name"), channel.get("handle")]
-    title = SHOW_SUFFIX.sub("", video["title"]) if role == PLATFORM else video["title"]
+    title = PLATFORM_TAIL.sub("", SHOW_SUFFIX.sub("", video["title"])) if role == PLATFORM else video["title"]
     game, candidates, why = match_title(title, index, known, role, owners, video["published"], games)
     by_playlist = None
     if game is None and listed and listed.get(video["id"]) in games:
@@ -1487,7 +1578,7 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
     return entry
 
 
-def match_hooked(title: str, index, known, owners=()) -> str | None:
+def match_hooked(title: str, index, known, owners=(), published: str = "", details: dict | None = None) -> str | None:
     """C212 (Vic, 10 Dec 2026): playthrough channels title their parts "<hook> | <game> Part N | <channel>".
     match_game() rightly refuses the whole title (the hook is more than describing words), so AGirlAndAGame,
     Nemesis, Marz and jacksepticeye arrived only through playlists, when they had one. Here each segment is
@@ -1502,7 +1593,8 @@ def match_hooked(title: str, index, known, owners=()) -> str | None:
         return None
     found = None
     for segment in segments:
-        game, candidates, why = match_game(segment, index, known, parts_allowed=True)
+        game, candidates, why = match_game(segment, index, known, parts_allowed=True,
+                                           published=published, details=details)
         if game:
             if found is not None or not substantive_name(segment, game, index):
                 return None
@@ -1525,9 +1617,10 @@ def substantive_name(segment: str, game: str, index) -> bool:
 def match_title(title: str, index, known, role: str, owners=(), published: str = "",
                 games: dict | None = None) -> tuple[str | None, list, str | None]:
     """match_game(), then the hook rule for playthroughs it refused for extra words (C212)."""
-    game, candidates, why = match_game(title, index, known, parts_allowed=role == "playthrough")
+    game, candidates, why = match_game(title, index, known, parts_allowed=role == "playthrough",
+                                       published=published, details=games)
     if game is None and role == "playthrough" and why == EXTRA_WORDS:
-        hooked = match_hooked(title, index, known, owners)
+        hooked = match_hooked(title, index, known, owners, published, games)
         if hooked and near_a_release(hooked, published, games or {}):
             return hooked, [], None
     return game, candidates, why
@@ -1931,6 +2024,45 @@ def release_event_named(pool: dict) -> int:
     return released
 
 
+def read_assigned(path: Path | None = None) -> dict | None:
+    """The hand-assigned list, or None when the file is missing or broken (that costs only the list, L30)."""
+    path = path or ASSIGNED_FILE
+    if not path.exists():
+        return None
+    stored = read_json(path, "Video pool hand-assigned list")
+    videos = stored.get("videos") if isinstance(stored, dict) else None
+    return videos if isinstance(videos, dict) else None
+
+
+def apply_assigned(pool: dict, assigned) -> list[str]:
+    """C265: give each listed video the game Vic chose. Applied last in a run, so it beats a title, tag or
+    playlist match made earlier in the same run. An id the pool does not hold yet is counted, not an error:
+    it is applied on the run that brings it in."""
+    if not isinstance(assigned, dict):
+        return ["Warning: the hand-assigned list is not an object; nothing applied."]
+    done = waiting = bad = changed = 0
+    for video, game in sorted(assigned.items()):
+        if not (isinstance(video, str) and VIDEO_ID.match(video) and isinstance(game, str) and QID.fullmatch(game)):
+            bad += 1
+            continue
+        entry = pool.get(video)
+        if entry is None:
+            waiting += 1
+            continue
+        if entry.get("game") != game or entry.get("match") != "exact" or entry.get("assigned") != "vic":
+            changed += 1
+        entry.update(game=game, match="exact", assigned="vic")
+        for key in RESOLVED_KEYS:
+            entry.pop(key, None)
+        done += 1
+    lines = [f"Hand-assigned: {done} videos hold the game Vic gave them ({changed} changed this run)."]
+    if waiting:
+        lines.append(f"Hand-assigned: {waiting} listed videos are not in the pool yet; applied when they arrive.")
+    if bad:
+        lines.append(f"Warning: {bad} hand-assigned entries are not a video id and a Q-id; ignored.")
+    return lines
+
+
 def apply_not_a_game(pool: dict, verdicts) -> list[str]:
     """C170: mark the videos Vic has judged to name no game in this catalogue. Applied straight after
     merge() and before the checks, so the same run already stops spending time on them.
@@ -1972,7 +2104,7 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         api=None, shorts=check_shorts, names: dict | None = None,
         uploads: dict | None = None, shapes=check_shapes,
         not_a_game: list | None = None, ceremonies=date_ceremonies,
-        main_streams: list | None = None) -> tuple[dict, list[dict], list[str]]:
+        main_streams: list | None = None, assigned: dict | None = None) -> tuple[dict, list[dict], list[str]]:
     """(new pool, channels with any newly resolved id, summary lines). `playlists` = the stored playlist
     cache (updated in place); `api` = an API caller, None without a key (the playlist step is skipped);
     `names` = the stored channel-name map (updated in place, C161); `uploads` = the stored uploads-playlist
@@ -2122,6 +2254,10 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     if event_named:
         playlist_lines.append(f"Event names: {event_named} videos held for a game named after an event "
                               "(e.g. The Game Awards) went back to waiting.")
+    namesakes = reset_namesake_matches(pool, games)
+    if namesakes:
+        playlist_lines.append(f"Namesakes: {namesakes} videos matched to an older game of the same name went "
+                              "back to waiting and will be asked again by date (C265).")
     stale_tags = reset_old_tag_matches(pool)
     if stale_tags:
         playlist_lines.append(f"Tags: {stale_tags} matches made before the C157 rule were put back to "
@@ -2191,6 +2327,9 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     if cycle * SLOT_HOURS > MAX_CYCLE_HOURS:
         lines.append(f"Warning: a full round of studio channels takes {cycle * SLOT_HOURS} h "
                      f"(limit {MAX_CYCLE_HOURS} h): raise OFFICIAL_PER_RUN or narrow the channel list.")
+    # C265: last, so no step above can undo Vic's choice in this run.
+    if assigned is not None:
+        lines.extend(apply_assigned(pool, assigned))
     waiting = [pool[v] for v in fresh if v not in stored and pool.get(v, {}).get("match") == "unsure"]
     if waiting:
         # C168: the role breakdown used to be counted over ALL of `waiting` and printed after the
@@ -2282,7 +2421,8 @@ def main(argv=None) -> int:
     index = build_index(games, short_names, index_warnings)
     pool, channels, lines = run(channels, official_channels(labels, games), games, index, known,
                                 stored, now, playlists=cache, api=api, names=names, uploads=uploads,
-                                not_a_game=verdicts, main_streams=read_main_streams())
+                                not_a_game=verdicts, main_streams=read_main_streams(),
+                                assigned=read_assigned())
     # C169: say how many abbreviations are in use, and warn about every one that is not, so a typo in
     # the hand-kept file reaches the summary instead of failing quietly.
     if short_names:
