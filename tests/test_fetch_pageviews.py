@@ -44,3 +44,22 @@ class PageviewTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ShrinkGuardTests(unittest.TestCase):
+    """C265: the 6 Dec 2026 run wrote 500 games over 28,042."""
+
+    def test_a_file_of_a_fiftieth_is_refused(self):
+        self.assertIn("not written", p.shrink_refused(500, 28042))
+
+    def test_a_normal_refresh_and_a_first_run_are_written(self):
+        self.assertIsNone(p.shrink_refused(28100, 28042))
+        self.assertIsNone(p.shrink_refused(500, 0))
+
+    def test_a_limited_run_never_writes(self):
+        with mock.patch.object(sys, "argv", ["x", "--limit", "3", "--pause", "0"]), \
+                mock.patch.object(p, "our_titles", return_value={"A": "Q1", "B": "Q2", "C": "Q3"}), \
+                mock.patch.object(p, "views_for_batch", return_value={"A": 5}), \
+                mock.patch.object(p, "write") as write, mock.patch.object(p.time, "sleep"):
+            self.assertEqual(p.main(), 0)
+        write.assert_not_called()

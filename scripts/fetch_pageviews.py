@@ -144,6 +144,26 @@ def views_for_batch(titles: list[str], pause: float) -> dict[str, int]:
     return {asked: totals[final] for asked in titles if (final := final_title(asked, mapping)) in totals}
 
 
+SHRINK_GUARD = 0.5   # a full run that finds fewer than half the stored games is refused
+
+
+def stored_count(path: Path | None = None) -> int:
+    """Games in the committed file, or 0 when there is none or it cannot be read."""
+    path = path or OUT
+    try:
+        return len(json.loads(path.read_text(encoding="utf-8")).get("games") or {})
+    except (OSError, ValueError, AttributeError):
+        return 0
+
+
+def shrink_refused(found: int, stored: int) -> str | None:
+    """The reason a new file is refused, or None to write it."""
+    if stored and found < stored * SHRINK_GUARD:
+        return (f"Only {found} games have view counts against {stored} in the stored file; not written "
+                "(a lost API reply or a limited run, never a real drop). The stored file stays.")
+    return None
+
+
 def write(games: dict[str, int], today: dt.date) -> None:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     ordered = dict(sorted(games.items(), key=lambda kv: int(kv[0][1:])))
@@ -178,6 +198,16 @@ def main() -> int:
             print(f"  looked up {start} / {len(names)}", flush=True)
         time.sleep(args.pause)
     today = dt.datetime.now(dt.timezone.utc).date()
+    # C265 (12 Dec 2026): the 6 Dec run was started with a 500-article limit (L178) and wrote a file of 500
+    # games over one of 28,042, so every reader of "well known" -- the video matcher, DropSlate's Hot this
+    # month and Picks -- saw 1.8 % of the games for a week. A limited run is a test: it never writes.
+    if args.limit:
+        print(f"Limited run ({args.limit} articles): pageviews.json left as it is.")
+        return 0
+    refused = shrink_refused(len(games), stored_count())
+    if refused:
+        print(f"::error::{refused}")
+        return 1
     write(games, today)
     top = sorted(games.items(), key=lambda kv: -kv[1])[:5]
     print(f"Wrote views for {len(games)} games (last {DAYS} days, up to {today}).")
