@@ -1854,8 +1854,14 @@ def check_views(pool: dict, today: dt.date, api, limit: int = VIEWS_PER_RUN, cou
             continue
         for video in batch:
             if video in found:
-                pool[video]["views"] = found[video]
-                pool[video]["views_checked"] = today.isoformat()
+                # Vic, 12 Dec 2026 15:29–15:35 (cards): Trending ranks by views GAINED in the last 30 days, so
+                # the previous reading is kept beside the new one (one step of history, never more).
+                entry = pool[video]
+                if isinstance(entry.get("views"), int) and entry.get("views_checked"):
+                    entry["views_before"] = entry["views"]
+                    entry["views_before_checked"] = entry["views_checked"]
+                entry["views"] = found[video]
+                entry["views_checked"] = today.isoformat()
                 counted += 1
             else:
                 missing += 1
@@ -2054,7 +2060,7 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
             # C211: title_rule rides with tags_checked. Without it, a waiting video still in the feed's
             # newest 15 lost its marker every run and was asked again every 3 hours.
             kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked",
-                                        "title_rule", "feed_rule", "series_rule", "reaction_rule", "short", "short_checked", "vertical", "shape_checked", "views", "views_checked",
+                                        "title_rule", "feed_rule", "series_rule", "reaction_rule", "short", "short_checked", "vertical", "shape_checked", "views", "views_checked", "views_before", "views_before_checked",
                                         "position", "games", "held", "held_from", "held_checked")
                     if k in old}
             # C225: a show name comes from today's rule; an older entry keeps its own only if the rule gives none.
@@ -2500,9 +2506,13 @@ def date_trailers(stored: dict, trailers: list[str], today: dt.date, api, publis
         for video in batch:
             asked += 1
             if video in found:
+                previous = dates.get(video) or {}
                 dates[video] = {"published": found[video], "checked": today.isoformat()}
                 if video in TRAILER_VIEWS:
                     dates[video]["views"] = TRAILER_VIEWS.pop(video)
+                    if isinstance(previous.get("views"), int) and previous.get("checked"):
+                        dates[video]["views_before"] = previous["views"]
+                        dates[video]["views_before_checked"] = previous["checked"]
             else:
                 missing += 1
                 dates[video] = {"published": "", "checked": today.isoformat()}

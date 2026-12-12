@@ -2302,3 +2302,21 @@ class ViewCounts(unittest.TestCase):
             return {"items": [{"id": "aaaaaaaaaaa", "snippet": {"publishedAt": "2025-06-07T17:30:01Z"}, "statistics": {"viewCount": "42"}}]}
         dates, _ = f.date_trailers({}, ["aaaaaaaaaaa"], self.today, api)
         self.assertEqual(dates["aaaaaaaaaaa"], {"published": "2025-06-07T17:30:01Z", "checked": "2026-12-12", "views": 42})
+
+
+class ViewsHistory(unittest.TestCase):
+    """Trending (Vic, 12 Dec 2026): a refresh keeps the previous count so the gain over ~30 days is known."""
+
+    def test_refresh_keeps_one_previous_reading(self):
+        pool = {"aaaaaaaaaaa": {"match": "exact", "views": 100, "views_checked": "2026-11-01"}}
+        f.check_views(pool, dt.date(2026, 12, 12), object(), counts=lambda batch, api: {"aaaaaaaaaaa": 250})
+        self.assertEqual(pool["aaaaaaaaaaa"], {"match": "exact", "views": 250, "views_checked": "2026-12-12",
+                                               "views_before": 100, "views_before_checked": "2026-11-01"})
+
+    def test_trailers_keep_one_previous_reading_too(self):
+        def api(endpoint, params):
+            return {"items": [{"id": "aaaaaaaaaaa", "snippet": {"publishedAt": "2025-06-07T17:30:01Z"}, "statistics": {"viewCount": "90"}}]}
+        stored = {"aaaaaaaaaaa": {"published": "2025-06-07T17:30:01Z", "checked": "2026-11-01", "views": 40}}
+        dates, _ = f.date_trailers(stored, ["aaaaaaaaaaa"], dt.date(2026, 12, 12), api)
+        self.assertEqual(dates["aaaaaaaaaaa"]["views_before"], 40)
+        self.assertEqual(dates["aaaaaaaaaaa"]["views"], 90)
