@@ -1811,6 +1811,63 @@ def check_shapes(pool: dict, today: dt.date, api, limit: int = SHAPES_PER_RUN,
     return lines
 
 
+# C258 (Vic, 12 Dec 2026, card: "Fetch view counts"): DropSlate's Videos sections sort by Most viewed, so every
+# video DropSlate may show carries YouTube's own view count. videos.list part=statistics, 50 ids for one quota
+# unit. The YouTube API Services terms let a statistic be kept for 30 days, so every count is asked again
+# after VIEWS_REFRESH_DAYS. Never-asked videos first, newest first (a new trailer gets its count the same
+# day), then the oldest counts. A failed call leaves the rest for the next run (L30); a video YouTube does
+# not return keeps the count it had until the playable check says it is gone.
+VIEWS_BATCH = 50
+VIEWS_PER_RUN = 2_000           # 40 units a run; ~15,500 shown videos counted in a day, ~10 units a day after
+VIEWS_REFRESH_DAYS = 30
+SHOWN = STRONG + ("news", AWARDS, SHOWCASE, "show_reaction")
+
+
+def view_counts(videos: list[str], api) -> dict[str, int]:
+    """{video: view count} from one videos.list call of up to VIEWS_BATCH ids, one quota unit."""
+    data = api("videos", {"part": "statistics", "id": ",".join(videos[:VIEWS_BATCH])})
+    found = {}
+    for item in data.get("items") or []:
+        video, count = item.get("id"), (item.get("statistics") or {}).get("viewCount")
+        if isinstance(video, str) and VIDEO_ID.match(video) and isinstance(count, str) and count.isdigit():
+            found[video] = int(count)
+    return found
+
+
+def check_views(pool: dict, today: dt.date, api, limit: int = VIEWS_PER_RUN, counts=view_counts) -> list[str]:
+    if api is None:
+        return ["Views: not counted (no YOUTUBE_API_KEY); videos keep the counts they had."]
+    cutoff = (today - dt.timedelta(days=VIEWS_REFRESH_DAYS)).isoformat()
+    shown = [v for v, e in pool.items() if e.get("match") in SHOWN]
+    never = sorted((v for v in shown if "views_checked" not in pool[v]),
+                   key=lambda v: (pool[v].get("published") or pool[v].get("first_seen") or "", v), reverse=True)
+    stale = sorted((v for v in shown if str(pool[v].get("views_checked", "9999")) <= cutoff),
+                   key=lambda v: (pool[v]["views_checked"], v))
+    due = (never + stale)[:limit]
+    counted = failed = missing = 0
+    for start in range(0, len(due), VIEWS_BATCH):
+        batch = due[start:start + VIEWS_BATCH]
+        try:
+            found = counts(batch, api)
+        except Transient:
+            failed += len(batch)
+            continue
+        for video in batch:
+            if video in found:
+                pool[video]["views"] = found[video]
+                pool[video]["views_checked"] = today.isoformat()
+                counted += 1
+            else:
+                missing += 1
+    left = len(never) + len(stale) - counted - failed - missing
+    lines = [f"Views: {counted} counted ({len(never)} never counted, {len(stale)} older than {VIEWS_REFRESH_DAYS} days before this run)."]
+    if left > 0:
+        lines.append(f"Views: {left} wait for the next run.")
+    if failed:
+        lines.append(f"Warning: {failed} view counts got no answer from YouTube; they are asked again next run.")
+    return lines
+
+
 def ceremony_starts(videos: list[str], api) -> dict[str, tuple[str, str]]:
     """{video: (start time, "actual" | "scheduled" | "upload")} from one videos.list call of up to
     CEREMONY_BATCH ids, one quota unit. A video that was never a live stream answers with no
@@ -1997,7 +2054,7 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
             # C211: title_rule rides with tags_checked. Without it, a waiting video still in the feed's
             # newest 15 lost its marker every run and was asked again every 3 hours.
             kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked",
-                                        "title_rule", "feed_rule", "series_rule", "reaction_rule", "short", "short_checked", "vertical", "shape_checked",
+                                        "title_rule", "feed_rule", "series_rule", "reaction_rule", "short", "short_checked", "vertical", "shape_checked", "views", "views_checked",
                                         "position", "games", "held", "held_from", "held_checked")
                     if k in old}
             # C225: a show name comes from today's rule; an older entry keeps its own only if the rule gives none.
@@ -2107,7 +2164,7 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         api=None, shorts=check_shorts, names: dict | None = None,
         uploads: dict | None = None, shapes=check_shapes,
         not_a_game: list | None = None, ceremonies=date_ceremonies,
-        main_streams: list | None = None, assigned: dict | None = None) -> tuple[dict, list[dict], list[str]]:
+        main_streams: list | None = None, assigned: dict | None = None, views=check_views) -> tuple[dict, list[dict], list[str]]:
     """(new pool, channels with any newly resolved id, summary lines). `playlists` = the stored playlist
     cache (updated in place); `api` = an API caller, None without a key (the playlist step is skipped);
     `names` = the stored channel-name map (updated in place, C161); `uploads` = the stored uploads-playlist
@@ -2291,6 +2348,8 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     # C175: and mark vertical videos, which the Shorts flag alone never caught. Through the same
     # counter as every other API call, so its units show up in the run's quota line.
     lines.extend(shapes(pool, now.date(), counted) if shapes else [])
+    # C258: view counts for Most viewed, through the same counter so the quota line includes them.
+    lines.extend(views(pool, now.date(), counted) if views else [])
     new = [v for v in fresh if v not in stored]
     exact = sum(1 for v in new if pool.get(v, {}).get("match") in STRONG)
     # C168: "everything not matched" is not "waiting for Vic" — a news round-up is kept deliberately
@@ -2379,6 +2438,7 @@ TRAILER_DATES = FOLDER / "trailer-dates.json"
 TRAILER_BATCH = 50              # ids per videos.list call, the API's maximum and one quota unit
 TRAILERS_PER_RUN = 600          # 12 units a run: the first ~1,050 are dated in two runs
 TRAILER_RECHECK_DAYS = 30       # every stored answer is asked again after this many days (API terms)
+TRAILER_VIEWS: dict[str, int] = {}   # C258: view counts read in the same call (part=statistics costs nothing more)
 
 
 def wikidata_trailers(games: dict) -> list[str]:
@@ -2395,7 +2455,7 @@ def wikidata_trailers(games: dict) -> list[str]:
 def trailer_published(videos: list[str], api) -> dict[str, str]:
     """{video: publish time "YYYY-MM-DDTHH:MM:SSZ"} from one videos.list call of up to TRAILER_BATCH ids,
     one quota unit. An id the API does not return has no entry."""
-    data = api("videos", {"part": "snippet", "id": ",".join(videos[:TRAILER_BATCH])})
+    data = api("videos", {"part": "snippet,statistics", "id": ",".join(videos[:TRAILER_BATCH])})
     found = {}
     for item in data.get("items") or []:
         video = item.get("id")
@@ -2403,6 +2463,9 @@ def trailer_published(videos: list[str], api) -> dict[str, str]:
         if (isinstance(video, str) and VIDEO_ID.match(video) and isinstance(when, str)
                 and re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}", when)):
             found[video] = when[:19] + "Z"
+            count = (item.get("statistics") or {}).get("viewCount")
+            if isinstance(count, str) and count.isdigit():
+                TRAILER_VIEWS[video] = int(count)
     return found
 
 
@@ -2438,6 +2501,8 @@ def date_trailers(stored: dict, trailers: list[str], today: dt.date, api, publis
             asked += 1
             if video in found:
                 dates[video] = {"published": found[video], "checked": today.isoformat()}
+                if video in TRAILER_VIEWS:
+                    dates[video]["views"] = TRAILER_VIEWS.pop(video)
             else:
                 missing += 1
                 dates[video] = {"published": "", "checked": today.isoformat()}

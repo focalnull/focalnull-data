@@ -2205,7 +2205,7 @@ class TrailerDates(unittest.TestCase):
             return {"items": [{"id": "aaaaaaaaaaa", "snippet": {"publishedAt": "2025-06-07T17:30:01Z", "title": "x"}},
                               {"id": "bbbbbbbbbbb", "snippet": {"publishedAt": "soon"}}, {"id": "nope"}]}
         self.assertEqual(f.trailer_published(["aaaaaaaaaaa", "bbbbbbbbbbb"], api), {"aaaaaaaaaaa": "2025-06-07T17:30:01Z"})
-        self.assertEqual(calls, [("videos", {"part": "snippet", "id": "aaaaaaaaaaa,bbbbbbbbbbb"})])
+        self.assertEqual(calls, [("videos", {"part": "snippet,statistics", "id": "aaaaaaaaaaa,bbbbbbbbbbb"})])
 
     def test_dates_new_ids_marks_missing_and_never_stores_titles(self):
         def published(batch, api):
@@ -2245,3 +2245,60 @@ class TrailerDates(unittest.TestCase):
         dates, lines = f.date_trailers({}, ids, self.today, None)
         self.assertEqual(dates, {})
         self.assertIn("wait for a run with YOUTUBE_API_KEY", lines[0])
+
+
+
+class ViewCounts(unittest.TestCase):
+    """C258 (Vic, 12 Dec 2026, card): YouTube's own view count on every video DropSlate may show, for Most viewed."""
+
+    today = dt.date(2026, 12, 12)
+
+    def test_counts_are_read_from_statistics(self):
+        def api(endpoint, params):
+            self.assertEqual(params["part"], "statistics")
+            return {"items": [{"id": "aaaaaaaaaaa", "statistics": {"viewCount": "1234"}},
+                              {"id": "bbbbbbbbbbb", "statistics": {}}, {"id": "bad", "statistics": {"viewCount": "5"}}]}
+        self.assertEqual(f.view_counts(["aaaaaaaaaaa", "bbbbbbbbbbb"], api), {"aaaaaaaaaaa": 1234})
+
+    def test_never_counted_newest_first_then_older_than_30_days_and_never_unsure(self):
+        pool = {
+            "aaaaaaaaaaa": {"match": "exact", "published": "2026-12-01"},
+            "bbbbbbbbbbb": {"match": "exact", "published": "2026-12-10"},
+            "ccccccccccc": {"match": "playlist", "views": 9, "views_checked": "2026-11-01"},
+            "ddddddddddd": {"match": "exact", "views": 9, "views_checked": "2026-12-01"},
+            "eeeeeeeeeee": {"match": "unsure"},
+            "fffffffffff": {"match": "news", "published": "2026-12-05"},
+        }
+        asked = []
+
+        def counts(batch, api):
+            asked.extend(batch)
+            return {v: 100 for v in batch}
+        lines = f.check_views(pool, self.today, object(), counts=counts)
+        self.assertEqual(asked, ["bbbbbbbbbbb", "fffffffffff", "aaaaaaaaaaa", "ccccccccccc"])
+        self.assertEqual(pool["ccccccccccc"]["views"], 100)
+        self.assertEqual(pool["ddddddddddd"]["views"], 9, "a count under 30 days old is kept")
+        self.assertNotIn("views", pool["eeeeeeeeeee"])
+        self.assertIn("Views: 4 counted", lines[0])
+
+    def test_no_key_and_failures_never_stop_the_run(self):
+        pool = {"aaaaaaaaaaa": {"match": "exact"}}
+        self.assertIn("no YOUTUBE_API_KEY", f.check_views(pool, self.today, None)[0])
+
+        def broken(batch, api):
+            raise f.Transient("503")
+        lines = f.check_views(pool, self.today, object(), counts=broken)
+        self.assertTrue(any(line.startswith("Warning: 1 view counts") for line in lines))
+        self.assertNotIn("views", pool["aaaaaaaaaaa"])
+
+    def test_merge_carries_the_count(self):
+        stored = {"aaaaaaaaaaa": {"match": "exact", "game": "Q1", "views": 7, "views_checked": "2026-12-01", "first_seen": "2026-12-01"}}
+        fresh = {"aaaaaaaaaaa": {"match": "exact", "game": "Q1", "first_seen": "2026-12-12"}}
+        merged = f.merge(stored, fresh, self.today)
+        self.assertEqual((merged["aaaaaaaaaaa"]["views"], merged["aaaaaaaaaaa"]["views_checked"]), (7, "2026-12-01"))
+
+    def test_a_trailer_date_call_also_stores_its_views(self):
+        def api(endpoint, params):
+            return {"items": [{"id": "aaaaaaaaaaa", "snippet": {"publishedAt": "2025-06-07T17:30:01Z"}, "statistics": {"viewCount": "42"}}]}
+        dates, _ = f.date_trailers({}, ["aaaaaaaaaaa"], self.today, api)
+        self.assertEqual(dates["aaaaaaaaaaa"], {"published": "2025-06-07T17:30:01Z", "checked": "2026-12-12", "views": 42})
