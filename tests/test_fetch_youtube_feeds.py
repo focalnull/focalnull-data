@@ -2204,12 +2204,12 @@ class TrailerDates(unittest.TestCase):
             calls.append((endpoint, params))
             return {"items": [{"id": "aaaaaaaaaaa", "snippet": {"publishedAt": "2025-06-07T17:30:01Z", "title": "x"}},
                               {"id": "bbbbbbbbbbb", "snippet": {"publishedAt": "soon"}}, {"id": "nope"}]}
-        self.assertEqual(f.trailer_published(["aaaaaaaaaaa", "bbbbbbbbbbb"], api), {"aaaaaaaaaaa": "2025-06-07T17:30:01Z"})
+        self.assertEqual(f.trailer_published(["aaaaaaaaaaa", "bbbbbbbbbbb"], api), ({"aaaaaaaaaaa": "2025-06-07T17:30:01Z"}, {}))
         self.assertEqual(calls, [("videos", {"part": "snippet,statistics", "id": "aaaaaaaaaaa,bbbbbbbbbbb"})])
 
     def test_dates_new_ids_marks_missing_and_never_stores_titles(self):
         def published(batch, api):
-            return {v: "2024-01-02T03:04:05Z" for v in batch if v != "ccccccccccc"}
+            return {v: "2024-01-02T03:04:05Z" for v in batch if v != "ccccccccccc"}, {}
         dates, lines = f.date_trailers({}, ["aaaaaaaaaaa", "ccccccccccc"], self.today, object(), published=published)
         self.assertEqual(dates, {"aaaaaaaaaaa": {"published": "2024-01-02T03:04:05Z", "checked": "2026-12-12"},
                                  "ccccccccccc": {"published": "", "checked": "2026-12-12"}})
@@ -2220,7 +2220,7 @@ class TrailerDates(unittest.TestCase):
 
         def published(batch, api):
             asked.extend(batch)
-            return {}
+            return {}, {}
         stored = {"aaaaaaaaaaa": {"published": "2024-01-02T03:04:05Z", "checked": "2026-12-01"},
                   "bbbbbbbbbbb": {"published": "", "checked": "2026-12-01"},
                   "ccccccccccc": {"published": "", "checked": "2026-11-01"},
@@ -2301,22 +2301,73 @@ class ViewCounts(unittest.TestCase):
         def api(endpoint, params):
             return {"items": [{"id": "aaaaaaaaaaa", "snippet": {"publishedAt": "2025-06-07T17:30:01Z"}, "statistics": {"viewCount": "42"}}]}
         dates, _ = f.date_trailers({}, ["aaaaaaaaaaa"], self.today, api)
-        self.assertEqual(dates["aaaaaaaaaaa"], {"published": "2025-06-07T17:30:01Z", "checked": "2026-12-12", "views": 42})
+        self.assertEqual(dates["aaaaaaaaaaa"], {"published": "2025-06-07T17:30:01Z", "checked": "2026-12-12",
+                                               "views": 42, "views_checked": "2026-12-12"})
+
+
+class ViewRetention(unittest.TestCase):
+    today = dt.date(2026, 12, 12)
+    video = "aaaaaaaaaaa"
+
+    def test_pool_expires_each_reading_even_when_no_statistic_is_available(self):
+        def broken(batch, api):
+            raise f.Transient("503")
+
+        for api, counts, limit in ((None, None, 1), (object(), broken, 1),
+                                   (object(), lambda batch, api: {}, 1), (object(), None, 0)):
+            with self.subTest(api=api, counts=counts, limit=limit):
+                pool = {
+                    self.video: {"match": "exact", "views": 9, "views_checked": "2026-11-11",
+                                 "views_before": 0, "views_before_checked": "2026-11-12"},
+                    "bbbbbbbbbbb": {"match": "unsure", "views": 5, "views_checked": "2026-11-12",
+                                    "views_before": 2, "views_before_checked": "2026-11-31"},
+                    "ccccccccccc": {"match": "unsure", "views": 1},
+                }
+                f.check_views(pool, self.today, api, limit=limit, counts=counts)
+                self.assertEqual(pool, {
+                    self.video: {"match": "exact", "views_before": 0, "views_before_checked": "2026-11-12"},
+                    "bbbbbbbbbbb": {"match": "unsure", "views": 5, "views_checked": "2026-11-12"},
+                    "ccccccccccc": {"match": "unsure"},
+                })
+
+    def test_refresh_does_not_promote_expired_pool_or_undated_trailer_readings(self):
+        pool = {self.video: {"match": "exact", "views": 3, "views_checked": "2026-11-11"}}
+        f.check_views(pool, self.today, object(), counts=lambda batch, api: {self.video: 5})
+        self.assertEqual(pool[self.video], {"match": "exact", "views": 5, "views_checked": "2026-12-12"})
+
+        stored = {self.video: {"published": "old date", "checked": "2026-11-12", "views": 3}}
+        dates, _ = f.date_trailers(stored, [self.video], self.today, object(),
+                                   published=lambda batch, api: ({self.video: "new date"}, {self.video: 5}))
+        self.assertEqual(dates[self.video], {"published": "new date", "checked": "2026-12-12",
+                                             "views": 5, "views_checked": "2026-12-12"})
+
+    def test_trailer_date_refresh_without_statistics_keeps_original_reading_date(self):
+        stored = {self.video: {"published": "old date", "checked": "2026-11-01",
+                               "views": 9, "views_checked": "2026-11-12",
+                               "views_before": 7, "views_before_checked": "2026-11-11"}}
+        dates, _ = f.date_trailers(stored, [self.video], self.today, object(),
+                                   published=lambda batch, api: ({self.video: "new date"}, {}))
+        self.assertEqual(dates[self.video], {"published": "new date", "checked": "2026-12-12",
+                                             "views": 9, "views_checked": "2026-11-12"})
+        for api, limit in ((None, 1), (object(), 0)):
+            expired, _ = f.date_trailers(dates, [self.video], self.today + dt.timedelta(days=1), api, limit=limit)
+            self.assertEqual(expired[self.video], {"published": "new date", "checked": "2026-12-12"})
 
 
 class ViewsHistory(unittest.TestCase):
     """Trending (Vic, 12 Dec 2026): a refresh keeps the previous count so the gain over ~30 days is known."""
 
     def test_refresh_keeps_one_previous_reading(self):
-        pool = {"aaaaaaaaaaa": {"match": "exact", "views": 100, "views_checked": "2026-11-01"}}
+        pool = {"aaaaaaaaaaa": {"match": "exact", "views": 100, "views_checked": "2026-11-12"}}
         f.check_views(pool, dt.date(2026, 12, 12), object(), counts=lambda batch, api: {"aaaaaaaaaaa": 250})
         self.assertEqual(pool["aaaaaaaaaaa"], {"match": "exact", "views": 250, "views_checked": "2026-12-12",
-                                               "views_before": 100, "views_before_checked": "2026-11-01"})
+                                               "views_before": 100, "views_before_checked": "2026-11-12"})
 
     def test_trailers_keep_one_previous_reading_too(self):
         def api(endpoint, params):
             return {"items": [{"id": "aaaaaaaaaaa", "snippet": {"publishedAt": "2025-06-07T17:30:01Z"}, "statistics": {"viewCount": "90"}}]}
-        stored = {"aaaaaaaaaaa": {"published": "2025-06-07T17:30:01Z", "checked": "2026-11-01", "views": 40}}
+        stored = {"aaaaaaaaaaa": {"published": "2025-06-07T17:30:01Z", "checked": "2026-11-01", "views": 40, "views_checked": "2026-11-12"}}
         dates, _ = f.date_trailers(stored, ["aaaaaaaaaaa"], dt.date(2026, 12, 12), api)
         self.assertEqual(dates["aaaaaaaaaaa"]["views_before"], 40)
+        self.assertEqual(dates["aaaaaaaaaaa"]["views_before_checked"], "2026-11-12")
         self.assertEqual(dates["aaaaaaaaaaa"]["views"], 90)
