@@ -1811,6 +1811,94 @@ def check_shapes(pool: dict, today: dt.date, api, limit: int = SHAPES_PER_RUN,
     return lines
 
 
+# C258 (Vic, 12 Dec 2026, card: "Fetch view counts"): DropSlate's Videos sections sort by Most viewed, so every
+# video DropSlate may show carries YouTube's own view count. videos.list part=statistics, 50 ids for one quota
+# unit. The YouTube API Services terms let a statistic be kept for 30 days, so every count is asked again
+# after VIEWS_REFRESH_DAYS. Never-asked videos first, newest first (a new trailer gets its count the same
+# day), then the oldest counts. Missing or failed refreshes keep readings only within the retention window.
+VIEWS_BATCH = 50
+VIEWS_PER_RUN = 2_000           # 40 units a run; ~15,500 shown videos counted in a day, ~10 units a day after
+VIEWS_REFRESH_DAYS = 30
+SHOWN = STRONG + ("news", AWARDS, SHOWCASE, "show_reaction")
+
+
+def view_counts(videos: list[str], api) -> dict[str, int]:
+    """{video: view count} from one videos.list call of up to VIEWS_BATCH ids, one quota unit."""
+    data = api("videos", {"part": "statistics", "id": ",".join(videos[:VIEWS_BATCH])})
+    found = {}
+    for item in data.get("items") or []:
+        video, count = item.get("id"), (item.get("statistics") or {}).get("viewCount")
+        if isinstance(video, str) and VIDEO_ID.match(video) and isinstance(count, str) and count.isdigit():
+            found[video] = int(count)
+    return found
+
+
+def view_reading_date(value) -> dt.date | None:
+    if isinstance(value, str) and re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", value):
+        try:
+            return dt.date.fromisoformat(value)
+        except ValueError:
+            pass
+    return None
+
+
+def expire_views(videos: dict, today: dt.date) -> None:
+    """Expire each count using its own reading date, including counts with no usable date."""
+    cutoff = today - dt.timedelta(days=VIEWS_REFRESH_DAYS)
+    for entry in videos.values():
+        if not isinstance(entry, dict):
+            continue
+        for count, checked in (("views", "views_checked"), ("views_before", "views_before_checked")):
+            reading = view_reading_date(entry.get(checked))
+            if type(entry.get(count)) is not int or reading is None or not cutoff <= reading <= today:
+                entry.pop(count, None)
+                entry.pop(checked, None)
+
+
+def record_views(entry: dict, count: int, today: dt.date) -> None:
+    if "views" in entry:
+        entry["views_before"] = entry["views"]
+        entry["views_before_checked"] = entry["views_checked"]
+    entry["views"] = count
+    entry["views_checked"] = today.isoformat()
+
+
+def check_views(pool: dict, today: dt.date, api, limit: int = VIEWS_PER_RUN, counts=view_counts) -> list[str]:
+    if api is None:
+        expire_views(pool, today)
+        return ["Views: not counted (no YOUTUBE_API_KEY)."]
+    cutoff = today - dt.timedelta(days=VIEWS_REFRESH_DAYS)
+    readings = {v: view_reading_date(e.get("views_checked")) if type(e.get("views")) is int else None
+                for v, e in pool.items() if e.get("match") in SHOWN}
+    never = sorted((v for v, reading in readings.items() if reading is None or reading > today),
+                   key=lambda v: (pool[v].get("published") or pool[v].get("first_seen") or "", v), reverse=True)
+    stale = sorted((v for v, reading in readings.items() if reading is not None and reading <= cutoff),
+                   key=lambda v: (readings[v], v))
+    due = (never + stale)[:limit]
+    expire_views(pool, today)
+    counted = failed = missing = 0
+    for start in range(0, len(due), VIEWS_BATCH):
+        batch = due[start:start + VIEWS_BATCH]
+        try:
+            found = counts(batch, api)
+        except Transient:
+            failed += len(batch)
+            continue
+        for video in batch:
+            if video in found:
+                record_views(pool[video], found[video], today)
+                counted += 1
+            else:
+                missing += 1
+    left = len(never) + len(stale) - counted - failed - missing
+    lines = [f"Views: {counted} counted ({len(never)} never counted, {len(stale)} older than {VIEWS_REFRESH_DAYS} days before this run)."]
+    if left > 0:
+        lines.append(f"Views: {left} wait for the next run.")
+    if failed:
+        lines.append(f"Warning: {failed} view counts got no answer from YouTube; they are asked again next run.")
+    return lines
+
+
 def ceremony_starts(videos: list[str], api) -> dict[str, tuple[str, str]]:
     """{video: (start time, "actual" | "scheduled" | "upload")} from one videos.list call of up to
     CEREMONY_BATCH ids, one quota unit. A video that was never a live stream answers with no
@@ -1988,7 +2076,7 @@ def apply_main_streams(pool: dict, rows: list[dict], today: str) -> list[str]:
 def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
     """Stored pool + this run's entries. An entry keeps its first_seen; an exact match is never replaced
     by a weaker one; unsure entries nobody matched leave after UNSURE_DAYS."""
-    pool = dict(stored)
+    pool = {video: dict(entry) for video, entry in stored.items()}
     for video, entry in fresh.items():
         old = pool.get(video)
         if old:
@@ -1997,7 +2085,7 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
             # C211: title_rule rides with tags_checked. Without it, a waiting video still in the feed's
             # newest 15 lost its marker every run and was asked again every 3 hours.
             kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked",
-                                        "title_rule", "feed_rule", "series_rule", "reaction_rule", "short", "short_checked", "vertical", "shape_checked",
+                                        "title_rule", "feed_rule", "series_rule", "reaction_rule", "short", "short_checked", "vertical", "shape_checked", "views", "views_checked", "views_before", "views_before_checked",
                                         "position", "games", "held", "held_from", "held_checked")
                     if k in old}
             # C225: a show name comes from today's rule; an older entry keeps its own only if the rule gives none.
@@ -2107,7 +2195,7 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         api=None, shorts=check_shorts, names: dict | None = None,
         uploads: dict | None = None, shapes=check_shapes,
         not_a_game: list | None = None, ceremonies=date_ceremonies,
-        main_streams: list | None = None, assigned: dict | None = None) -> tuple[dict, list[dict], list[str]]:
+        main_streams: list | None = None, assigned: dict | None = None, views=check_views) -> tuple[dict, list[dict], list[str]]:
     """(new pool, channels with any newly resolved id, summary lines). `playlists` = the stored playlist
     cache (updated in place); `api` = an API caller, None without a key (the playlist step is skipped);
     `names` = the stored channel-name map (updated in place, C161); `uploads` = the stored uploads-playlist
@@ -2291,6 +2379,8 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     # C175: and mark vertical videos, which the Shorts flag alone never caught. Through the same
     # counter as every other API call, so its units show up in the run's quota line.
     lines.extend(shapes(pool, now.date(), counted) if shapes else [])
+    # C258: view counts for Most viewed, through the same counter so the quota line includes them.
+    lines.extend(views(pool, now.date(), counted) if views else [])
     new = [v for v in fresh if v not in stored]
     exact = sum(1 for v in new if pool.get(v, {}).get("match") in STRONG)
     # C168: "everything not matched" is not "waiting for Vic" — a news round-up is kept deliberately
@@ -2392,18 +2482,21 @@ def wikidata_trailers(games: dict) -> list[str]:
     return sorted(found)
 
 
-def trailer_published(videos: list[str], api) -> dict[str, str]:
-    """{video: publish time "YYYY-MM-DDTHH:MM:SSZ"} from one videos.list call of up to TRAILER_BATCH ids,
-    one quota unit. An id the API does not return has no entry."""
-    data = api("videos", {"part": "snippet", "id": ",".join(videos[:TRAILER_BATCH])})
-    found = {}
+def trailer_published(videos: list[str], api) -> tuple[dict[str, str], dict[str, int]]:
+    """Publish times and view counts from one videos.list call of up to TRAILER_BATCH ids."""
+    data = api("videos", {"part": "snippet,statistics", "id": ",".join(videos[:TRAILER_BATCH])})
+    published, counts = {}, {}
     for item in data.get("items") or []:
         video = item.get("id")
+        if not isinstance(video, str) or not VIDEO_ID.match(video):
+            continue
         when = (item.get("snippet") or {}).get("publishedAt")
-        if (isinstance(video, str) and VIDEO_ID.match(video) and isinstance(when, str)
-                and re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}", when)):
-            found[video] = when[:19] + "Z"
-    return found
+        if isinstance(when, str) and re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}", when):
+            published[video] = when[:19] + "Z"
+        count = (item.get("statistics") or {}).get("viewCount")
+        if isinstance(count, str) and count.isdigit():
+            counts[video] = int(count)
+    return published, counts
 
 
 def date_trailers(stored: dict, trailers: list[str], today: dt.date, api, published=trailer_published,
@@ -2414,6 +2507,7 @@ def date_trailers(stored: dict, trailers: list[str], today: dt.date, api, publis
     today's trailers. Never stops the run (L30)."""
     wanted = set(trailers)
     dates = {v: dict(e) for v, e in stored.items() if v in wanted and isinstance(e, dict)}
+    expire_views(dates, today)
     dropped = sum(1 for v in stored if v not in wanted)
     cutoff = (today - dt.timedelta(days=TRAILER_RECHECK_DAYS)).isoformat()
     never = [v for v in trailers if v not in dates]
@@ -2430,17 +2524,18 @@ def date_trailers(stored: dict, trailers: list[str], today: dt.date, api, publis
     for start in range(0, len(due), TRAILER_BATCH):
         batch = due[start:start + TRAILER_BATCH]
         try:
-            found = published(batch, api)
+            found, counts = published(batch, api)
         except Transient:
             failed += len(batch)
             continue
         for video in batch:
             asked += 1
-            if video in found:
-                dates[video] = {"published": found[video], "checked": today.isoformat()}
-            else:
+            entry = dates.setdefault(video, {})
+            entry.update(published=found.get(video, ""), checked=today.isoformat())
+            if video in counts:
+                record_views(entry, counts[video], today)
+            if video not in found:
                 missing += 1
-                dates[video] = {"published": "", "checked": today.isoformat()}
     dated = sum(1 for e in dates.values() if e.get("published"))
     left = len(never) + len(again) - asked - failed
     lines = [f"Trailer dates: {asked} asked, {asked - missing} dated, {missing} not on YouTube. {dated} of "
@@ -2521,8 +2616,10 @@ def main(argv=None) -> int:
     try:
         trailer_dates, trailer_lines = date_trailers(trailer_map, wikidata_trailers(games), now.date(), api)
     except Exception as error:   # a side report never blocks the pool (L30)
-        trailer_dates, trailer_lines = trailer_map, [f"Warning: trailer dates not read ({type(error).__name__}); "
-                                                     "the stored file is kept."]
+        trailer_dates = {v: dict(e) if isinstance(e, dict) else e for v, e in trailer_map.items()}
+        trailer_lines = [f"Warning: trailer dates not read ({type(error).__name__}); stored dates are kept."]
+    expire_views(pool, now.date())
+    expire_views(trailer_dates, now.date())
     lines.extend(trailer_lines)
     # C169: say how many abbreviations are in use, and warn about every one that is not, so a typo in
     # the hand-kept file reaches the summary instead of failing quietly.
