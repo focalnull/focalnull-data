@@ -900,7 +900,8 @@ class MultiRoleChannel(unittest.TestCase):
         for channel in f.read_channels():
             # C226: The Game Awards' channel also streams Summer Game Fest, so it carries rules too.
             # C267: Mystic drops his LTPS podcast with an exclude.
-            if channel.get("handle") in ("hollowpoiint", "nemesislacroix", "thegameawards", "MysticRyan"):
+            # C276: ACG keeps reviews, reactions and discussions.
+            if channel.get("handle") in ("hollowpoiint", "nemesislacroix", "thegameawards", "MysticRyan", "acgreviews"):
                 continue
             self.assertIsNone(channel["compiled_rules"], channel["name"])
             self.assertIsNone(channel["exclude"], channel["name"])
@@ -2070,6 +2071,48 @@ class Reactions(unittest.TestCase):
         self.assertIn("3 were reactions", lines[0])
         self.assertEqual(f.recheck_reactions(pool, api), [], "each video is asked once")
         self.assertEqual(len(calls), 1)
+
+    def test_a_reveal_watched_on_a_lets_play_channel_is_a_reaction(self):
+        """C276 (Vic, 14 Dec 2026): Hollow's "God of War Laufey NEW GAMEPLAY.." was published as a playthrough."""
+        for title in ("Hades II NEW GAMEPLAY..", "Hades II Story Trailer", "Hades II gameplay reveal breakdown",
+                      "HADES II ANNOUNCED!!", "Hades II teaser"):
+            self.assertEqual(self.sort(title)["kind"], "reaction", title)
+        # A let's-play marker always means the channel is playing it, whatever else the title says.
+        for title in ("Hades II Gameplay Walkthrough Part 1", "Hades II - NEW GAMEPLAY - Episode 3",
+                      "Hades II blind playthrough day 2", "Hades II #4 the trailer park", "Let's Play Hades II"):
+            self.assertEqual(self.sort(title)["kind"], "playthrough", title)
+        self.assertTrue(f.is_reaction_title("🔴 Hades II trailer"))
+        self.assertFalse(f.is_reaction_title("Hades II Part 2"))
+
+    def test_a_discussion_channel_with_reactions_splits_reviews_reactions_and_talk(self):
+        """C276: ACG (reviews -> reviews, reactions and discussions) through `rules` + `"reactions": true`."""
+        rows = [{"handle": "acgreviews", "id": GAB, "name": "ACG", "role": "reviewer", "reactions": True,
+                 "rules": [{"role": "reviewer", "title_pattern": "\\breview\\b"}, {"role": "discussion"}]}]
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "channels.json"
+            path.write_text(json.dumps({"format": 1, "channels": rows}), encoding="utf-8")
+            channel = f.read_channels(path)[0]
+        def kind(title):
+            entry = f.sort_video({"id": "acg00000001", "title": title, "published": "2026-12-11"},
+                                 channel, INDEX, KNOWN, GAMES, "2026-12-11")
+            return entry and entry["kind"]
+        self.assertEqual(kind("Hades II - Review"), "review")
+        self.assertEqual(kind("Hades II Trailer Reaction"), "reaction")
+        self.assertEqual(kind("Hades II - Should you buy it?"), "discussion")
+        self.assertIsNone(kind("Hades II - year in review"), "NOT_A_REVIEW still applies")
+
+    def test_a_widened_channel_walks_its_uploads_again_once(self):
+        state = {GAB: {"checked": "2026-12-09", "cursor": "", "done": True, "rounds": 5}}
+        channels = [{"id": GAB, "role": "reviewer", "name": "ACG", "rewalk": 1}]
+        pages = []
+        def api(path, params):
+            pages.append(params.get("pageToken"))
+            return {"items": [], "nextPageToken": None}
+        f.refresh_uploads(state, channels, api, INDEX, KNOWN, GAMES, "2026-12-14")
+        self.assertEqual(len(pages), 1, "walked again from the newest")
+        self.assertEqual((state[GAB]["rewalk"], state[GAB]["done"]), (1, True))
+        f.refresh_uploads(state, channels, api, INDEX, KNOWN, GAMES, "2026-12-15")
+        self.assertEqual(len(pages), 1, "and only once")
 
     def test_the_marker_survives_a_merge(self):
         stored = {"react000001": {"kind": "playthrough", "match": "exact", "game": "Q2",
