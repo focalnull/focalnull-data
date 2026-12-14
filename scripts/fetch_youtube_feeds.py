@@ -232,8 +232,27 @@ SHOWS = (AWARDS, SHOWCASE)   # kept for good and dated by the show's own day
 # by name (our own words, from SHOW_REACTIONS). Shorts are left out downstream like every other Short.
 # focalnull-web learned both kinds in web #427; merging that first avoids one night of "an unwanted kind" warnings.
 REACTION = re.compile(r"\breact(?:s|ed|ing|ion|ions)?\b", re.I)
+# C276 (Vic, 14 Dec 2026): Hollow's "God of War Laufey NEW GAMEPLAY.." is him watching and breaking down the
+# reveal, not playing it, and it was published as a playthrough because the title has no "react". On a reacting
+# channel a title that names a reveal (trailer, new gameplay, gameplay reveal, breakdown, announcement) is a
+# reaction too -- unless it carries a let's-play marker (part / episode / #N / day N / walkthrough /
+# playthrough / let's play / longplay / full game / blind), which always means the channel is playing it.
+REVEAL = re.compile(r"\b(?:trailers?|teasers?|new gameplay|gameplay (?:reveal|trailer|showcase|demo)|breakdown|"
+                    r"reveal(?:ed)?|announce(?:d|ment)?)\b", re.I)
+LETS_PLAY = re.compile(r"\b(?:part|pt|episode|ep|day|chapter)\.?\s*\d+|#\s*\d+|\b(?:walkthrough|playthrough|"
+                       r"let'?s\s+play|longplay|full\s+game|blind|first\s+time\s+playing|stream\s+replay)\b", re.I)
+
+
+def is_reaction_title(title: str) -> bool:
+    """C250 + C276: a reacting channel's upload that is a reaction, not a let's play."""
+    title = LEADING_DECOR.sub("", title)
+    if REACTION.search(title):
+        return True
+    return bool(REVEAL.search(title)) and not LETS_PLAY.search(title)
+
+
 REACTION_KINDS = ("reaction", "show_reaction")
-REACTION_RULE = 1            # marker on a stored playthrough part whose title was asked for a reaction once
+REACTION_RULE = 2            # marker on a stored playthrough part whose title was asked for a reaction (2: C276 reveals)
 REACTION_CHECKS_PER_RUN = 2_500
 SHOW_REACTIONS = (
     (re.compile(r"\b(?:the\s+)?game\s+awards\b", re.I), "The Game Awards"),
@@ -1110,6 +1129,14 @@ def refresh_uploads(state: dict, channels: list[dict], api, index, known, games,
         cid = channel.get("id")
         if cid and channel.get("role") == AWARDS and (state.get(cid) or {}).get("awards_rule") != AWARDS_UPLOADS_RULE:
             state[cid] = {"awards_rule": AWARDS_UPLOADS_RULE}
+    # C276 (Vic, 14 Dec 2026): a channel whose roles were widened (ACG: reviews only -> reviews, reactions and
+    # discussions) carries `"rewalk": N` in channels.json; when its stored state has another number, its uploads
+    # are walked again once from the newest, so the back catalogue its old roles dropped is found. Known videos
+    # are merged, never duplicated.
+    for channel in channels:
+        cid, rewalk = channel.get("id"), channel.get("rewalk")
+        if cid and isinstance(rewalk, int) and (state.get(cid) or {}).get("rewalk") != rewalk:
+            state[cid] = {"rewalk": rewalk}
     # C228: platform channels are read from their feed only, never backfilled.
     due = [c for c in channels if c.get("id") and c.get("role") != PLATFORM
            and not (state.get(c["id"]) or {}).get("done")]
@@ -1137,7 +1164,8 @@ def refresh_uploads(state: dict, channels: list[dict], api, index, known, games,
             continue
         state[cid] = {"checked": today, "cursor": token or "", "done": not token,
                       "rounds": int(was.get("rounds") or 0) + 1,
-                      **({"awards_rule": was["awards_rule"]} if "awards_rule" in was else {})}
+                      **({"awards_rule": was["awards_rule"]} if "awards_rule" in was else {}),
+                      **({"rewalk": was["rewalk"]} if "rewalk" in was else {})}
         read += 1
         finished += 0 if token else 1
     left = sum(1 for c in channels if c.get("id") and c.get("role") != PLATFORM
@@ -1297,7 +1325,7 @@ def recheck_reactions(pool: dict, api, limit: int = REACTION_CHECKS_PER_RUN) -> 
             entry = pool[video]
             entry["reaction_rule"] = REACTION_RULE
             title = LEADING_DECOR.sub("", titles[video])
-            if not REACTION.search(title):
+            if not is_reaction_title(title):
                 continue
             for key in ("part", "series", "series_rule", "position"):
                 entry.pop(key, None)
@@ -1519,7 +1547,7 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
     # C267 (Vic, 12 Dec 2026): a discussion channel can opt in with `"reactions": true` (Mystic), so its reaction
     # videos go to Reactions while everything else stays a discussion.
     reacts = channel.get("role") == "playthrough" or channel.get("reactions") is True
-    if reacts and REACTION.search(LEADING_DECOR.sub("", video["title"])):
+    if reacts and is_reaction_title(video["title"]):
         show = reacted_show(video["title"])
         if show:
             return {"channel": channel["id"], "role": "playthrough", "kind": "show_reaction",

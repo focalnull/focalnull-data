@@ -15,8 +15,19 @@
    "handle": "acgreviews",
    "id": "UCK9_x1DImhU-eolIay5rb2Q",
    "name": "ACG",
+   "reactions": true,
    "resolved": "2026-12-03",
-   "role": "reviewer"
+   "rewalk": 1,
+   "role": "reviewer",
+   "rules": [
+    {
+     "role": "reviewer",
+     "title_pattern": "\\breview\\b"
+    },
+    {
+     "role": "discussion"
+    }
+   ]
   },
   {
    "handle": "girlfriendreviews",
@@ -188,8 +199,8 @@
    "handle": "MysticRyan",
    "id": "UCPUjf6TfExQ-hOn51bklHcw",
    "name": "Mystic",
-   "role": "discussion",
-   "reactions": true
+   "reactions": true,
+   "role": "discussion"
   }
  ],
  "format": 1
