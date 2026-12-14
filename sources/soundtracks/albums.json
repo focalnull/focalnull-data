@@ -52,6 +52,19 @@
    "year": 2004,
    "youtube_playlist": null
   },
+  "Q104673277": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2636097"
+   ],
+   "label": null,
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Serious Sam 3 Bonus Content DLC",
+   "year": null,
+   "youtube_playlist": null
+  },
   "Q104735519": {
    "apple_music": null,
    "filled_from": [],
@@ -78,6 +91,19 @@
    "year": 2011,
    "youtube_playlist": null
   },
+  "Q104735843": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q16681843"
+   ],
+   "label": "La-La Land Records",
+   "musicbrainz": "b021bb45-7400-48c3-8e15-c9c9dd54ae48",
+   "spotify_album": null,
+   "title": "Uncharted 4: A Thief's End – Original Soundtrack",
+   "year": 2016,
+   "youtube_playlist": null
+  },
   "Q10498334": {
    "apple_music": null,
    "filled_from": [],
@@ -89,6 +115,32 @@
    "spotify_album": null,
    "title": "Dino Crisis – Original Soundtrack",
    "year": 1999,
+   "youtube_playlist": null
+  },
+  "Q10499944": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1467263"
+   ],
+   "label": "Suleputer",
+   "musicbrainz": "c5befb73-058c-4228-a43c-75a2a37443fc",
+   "spotify_album": null,
+   "title": "Dino Crisis 2 – Original Soundtrack",
+   "year": 2000,
+   "youtube_playlist": null
+  },
+  "Q10505496": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2452420"
+   ],
+   "label": "Suleputer",
+   "musicbrainz": "932c085d-80e0-4fe8-a8e4-268eb8acdae0",
+   "spotify_album": null,
+   "title": "Dino Crisis – Original Soundtrack",
+   "year": 2003,
    "youtube_playlist": null
   },
   "Q105797147": {
@@ -143,6 +195,32 @@
    "year": 2014,
    "youtube_playlist": null
   },
+  "Q106547833": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q840699"
+   ],
+   "label": null,
+   "musicbrainz": "00849379-1c7d-3c43-8360-28fa3ab466e2",
+   "spotify_album": null,
+   "title": "Silent Hill Zero Original Soundtrack",
+   "year": 2008,
+   "youtube_playlist": null
+  },
+  "Q107099529": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q106804359"
+   ],
+   "label": null,
+   "musicbrainz": "f470a174-77a8-4812-8eb4-b605ce5a83fc",
+   "spotify_album": null,
+   "title": "Papetura",
+   "year": 2021,
+   "youtube_playlist": null
+  },
   "Q107116845": {
    "apple_music": null,
    "filled_from": [],
@@ -165,12 +243,25 @@
    "label": null,
    "musicbrainz": "d66a5e45-5135-4f03-92cf-35b4463ddaaf",
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_lx3LhwbhstxzQcZIXqDBr7sNOjz5ZKr7A",
    "spotify_album": "0Q4LP9lkODPwHGCXZJJ3Rz",
    "title": "Minecraft: Nether Update – Original Game Soundtrack",
    "year": 2020,
    "youtube_playlist": "OLAK5uy_lx3LhwbhstxzQcZIXqDBr7sNOjz5ZKr7A"
+  },
+  "Q108028299": {
+   "apple_music": "1076133025",
+   "filled_from": [],
+   "games": [
+    "Q2636097"
+   ],
+   "label": null,
+   "musicbrainz": "dcec3473-46db-4f47-8de6-80eb0b7c3659",
+   "spotify_album": "1907F3tAFEAdpsQIgAYNzJ",
+   "title": "Serious Sam 3 – Video Game Soundtrack",
+   "year": 2016,
+   "youtube_playlist": null
   },
   "Q108037670": {
    "apple_music": "982942195",
@@ -185,6 +276,19 @@
    "year": null,
    "youtube_playlist": null
   },
+  "Q10851330": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2985629"
+   ],
+   "label": "Key Sounds Label",
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Kud Wafter Original Soundtrack",
+   "year": 2010,
+   "youtube_playlist": null
+  },
   "Q108586337": {
    "apple_music": "1586414623",
    "filled_from": [],
@@ -196,6 +300,64 @@
    "spotify_album": "7DAiPXN3HdbktwwFzQXqrZ",
    "title": "DELTARUNE Chapter 2 OST",
    "year": 2021,
+   "youtube_playlist": null
+  },
+  "Q108603501": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q106030331"
+   ],
+   "label": "Bertelsmann Music Group",
+   "musicbrainz": "b8a98204-307d-4a24-a2a7-729eda14eec8",
+   "playable": "playable",
+   "playable_checked": "2026-12-14",
+   "playable_playlist": "OLAK5uy_nU3l-WXu957C9D7nfOCcjYbKviHjD93mw",
+   "spotify_album": "20mePxbWih3MnyZiT0eozP",
+   "title": "Life Is Strange",
+   "year": 2021,
+   "youtube_playlist": "OLAK5uy_nU3l-WXu957C9D7nfOCcjYbKviHjD93mw"
+  },
+  "Q108669432": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q106030331"
+   ],
+   "label": "not on label",
+   "musicbrainz": "271540e6-7bea-433d-82d6-a72ad32a8920",
+   "playable": "not_embeddable",
+   "playable_checked": "2026-12-14",
+   "playable_playlist": "OLAK5uy_l2DthzJ3D1FgHCuWXM-qB3OeIJftI4pp0",
+   "spotify_album": "6wplPsthY2RZExLI73Gclg",
+   "title": null,
+   "year": 2021,
+   "youtube_playlist": "OLAK5uy_l2DthzJ3D1FgHCuWXM-qB3OeIJftI4pp0"
+  },
+  "Q1097032": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1346174"
+   ],
+   "label": null,
+   "musicbrainz": "b5d23b60-08cf-4a36-a8ea-6465cf6e7608",
+   "spotify_album": "7GTxIeHQDkREAtFeMNOo7Y",
+   "title": "inFamous – Original Soundtrack from the Video Game",
+   "year": 2009,
+   "youtube_playlist": null
+  },
+  "Q110186465": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q110186368"
+   ],
+   "label": null,
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Prompt OST",
+   "year": 2015,
    "youtube_playlist": null
   },
   "Q11038252": {
@@ -222,6 +384,19 @@
    "spotify_album": null,
    "title": "De-formers",
    "year": 2017,
+   "youtube_playlist": null
+  },
+  "Q110455154": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q94628102"
+   ],
+   "label": null,
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Mafia: Definitive Edition Original Score",
+   "year": 2020,
    "youtube_playlist": null
   },
   "Q110455156": {
@@ -263,6 +438,19 @@
    "year": 2009,
    "youtube_playlist": null
   },
+  "Q110455160": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q20538685"
+   ],
+   "label": null,
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Zodiac: Orcanon Odyssey Soundtrack",
+   "year": 2014,
+   "youtube_playlist": null
+  },
   "Q110456581": {
    "apple_music": null,
    "filled_from": [],
@@ -287,6 +475,32 @@
    "spotify_album": null,
    "title": "Hoshi no Kirby ~Yume no Izumi no Monogatari~",
    "year": 1994,
+   "youtube_playlist": null
+  },
+  "Q110462126": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1195150"
+   ],
+   "label": null,
+   "musicbrainz": "16f29e77-1467-406d-96af-031471e077c9",
+   "spotify_album": null,
+   "title": "Super Smash Bros. for Nintendo 3DS / Wii U: A Smashing Soundtrack",
+   "year": 2015,
+   "youtube_playlist": null
+  },
+  "Q110464910": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q3416463"
+   ],
+   "label": "FUTURELAND",
+   "musicbrainz": "7810bd89-be8e-3a72-a8f5-65878d270f7f",
+   "spotify_album": null,
+   "title": "Radiant Silvergun Soundtrack +",
+   "year": 1998,
    "youtube_playlist": null
   },
   "Q110465353": {
@@ -326,6 +540,19 @@
    "spotify_album": null,
    "title": "The Legend of Zelda: Twilight Princess HD Original Soundtrack",
    "year": 2016,
+   "youtube_playlist": null
+  },
+  "Q111015149": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q288596"
+   ],
+   "label": null,
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Silent Hill: Downpour Original Soundtrack",
+   "year": null,
    "youtube_playlist": null
   },
   "Q111233893": {
@@ -445,6 +672,45 @@
    "year": 2006,
    "youtube_playlist": null
   },
+  "Q11222670": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q969764"
+   ],
+   "label": null,
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "HISTORY OF THE 1ST STAGE/ORIGINAL SOUNDTRACK Blue Edition",
+   "year": 2011,
+   "youtube_playlist": null
+  },
+  "Q11222673": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q969764"
+   ],
+   "label": null,
+   "musicbrainz": "dfb0cb30-607e-4ae0-95c7-e4bcf8e7eb88",
+   "spotify_album": null,
+   "title": "HISTORY OF THE 1ST STAGE/ORIGINAL SOUNDTRACK White Edition",
+   "year": 2011,
+   "youtube_playlist": null
+  },
+  "Q11223293": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q11075743"
+   ],
+   "label": "Lantis",
+   "musicbrainz": "7767462c-1d61-47e3-8c77-cfae04064e66",
+   "spotify_album": null,
+   "title": "Hexa colors",
+   "year": 2007,
+   "youtube_playlist": null
+  },
   "Q11227883": {
    "apple_music": null,
    "filled_from": [],
@@ -456,6 +722,19 @@
    "spotify_album": null,
    "title": "Kingdom Hearts 3D Dream Drop Distance Original Soundtrack",
    "year": 2012,
+   "youtube_playlist": null
+  },
+  "Q11232415": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q5695146"
+   ],
+   "label": "Virgin Music",
+   "musicbrainz": "038e824e-79f7-3c3e-b2b2-ea0799750a47",
+   "spotify_album": null,
+   "title": "Heavy Metal Thunder: The Recordings – Music from and Inspired by the Game",
+   "year": 2005,
    "youtube_playlist": null
   },
   "Q11237037": {
@@ -508,6 +787,19 @@
    "spotify_album": null,
    "title": "REMASTERED TRACKS ROCKMAN ZERO",
    "year": 2004,
+   "youtube_playlist": null
+  },
+  "Q11240771": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q3042524"
+   ],
+   "label": "Inti Creates",
+   "musicbrainz": "0f866856-48ba-3964-9ea8-26ae3b80a085",
+   "spotify_album": null,
+   "title": "REMASTERED TRACKS ROCKMAN ZERO Telos",
+   "year": 2005,
    "youtube_playlist": null
   },
   "Q11241839": {
@@ -588,6 +880,19 @@
    "year": 2010,
    "youtube_playlist": null
   },
+  "Q11243934": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q969764"
+   ],
+   "label": "Sega Music",
+   "musicbrainz": "2bb346a4-20db-4005-a4ca-705d3b127046",
+   "spotify_album": null,
+   "title": "SONIC GENERATIONS ORIGINAL SOUNDTRACK/BLUE BLUR",
+   "year": 2012,
+   "youtube_playlist": null
+  },
   "Q11243935": {
    "apple_music": null,
    "filled_from": [],
@@ -640,6 +945,19 @@
    "year": 2007,
    "youtube_playlist": null
   },
+  "Q11323040": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2561280"
+   ],
+   "label": "Nippon Columbia",
+   "musicbrainz": "d1e6d7a1-3eab-4d95-b038-f9e5f7bb9e85",
+   "spotify_album": null,
+   "title": null,
+   "year": 1993,
+   "youtube_playlist": null
+  },
   "Q11323042": {
    "apple_music": null,
    "filled_from": [],
@@ -666,6 +984,19 @@
    "year": 2021,
    "youtube_playlist": null
   },
+  "Q11331876": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q678394"
+   ],
+   "label": "Square Enix",
+   "musicbrainz": "7557f178-934f-3907-bb98-f6eae0913e06",
+   "spotify_album": null,
+   "title": "Final Fantasy XI: Treasures of Aht Urhgan Original Soundtrack",
+   "year": 2006,
+   "youtube_playlist": null
+  },
   "Q11335715": {
    "apple_music": null,
    "filled_from": [],
@@ -677,6 +1008,19 @@
    "spotify_album": null,
    "title": null,
    "year": 2009,
+   "youtube_playlist": null
+  },
+  "Q11336771": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1536626"
+   ],
+   "label": "DigiCube",
+   "musicbrainz": "8eabbfc1-a141-3c63-b57a-7cb272fc0160",
+   "spotify_album": null,
+   "title": "Vagrant Story Original Soundtrack",
+   "year": 2000,
    "youtube_playlist": null
   },
   "Q11348212": {
@@ -705,6 +1049,32 @@
    "year": 2011,
    "youtube_playlist": null
   },
+  "Q114800353": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q65059474"
+   ],
+   "label": null,
+   "musicbrainz": "cc412a7f-7f54-458d-9783-dafd899d2ac0",
+   "spotify_album": null,
+   "title": "Genshin Impact: Fleeting Colors in Flight EP – Original Game Soundtrack",
+   "year": 2022,
+   "youtube_playlist": null
+  },
+  "Q114869190": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q65059474"
+   ],
+   "label": "miHoYo",
+   "musicbrainz": "f80051d3-2d69-4729-bd2b-3487222ee2f2",
+   "spotify_album": null,
+   "title": "Genshin Impact - The Wind and The Star Traveler",
+   "year": 2020,
+   "youtube_playlist": null
+  },
   "Q11513345": {
    "apple_music": null,
    "filled_from": [],
@@ -729,6 +1099,19 @@
    "spotify_album": null,
    "title": null,
    "year": null,
+   "youtube_playlist": null
+  },
+  "Q115316852": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q65059474"
+   ],
+   "label": null,
+   "musicbrainz": "541f98e8-a930-4154-9760-3673b69c1db4",
+   "spotify_album": "3CPFONtVbumePCezLP4T3F",
+   "title": "Genshin Impact: Devastation and Redemption",
+   "year": 2022,
    "youtube_playlist": null
   },
   "Q11548442": {
@@ -757,6 +1140,19 @@
    "year": 2018,
    "youtube_playlist": null
   },
+  "Q11608973": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q16514315"
+   ],
+   "label": "Nippon Columbia",
+   "musicbrainz": "29e513e5-7767-3ba7-b91a-8c0d86a889f0",
+   "spotify_album": null,
+   "title": "Game Music Sailor Moon R",
+   "year": 1993,
+   "youtube_playlist": null
+  },
   "Q11665082": {
    "apple_music": null,
    "filled_from": [],
@@ -768,6 +1164,19 @@
    "spotify_album": null,
    "title": null,
    "year": 2002,
+   "youtube_playlist": null
+  },
+  "Q11665502": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q7723216"
+   ],
+   "label": "Sega Music",
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": null,
+   "year": 2004,
    "youtube_playlist": null
   },
   "Q116737910": {
@@ -792,7 +1201,7 @@
    "label": "Mundfish Music",
    "musicbrainz": null,
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_l4F8Fbowy9QMSR_uxBP_S3rdM2tBJyey4",
    "spotify_album": "2XVO5mhDvOpSTYpXUDVisx",
    "title": "Atomic Heart (Original Game Soundtrack) Vol.1",
@@ -823,6 +1232,32 @@
    "spotify_album": null,
    "title": "FIRE EMBLEM THE BEST2",
    "year": 1997,
+   "youtube_playlist": null
+  },
+  "Q120002215": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1063119"
+   ],
+   "label": "NTT Publishing",
+   "musicbrainz": "2a7b7fd1-1806-381c-ab82-2999369b1880",
+   "spotify_album": null,
+   "title": "Super Mario RPG Original Sound Version",
+   "year": 1996,
+   "youtube_playlist": null
+  },
+  "Q120259242": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q629626"
+   ],
+   "label": null,
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Medieval II: Total War Soundtrack",
+   "year": null,
    "youtube_playlist": null
   },
   "Q12058827": {
@@ -864,6 +1299,19 @@
    "year": 2009,
    "youtube_playlist": null
   },
+  "Q121085102": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q6412516"
+   ],
+   "label": null,
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Kingdom Rush Soundtrack",
+   "year": null,
+   "youtube_playlist": null
+  },
   "Q121735030": {
    "apple_music": null,
    "filled_from": [],
@@ -903,6 +1351,51 @@
    "year": 2023,
    "youtube_playlist": null
   },
+  "Q122484993": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2655540"
+   ],
+   "label": "not on label",
+   "musicbrainz": "8a053d3c-15b4-4fd9-a396-fda92d861a41",
+   "playable": "playable",
+   "playable_checked": "2026-12-14",
+   "playable_playlist": "PL2bVaYSMwe-zBllbcOxc1PUkKrHBAELvU",
+   "spotify_album": null,
+   "title": "Worms Blast - original game soundtrack",
+   "year": 2002,
+   "youtube_playlist": "PL2bVaYSMwe-zBllbcOxc1PUkKrHBAELvU"
+  },
+  "Q122680425": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1948338"
+   ],
+   "label": "King Records",
+   "musicbrainz": "4a24dc66-dba0-385c-b99d-eb8e14b57d16",
+   "spotify_album": null,
+   "title": "Symphonic Suite Dragon Quest VIII: The Journey of the Cursed King",
+   "year": 2005,
+   "youtube_playlist": null
+  },
+  "Q122766199": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q949730"
+   ],
+   "label": "not on label",
+   "musicbrainz": null,
+   "playable": "playable",
+   "playable_checked": "2026-12-14",
+   "playable_playlist": "PL2bVaYSMwe-xxYtC4zBI_wzsEPYcVlBQe",
+   "spotify_album": null,
+   "title": "Worms 3D - original game soundtrack",
+   "year": 2003,
+   "youtube_playlist": "PL2bVaYSMwe-xxYtC4zBI_wzsEPYcVlBQe"
+  },
   "Q122802988": {
    "apple_music": null,
    "filled_from": [],
@@ -914,6 +1407,19 @@
    "spotify_album": null,
    "title": "PPPPPP – The VVVVVV Soundtrack",
    "year": 2010,
+   "youtube_playlist": null
+  },
+  "Q122902689": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q122912630"
+   ],
+   "label": "not on label",
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "I WILL BE THERE - Original Soundtrack",
+   "year": 2023,
    "youtube_playlist": null
   },
   "Q123449180": {
@@ -955,6 +1461,19 @@
    "year": 2010,
    "youtube_playlist": null
   },
+  "Q123510579": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q119142481"
+   ],
+   "label": "AQUAPLUS",
+   "musicbrainz": "8fbb096d-979c-4ba9-8f8d-4a185fdc450c",
+   "spotify_album": null,
+   "title": "WHITE ALBUM2 ORIGINAL SOUNDTRACK ~introductory~",
+   "year": 2012,
+   "youtube_playlist": null
+  },
   "Q123510681": {
    "apple_music": null,
    "filled_from": [],
@@ -980,6 +1499,38 @@
    "title": "Hero Core OST",
    "year": 2011,
    "youtube_playlist": null
+  },
+  "Q124053204": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q680816"
+   ],
+   "label": "not on label",
+   "musicbrainz": "46f9498c-d843-4777-b644-c25dc8554c3a",
+   "playable": "playable",
+   "playable_checked": "2026-12-14",
+   "playable_playlist": "PL2bVaYSMwe-yxiVqkEQcvplTf6WqAL3L7",
+   "spotify_album": null,
+   "title": "Worms World Party: Original game soundtrack",
+   "year": 2000,
+   "youtube_playlist": "PL2bVaYSMwe-yxiVqkEQcvplTf6WqAL3L7"
+  },
+  "Q124291603": {
+   "apple_music": "1648597690",
+   "filled_from": [],
+   "games": [
+    "Q107214641"
+   ],
+   "label": "not on label",
+   "musicbrainz": "0fee5b9e-c92a-4f09-828d-c70c324ff58e",
+   "playable": "playable",
+   "playable_checked": "2026-12-14",
+   "playable_playlist": "OLAK5uy_nh_j9w1Nwfb86whvjybLWq22MehkG6a18",
+   "spotify_album": "5Yzbew7AnCrYDAD0fPkT3T",
+   "title": null,
+   "year": 2022,
+   "youtube_playlist": "OLAK5uy_nh_j9w1Nwfb86whvjybLWq22MehkG6a18"
   },
   "Q124315031": {
    "apple_music": null,
@@ -1046,6 +1597,19 @@
    "year": 2023,
    "youtube_playlist": null
   },
+  "Q125331937": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1166314"
+   ],
+   "label": null,
+   "musicbrainz": "593dfe97-88f4-4557-b835-b8d39d864395",
+   "spotify_album": null,
+   "title": "Darksiders 2 — Original Soundtrack",
+   "year": null,
+   "youtube_playlist": null
+  },
   "Q125506146": {
    "apple_music": null,
    "filled_from": [],
@@ -1081,12 +1645,44 @@
    "label": "not on label",
    "musicbrainz": "adba1153-e32e-4d1a-b496-802779290103",
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "PLDVkIB35VQRm1hX-3LLsUY15-el2aE0HG",
    "spotify_album": "52lITvyY4oXJOPadhHOFFL",
    "title": "Dr Kobushi's Labyrinthine Laboratory (Original Soundtrack)",
    "year": 2022,
    "youtube_playlist": "PLDVkIB35VQRm1hX-3LLsUY15-el2aE0HG"
+  },
+  "Q125709311": {
+   "apple_music": "1721422085",
+   "filled_from": [],
+   "games": [
+    "Q122372616"
+   ],
+   "label": "Mickymar Productions Ltd",
+   "musicbrainz": "fd1704bd-5b42-4d5a-b912-2950966c837d",
+   "playable": "playable",
+   "playable_checked": "2026-12-14",
+   "playable_playlist": "OLAK5uy_lajz8KsT1rwMQC6eP88WluFRcoD2Akz6s",
+   "spotify_album": "4c06viE43IcZvAicLMCe0J",
+   "title": null,
+   "year": 2023,
+   "youtube_playlist": "OLAK5uy_lajz8KsT1rwMQC6eP88WluFRcoD2Akz6s"
+  },
+  "Q125721496": {
+   "apple_music": "987577305",
+   "filled_from": [],
+   "games": [
+    "Q19745067"
+   ],
+   "label": "Mickymar Productions Ltd",
+   "musicbrainz": "42523b7a-484c-4ff4-9298-cb0956507b17",
+   "playable": "playable",
+   "playable_checked": "2026-12-14",
+   "playable_playlist": "OLAK5uy_lB6cKhq4QVUKumNJcIBPYFLZ9RQE14D4g",
+   "spotify_album": null,
+   "title": "Sunless Sea – Original Game Soundtrack",
+   "year": 2015,
+   "youtube_playlist": "OLAK5uy_lB6cKhq4QVUKumNJcIBPYFLZ9RQE14D4g"
   },
   "Q125761005": {
    "apple_music": null,
@@ -1127,6 +1723,19 @@
    "year": 2018,
    "youtube_playlist": null
   },
+  "Q129662277": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q64026226"
+   ],
+   "label": "not on label",
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "WORLD OF HORROR Soundtrack",
+   "year": 2023,
+   "youtube_playlist": null
+  },
   "Q130360158": {
    "apple_music": "1742895722",
    "filled_from": [],
@@ -1136,7 +1745,7 @@
    "label": null,
    "musicbrainz": null,
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_nhNzsDJ1_tWAMgATVAzGwHUZuf3GqrhAw",
    "spotify_album": "177SKUpqIh91wYOp0BK5BI",
    "title": null,
@@ -1152,7 +1761,7 @@
    "label": "KT Genie Music",
    "musicbrainz": null,
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_nkhibQIyxBEhG92muQfuquDs0AljzdUvo",
    "spotify_album": "0ImRpX3Ce1Gr7MWH4vehzw",
    "title": "Stellar Blade Original Soundtrack",
@@ -1168,7 +1777,7 @@
    "label": "Lab Zero Recordings",
    "musicbrainz": "e9d7d707-eea9-4597-af4e-264e129a5419",
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_kUk0E1Spzb-3-gt8rOrPzHK6tRXPgMgIE",
    "spotify_album": "5CbGbwmzvcwD7egc5EJ8oP",
    "title": "Skullgirls – The Complete Soundtrack",
@@ -1212,6 +1821,19 @@
    "spotify_album": null,
    "title": null,
    "year": 2020,
+   "youtube_playlist": null
+  },
+  "Q131179339": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q23013817"
+   ],
+   "label": null,
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Stardew Valley: Original Soundtrack",
+   "year": null,
    "youtube_playlist": null
   },
   "Q131225584": {
@@ -1266,6 +1888,19 @@
    "year": 2024,
    "youtube_playlist": null
   },
+  "Q131625226": {
+   "apple_music": "1443192642",
+   "filled_from": [],
+   "games": [
+    "Q112132374"
+   ],
+   "label": null,
+   "musicbrainz": null,
+   "spotify_album": "6OpUxVfaRqeYYdeuw7bjKh",
+   "title": null,
+   "year": 2018,
+   "youtube_playlist": null
+  },
   "Q131625422": {
    "apple_music": "1447414097",
    "filled_from": [],
@@ -1279,6 +1914,19 @@
    "year": null,
    "youtube_playlist": null
   },
+  "Q133271797": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q126414597"
+   ],
+   "label": "not on label",
+   "musicbrainz": "eb44ff10-9ade-41e4-8428-e12bdb09d435",
+   "spotify_album": null,
+   "title": "Wanderstop",
+   "year": 2025,
+   "youtube_playlist": null
+  },
   "Q134532112": {
    "apple_music": "1814510141",
    "filled_from": [],
@@ -1288,7 +1936,7 @@
    "label": null,
    "musicbrainz": null,
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_mu-2Qu861Y4v4IlYMW2O6K2G-t6oZkkBc",
    "spotify_album": "6q6bNOChHlDuJ4ILF0ucEJ",
    "title": "Venus Vacation Prism: Dead or Alive Xtreme Soundtrack",
@@ -1347,6 +1995,32 @@
    "year": 1999,
    "youtube_playlist": null
   },
+  "Q136815898": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q130065676"
+   ],
+   "label": null,
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Zeal X2 Original Soundtrack",
+   "year": 2025,
+   "youtube_playlist": null
+  },
+  "Q137193662": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2628630"
+   ],
+   "label": null,
+   "musicbrainz": "3dce9aff-2061-41d1-adb5-7c014f95d1e9",
+   "spotify_album": null,
+   "title": null,
+   "year": 1997,
+   "youtube_playlist": null
+  },
   "Q137668644": {
    "apple_music": "1818714562",
    "filled_from": [],
@@ -1360,6 +2034,19 @@
    "year": 2025,
    "youtube_playlist": null
   },
+  "Q138588011": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q104197287"
+   ],
+   "label": "not on label",
+   "musicbrainz": "e38d8e7d-1484-48fc-9a31-11ce330974ce",
+   "spotify_album": null,
+   "title": "Jets'n'Guns 2",
+   "year": 2020,
+   "youtube_playlist": null
+  },
   "Q138782290": {
    "apple_music": "1846979224",
    "filled_from": [],
@@ -1369,7 +2056,7 @@
    "label": null,
    "musicbrainz": null,
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_mEx6m7zQHdF-3HpkLvXI0_vtOx7KxsefY",
    "spotify_album": "20tkt375FCghdzn3QVwhtx",
    "title": null,
@@ -1385,7 +2072,7 @@
    "label": null,
    "musicbrainz": null,
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_nrMQ579SF_H7uY3LoV8LmQlIzPzUO8ybI",
    "spotify_album": "53zkUNpr86RUKQIKkFNe3b",
    "title": null,
@@ -1414,7 +2101,7 @@
    "label": null,
    "musicbrainz": null,
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_mBKbpN5Yz4BjFEyOe6jdd2Fu1TdQOUcVY",
    "spotify_album": "6C7puF1WwqCMjpoFo5pzmx",
    "title": "Blippo+ (Original Game Soundtrack)",
@@ -1434,6 +2121,19 @@
    "year": null,
    "youtube_playlist": null
   },
+  "Q1412827": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q918194"
+   ],
+   "label": null,
+   "musicbrainz": "93e4bd50-c5ee-38e7-819d-29ef30b49539",
+   "spotify_album": null,
+   "title": "The Longest Journey – Original Soundtrack",
+   "year": 2000,
+   "youtube_playlist": null
+  },
   "Q141489183": {
    "apple_music": "6812476961",
    "filled_from": [],
@@ -1443,12 +2143,25 @@
    "label": "Atlantic Records",
    "musicbrainz": "b942e690-bcc2-4bb2-a1b7-a779b20ad406",
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "PLdg0nPcr3qrw",
    "spotify_album": "5BYKG4MHfySZthe2W6r7n4",
    "title": "Grand Theft Auto VI: The Album",
    "year": 2026,
    "youtube_playlist": "PLdg0nPcr3qrw"
+  },
+  "Q141559879": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q116947317"
+   ],
+   "label": "The Fried Music",
+   "musicbrainz": "b8c1cbb7-2876-4c2a-ae11-4621bee64eed",
+   "spotify_album": "3tvQ7tUbztcIdUMHQDXkT7",
+   "title": "Zoe's Mixtape",
+   "year": 2026,
+   "youtube_playlist": null
   },
   "Q141623204": {
    "apple_music": "6818156920",
@@ -1459,7 +2172,7 @@
    "label": null,
    "musicbrainz": null,
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_kHfFtUihBM8TSynwFXnilZuXKd-I9EAeU",
    "spotify_album": "5WHXNatRUOzSrPUw5ke7UG",
    "title": "Monkey Wave - Spooky Collection (Original Game Soundtrack)",
@@ -1531,6 +2244,19 @@
    "year": 2013,
    "youtube_playlist": null
   },
+  "Q14945833": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q907226"
+   ],
+   "label": "King Records",
+   "musicbrainz": "991d23a8-96a4-47e2-8386-c81e0b27ded1",
+   "spotify_album": null,
+   "title": "Metal Gear Solid 2: Sons of Liberty Soundtrack 2: The Other Side",
+   "year": 2002,
+   "youtube_playlist": null
+  },
   "Q1523255": {
    "apple_music": null,
    "filled_from": [],
@@ -1596,6 +2322,32 @@
    "year": 2001,
    "youtube_playlist": null
   },
+  "Q15904659": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1060715"
+   ],
+   "label": "Bandai Music Entertainment Inc.",
+   "musicbrainz": "e3486cef-7cf8-4627-97e7-5f21f8978433",
+   "spotify_album": "1Ro2Jd7gSkhFJDexT75hTG",
+   "title": "Soulcalibur Original Soundtrack",
+   "year": 1999,
+   "youtube_playlist": null
+  },
+  "Q15908795": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2712856"
+   ],
+   "label": "Inti Creates",
+   "musicbrainz": "81879147-e13b-347b-9808-11dba941237b",
+   "spotify_album": null,
+   "title": "REMASTERED TRACKS ROCKMAN ZERO Idea",
+   "year": 2004,
+   "youtube_playlist": null
+  },
   "Q16539727": {
    "apple_music": null,
    "filled_from": [],
@@ -1648,6 +2400,19 @@
    "year": 2004,
    "youtube_playlist": null
   },
+  "Q16841576": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q276217"
+   ],
+   "label": null,
+   "musicbrainz": "df25b00c-6c65-385f-b69b-af3f6e2af812",
+   "spotify_album": null,
+   "title": "Halo – Original Soundtrack",
+   "year": 2002,
+   "youtube_playlist": null
+  },
   "Q17007794": {
    "apple_music": null,
    "filled_from": [],
@@ -1687,6 +2452,58 @@
    "year": 1998,
    "youtube_playlist": null
   },
+  "Q17177430": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1265597"
+   ],
+   "label": "Venture",
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Dune: Spice Opera",
+   "year": 1992,
+   "youtube_playlist": null
+  },
+  "Q17211438": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q7723216"
+   ],
+   "label": "Kitty Records",
+   "musicbrainz": "5e7ec3fa-946b-4b3f-8bad-44d5c184ae47",
+   "spotify_album": null,
+   "title": null,
+   "year": 1995,
+   "youtube_playlist": null
+  },
+  "Q17223460": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q13357805"
+   ],
+   "label": "Sega Music",
+   "musicbrainz": "ee315208-cd5d-4d78-8978-af626556a6a7",
+   "spotify_album": null,
+   "title": "SONIC LOST WORLD ORIGINAL SOUNDTRACK/WITHOUT BOUNDARIES",
+   "year": 2013,
+   "youtube_playlist": null
+  },
+  "Q17223467": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q13357805"
+   ],
+   "label": null,
+   "musicbrainz": "7a97e6a3-11d5-4c1c-ac72-8b4526ebf41f",
+   "spotify_album": null,
+   "title": "SONIC LOST WORLD/WONDER WORLD EP",
+   "year": 2013,
+   "youtube_playlist": null
+  },
   "Q17226916": {
    "apple_music": null,
    "filled_from": [],
@@ -1698,6 +2515,58 @@
    "spotify_album": null,
    "title": "FIRE EMBLEM THE BEST1",
    "year": 1997,
+   "youtube_playlist": null
+  },
+  "Q17226921": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2565615"
+   ],
+   "label": "Pony Canyon",
+   "musicbrainz": "9a8d4fca-9177-452a-955b-65572cb0a6ac",
+   "spotify_album": null,
+   "title": "Fire Emlem -G.S.M NINTENDO 3-",
+   "year": 1994,
+   "youtube_playlist": null
+  },
+  "Q17226978": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2632064"
+   ],
+   "label": "Tokuma Japan Communications Co., Ltd.",
+   "musicbrainz": "6610aa94-0f50-353c-abee-75f8fabbb2ce",
+   "spotify_album": null,
+   "title": null,
+   "year": 1999,
+   "youtube_playlist": null
+  },
+  "Q17226985": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2632064"
+   ],
+   "label": "Continental",
+   "musicbrainz": "14aa3ee0-cb50-4c2b-a630-dcd7cb285ac1",
+   "spotify_album": null,
+   "title": null,
+   "year": 2000,
+   "youtube_playlist": null
+  },
+  "Q17228883": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q683373"
+   ],
+   "label": "Sega Music",
+   "musicbrainz": "27120d29-f63d-386d-a7a6-51e1e0818f48",
+   "spotify_album": null,
+   "title": "SPEEDBEATS GRAND PRIX:SONIC RIDERS ORIGINAL SOUNDTRACK",
+   "year": 2006,
    "youtube_playlist": null
   },
   "Q17230390": {
@@ -1713,6 +2582,32 @@
    "year": 2001,
    "youtube_playlist": null
   },
+  "Q17990598": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2313869"
+   ],
+   "label": "Apollon",
+   "musicbrainz": "b4fef88e-360f-39f1-b46f-acd9ea64e374",
+   "spotify_album": null,
+   "title": "Dragon Quest Suite",
+   "year": 1986,
+   "youtube_playlist": null
+  },
+  "Q17990974": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q745481"
+   ],
+   "label": "King Records",
+   "musicbrainz": "6876dfb4-f43d-4b6c-9776-e8641241942a",
+   "spotify_album": null,
+   "title": "Symphonic Suite Dragon Quest X",
+   "year": 2012,
+   "youtube_playlist": null
+  },
   "Q17994196": {
    "apple_music": null,
    "filled_from": [],
@@ -1723,6 +2618,19 @@
    "musicbrainz": null,
    "spotify_album": null,
    "title": null,
+   "year": null,
+   "youtube_playlist": null
+  },
+  "Q17994503": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q5230754"
+   ],
+   "label": "Capcom",
+   "musicbrainz": null,
+   "spotify_album": "06T9H8NBDBxH8B7oBn8Vls",
+   "title": "Street Fighter III: 3rd Strike Original Soundtrack",
    "year": null,
    "youtube_playlist": null
   },
@@ -1737,6 +2645,45 @@
    "spotify_album": null,
    "title": "STREET FIGHTER ZERO2",
    "year": 1996,
+   "youtube_playlist": null
+  },
+  "Q18048209": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q745481"
+   ],
+   "label": "King Records",
+   "musicbrainz": "17ab60aa-2d0d-4811-849a-1baab45b38d4",
+   "spotify_album": null,
+   "title": null,
+   "year": 2013,
+   "youtube_playlist": null
+  },
+  "Q18054488": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1948338"
+   ],
+   "label": "Aniplex",
+   "musicbrainz": "9874b3cd-491c-3e96-a49e-b856200d4bd2",
+   "spotify_album": null,
+   "title": null,
+   "year": 2004,
+   "youtube_playlist": null
+  },
+  "Q18054492": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q745481"
+   ],
+   "label": "King Records",
+   "musicbrainz": "a5e76c2a-1880-40ae-aa7a-69d63e6c2f78",
+   "spotify_album": null,
+   "title": null,
+   "year": 2014,
    "youtube_playlist": null
   },
   "Q18054494": {
@@ -1765,6 +2712,45 @@
    "year": 1987,
    "youtube_playlist": null
   },
+  "Q18062079": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q16267671"
+   ],
+   "label": "not on label",
+   "musicbrainz": "5ac0abee-70e2-4699-b907-982d8979251c",
+   "spotify_album": null,
+   "title": "The Sea Will Claim Everything – Music From the Game",
+   "year": 2012,
+   "youtube_playlist": null
+  },
+  "Q18238681": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q733992"
+   ],
+   "label": "Suleputer",
+   "musicbrainz": "b0dfe72f-bdbb-3dba-abb2-99e6b04468ab",
+   "spotify_album": null,
+   "title": "Biohazard 2 – Complete Track",
+   "year": 1998,
+   "youtube_playlist": null
+  },
+  "Q18238687": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q739784"
+   ],
+   "label": null,
+   "musicbrainz": "feeda4bc-3703-3b72-90ec-44380e72db6e",
+   "spotify_album": null,
+   "title": "Biohazard 3: Last Escape – Original Soundtrack",
+   "year": 1999,
+   "youtube_playlist": null
+  },
   "Q18238690": {
    "apple_music": null,
    "filled_from": [],
@@ -1776,6 +2762,19 @@
    "spotify_album": null,
    "title": "Biohazard 4 – Original Soundtrack",
    "year": 2005,
+   "youtube_playlist": null
+  },
+  "Q18238694": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q601050"
+   ],
+   "label": "Suleputer",
+   "musicbrainz": "85510a4d-515f-4ac7-842a-ad2977935d30",
+   "spotify_album": null,
+   "title": "Biohazard 5 – Original Soundtrack",
+   "year": 2009,
    "youtube_playlist": null
   },
   "Q18238703": {
@@ -1791,6 +2790,32 @@
    "year": 2007,
    "youtube_playlist": null
   },
+  "Q18647269": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q475628"
+   ],
+   "label": null,
+   "musicbrainz": "ef669a85-edcd-33f3-91d5-4a5eee2f3cf0",
+   "spotify_album": null,
+   "title": "The memory of RAGNAROK",
+   "year": 2006,
+   "youtube_playlist": null
+  },
+  "Q19361203": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q4997359"
+   ],
+   "label": null,
+   "musicbrainz": "6045f2d3-da0a-42fc-bef3-4566744bd7f3",
+   "spotify_album": null,
+   "title": "Bumpy Road",
+   "year": null,
+   "youtube_playlist": null
+  },
   "Q19361215": {
    "apple_music": null,
    "filled_from": [],
@@ -1802,6 +2827,19 @@
    "spotify_album": null,
    "title": "Beat Sneak Bandit",
    "year": null,
+   "youtube_playlist": null
+  },
+  "Q1993603": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2079604"
+   ],
+   "label": null,
+   "musicbrainz": "1bbb9e8d-908d-38b2-87ba-c743f0a3ec65",
+   "spotify_album": null,
+   "title": "Burnout 3: Takedown Soundtrack",
+   "year": 2004,
    "youtube_playlist": null
   },
   "Q20039943": {
@@ -1856,6 +2894,32 @@
    "year": 2015,
    "youtube_playlist": null
   },
+  "Q20899105": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q343033"
+   ],
+   "label": "Alfa Records",
+   "musicbrainz": "88f8721f-970c-3b45-b4e5-206e4ae155ea",
+   "spotify_album": null,
+   "title": "Actraiser",
+   "year": 1991,
+   "youtube_playlist": null
+  },
+  "Q20900845": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q343033"
+   ],
+   "label": "Alfa Records",
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Symphonic Suite from Actraiser",
+   "year": 1991,
+   "youtube_playlist": null
+  },
   "Q20992426": {
    "apple_music": "1030637812",
    "filled_from": [],
@@ -1892,7 +2956,7 @@
    "label": "Bravo Musique",
    "musicbrainz": "7b1d8eab-78bb-4919-ba76-dac13ba62dd1",
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_mXUCTwDqkMFzDcJDxvao2Fb-Fp4BwLvd8",
    "spotify_album": "2Gy2IQbKCWP3ax77OVQk3r",
    "title": "Child of Light",
@@ -1924,6 +2988,19 @@
    "spotify_album": null,
    "title": "Final Fantasy & Final Fantasy II – Original Soundtrack",
    "year": 2002,
+   "youtube_playlist": null
+  },
+  "Q24870477": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q4042098"
+   ],
+   "label": null,
+   "musicbrainz": "90ab221d-d7ad-4d1d-8300-4cb5190024b5",
+   "spotify_album": null,
+   "title": null,
+   "year": 2012,
    "youtube_playlist": null
   },
   "Q2491677": {
@@ -1978,6 +3055,19 @@
    "year": 1996,
    "youtube_playlist": null
   },
+  "Q3072350": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q687559"
+   ],
+   "label": "Polystar",
+   "musicbrainz": "acba18c7-5f94-39d2-a19a-a23b03862bee",
+   "spotify_album": null,
+   "title": "Final Fantasy III",
+   "year": 1990,
+   "youtube_playlist": null
+  },
   "Q3283018": {
    "apple_music": null,
    "filled_from": [],
@@ -2004,6 +3094,45 @@
    "year": 2006,
    "youtube_playlist": null
   },
+  "Q3283292": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q846167"
+   ],
+   "label": "Sony Music",
+   "musicbrainz": "613dcb55-9e96-3021-ac1a-105bdc9de41a",
+   "spotify_album": "1tBv8dV8YXy58L9io2eYbI",
+   "title": "Metal Gear Solid 4: Guns of the Patriots",
+   "year": 2008,
+   "youtube_playlist": null
+  },
+  "Q3283365": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1068669"
+   ],
+   "label": "Sega Music",
+   "musicbrainz": "86e928ca-d5af-3bf7-8e52-4b1d96ece367",
+   "spotify_album": null,
+   "title": "Sonic the Hedgehog Vocal Traxx: Several Wills",
+   "year": 2007,
+   "youtube_playlist": null
+  },
+  "Q3283386": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1068669"
+   ],
+   "label": "Sega Music",
+   "musicbrainz": "8ea82bce-31db-348c-a25f-ffe5adece736",
+   "spotify_album": null,
+   "title": "Sonic the Hedgehog Original Sound Track",
+   "year": 2007,
+   "youtube_playlist": null
+  },
   "Q3283467": {
    "apple_music": null,
    "filled_from": [],
@@ -2017,6 +3146,19 @@
    "year": 2007,
    "youtube_playlist": null
   },
+  "Q3283561": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2706723"
+   ],
+   "label": "Columbia Music Entertainment",
+   "musicbrainz": "5bbdaeb8-defb-3cc4-a237-5016c2a861b5",
+   "spotify_album": null,
+   "title": "Katamari Original Soundtrack Damacy",
+   "year": 2005,
+   "youtube_playlist": null
+  },
   "Q3284056": {
    "apple_music": null,
    "filled_from": [],
@@ -2028,6 +3170,19 @@
    "spotify_album": null,
    "title": "Face to Faith: Sonic and the Black Knight Vocal Trax",
    "year": 2009,
+   "youtube_playlist": null
+  },
+  "Q3285550": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1206519"
+   ],
+   "label": "Columbia Music Entertainment",
+   "musicbrainz": "0b450971-5aad-3793-9ebd-f6ec1a940b36",
+   "spotify_album": null,
+   "title": "Katamari Fortissimo Damacy",
+   "year": 2004,
    "youtube_playlist": null
   },
   "Q3285615": {
@@ -2067,6 +3222,45 @@
    "spotify_album": null,
    "title": "Ghost in the Shell: Megatech Body",
    "year": 1997,
+   "youtube_playlist": null
+  },
+  "Q3895299": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2266405"
+   ],
+   "label": "DigiCube",
+   "musicbrainz": "84e09c9e-02d2-347c-a645-f3c5235f6b04",
+   "spotify_album": null,
+   "title": "Parasite Eve II – Original Soundtrack",
+   "year": 1999,
+   "youtube_playlist": null
+  },
+  "Q39056370": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q20031743"
+   ],
+   "label": "Monstercat",
+   "musicbrainz": "6b57741e-8838-45b2-9ef2-9e3e169b92ff",
+   "spotify_album": "7r2p8wfr3ML0MsNUoW3I9H",
+   "title": "Rocket League x Monstercat Vol. 1",
+   "year": 2017,
+   "youtube_playlist": null
+  },
+  "Q3933365": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q733992"
+   ],
+   "label": "Suleputer",
+   "musicbrainz": "bffc6b74-7516-33fe-86f8-a695bf203771",
+   "spotify_album": null,
+   "title": "Biohazard 2 – Original Soundtrack",
+   "year": 1998,
    "youtube_playlist": null
   },
   "Q3993247": {
@@ -2134,6 +3328,19 @@
    "year": 2004,
    "youtube_playlist": null
   },
+  "Q43412251": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q4042098"
+   ],
+   "label": null,
+   "musicbrainz": "f791aa70-5167-4a80-a7f7-bbf10d36a71f",
+   "spotify_album": null,
+   "title": null,
+   "year": 2017,
+   "youtube_playlist": null
+  },
   "Q4409133": {
    "apple_music": null,
    "filled_from": [],
@@ -2173,6 +3380,19 @@
    "year": 2017,
    "youtube_playlist": null
   },
+  "Q4914660": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q302839"
+   ],
+   "label": "Legacy Recordings",
+   "musicbrainz": "620b3b4f-4954-48c7-b806-d8a75715643e",
+   "spotify_album": "36ND4UndVMbE4FlGAd90F0",
+   "title": "Bioshock 2: The Official Soundtrack - Music From and Inspired by the Game",
+   "year": 2010,
+   "youtube_playlist": null
+  },
   "Q4958170": {
    "apple_music": null,
    "filled_from": [],
@@ -2184,6 +3404,19 @@
    "spotify_album": null,
    "title": "Forever Diamondz",
    "year": 2006,
+   "youtube_playlist": null
+  },
+  "Q4958174": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q4958201"
+   ],
+   "label": "Hip-O Records",
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Girlz Really Rock",
+   "year": 2008,
    "youtube_playlist": null
   },
   "Q5050663": {
@@ -2199,6 +3432,19 @@
    "year": 1999,
    "youtube_playlist": null
   },
+  "Q5215080": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q5215076"
+   ],
+   "label": "Konami Digital Entertainment",
+   "musicbrainz": "29a1e9e2-e0a4-3c3c-bc09-59d375cdb5f9",
+   "spotify_album": null,
+   "title": "Dance Dance Revolution Extreme 2 Limited Edition Music Sampler",
+   "year": 2005,
+   "youtube_playlist": null
+  },
   "Q5215081": {
    "apple_music": null,
    "filled_from": [],
@@ -2210,6 +3456,32 @@
    "spotify_album": null,
    "title": "Dance Dance Revolution Extreme Limited Edition Music Sampler",
    "year": 2004,
+   "youtube_playlist": null
+  },
+  "Q5215101": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q5215100"
+   ],
+   "label": "Konami Digital Entertainment",
+   "musicbrainz": "a5cef7b2-16af-3a36-b24b-c3d23ecea082",
+   "spotify_album": null,
+   "title": "Dance Dance Revolution Ultramix 2 Limited Edition Music Sampler",
+   "year": 2004,
+   "youtube_playlist": null
+  },
+  "Q5245368": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1145336"
+   ],
+   "label": "Suleputer",
+   "musicbrainz": "fcef36dc-7629-42f1-8b41-2fa9547f4167",
+   "spotify_album": null,
+   "title": "Dead Rising Original Soundtrack",
+   "year": 2007,
    "youtube_playlist": null
   },
   "Q5304703": {
@@ -2238,21 +3510,48 @@
    "year": 2009,
    "youtube_playlist": null
   },
+  "Q55236842": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q618610"
+   ],
+   "label": null,
+   "musicbrainz": "9e3f04d1-f9a6-3426-9282-5f5b68a7abcd",
+   "spotify_album": null,
+   "title": "Apidya soundtrack",
+   "year": 1992,
+   "youtube_playlist": null
+  },
   "Q55240246": {
    "apple_music": null,
    "filled_from": [],
    "games": [
+    "Q19057897",
     "Q1986744"
    ],
    "label": "Sony Classical",
    "musicbrainz": "89d11273-7aad-43a0-8ec7-ad5be83286d8",
    "playable": "gone",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "PLq0epFiWtsz_yOTa4-Eo5hyhkxAkfYBYZ",
    "spotify_album": "2GFFxj8aR2XpwIMYanOPjh",
    "title": "The Last of Us",
    "year": 2013,
    "youtube_playlist": "PLq0epFiWtsz_yOTa4-Eo5hyhkxAkfYBYZ"
+  },
+  "Q55525413": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q28234671"
+   ],
+   "label": "B Zone",
+   "musicbrainz": "4f0cff7f-1c4e-4366-9d44-99573b3f4d54",
+   "spotify_album": null,
+   "title": "Super Mario Odyssey Original Sound Track",
+   "year": 2018,
+   "youtube_playlist": null
   },
   "Q5595150": {
    "apple_music": null,
@@ -2306,6 +3605,19 @@
    "year": 1993,
    "youtube_playlist": null
   },
+  "Q56305949": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q580794"
+   ],
+   "label": "Double Fine",
+   "musicbrainz": "d8f35b66-655b-453d-bc68-aca46deed1ee",
+   "spotify_album": null,
+   "title": "Brütal Legend – Original Soundtrack",
+   "year": 2013,
+   "youtube_playlist": null
+  },
   "Q56604502": {
    "apple_music": null,
    "filled_from": [],
@@ -2345,6 +3657,19 @@
    "year": 2008,
    "youtube_playlist": null
   },
+  "Q58873496": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1326889"
+   ],
+   "label": "Teichiku Entertainment, Inc.",
+   "musicbrainz": "b8324807-bc24-3f62-a4da-534adab996c3",
+   "spotify_album": null,
+   "title": "Star Fox OST",
+   "year": 1993,
+   "youtube_playlist": null
+  },
   "Q5887611": {
    "apple_music": "308141120",
    "filled_from": [],
@@ -2354,7 +3679,7 @@
    "label": "Ubisoft Music",
    "musicbrainz": "ad992e71-f6cc-4419-9b35-2cd3d3846fa9",
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_nga_9Tnm_rMOcglXgzFHlto1vWNGbiEHU",
    "spotify_album": "4PPrQHip0EOfO3tqgDgwZ8",
    "title": "Assassin’s Creed: Original Game Soundtrack",
@@ -2370,7 +3695,7 @@
    "label": "Materia Collective",
    "musicbrainz": "db638f34-9f14-4899-b0e0-40671f2fc184",
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "PLKXdyINOQYsbroHtsNBW6OJaNZKLh8lf6",
    "spotify_album": "6putGW0KxGMrgTZzplp2pF",
    "title": "DELTARUNE Chapter 1 OST",
@@ -2386,7 +3711,7 @@
    "label": "Running with Scissors",
    "musicbrainz": null,
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_npO_5C_nnp4MkJZp761F1XAEtbP5IZ2F8",
    "spotify_album": "1LPhZsEHShhy7NyxuoyKWm",
    "title": "Music To Go POSTAL By",
@@ -2404,6 +3729,19 @@
    "spotify_album": null,
    "title": "Face My Fears",
    "year": 2019,
+   "youtube_playlist": null
+  },
+  "Q5978867": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1340462"
+   ],
+   "label": null,
+   "musicbrainz": "07a64fb6-8030-4668-bab3-c30aae73ae7f",
+   "spotify_album": null,
+   "title": "I Scream!",
+   "year": 1999,
    "youtube_playlist": null
   },
   "Q6189139": {
@@ -2441,12 +3779,51 @@
    "label": "Sony Classical",
    "musicbrainz": "f17aa54f-0a0b-4481-80d3-a7c50bfee9ea",
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "PLPfHaI9XqTnH-umv3t0twvpgeO-KUunnX",
    "spotify_album": "2koUTJvJTFzOs8mresqtle",
    "title": "Days Gone",
    "year": 2019,
    "youtube_playlist": "PLPfHaI9XqTnH-umv3t0twvpgeO-KUunnX"
+  },
+  "Q6343897": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q791569"
+   ],
+   "label": "Wave Master Entertainment",
+   "musicbrainz": "7bf525af-881e-495d-bfe3-1f18ef215c88",
+   "spotify_album": "50Z0YnF0w6lUhF7ZMCPnbc",
+   "title": "Bayonetta Original Soundtrack",
+   "year": 2009,
+   "youtube_playlist": null
+  },
+  "Q63523710": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q21039924"
+   ],
+   "label": null,
+   "musicbrainz": "f98e6631-f10a-40e0-953e-c9b32ab18570",
+   "spotify_album": "2M2Ae2SvZe3fmzUtlVOV5Z",
+   "title": "Undertale Soundtrack",
+   "year": 2015,
+   "youtube_playlist": null
+  },
+  "Q6407465": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q973459"
+   ],
+   "label": null,
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Killer Cuts",
+   "year": 1995,
+   "youtube_playlist": null
   },
   "Q64547511": {
    "apple_music": null,
@@ -2478,17 +3855,31 @@
    "apple_music": null,
    "filled_from": [],
    "games": [
-    "Q66048962"
+    "Q66048962",
+    "Q66092330"
    ],
    "label": "Lag Studios",
    "musicbrainz": "1de05be5-59ee-4fcb-ab9a-8a9a376d1424",
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "PLNII7ulPl1aBHbF2xmhNk8qj1g3-lFi7a",
    "spotify_album": null,
    "title": "Spooky's Jump Scare Mansion - OST",
    "year": 2015,
    "youtube_playlist": "PLNII7ulPl1aBHbF2xmhNk8qj1g3-lFi7a"
+  },
+  "Q66257324": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1735675"
+   ],
+   "label": "Four Leaf Studios",
+   "musicbrainz": "b0d75e3f-1f95-46c5-8c04-f948bc75e1cf",
+   "spotify_album": null,
+   "title": "Katawa Shoujo: Enigmatic Box of Sound",
+   "year": 2012,
+   "youtube_playlist": null
   },
   "Q66725031": {
    "apple_music": null,
@@ -2501,6 +3892,45 @@
    "spotify_album": null,
    "title": "Saints Row Original Soundtrack",
    "year": 2006,
+   "youtube_playlist": null
+  },
+  "Q66725156": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2006628"
+   ],
+   "label": "THQ",
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Saints Row 2 - Hits to Drive By",
+   "year": 2008,
+   "youtube_playlist": null
+  },
+  "Q6804432": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2060276"
+   ],
+   "label": null,
+   "musicbrainz": "852151c0-0f20-3d40-b753-2989edae51b8",
+   "spotify_album": null,
+   "title": "MechWarrior 2: 31st Century Combat",
+   "year": 1995,
+   "youtube_playlist": null
+  },
+  "Q68200014": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q20829312"
+   ],
+   "label": null,
+   "musicbrainz": "6034b0e4-1651-46c1-8597-32e0ea58d94e",
+   "spotify_album": null,
+   "title": "Stellaris: Complete Soundtrack",
+   "year": 2016,
    "youtube_playlist": null
   },
   "Q6822618": {
@@ -2528,6 +3958,32 @@
    "spotify_album": null,
    "title": "Metal Gear Ac!d & Ac!d² ORIGINAL SOUNDTRACK",
    "year": 2005,
+   "youtube_playlist": null
+  },
+  "Q6822625": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1996911"
+   ],
+   "label": "Konami",
+   "musicbrainz": "66b2ad4e-3456-3bdd-b627-bc6c6cd0fc1e",
+   "spotify_album": null,
+   "title": "Metal Gear Solid: Portable Ops – Original Soundtrack",
+   "year": 2006,
+   "youtube_playlist": null
+  },
+  "Q6822631": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q907226"
+   ],
+   "label": "King Records",
+   "musicbrainz": "b9df2f15-3be2-33b0-bef2-46f6fba7f04c",
+   "spotify_album": null,
+   "title": "Metal Gear Solid 2: Sons of Liberty Original Soundtrack",
+   "year": 2001,
    "youtube_playlist": null
   },
   "Q6822637": {
@@ -2569,6 +4025,19 @@
    "year": 2004,
    "youtube_playlist": null
   },
+  "Q6842666": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q783839"
+   ],
+   "label": null,
+   "musicbrainz": "b991cffd-db55-4709-a681-386bfb5feadf",
+   "spotify_album": null,
+   "title": "Midnight Club 3: DUB Edition soundtrack",
+   "year": 2005,
+   "youtube_playlist": null
+  },
   "Q6942248": {
    "apple_music": null,
    "filled_from": [],
@@ -2608,6 +4077,32 @@
    "year": 2006,
    "youtube_playlist": null
   },
+  "Q7044537": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1071092"
+   ],
+   "label": null,
+   "musicbrainz": "b2e684ac-c3dc-34ed-bec0-c5207fe0fdce",
+   "spotify_album": null,
+   "title": "No More Heroes Original Sound Tracks",
+   "year": 2008,
+   "youtube_playlist": null
+  },
+  "Q7044547": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1071092"
+   ],
+   "label": null,
+   "musicbrainz": "bdf012a2-e11a-414d-8c9b-6714fef67131",
+   "spotify_album": null,
+   "title": "No More Heroes Sound Tracks: Dark Side",
+   "year": 2008,
+   "youtube_playlist": null
+  },
   "Q7203208": {
    "apple_music": null,
    "filled_from": [],
@@ -2619,6 +4114,19 @@
    "spotify_album": null,
    "title": "Playboy: The Mansion Soundtrack",
    "year": 2005,
+   "youtube_playlist": null
+  },
+  "Q7410029": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2468272"
+   ],
+   "label": null,
+   "musicbrainz": "ab88567c-a095-3ddf-bd8b-8dd4c5f46e31",
+   "spotify_album": null,
+   "title": "Samorost 2 Soundtrack",
+   "year": null,
    "youtube_playlist": null
   },
   "Q74375783": {
@@ -2643,7 +4151,7 @@
    "label": "Sony Classical",
    "musicbrainz": "a1e99eab-d15f-4a36-b85b-e23852f60b9f",
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_kVSocZST2zxfxkN-I4EhFzJQN2eX680Nw",
    "spotify_album": "5e4LO7QzLLN6sSs9RlaawU",
    "title": "Death Stranding",
@@ -2676,6 +4184,19 @@
    "year": 1994,
    "youtube_playlist": null
   },
+  "Q76128066": {
+   "apple_music": "1479505750",
+   "filled_from": [],
+   "games": [
+    "Q76122450"
+   ],
+   "label": "iam8bit",
+   "musicbrainz": "37b20e9d-d387-4273-8182-ccf4086aa23f",
+   "spotify_album": "5AZEO3XSBNcGyNHxcfmHQ7",
+   "title": "Sayonara Wild Hearts",
+   "year": 2019,
+   "youtube_playlist": null
+  },
   "Q764070": {
    "apple_music": null,
    "filled_from": [],
@@ -2700,6 +4221,19 @@
    "spotify_album": null,
    "title": "Tales of Knighthood: Sonic and the Black Knight Original Soundtrax",
    "year": 2009,
+   "youtube_playlist": null
+  },
+  "Q7695393": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1062106"
+   ],
+   "label": null,
+   "musicbrainz": "9a96ff20-e2e7-31ea-9bc9-1b575936e978",
+   "spotify_album": null,
+   "title": "Tekken 3: PlayStation Soundtrack 002",
+   "year": 1998,
    "youtube_playlist": null
   },
   "Q7695395": {
@@ -2754,6 +4288,19 @@
    "year": 2019,
    "youtube_playlist": null
   },
+  "Q8000502": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2059084"
+   ],
+   "label": null,
+   "musicbrainz": "1491f230-4b74-4b68-819b-f60ea6503cf0",
+   "spotify_album": null,
+   "title": "Wild Arms: 2nd Ignition Original Soundtrack",
+   "year": 1999,
+   "youtube_playlist": null
+  },
   "Q8000503": {
    "apple_music": null,
    "filled_from": [],
@@ -2791,6 +4338,19 @@
    "spotify_album": null,
    "title": "Wipeout 2097: The Soundtrack",
    "year": 1996,
+   "youtube_playlist": null
+  },
+  "Q8026698": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q3009561"
+   ],
+   "label": "Distinct'ive Records",
+   "musicbrainz": "20f4551a-314b-303d-87cf-3bbb58f2722e",
+   "spotify_album": null,
+   "title": "Wipeout Pure: The Official Soundtrack",
+   "year": 2005,
    "youtube_playlist": null
   },
   "Q80353762": {
@@ -2884,6 +4444,19 @@
    "year": 2003,
    "youtube_playlist": null
   },
+  "Q9336889": {
+   "apple_music": "163299454",
+   "filled_from": [],
+   "games": [
+    "Q753164"
+   ],
+   "label": "Konami Digital Entertainment",
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Silent Hill Original Soundtracks",
+   "year": 1999,
+   "youtube_playlist": null
+  },
   "Q9336890": {
    "apple_music": null,
    "filled_from": [],
@@ -2895,6 +4468,84 @@
    "spotify_album": "5XjZ6xhbPbALPVGd5Zx0Cw",
    "title": "Silent Hill 2 Original Soundtracks",
    "year": 2001,
+   "youtube_playlist": null
+  },
+  "Q9336891": {
+   "apple_music": "163511973",
+   "filled_from": [],
+   "games": [
+    "Q837338"
+   ],
+   "label": "Konami Digital Entertainment",
+   "musicbrainz": null,
+   "spotify_album": "7mUy29OoRRIqmm3XsBrdoV",
+   "title": "Silent Hill 3 Original Soundtracks",
+   "year": 2003,
+   "youtube_playlist": null
+  },
+  "Q9336893": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q613124"
+   ],
+   "label": "Konami Digital Entertainment",
+   "musicbrainz": "7073bc5c-6b03-3527-9164-0f34c3a5726e",
+   "spotify_album": "1WXlLnSpVnaFWQj0VdRgYT",
+   "title": "Silent Hill 4: The Room - Original Soundtrack",
+   "year": 2004,
+   "youtube_playlist": null
+  },
+  "Q9360012": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1463730"
+   ],
+   "label": "Maverick",
+   "musicbrainz": "ed2dc589-9718-3ad4-aac5-67b315032bb5",
+   "spotify_album": null,
+   "title": "Tony Hawk's Pro Skater 3 – Music from and Inspired by",
+   "year": null,
+   "youtube_playlist": null
+  },
+  "Q9657691": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q1050284"
+   ],
+   "label": "Suleputer",
+   "musicbrainz": "940cded7-3bf4-321c-91a1-ad297ef32c92",
+   "spotify_album": null,
+   "title": "Biohazard Code: Veronica – Complete Original Soundtrack",
+   "year": 2000,
+   "youtube_playlist": null
+  },
+  "Q9657700": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q2088616"
+   ],
+   "label": "King Records",
+   "musicbrainz": "10076d5e-f702-34f2-aad2-03212a7814bb",
+   "spotify_album": null,
+   "title": "Biohazard Outbreak – Original Soundtrack",
+   "year": 2004,
+   "youtube_playlist": null
+  },
+  "Q97012436": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q96943423"
+   ],
+   "label": "CrackedGhostGames",
+   "musicbrainz": null,
+   "spotify_album": null,
+   "title": "Carrier Trail - Soundtrack",
+   "year": 2020,
    "youtube_playlist": null
   },
   "Q97198578": {
@@ -2910,6 +4561,19 @@
    "year": 2020,
    "youtube_playlist": null
   },
+  "Q97378421": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q938935"
+   ],
+   "label": "Konami",
+   "musicbrainz": "86bbc702-c851-3a01-9b63-b1f008c28176",
+   "spotify_album": "6PXnEuayEH3Q90EXa1VsdT",
+   "title": "Silent Hill Homecoming – Original Soundtrack",
+   "year": 2008,
+   "youtube_playlist": null
+  },
   "Q97940590": {
    "apple_music": "1521542376",
    "filled_from": [],
@@ -2919,12 +4583,25 @@
    "label": "Milan",
    "musicbrainz": "b6097cc7-a320-4065-aa00-17f8f225dc6c",
    "playable": "playable",
-   "playable_checked": "2026-12-10",
+   "playable_checked": "2026-12-14",
    "playable_playlist": "OLAK5uy_nTjNoPJLGVAIqF4dpkN1JC_-V5CvloOew",
    "spotify_album": "6N9upMTvxPR79tutqclKtq",
    "title": "Ghost of Tsushima – Music from the Video Game",
    "year": 2020,
    "youtube_playlist": "OLAK5uy_nTjNoPJLGVAIqF4dpkN1JC_-V5CvloOew"
+  },
+  "Q98908624": {
+   "apple_music": null,
+   "filled_from": [],
+   "games": [
+    "Q85760410"
+   ],
+   "label": "not on label",
+   "musicbrainz": "8a49b4c1-1bd1-46ac-a4bf-a2ac4ee6714d",
+   "spotify_album": "2XbgThX8BaW5Euimr3JAPT",
+   "title": "Fall Guys Ultimate Knockout – Original Soundtrack",
+   "year": 2020,
+   "youtube_playlist": null
   },
   "Q99672034": {
    "apple_music": null,
@@ -2946,11 +4623,37 @@
    "Q11221560",
    "Q11221562"
   ],
+  "Q104197287": [
+   "Q138588011"
+  ],
+  "Q1050284": [
+   "Q9657691"
+  ],
   "Q1053024": [
    "Q18238703"
   ],
+  "Q106030331": [
+   "Q108603501",
+   "Q108669432"
+  ],
+  "Q1060715": [
+   "Q15904659"
+  ],
+  "Q1062106": [
+   "Q7695393"
+  ],
+  "Q1063119": [
+   "Q120002215"
+  ],
   "Q1065959": [
    "Q11665082"
+  ],
+  "Q106804359": [
+   "Q107099529"
+  ],
+  "Q1068669": [
+   "Q3283365",
+   "Q3283386"
   ],
   "Q1068962": [
    "Q11193628",
@@ -2970,6 +4673,13 @@
    "Q11243928",
    "Q17230390"
   ],
+  "Q1071092": [
+   "Q7044537",
+   "Q7044547"
+  ],
+  "Q107214641": [
+   "Q124291603"
+  ],
   "Q1073511": [
    "Q7695395"
   ],
@@ -2981,12 +4691,24 @@
    "Q130360218",
    "Q131520929"
   ],
+  "Q110186368": [
+   "Q110186465"
+  ],
+  "Q11075743": [
+   "Q11223293"
+  ],
+  "Q112132374": [
+   "Q131625226"
+  ],
   "Q11300470": [
    "Q110465353"
   ],
   "Q1140411": [
    "Q11243167",
    "Q3283031"
+  ],
+  "Q1145336": [
+   "Q5245368"
   ],
   "Q1150928": [
    "Q11238765"
@@ -3000,6 +4722,12 @@
   "Q116547490": [
    "Q122418848"
   ],
+  "Q1166314": [
+   "Q125331937"
+  ],
+  "Q116947317": [
+   "Q141559879"
+  ],
   "Q117472689": [
    "Q130726169",
    "Q130727685"
@@ -3010,14 +4738,23 @@
   "Q11879017": [
    "Q20992426"
   ],
+  "Q119142481": [
+   "Q123510579"
+  ],
   "Q119142492": [
    "Q123510681"
   ],
   "Q119455963": [
    "Q117336597"
   ],
+  "Q1195150": [
+   "Q110462126"
+  ],
   "Q1201073": [
    "Q11197015"
+  ],
+  "Q1206519": [
+   "Q3285550"
   ],
   "Q121707354": [
    "Q121735030"
@@ -3031,20 +4768,35 @@
   "Q122351703": [
    "Q124463936"
   ],
+  "Q122372616": [
+   "Q125709311"
+  ],
   "Q122386945": [
    "Q125660295"
   ],
   "Q1226632": [
    "Q10498334"
   ],
+  "Q122912630": [
+   "Q122902689"
+  ],
   "Q1248594": [
    "Q2714247"
+  ],
+  "Q126414597": [
+   "Q133271797"
+  ],
+  "Q1265597": [
+   "Q17177430"
   ],
   "Q1287714": [
    "Q124724213"
   ],
   "Q129329696": [
    "Q129329991"
+  ],
+  "Q130065676": [
+   "Q136815898"
   ],
   "Q1302197": [
    "Q11239959",
@@ -3058,6 +4810,19 @@
   ],
   "Q131427567": [
    "Q140403772"
+  ],
+  "Q1326889": [
+   "Q58873496"
+  ],
+  "Q13357805": [
+   "Q17223460",
+   "Q17223467"
+  ],
+  "Q1340462": [
+   "Q5978867"
+  ],
+  "Q1346174": [
+   "Q1097032"
   ],
   "Q136003971": [
    "Q141725178"
@@ -3073,6 +4838,12 @@
   "Q1415970": [
    "Q24652267"
   ],
+  "Q1463730": [
+   "Q9360012"
+  ],
+  "Q1467263": [
+   "Q10499944"
+  ],
   "Q149106": [
    "Q764070"
   ],
@@ -3085,11 +4856,17 @@
   "Q15297043": [
    "Q26261068"
   ],
+  "Q1536626": [
+   "Q11336771"
+  ],
   "Q15614860": [
    "Q124722708"
   ],
   "Q16259321": [
    "Q4958170"
+  ],
+  "Q16267671": [
+   "Q18062079"
   ],
   "Q16319370": [
    "Q23021750"
@@ -3097,9 +4874,15 @@
   "Q1633714": [
    "Q3283467"
   ],
+  "Q16514315": [
+   "Q11608973"
+  ],
   "Q165929": [
    "Q15714841",
    "Q15715034"
+  ],
+  "Q16681843": [
+   "Q104735843"
   ],
   "Q16989070": [
    "Q108037670"
@@ -3118,6 +4901,9 @@
   ],
   "Q17214824": [
    "Q17042584"
+  ],
+  "Q1735675": [
+   "Q66257324"
   ],
   "Q17452": [
    "Q113289096",
@@ -3148,6 +4934,16 @@
   "Q189784": [
    "Q12058827"
   ],
+  "Q19057897": [
+   "Q55240246"
+  ],
+  "Q1948338": [
+   "Q122680425",
+   "Q18054488"
+  ],
+  "Q19745067": [
+   "Q125721496"
+  ],
   "Q1974968": [
    "Q59644458"
   ],
@@ -3157,8 +4953,17 @@
   "Q1995422": [
    "Q6822618"
   ],
+  "Q1996911": [
+   "Q6822625"
+  ],
+  "Q20031743": [
+   "Q39056370"
+  ],
   "Q2005546": [
    "Q3993247"
+  ],
+  "Q2006628": [
+   "Q66725156"
   ],
   "Q2007022": [
    "Q5304703"
@@ -3178,20 +4983,41 @@
   "Q2041923": [
    "Q135117495"
   ],
+  "Q20538685": [
+   "Q110455160"
+  ],
   "Q2058722": [
    "Q8000503"
+  ],
+  "Q2059084": [
+   "Q8000502"
+  ],
+  "Q2060276": [
+   "Q6804432"
   ],
   "Q2072189": [
    "Q11243932"
   ],
+  "Q2079604": [
+   "Q1993603"
+  ],
   "Q2081133": [
    "Q17994507"
+  ],
+  "Q20829312": [
+   "Q68200014"
+  ],
+  "Q2088616": [
+   "Q9657700"
   ],
   "Q20899382": [
    "Q122364228"
   ],
   "Q21039915": [
    "Q115763104"
+  ],
+  "Q21039924": [
+   "Q63523710"
   ],
   "Q214232": [
    "Q134913346"
@@ -3215,6 +5041,9 @@
   "Q2252689": [
    "Q110456581"
   ],
+  "Q2266405": [
+   "Q3895299"
+  ],
   "Q2268510": [
    "Q10313973"
   ],
@@ -3224,6 +5053,9 @@
   "Q2301369": [
    "Q11227883"
   ],
+  "Q23013817": [
+   "Q131179339"
+  ],
   "Q2303122": [
    "Q110455158"
   ],
@@ -3232,6 +5064,9 @@
   ],
   "Q2312762": [
    "Q18054495"
+  ],
+  "Q2313869": [
+   "Q17990598"
   ],
   "Q23253765": [
    "Q69522932"
@@ -3256,6 +5091,9 @@
   "Q244033": [
    "Q15846341"
   ],
+  "Q2452420": [
+   "Q10505496"
+  ],
   "Q2453573": [
    "Q5050663"
   ],
@@ -3273,6 +5111,9 @@
    "Q111286232",
    "Q74375783",
    "Q74861585"
+  ],
+  "Q2468272": [
+   "Q7410029"
   ],
   "Q247935": [
    "Q6822639",
@@ -3293,8 +5134,14 @@
   "Q2553176": [
    "Q11201344"
   ],
+  "Q2561280": [
+   "Q11323040"
+  ],
   "Q2562250": [
    "Q80353762"
+  ],
+  "Q2565615": [
+   "Q17226921"
   ],
   "Q259804": [
    "Q3761815"
@@ -3302,11 +5149,31 @@
   "Q2604860": [
    "Q119867984"
   ],
+  "Q2628630": [
+   "Q137193662"
+  ],
   "Q2630695": [
    "Q6822620"
   ],
+  "Q2632064": [
+   "Q17226978",
+   "Q17226985"
+  ],
+  "Q2636097": [
+   "Q104673277",
+   "Q108028299"
+  ],
+  "Q2655540": [
+   "Q122484993"
+  ],
   "Q2704499": [
    "Q4868775"
+  ],
+  "Q2706723": [
+   "Q3283561"
+  ],
+  "Q2712856": [
+   "Q15908795"
   ],
   "Q27438121": [
    "Q85787191"
@@ -3314,11 +5181,20 @@
   "Q275950": [
    "Q18238690"
   ],
+  "Q276217": [
+   "Q16841576"
+  ],
   "Q279446": [
    "Q6942248"
   ],
+  "Q28234671": [
+   "Q55525413"
+  ],
   "Q286205": [
    "Q8026686"
+  ],
+  "Q288596": [
+   "Q111015149"
   ],
   "Q288811": [
    "Q131380190",
@@ -3333,8 +5209,20 @@
   "Q29344770": [
    "Q110455152"
   ],
+  "Q2985629": [
+   "Q10851330"
+  ],
   "Q3004206": [
    "Q8026695"
+  ],
+  "Q3009561": [
+   "Q8026698"
+  ],
+  "Q302839": [
+   "Q4914660"
+  ],
+  "Q3042524": [
+   "Q11240771"
   ],
   "Q3044976": [
    "Q7038557"
@@ -3345,22 +5233,51 @@
   "Q3265748": [
    "Q59647613"
   ],
+  "Q3416463": [
+   "Q110464910"
+  ],
+  "Q343033": [
+   "Q20899105",
+   "Q20900845"
+  ],
   "Q367135": [
    "Q134912631"
   ],
   "Q370055": [
    "Q110455157"
   ],
+  "Q4042098": [
+   "Q24870477",
+   "Q43412251"
+  ],
   "Q42564798": [
    "Q97940590"
+  ],
+  "Q475628": [
+   "Q18647269"
+  ],
+  "Q4958201": [
+   "Q4958174"
   ],
   "Q49740": [
    "Q107139224",
    "Q1523255",
    "Q16578655"
   ],
+  "Q4997359": [
+   "Q19361203"
+  ],
+  "Q5215076": [
+   "Q5215080"
+  ],
   "Q5215077": [
    "Q5215081"
+  ],
+  "Q5215100": [
+   "Q5215101"
+  ],
+  "Q5230754": [
+   "Q17994503"
   ],
   "Q5398134": [
    "Q65259040"
@@ -3379,6 +5296,9 @@
   ],
   "Q55381944": [
    "Q123449180"
+  ],
+  "Q5695146": [
+   "Q11232415"
   ],
   "Q57270": [
    "Q125621330"
@@ -3399,11 +5319,17 @@
    "Q140363892",
    "Q59307466"
   ],
+  "Q580794": [
+   "Q56305949"
+  ],
   "Q58840379": [
    "Q20873114"
   ],
   "Q591378": [
    "Q134913980"
+  ],
+  "Q601050": [
+   "Q18238694"
   ],
   "Q6052688": [
    "Q105797147",
@@ -3419,8 +5345,28 @@
   "Q60850588": [
    "Q116984088"
   ],
+  "Q613124": [
+   "Q9336893"
+  ],
+  "Q618610": [
+   "Q55236842"
+  ],
+  "Q629626": [
+   "Q120259242"
+  ],
+  "Q64026226": [
+   "Q129662277"
+  ],
+  "Q6412516": [
+   "Q121085102"
+  ],
   "Q644793": [
    "Q4037255"
+  ],
+  "Q65059474": [
+   "Q114800353",
+   "Q114869190",
+   "Q115316852"
   ],
   "Q654354": [
    "Q7494305"
@@ -3431,14 +5377,29 @@
   "Q66048962": [
    "Q66219832"
   ],
+  "Q66092330": [
+   "Q66219832"
+  ],
   "Q677274": [
    "Q123470975"
+  ],
+  "Q678394": [
+   "Q11331876"
+  ],
+  "Q680816": [
+   "Q124053204"
   ],
   "Q683324": [
    "Q11241839"
   ],
+  "Q683373": [
+   "Q17228883"
+  ],
   "Q683502": [
    "Q11348212"
+  ],
+  "Q687559": [
+   "Q3072350"
   ],
   "Q7042103": [
    "Q11513345"
@@ -3452,14 +5413,32 @@
   "Q725057": [
    "Q111233893"
   ],
+  "Q733992": [
+   "Q18238681",
+   "Q3933365"
+  ],
   "Q739654": [
    "Q11038252"
+  ],
+  "Q739784": [
+   "Q18238687"
+  ],
+  "Q745481": [
+   "Q17990974",
+   "Q18048209",
+   "Q18054492"
   ],
   "Q752835": [
    "Q9336890"
   ],
+  "Q753164": [
+   "Q9336889"
+  ],
   "Q753511": [
    "Q17007794"
+  ],
+  "Q76122450": [
+   "Q76128066"
   ],
   "Q7635435": [
    "Q11548442"
@@ -3467,12 +5446,22 @@
   "Q766633": [
    "Q130367566"
   ],
+  "Q7723216": [
+   "Q11665502",
+   "Q17211438"
+  ],
   "Q77982942": [
    "Q77983907"
+  ],
+  "Q783839": [
+   "Q6842666"
   ],
   "Q784901": [
    "Q11199226",
    "Q11305640"
+  ],
+  "Q791569": [
+   "Q6343897"
   ],
   "Q794367": [
    "Q9169757"
@@ -3484,8 +5473,14 @@
    "Q5595150",
    "Q64547511"
   ],
+  "Q837338": [
+   "Q9336891"
+  ],
   "Q83740886": [
    "Q83743074"
+  ],
+  "Q840699": [
+   "Q106547833"
   ],
   "Q842121": [
    "Q6189139"
@@ -3493,14 +5488,27 @@
   "Q844112": [
    "Q11237037"
   ],
+  "Q846167": [
+   "Q3283292"
+  ],
   "Q85517087": [
    "Q85744046"
   ],
   "Q856950": [
    "Q4043540"
   ],
+  "Q85760410": [
+   "Q98908624"
+  ],
   "Q897376": [
    "Q120667240"
+  ],
+  "Q907226": [
+   "Q14945833",
+   "Q6822631"
+  ],
+  "Q918194": [
+   "Q1412827"
   ],
   "Q921957": [
    "Q24652267"
@@ -3514,11 +5522,17 @@
   "Q930345": [
    "Q17042543"
   ],
+  "Q938935": [
+   "Q97378421"
+  ],
   "Q94165421": [
    "Q99672034"
   ],
   "Q94501": [
    "Q2568711"
+  ],
+  "Q94628102": [
+   "Q110455154"
   ],
   "Q94640": [
    "Q2460366"
@@ -3537,7 +5551,21 @@
   ],
   "Q94871": [
    "Q4409133"
+  ],
+  "Q949730": [
+   "Q122766199"
+  ],
+  "Q96943423": [
+   "Q97012436"
+  ],
+  "Q969764": [
+   "Q11222670",
+   "Q11222673",
+   "Q11243934"
+  ],
+  "Q973459": [
+   "Q6407465"
   ]
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-14"
 }
