@@ -18,6 +18,7 @@ studio's official channel from Wikidata P2397 (`labels.json` `youtube`):
   discussion    every upload                                               discussion
   news          gaming news round-ups, never tied to one game              news
   awards        an awards show's own ceremony stream, never tied to a game awards
+  podcast       a podcast's episodes (rule pattern + `show`), never tied to a game  podcast
 
 A channel entry carries one `role` and may add `title_pattern` (only uploads whose title matches it are
 kept). C147 (Vic, 6 Dec 2026) adds two optional fields for a channel that does more than one thing:
@@ -189,6 +190,7 @@ PLAYLIST_ROLES = ("official", "playthrough", "discussion")   # channels whose pl
 # 50 at a time for one quota unit a page. The backfill is capped per run and resumable, and a channel
 # that has finished is never read again: the 3-hourly feed already carries everything newer.
 UPLOADS = FOLDER / "uploads.json"
+EPISODE = re.compile(r"(?:#|\bep(?:isode)?\.?\s*)\s*(\d{1,4})\b", re.I)   # C243: "Spawncast #491", "Episode 12"
 # C175 (Vic, 9 Dec 2026): the backfill was reaching 4 channels by 4 pages a run, and on 9 Dec only
 # 2 of the 15 hand-picked channels were `done` after days of running. That is what makes a playthrough
 # look wrong in DropSlate: its parts are ordered oldest-first correctly, but the oldest part we hold is
@@ -224,7 +226,12 @@ AWARDS = "awards"
 # C226 (Vic, 10 Dec 2026): a showcase stream (Summer Game Fest) announces dozens of games, so it is kept
 # with no game like an awards ceremony, in its own category. focalnull-web learned the kind in web #409.
 SHOWCASE = "showcase"
-GAMELESS = {"news": "news", AWARDS: AWARDS, SHOWCASE: SHOWCASE}   # role -> the match a gameless entry carries
+# C243 (Vic, 11 Dec 2026, cards): a podcast episode (Spawn Wave's weekly Spawncast) talks about many games, so
+# it is kept with no game like a showcase, kind and match "podcast", and kept for good. Only titles matching the
+# channel rule's own pattern are podcasts, and the rule's `show` names the podcast (our words, never the title).
+# DropSlate shows them as a Podcasts row in Discussions, one card per episode ("Spawncast #491 · 6 Dec 2026").
+PODCAST = "podcast"
+GAMELESS = {"news": "news", AWARDS: AWARDS, SHOWCASE: SHOWCASE, PODCAST: PODCAST}   # role -> the match a gameless entry carries
 SHOWS = (AWARDS, SHOWCASE)   # kept for good and dated by the show's own day
 # C250 (Vic, 11 Dec 2026, cards 19:2x): a let's-play channel's reaction to a trailer, an awards night or a scene
 # from a game is not a playthrough. It is kind "reaction", matched to its game like any title; a reaction to a
@@ -271,7 +278,7 @@ def reacted_show(title: str) -> str | None:
         if pattern.search(title):
             return name
     return None
-KEEP = STRONG + (NOT_A_GAME, AWARDS, SHOWCASE, "show_reaction")   # C250: a show reaction is kept for good too
+KEEP = STRONG + (NOT_A_GAME, AWARDS, SHOWCASE, PODCAST, "show_reaction")   # C250: a show reaction is kept for good too
 # C228 (Vic, 10 Dec 2026): the platform holders' channels (PlayStation, Xbox, Nintendo UK) are the fourth
 # trailer source, after Wikidata/Studio, the studio's own channel and IGN. Their trailers carry "via <name>"
 # and focalnull-web drops one as soon as a better source has a trailer for the game. Their back catalogues
@@ -308,7 +315,7 @@ SHRINK_GUARD = 0.9           # never write a pool with fewer than 90 % of the st
 CHANNEL_ID = re.compile(r"^UC[0-9A-Za-z_-]{22}$")
 VIDEO_ID = re.compile(r"^[0-9A-Za-z_-]{11}$")
 QID = re.compile(r"Q[1-9][0-9]*")              # C169: an abbreviation may name its game by Wikidata id
-ROLES = ("official", "ign", "reviewer", "playthrough", "spoiler", "discussion", "news", AWARDS, SHOWCASE, PLATFORM)
+ROLES = ("official", "ign", "reviewer", "playthrough", "spoiler", "discussion", "news", AWARDS, SHOWCASE, PODCAST, PLATFORM)
 ATOM = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
 
 
@@ -811,6 +818,9 @@ def classify(role: str, title: str, pattern: re.Pattern | None = None) -> str | 
     # channel with no pattern keeps nothing rather than everything.
     if role in SHOWS:
         return role if pattern is not None and pattern.search(title) else None
+    # C243: a podcast rule keeps only the episodes its own pattern matches; without a pattern it keeps nothing.
+    if role == PODCAST:
+        return PODCAST if pattern is not None and pattern.search(title) else None
     if role == PLATFORM:
         return "trailer" if TRAILER.search(title) else None
     return None
@@ -934,7 +944,10 @@ def read_channels(path: Path = CHANNELS) -> list[dict]:
                 except re.error as error:
                     raise SystemExit(f"channels.json: {name}: rule title_pattern is not a valid pattern ({error})") from None
                 compiled_rules.append({**rule, "pattern": rule_compiled})
-            if compiled_rules[-1].get("pattern") is not None:
+            # C243: a channel with its own title_pattern may end on a patterned rule; what no rule matches then
+            # falls back to the channel's own role and pattern (choose_role), exactly as for a channel without
+            # rules, so the rest of its uploads is still dropped rather than filed under the last rule.
+            if compiled_rules[-1].get("pattern") is not None and compiled is None:
                 raise SystemExit(f"channels.json: {name}: the last rule needs no title_pattern, so it catches the rest")
             if any(r.get("pattern") is None for r in compiled_rules[:-1]):
                 raise SystemExit(f"channels.json: {name}: only the last rule may have no title_pattern")
@@ -1565,9 +1578,14 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
         # C140: an awards ceremony likewise, and its day is set by date_ceremonies() below.
         entry = {"channel": channel["id"], "role": role, "kind": kind, "published": video["published"],
                  "match": GAMELESS[role], "first_seen": today}
-        show = show_name(channel, video["title"]) if role in SHOWS else None
+        show = show_name(channel, video["title"]) if role in SHOWS or role == PODCAST else None
         if isinstance(show, str) and show.strip():
             entry["show"] = show.strip()[:80]
+        if role == PODCAST:
+            # The episode number is a fact the card needs ("Spawncast #491"); nothing else of the title is kept.
+            number = EPISODE.search(LEADING_DECOR.sub("", video["title"]))
+            if number:
+                entry["episode"] = int(number.group(1))
         return entry
     owners = [channel.get("name"), channel.get("handle")]
     title = PLATFORM_TAIL.sub("", SHOW_SUFFIX.sub("", video["title"])) if role == PLATFORM else video["title"]
@@ -1847,7 +1865,7 @@ def check_shapes(pool: dict, today: dt.date, api, limit: int = SHAPES_PER_RUN,
 VIEWS_BATCH = 50
 VIEWS_PER_RUN = 2_000           # 40 units a run; ~15,500 shown videos counted in a day, ~10 units a day after
 VIEWS_REFRESH_DAYS = 30
-SHOWN = STRONG + ("news", AWARDS, SHOWCASE, "show_reaction")
+SHOWN = STRONG + ("news", AWARDS, SHOWCASE, PODCAST, "show_reaction")
 
 
 def view_counts(videos: list[str], api) -> dict[str, int]:

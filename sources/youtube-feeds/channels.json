@@ -116,7 +116,19 @@
    "name": "Spawn Wave",
    "resolved": "2026-12-06",
    "role": "news",
-   "title_pattern": "news wave"
+   "title_pattern": "news wave",
+   "rules": [
+    {
+     "role": "podcast",
+     "title_pattern": "spawncast",
+     "show": "Spawncast"
+    },
+    {
+     "role": "news",
+     "title_pattern": "news wave"
+    }
+   ],
+   "rewalk": 1
   },
   {
    "exclude_pattern": null,
