@@ -901,7 +901,8 @@ class MultiRoleChannel(unittest.TestCase):
             # C226: The Game Awards' channel also streams Summer Game Fest, so it carries rules too.
             # C267: Mystic drops his LTPS podcast with an exclude.
             # C276: ACG keeps reviews, reactions and discussions.
-            if channel.get("handle") in ("hollowpoiint", "nemesislacroix", "thegameawards", "MysticRyan", "acgreviews"):
+            # C243: Spawn Wave keeps its Spawncast episodes as podcasts beside its News Wave.
+            if channel.get("handle") in ("hollowpoiint", "nemesislacroix", "thegameawards", "MysticRyan", "acgreviews", "spawnwave"):
                 continue
             self.assertIsNone(channel["compiled_rules"], channel["name"])
             self.assertIsNone(channel["exclude"], channel["name"])
@@ -2414,3 +2415,51 @@ class ViewsHistory(unittest.TestCase):
         self.assertEqual(dates["aaaaaaaaaaa"]["views_before"], 40)
         self.assertEqual(dates["aaaaaaaaaaa"]["views_before_checked"], "2026-11-12")
         self.assertEqual(dates["aaaaaaaaaaa"]["views"], 90)
+
+
+class SpawncastPodcast(unittest.TestCase):
+    """C243 (Vic, 11 Dec 2026, cards): Spawn Wave's weekly Spawncast is a podcast — kept with no game, for
+    good, with its episode number — while the channel's News Wave stays news and the rest is still dropped."""
+
+    def compiled(self):
+        return next(c for c in f.read_channels() if c.get("handle") == "spawnwave")
+
+    def test_the_committed_entry_splits_spawn_wave_three_ways(self):
+        channel = self.compiled()
+        self.assertEqual(f.choose_role(channel, "Spawncast #491 - The Game Awards were WILD"), ("podcast", "podcast"))
+        self.assertEqual(f.choose_role(channel, "NEWS WAVE! - GTA 6 Trailer 3, Half-Life 3..."), ("news", "news"))
+        self.assertIsNone(f.choose_role(channel, "I played 100 hours of Elden Ring Nightreign"), "the rest is dropped")
+        self.assertEqual(channel["rewalk"], 1, "its uploads are walked again once so old episodes are found")
+
+    def test_an_episode_is_gameless_named_by_our_rule_and_numbered(self):
+        entry = f.sort_video({"id": "spawncast01", "title": "🔴 Spawncast #491 - The Game Awards were WILD",
+                              "published": "2026-12-06"}, self.compiled(), INDEX, KNOWN, GAMES, "2026-12-06")
+        self.assertEqual((entry["kind"], entry["match"], entry["show"], entry["episode"]), ("podcast", "podcast", "Spawncast", 491))
+        self.assertNotIn("game", entry)
+        no_number = f.sort_video({"id": "spawncast02", "title": "Spawncast Christmas Special", "published": "2026-12-24"},
+                                 self.compiled(), INDEX, KNOWN, GAMES, "2026-12-24")
+        self.assertNotIn("episode", no_number)
+
+    def test_podcasts_are_kept_for_good_and_shown(self):
+        self.assertIn(f.PODCAST, f.KEEP)
+        self.assertIn(f.PODCAST, f.SHOWN)
+        self.assertEqual(f.GAMELESS[f.PODCAST], f.PODCAST)
+        self.assertNotIn(f.PODCAST, f.FAST_KINDS)
+
+    def test_a_podcast_rule_with_no_pattern_keeps_nothing(self):
+        self.assertIsNone(f.classify("podcast", "Anything at all", None))
+
+    def test_a_patterned_last_rule_needs_the_channels_own_pattern(self):
+        def load(**row):
+            with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as handle:
+                json.dump({"channels": [{"id": IGN, "name": "X", **row}], "format": 1}, handle)
+                path = Path(handle.name)
+            self.addCleanup(path.unlink)
+            return path
+        rules = [{"role": "podcast", "title_pattern": "cast", "show": "Cast"}, {"role": "news", "title_pattern": "wave"}]
+        with self.assertRaises(SystemExit):
+            f.read_channels(load(role="news", rules=rules))   # nothing would decide the rest
+        channel = f.read_channels(load(role="news", title_pattern="wave", rules=rules))[0]
+        self.assertEqual(f.choose_role(channel, "The Cast #3"), ("podcast", "podcast"))
+        self.assertEqual(f.choose_role(channel, "News wave"), ("news", "news"))
+        self.assertIsNone(f.choose_role(channel, "something else"))
