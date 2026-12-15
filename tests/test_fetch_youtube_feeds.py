@@ -899,7 +899,7 @@ class MultiRoleChannel(unittest.TestCase):
     def test_every_other_channel_is_untouched(self):
         for channel in f.read_channels():
             # C226: The Game Awards' channel also streams Summer Game Fest, so it carries rules too.
-            # C267: Mystic drops his LTPS podcast with an exclude.
+            # C267: Mystic keeps his named LTPS podcast.
             # C276: ACG keeps reviews, reactions and discussions.
             # C243: Spawn Wave keeps its Spawncast episodes as podcasts beside its News Wave.
             if channel.get("handle") in ("hollowpoiint", "nemesislacroix", "thegameawards", "MysticRyan", "acgreviews", "spawnwave"):
@@ -2205,7 +2205,7 @@ class C265MatchingTests(unittest.TestCase):
 
 
 class C267MysticTests(unittest.TestCase):
-    """C267 (Vic, 12 Dec 2026): Mystic's reactions go to Reactions, the rest to Discussions; LTPS podcasts never."""
+    """C267 (Vic, 12 Dec 2026): Mystic's reactions go to Reactions, LTPS to Podcasts, and other discussions to Discussions."""
 
     def setUp(self):
         self.channel = [c for c in f.read_channels() if c.get("handle") == "MysticRyan"][0]
@@ -2219,7 +2219,9 @@ class C267MysticTests(unittest.TestCase):
     def test_real_titles(self):
         show = self.sort("The Game Awards 2026 Reaction Highlights: This Show Was WILD")
         self.assertEqual((show["kind"], show["show"]), ("show_reaction", "The Game Awards"))
-        self.assertIsNone(self.sort("Sony Is Up To Something With The Portal. The Game Awards 2026 Has Huge Reveals. - [LTPS #756]"))
+        episode = self.sort("Sony Is Up To Something With The Portal. The Game Awards 2026 Has Huge Reveals. - [LTPS #756]")
+        self.assertEqual((episode["kind"], episode["show"], episode["episode"]), ("podcast", "Let\u0027s Talk PlayStation", 756))
+        self.assertNotIn("game", episode)
         talk = self.sort("My Impressions of GTA VI After 30 Hours")
         self.assertEqual(talk["kind"], "discussion")
         self.assertEqual(self.sort("Grand Theft Auto VI Trailer Reaction")["kind"], "reaction")
@@ -2415,6 +2417,20 @@ class ViewsHistory(unittest.TestCase):
         self.assertEqual(dates["aaaaaaaaaaa"]["views_before"], 40)
         self.assertEqual(dates["aaaaaaaaaaa"]["views_before_checked"], "2026-11-12")
         self.assertEqual(dates["aaaaaaaaaaa"]["views"], 90)
+
+
+class ACGPodcast(unittest.TestCase):
+    def test_the_named_show_is_gameless_even_when_the_title_mentions_a_trailer(self):
+        channel = next(c for c in f.read_channels() if c.get("handle") == "acgreviews")
+        for title in (
+            "Nvidia's Gaming CEO Steps Down, GTA 6 Map Leak & More | ACG Podcast 621",
+            "GTA Trailer Breakdown, Metro 2039 hands on, Gamescom Rox, Games ehh Best Gaming Podcast 611",
+        ):
+            with self.subTest(title=title):
+                entry = f.sort_video({"id": "aaaaaaaaaaa", "title": title, "published": "2026-12-15"},
+                                     channel, INDEX, KNOWN, GAMES, "2026-12-15")
+                self.assertEqual((entry["kind"], entry["show"]), ("podcast", "The Best Gaming Podcast"))
+                self.assertNotIn("game", entry)
 
 
 class SpawncastPodcast(unittest.TestCase):
