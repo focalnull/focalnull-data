@@ -1560,15 +1560,15 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
     # C267 (Vic, 12 Dec 2026): a discussion channel can opt in with `"reactions": true` (Mystic), so its reaction
     # videos go to Reactions while everything else stays a discussion.
     reacts = channel.get("role") == "playthrough" or channel.get("reactions") is True
-    if reacts and is_reaction_title(video["title"]):
+    chosen = choose_role(channel, video["title"])
+    is_podcast = chosen is not None and chosen[0] == PODCAST
+    if reacts and not is_podcast and is_reaction_title(video["title"]):
         show = reacted_show(video["title"])
         if show:
             return {"channel": channel["id"], "role": "playthrough", "kind": "show_reaction",
                     "published": video["published"], "match": "show_reaction", "show": show,
                     "first_seen": today, "reaction_rule": REACTION_RULE}
         chosen = ("playthrough", "reaction")
-    else:
-        chosen = choose_role(channel, video["title"])
     if chosen is None:
         return None
     role, kind = chosen

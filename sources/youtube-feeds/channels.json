@@ -17,9 +17,14 @@
    "name": "ACG",
    "reactions": true,
    "resolved": "2026-12-03",
-   "rewalk": 1,
+   "rewalk": 2,
    "role": "reviewer",
    "rules": [
+    {
+     "role": "podcast",
+     "title_pattern": "\\b(?:ACG Podcast|(?:The )?Best Gaming Podcast)\\s*#?\\d{1,4}\\b",
+     "show": "The Best Gaming Podcast"
+    },
     {
      "role": "reviewer",
      "title_pattern": "\\breview\\b"
@@ -207,12 +212,22 @@
    "role": "platform"
   },
   {
-   "exclude_pattern": "\\bLTPS\\b",
    "handle": "MysticRyan",
    "id": "UCPUjf6TfExQ-hOn51bklHcw",
    "name": "Mystic",
    "reactions": true,
-   "role": "discussion"
+   "role": "discussion",
+   "rewalk": 1,
+   "rules": [
+    {
+     "role": "podcast",
+     "title_pattern": "\\[?\\bLTPS\\s*#?\\s*\\d{1,4}\\]?$",
+     "show": "Let's Talk PlayStation"
+    },
+    {
+     "role": "discussion"
+    }
+   ]
   }
  ],
  "format": 1
