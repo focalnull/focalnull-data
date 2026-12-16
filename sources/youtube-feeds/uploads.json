@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "channels": {
   "UC-2rqtDXf3rPG_S8AqvWhCA": {
    "checked": "2026-12-09",
@@ -32,11 +32,11 @@
    "rounds": 2
   },
   "UCK9_x1DImhU-eolIay5rb2Q": {
-   "checked": "2026-12-15",
-   "cursor": "",
-   "done": true,
-   "rewalk": 1,
-   "rounds": 4
+   "checked": "2026-12-16",
+   "cursor": "EAAaH1BUOkNQUURJaEF4T1VRMk1qZ3pSVGsyTURVMVJrWXc",
+   "done": false,
+   "rewalk": 2,
+   "rounds": 1
   },
   "UCKy1dAqELo0zrOtPkf0eTMw": {
    "checked": "2026-12-14",
@@ -51,10 +51,11 @@
    "rounds": 12
   },
   "UCPUjf6TfExQ-hOn51bklHcw": {
-   "checked": "2026-12-13",
-   "cursor": "",
-   "done": true,
-   "rounds": 5
+   "checked": "2026-12-16",
+   "cursor": "EAAaH1BUOkNQUURJaEJFT1RrMk9VVXpOamMzT0VZd1FVSTU",
+   "done": false,
+   "rewalk": 1,
+   "rounds": 1
   },
   "UCYLHs-NR2le96KKqXofUOXg": {
    "checked": "2026-12-10",
@@ -94,11 +95,11 @@
    "rounds": 15
   },
   "UCoIXnB865l9Ex9zs4OIXTdQ": {
-   "checked": "2026-12-15",
-   "cursor": "EAAaH1BUOkNPZ0hJaEJFTXpSR05UY3dNakV4UWpVeU0wSkc",
+   "checked": "2026-12-16",
+   "cursor": "EAAaH1BUOkNOd0xJaEEyTVRaRFJqZEdSalJFTnpnelJUQkQ",
    "done": false,
    "rewalk": 1,
-   "rounds": 2
+   "rounds": 3
   },
   "UCqDS7KWjAPKv-7ZSlro9OiQ": {
    "awards_rule": 2,
