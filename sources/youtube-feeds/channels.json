@@ -22,8 +22,8 @@
    "rules": [
     {
      "role": "podcast",
-     "title_pattern": "\\b(?:ACG Podcast|(?:The )?Best Gaming Podcast)\\s*#?\\d{1,4}\\b",
-     "show": "The Best Gaming Podcast"
+     "show": "The Best Gaming Podcast",
+     "title_pattern": "\\b(?:ACG Podcast|(?:The )?Best Gaming Podcast)\\s*#?\\d{1,4}\\b"
     },
     {
      "role": "reviewer",
@@ -65,7 +65,9 @@
   },
   {
    "handle": "themwbruce",
+   "id": "UCON_x4axGDZZdVJcjxBvulA",
    "name": "Themwbruce",
+   "resolved": "2026-12-16",
    "role": "playthrough"
   },
   {
@@ -125,20 +127,20 @@
    "id": "UCoIXnB865l9Ex9zs4OIXTdQ",
    "name": "Spawn Wave",
    "resolved": "2026-12-06",
+   "rewalk": 1,
    "role": "news",
-   "title_pattern": "news wave",
    "rules": [
     {
      "role": "podcast",
-     "title_pattern": "spawncast",
-     "show": "Spawncast"
+     "show": "Spawncast",
+     "title_pattern": "spawncast"
     },
     {
      "role": "news",
      "title_pattern": "news wave"
     }
    ],
-   "rewalk": 1
+   "title_pattern": "news wave"
   },
   {
    "exclude_pattern": null,
@@ -221,13 +223,13 @@
    "id": "UCPUjf6TfExQ-hOn51bklHcw",
    "name": "Mystic",
    "reactions": true,
-   "role": "discussion",
    "rewalk": 1,
+   "role": "discussion",
    "rules": [
     {
      "role": "podcast",
-     "title_pattern": "\\[?\\bLTPS\\s*#?\\s*\\d{1,4}\\]?$",
-     "show": "Let's Talk PlayStation"
+     "show": "Let's Talk PlayStation",
+     "title_pattern": "\\[?\\bLTPS\\s*#?\\s*\\d{1,4}\\]?$"
     },
     {
      "role": "discussion"
