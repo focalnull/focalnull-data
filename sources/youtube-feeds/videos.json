@@ -32764,13 +32764,15 @@
    "match": "exact",
    "part": 2,
    "playable": true,
-   "published": "2026-12-16",
+   "published": "2026-12-19",
    "reaction_rule": 2,
    "role": "playthrough",
    "series": "88576897929b",
    "series_rule": 1,
+   "shape_checked": "2026-12-19",
    "short": false,
    "short_checked": "2026-12-16",
+   "vertical": false,
    "views": 0,
    "views_checked": "2026-12-16"
   },
@@ -48698,6 +48700,26 @@
    "title_rule": 2,
    "vertical": false,
    "via": "IGN",
+   "why": "extra_words"
+  },
+  "2XtiEohtq9U": {
+   "candidates": [
+    "Q113713963"
+   ],
+   "channel": "UCkxEKOWU2cUAZGPM24mv8AA",
+   "checked": "2026-12-19",
+   "first_seen": "2026-12-19",
+   "kind": "clip",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-18",
+   "role": "official",
+   "shape_checked": "2026-12-19",
+   "short": true,
+   "short_checked": "2026-12-19",
+   "tags_checked": "2026-12-19",
+   "title_rule": 2,
+   "vertical": true,
    "why": "extra_words"
   },
   "2XzzYqVoV3I": {
@@ -111136,6 +111158,25 @@
    "short_checked": "2026-12-10",
    "tags_checked": "2026-12-12",
    "tags_rule": 2,
+   "title_rule": 2,
+   "vertical": false,
+   "why": "no_name"
+  },
+  "7C-DcT-BDZk": {
+   "channel": "UCmp5y07YIV6i2jPX4x82hVQ",
+   "checked": "2026-12-19",
+   "first_seen": "2026-12-19",
+   "kind": "playthrough",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-19",
+   "reaction_rule": 2,
+   "role": "playthrough",
+   "series_rule": 1,
+   "shape_checked": "2026-12-19",
+   "short": false,
+   "short_checked": "2026-12-19",
+   "tags_checked": "2026-12-19",
    "title_rule": 2,
    "vertical": false,
    "why": "no_name"
@@ -316559,6 +316600,26 @@
    "vertical": false,
    "views": 64947,
    "views_checked": "2026-12-14"
+  },
+  "MDiWfsEztBk": {
+   "candidates": [
+    "Q20031743"
+   ],
+   "channel": "UCGIY_O-8vW4rfX98KlMkvRg",
+   "checked": "2026-12-19",
+   "first_seen": "2026-12-19",
+   "kind": "trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-19",
+   "role": "official",
+   "shape_checked": "2026-12-19",
+   "short": false,
+   "short_checked": "2026-12-19",
+   "tags_checked": "2026-12-19",
+   "title_rule": 2,
+   "vertical": false,
+   "why": "extra_words"
   },
   "MDtVU2CJhE0": {
    "channel": "UCmp5y07YIV6i2jPX4x82hVQ",
