@@ -308506,7 +308506,8 @@
   },
   "LbViI-d8VOU": {
    "candidates": [
-    "Q109344250"
+    "Q109344250",
+    "Q112135602"
    ],
    "channel": "UCmB-U0lIC2TciZ1nevP9k5g",
    "checked": "2026-12-17",
@@ -318391,6 +318392,26 @@
    "vertical": false,
    "views": 4133,
    "views_checked": "2026-12-14"
+  },
+  "ML7Kmx0AIJI": {
+   "candidates": [
+    "Q85977056"
+   ],
+   "channel": "UCbu2SsF-Or3Rsn3NxqODImw",
+   "checked": "2026-12-20",
+   "first_seen": "2026-12-20",
+   "kind": "trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-16",
+   "role": "official",
+   "shape_checked": "2026-12-20",
+   "short": false,
+   "short_checked": "2026-12-20",
+   "tags_checked": "2026-12-20",
+   "title_rule": 2,
+   "vertical": false,
+   "why": "extra_words"
   },
   "ML9pEZjOXLU": {
    "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
@@ -406177,6 +406198,25 @@
    "vertical": false,
    "views": 173031,
    "views_checked": "2026-12-13"
+  },
+  "SiCD3Q-eJnk": {
+   "channel": "UCbu2SsF-Or3Rsn3NxqODImw",
+   "checked": "2026-12-20",
+   "feed_rule": 1,
+   "first_seen": "2026-12-20",
+   "game": "Q96069035",
+   "kind": "trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-12-16",
+   "role": "official",
+   "shape_checked": "2026-12-20",
+   "short": false,
+   "short_checked": "2026-12-20",
+   "studio": false,
+   "vertical": false,
+   "views": 34703,
+   "views_checked": "2026-12-20"
   },
   "SiEX00IFowo": {
    "channel": "UCPUjf6TfExQ-hOn51bklHcw",
@@ -536399,6 +536439,26 @@
    "vertical": false,
    "views": 1798,
    "views_checked": "2026-12-13"
+  },
+  "bIgGvdnM_TU": {
+   "candidates": [
+    "Q142617255"
+   ],
+   "channel": "UCPN1oS-daTwBi74gTAjfhFQ",
+   "checked": "2026-12-20",
+   "first_seen": "2026-12-20",
+   "kind": "trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-10",
+   "role": "official",
+   "shape_checked": "2026-12-20",
+   "short": false,
+   "short_checked": "2026-12-20",
+   "tags_checked": "2026-12-20",
+   "title_rule": 2,
+   "vertical": false,
+   "why": "extra_words"
   },
   "bIp4Y5-QGmU": {
    "channel": "UCYLHs-NR2le96KKqXofUOXg",
