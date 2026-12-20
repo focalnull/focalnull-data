@@ -77677,6 +77677,25 @@
    "vertical": false,
    "why": "no_name"
   },
+  "4i2BX_Ze7lY": {
+   "channel": "UCqDS7KWjAPKv-7ZSlro9OiQ",
+   "checked": "2026-12-20",
+   "feed_rule": 1,
+   "first_seen": "2026-12-20",
+   "game": "Q142642537",
+   "kind": "trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-12-11",
+   "role": "platform",
+   "shape_checked": "2026-12-20",
+   "short": false,
+   "short_checked": "2026-12-20",
+   "vertical": false,
+   "via": "The Game Awards",
+   "views": 63732,
+   "views_checked": "2026-12-20"
+  },
   "4i85CgyLa14": {
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-17",
@@ -262380,6 +262399,26 @@
    "short": false,
    "short_checked": "2026-12-12",
    "tags_checked": "2026-12-11",
+   "title_rule": 2,
+   "vertical": false,
+   "why": "extra_words"
+  },
+  "IGksYWUpOM4": {
+   "candidates": [
+    "Q142658655"
+   ],
+   "channel": "UC33t-fSHCIFjvMUhWhJHX6g",
+   "checked": "2026-12-20",
+   "first_seen": "2026-12-20",
+   "kind": "trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-15",
+   "role": "official",
+   "shape_checked": "2026-12-20",
+   "short": false,
+   "short_checked": "2026-12-20",
+   "tags_checked": "2026-12-20",
    "title_rule": 2,
    "vertical": false,
    "why": "extra_words"
@@ -613447,6 +613486,25 @@
    "views": 60108,
    "views_checked": "2026-12-13"
   },
+  "gvpnmX__jEQ": {
+   "channel": "UCjBp_7RuDBUYbd1LegWEJ8g",
+   "checked": "2026-12-20",
+   "feed_rule": 1,
+   "first_seen": "2026-12-20",
+   "game": "Q142659144",
+   "kind": "trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-12-18",
+   "role": "platform",
+   "shape_checked": "2026-12-20",
+   "short": false,
+   "short_checked": "2026-12-20",
+   "vertical": false,
+   "via": "Xbox",
+   "views": 33199,
+   "views_checked": "2026-12-20"
+  },
   "gvvUWw9eOOE": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
    "checked": "2026-12-18",
@@ -823561,9 +823619,11 @@
    "playable": true,
    "published": "2026-12-19",
    "role": "podcast",
+   "shape_checked": "2026-12-20",
    "short": false,
    "short_checked": "2026-12-20",
    "show": "Spawncast",
+   "vertical": false,
    "views": 0,
    "views_checked": "2026-12-20"
   },
@@ -832165,6 +832225,25 @@
    "via": "IGN",
    "views": 21572,
    "views_checked": "2026-12-13"
+  },
+  "x3hS9E0AZq4": {
+   "channel": "UCjBp_7RuDBUYbd1LegWEJ8g",
+   "checked": "2026-12-20",
+   "feed_rule": 1,
+   "first_seen": "2026-12-20",
+   "game": "Q136377970",
+   "kind": "trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-12-17",
+   "role": "platform",
+   "shape_checked": "2026-12-20",
+   "short": false,
+   "short_checked": "2026-12-20",
+   "vertical": false,
+   "via": "Xbox",
+   "views": 39307,
+   "views_checked": "2026-12-20"
   },
   "x3pgKUwIenw": {
    "channel": "UCPUjf6TfExQ-hOn51bklHcw",
