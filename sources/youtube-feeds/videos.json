@@ -58418,6 +58418,26 @@
    "vertical": false,
    "why": "no_name"
   },
+  "3GU8huPcSfc": {
+   "candidates": [
+    "Q116947317"
+   ],
+   "channel": "UCX1aoT25QZzgGQJo4uCtRxw",
+   "checked": "2026-12-20",
+   "first_seen": "2026-12-20",
+   "kind": "trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-19",
+   "role": "official",
+   "shape_checked": "2026-12-20",
+   "short": false,
+   "short_checked": "2026-12-20",
+   "tags_checked": "2026-12-20",
+   "title_rule": 2,
+   "vertical": false,
+   "why": "extra_words"
+  },
   "3G_hPkNDVyU": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
    "checked": "2026-12-19",
@@ -108026,6 +108046,25 @@
    "views": 8278,
    "views_checked": "2026-12-14"
   },
+  "6y4BD6fVkmE": {
+   "channel": "UCtzLOsaDmZ4q7_zTHVw3FAg",
+   "checked": "2026-12-20",
+   "feed_rule": 1,
+   "first_seen": "2026-12-20",
+   "game": "Q142545580",
+   "kind": "trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-12-09",
+   "role": "official",
+   "shape_checked": "2026-12-20",
+   "short": false,
+   "short_checked": "2026-12-20",
+   "studio": true,
+   "vertical": false,
+   "views": 1837,
+   "views_checked": "2026-12-20"
+  },
   "6y5rMQkzGzI": {
    "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
    "checked": "2026-12-18",
@@ -120714,6 +120753,25 @@
    "title_rule": 2,
    "vertical": false,
    "why": "several_games"
+  },
+  "7v71DbGRfqM": {
+   "channel": "UClC-bkpBrlusTA0Wh4XgVbg",
+   "checked": "2026-12-20",
+   "feed_rule": 1,
+   "first_seen": "2026-12-20",
+   "game": "Q142553788",
+   "kind": "trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-12-09",
+   "role": "official",
+   "shape_checked": "2026-12-20",
+   "short": false,
+   "short_checked": "2026-12-20",
+   "studio": true,
+   "vertical": false,
+   "views": 27517,
+   "views_checked": "2026-12-20"
   },
   "7v9CSMaDFlY": {
    "channel": "UCmp5y07YIV6i2jPX4x82hVQ",
@@ -206010,6 +206068,26 @@
    "title_rule": 2,
    "vertical": false,
    "why": "no_name"
+  },
+  "E5z5kl46NoY": {
+   "candidates": [
+    "Q135044774"
+   ],
+   "channel": "UCfQ4cRC1hHHaJ_ESHOakDPA",
+   "checked": "2026-12-20",
+   "first_seen": "2026-12-20",
+   "kind": "clip",
+   "match": "unsure",
+   "playable": true,
+   "published": "2025-09-12",
+   "role": "official",
+   "shape_checked": "2026-12-20",
+   "short": false,
+   "short_checked": "2026-12-20",
+   "tags_checked": "2026-12-20",
+   "title_rule": 2,
+   "vertical": false,
+   "why": "extra_words"
   },
   "E5zqE27swz4": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
@@ -482680,6 +482758,26 @@
    "title_rule": 2,
    "vertical": false,
    "via": "IGN",
+   "why": "extra_words"
+  },
+  "YIlDgHE5ZiU": {
+   "candidates": [
+    "Q136510004"
+   ],
+   "channel": "UCX1aoT25QZzgGQJo4uCtRxw",
+   "checked": "2026-12-20",
+   "first_seen": "2026-12-20",
+   "kind": "trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-20",
+   "role": "official",
+   "shape_checked": "2026-12-20",
+   "short": false,
+   "short_checked": "2026-12-20",
+   "tags_checked": "2026-12-20",
+   "title_rule": 2,
+   "vertical": false,
    "why": "extra_words"
   },
   "YIodq7jAYpY": {
@@ -862800,6 +862898,26 @@
    "vertical": false,
    "views": 166757,
    "views_checked": "2026-12-13"
+  },
+  "zDPyi6rlP1w": {
+   "candidates": [
+    "Q135044774"
+   ],
+   "channel": "UCfQ4cRC1hHHaJ_ESHOakDPA",
+   "checked": "2026-12-20",
+   "first_seen": "2026-12-20",
+   "kind": "clip",
+   "match": "unsure",
+   "playable": true,
+   "published": "2025-09-12",
+   "role": "official",
+   "shape_checked": "2026-12-20",
+   "short": false,
+   "short_checked": "2026-12-20",
+   "tags_checked": "2026-12-20",
+   "title_rule": 2,
+   "vertical": false,
+   "why": "extra_words"
   },
   "zDQUEcAA6cU": {
    "channel": "UCYLHs-NR2le96KKqXofUOXg",
