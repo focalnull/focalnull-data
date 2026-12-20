@@ -1225,6 +1225,7 @@
  {
   "ids": {
    "igdb": "everything-will-be-fine",
+   "mobygames": "257401",
    "steam": "3682360"
   },
   "label_en": "Everything Will Be Fine!",
@@ -1237,5 +1238,12 @@
   },
   "label_en": "War Room Football",
   "wikidata": "Q142317472"
+ },
+ {
+  "ids": {
+   "steam": "4131420"
+  },
+  "label_en": "Forager: Kingdoms",
+  "wikidata": "Q142542472"
  }
 ]

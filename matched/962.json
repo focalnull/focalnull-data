@@ -123,10 +123,12 @@
  {
   "enwiki": "Warlords IV: Heroes of Etheria",
   "ids": {
+   "gog": "game/warlords_iv_heroes_of_etheria",
    "igdb": "warlords-iv-heroes-of-etheria",
    "metacritic": "warlords-iv-heroes-of-etheria",
    "mobygames": "12253",
-   "pcgamingwiki": "Warlords_IV:_Heroes_of_Etheria"
+   "pcgamingwiki": "Warlords_IV:_Heroes_of_Etheria",
+   "steam": "4834780"
   },
   "label_en": "Warlords IV: Heroes of Etheria",
   "wikidata": "Q4052962"

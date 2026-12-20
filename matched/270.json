@@ -300,8 +300,10 @@
  {
   "enwiki": "Soldiers at War",
   "ids": {
+   "gog": "game/soldiers_at_war",
    "igdb": "soldiers-at-war",
-   "mobygames": "2183"
+   "mobygames": "2183",
+   "steam": "4834810"
   },
   "label_en": "Soldiers at War",
   "wikidata": "Q16259270"

@@ -82,10 +82,12 @@
  {
   "enwiki": "Ecstatica",
   "ids": {
+   "gog": "game/ecstatica",
    "howlongtobeat": "3053",
    "igdb": "ecstatica",
    "mobygames": "741",
-   "pcgamingwiki": "Ecstatica"
+   "pcgamingwiki": "Ecstatica",
+   "steam": "4834840"
   },
   "label_en": "Ecstatica",
   "wikidata": "Q3047109"

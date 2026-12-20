@@ -910,8 +910,10 @@
  },
  {
   "ids": {
+   "gog": "game/monkeys",
    "igdb": "monkeys",
-   "metacritic": "monkeys"
+   "metacritic": "monkeys",
+   "steam": "3883050"
   },
   "label_en": "Monkeys!¡",
   "wikidata": "Q124620904"

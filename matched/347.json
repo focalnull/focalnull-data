@@ -1071,6 +1071,7 @@
   "wikidata": "Q135453347"
  },
  {
+  "enwiki": "Warhammer Survivors",
   "ids": {
    "gog": "game/warhammer_survivors",
    "igdb": "warhammer-survivors",
@@ -1130,7 +1131,11 @@
  {
   "enwiki": "Ace Attorney: Next Chapter",
   "ids": {
+   "howlongtobeat": "195440",
    "igdb": "ace-attorney-next-chapter",
+   "metacritic": "ace-attorney-next-chapter",
+   "mobygames": "275381",
+   "pcgamingwiki": "Ace_Attorney:_Next_Chapter",
    "steam": "5785190"
   },
   "label_en": "Ace Attorney: Next Chapter",

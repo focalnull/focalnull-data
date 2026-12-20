@@ -123,6 +123,7 @@
   "wikidata": "Q4690445"
  },
  {
+  "enwiki": "Battle of Kingdom",
   "label_en": "Battle of Kingdom",
   "wikidata": "Q4871445"
  },
@@ -1295,5 +1296,19 @@
   },
   "label_en": "Syrup 2: Candy Alchemy RPG",
   "wikidata": "Q142317445"
+ },
+ {
+  "ids": {
+   "steam": "4796760"
+  },
+  "label_en": "Mononoke Inn",
+  "wikidata": "Q142542445"
+ },
+ {
+  "ids": {
+   "steam": "5027260"
+  },
+  "label_en": "Ovates of the Wheel",
+  "wikidata": "Q142642445"
  }
 ]

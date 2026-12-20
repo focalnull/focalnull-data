@@ -1134,6 +1134,14 @@
  },
  {
   "ids": {
+   "igdb": "monster-chef",
+   "steam": "3063720"
+  },
+  "label_en": "Monster Chef",
+  "wikidata": "Q135057127"
+ },
+ {
+  "ids": {
    "igdb": "risk-the-dark",
    "steam": "3094800"
   },
@@ -1318,5 +1326,12 @@
   },
   "label_en": "How to Destroy a City",
   "wikidata": "Q142317127"
+ },
+ {
+  "ids": {
+   "steam": "4651960"
+  },
+  "label_en": "Quest Quest",
+  "wikidata": "Q142617127"
  }
 ]

@@ -213,7 +213,7 @@
  },
  {
   "enwiki": "Fortnite Save the World",
-  "label_en": "Fortnite: Save the World",
+  "label_en": "Fortnite Save the World",
   "wikidata": "Q55577848"
  },
  {
@@ -961,6 +961,7 @@
  },
  {
   "ids": {
+   "gog": "game/false_hero",
    "igdb": "false-hero",
    "steam": "2538870"
   },

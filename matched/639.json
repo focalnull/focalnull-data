@@ -233,6 +233,16 @@
   "wikidata": "Q66665639"
  },
  {
+  "enwiki": "Teamfight Tactics",
+  "ids": {
+   "epic": "teamfight-tactics",
+   "igdb": "teamfight-tactics",
+   "mobygames": "146376"
+  },
+  "label_en": "Teamfight Tactics",
+  "wikidata": "Q67650639"
+ },
+ {
   "ids": {
    "gog": "game/18_wheels_of_steel_convoy",
    "howlongtobeat": "45704",
@@ -754,6 +764,7 @@
  },
  {
   "ids": {
+   "igdb": "threads-of-time--2",
    "steam": "2090210"
   },
   "label_en": "Threads of Time",

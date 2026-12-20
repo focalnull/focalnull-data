@@ -109,6 +109,7 @@
   "enwiki": "Sakura no Uta",
   "ids": {
    "igdb": "sakura-no-uta-sakura-no-mori-no-ue-wo-mau",
+   "mobygames": "266547",
    "steam": "4818880"
   },
   "label_en": "Sakura no Uta",
@@ -1050,6 +1051,19 @@
   },
   "label_en": "Chess Quest: A Cozy Puzzle",
   "wikidata": "Q141481518"
+ },
+ {
+  "enwiki": "Machinarium 2",
+  "ids": {
+   "epic": "machinarium-2-04dabe",
+   "gog": "game/machinarium_2",
+   "igdb": "machinarium-2",
+   "mobygames": "270296",
+   "pcgamingwiki": "Machinarium_2",
+   "steam": "1619280"
+  },
+  "label_en": "Machinarium 2",
+  "wikidata": "Q141677518"
  },
  {
   "ids": {

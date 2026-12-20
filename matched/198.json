@@ -227,7 +227,7 @@
    "igdb": "free-fire",
    "metacritic": "garena-free-fire-rampage"
   },
-  "label_en": "Free Fire",
+  "label_en": "45",
   "wikidata": "Q51883198"
  },
  {
@@ -1302,6 +1302,8 @@
  },
  {
   "ids": {
+   "epic": "winter-resort-simulator-3-24223c",
+   "igdb": "winter-resort-simulator-3",
    "steam": "3764730"
   },
   "label_en": "Winter Resort Simulator 3",

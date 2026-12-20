@@ -250,7 +250,7 @@
    "igdb": "fushigi-no-umi-no-nadia--1",
    "mobygames": "12900"
   },
-  "label_en": "Nadia: The Secret of Blue Water",
+  "label_en": "Fushigi no umi no Nadia",
   "wikidata": "Q16163195"
  },
  {
@@ -1253,5 +1253,12 @@
   },
   "label_en": "Frog is Crime",
   "wikidata": "Q142317195"
+ },
+ {
+  "ids": {
+   "igdb": "guess-the-password"
+  },
+  "label_en": "Guess The Password",
+  "wikidata": "Q142589195"
  }
 ]
