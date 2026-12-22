@@ -2,6 +2,24 @@
  "as_of": "2026-12-22",
  "format": 1,
  "videos": {
+  "--5VYfTF7Kg": {
+   "channel": "UCKy1dAqELo0zrOtPkf0eTMw",
+   "checked": "2026-12-22",
+   "feed_rule": 1,
+   "first_seen": "2026-12-22",
+   "game": "Q116734043",
+   "kind": "review",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-12-22",
+   "role": "ign",
+   "shape_checked": "2026-12-22",
+   "short": false,
+   "short_checked": "2026-12-22",
+   "vertical": false,
+   "views": 18763,
+   "views_checked": "2026-12-22"
+  },
   "--8FU0Fkrs0": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
    "checked": "2026-12-17",
@@ -361244,6 +361262,24 @@
    "vertical": false,
    "why": "no_name"
   },
+  "PNW5BXxL9eI": {
+   "channel": "UCHDxYLv8iovIbhrfl16CNyg",
+   "checked": "2026-12-22",
+   "feed_rule": 1,
+   "first_seen": "2026-12-22",
+   "kind": "news",
+   "match": "news",
+   "playable": true,
+   "published": "2026-12-22",
+   "role": "news",
+   "shape_checked": "2026-12-22",
+   "short": true,
+   "short_checked": "2026-12-22",
+   "tags_checked": "2026-12-22",
+   "vertical": true,
+   "views": 751,
+   "views_checked": "2026-12-22"
+  },
   "PNavqXPD_WE": {
    "channel": "UCmp5y07YIV6i2jPX4x82hVQ",
    "checked": "2026-12-18",
@@ -420956,6 +420992,26 @@
    "vertical": false,
    "views": 69709,
    "views_checked": "2026-12-13"
+  },
+  "TkHtkDIz6EY": {
+   "candidates": [
+    "Q39073874"
+   ],
+   "channel": "UCR79JJpUPtZFwr7477T0MOg",
+   "checked": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "kind": "trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-21",
+   "role": "official",
+   "shape_checked": "2026-12-22",
+   "short": false,
+   "short_checked": "2026-12-22",
+   "tags_checked": "2026-12-22",
+   "title_rule": 2,
+   "vertical": false,
+   "why": "extra_words"
   },
   "TkKd2SpDQNQ": {
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
@@ -645935,7 +645991,7 @@
   },
   "j9BulZpj0Zk": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "review",
@@ -646074,7 +646130,7 @@
   },
   "j9kdwm3QR0w": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -646237,7 +646293,7 @@
   },
   "jAwul2nZELo": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -646917,7 +646973,7 @@
     "Q2625274"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -647561,7 +647617,7 @@
   },
   "jHd44yX0e80": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q110073859",
@@ -648426,7 +648482,7 @@
   },
   "jLWG9VFAWXw": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -648586,7 +648642,7 @@
   },
   "jLwGp7osyvE": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "review",
    "match": "unsure",
@@ -651480,7 +651536,7 @@
   },
   "jZnoG_7IQH0": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -652466,7 +652522,7 @@
   },
   "jdlfOEA1xfg": {
    "channel": "UCNvzD7Z-g64bPXxGzaQaa4g",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q135908573",
@@ -652587,7 +652643,7 @@
   },
   "je1YVbX2ylU": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "discussion",
@@ -653105,7 +653161,7 @@
   },
   "jgG7nzzBNwQ": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -653177,7 +653233,7 @@
   },
   "jgkv1LOf85k": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -653688,7 +653744,7 @@
   },
   "jj16B37CtS0": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "reaction",
    "match": "unsure",
@@ -653774,7 +653830,7 @@
   },
   "jjAA6ngeGsU": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -654418,7 +654474,7 @@
   },
   "jmVUqWW8i4A": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -654613,7 +654669,7 @@
   },
   "jnfBZZIDhmg": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -654955,7 +655011,7 @@
     "Q29257518"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -655092,7 +655148,7 @@
   },
   "jqHc_Ts8BvA": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q23648408",
@@ -656265,7 +656321,7 @@
   },
   "jvrrNvdt-00": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q142313617",
@@ -657695,7 +657751,7 @@
   },
   "k16z7_tfj5U": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -657863,7 +657919,7 @@
     "Q114770599"
    ],
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -657945,7 +658001,7 @@
   },
   "k1jmR7OUrxk": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q96216496",
@@ -658685,7 +658741,7 @@
   },
   "k4X_3tDUQzc": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "review",
    "match": "unsure",
@@ -658967,7 +659023,7 @@
   },
   "k65An7m1CTM": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "podcast",
    "match": "podcast",
@@ -660564,7 +660620,7 @@
   },
   "kE0QtkTNUqk": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -660620,7 +660676,7 @@
   },
   "kEMDzFB1NDg": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -661305,7 +661361,7 @@
   },
   "kH4IdjOWPxs": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "discussion",
@@ -661324,7 +661380,7 @@
   },
   "kH7I0jxwtH4": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "podcast",
    "match": "podcast",
@@ -662732,7 +662788,7 @@
   },
   "kOGeSTtR1oY": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "news",
@@ -663085,7 +663141,7 @@
     "Q114770599"
    ],
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -664216,7 +664272,7 @@
   },
   "kVeGBHYUTLc": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -665180,7 +665236,7 @@
   },
   "kZmfx6BKS90": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -667231,7 +667287,7 @@
   },
   "kiFLbCC2PYA": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -667458,7 +667514,7 @@
   },
   "kj7oQTyJdj0": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "discussion",
@@ -667831,7 +667887,7 @@
   },
   "klZazYQg8u0": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -667891,7 +667947,7 @@
   },
   "klos5r1TVmY": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -668311,7 +668367,7 @@
   },
   "koOf6j57R1E": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -669136,7 +669192,7 @@
   },
   "ksexEs7FKf4": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "review",
    "match": "unsure",
@@ -669625,7 +669681,7 @@
     "Q92204031"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -671140,7 +671196,7 @@
     "Q64534648"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -671178,7 +671234,7 @@
   },
   "l0gCjvgtMh4": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -671355,7 +671411,7 @@
   },
   "l1ZVUmGgG-Q": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "podcast",
    "match": "podcast",
@@ -671432,7 +671488,7 @@
   },
   "l1tFZ3bFLzc": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -672514,7 +672570,7 @@
   },
   "l6g7sDV-XhA": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -672793,7 +672849,7 @@
   },
   "l8F8BjrVD8s": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -674174,7 +674230,7 @@
   },
   "lFiqYzPJgoI": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "reaction",
    "match": "unsure",
@@ -675033,7 +675089,7 @@
     "Q106974926"
    ],
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "review",
@@ -675111,7 +675167,7 @@
   },
   "lKdv-IeAv2g": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q24666782",
@@ -675643,7 +675699,7 @@
   },
   "lN6ygnYvnPg": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q55449345",
@@ -676127,7 +676183,7 @@
   },
   "lPJ_K6UF-As": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -676508,7 +676564,7 @@
   },
   "lQTiW3F7TdY": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -676584,7 +676640,7 @@
   },
   "lQyIJ66KnJs": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q125341011",
@@ -676952,7 +677008,7 @@
   },
   "lSj0YgQg1_4": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "review",
    "match": "unsure",
@@ -677475,7 +677531,7 @@
   },
   "lUkWIEQpCXg": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -677979,7 +678035,7 @@
   },
   "lX1oJha8y9M": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -678525,7 +678581,7 @@
   },
   "lZiOHja8KYs": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -678976,7 +679032,7 @@
   },
   "lbF22VC0SvQ": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -680912,7 +680968,7 @@
   },
   "lk76J_LB9XQ": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -681089,7 +681145,7 @@
   },
   "ll4XfMhvD0g": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "reaction",
    "match": "unsure",
@@ -681656,7 +681712,7 @@
   },
   "lmpw1VtpArE": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -682208,7 +682264,7 @@
     "Q920103"
    ],
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -682731,7 +682787,7 @@
   },
   "lsNTSf89b18": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -682995,7 +683051,7 @@
   },
   "ltLbn6KA1eM": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -684520,7 +684576,7 @@
   },
   "m0HhgvJaaJs": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -685563,7 +685619,7 @@
   },
   "m5F79vQrFjQ": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -685709,7 +685765,7 @@
   },
   "m67wYSTgvus": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q75653574",
@@ -686319,7 +686375,7 @@
   },
   "m90ABD6peGU": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -686561,7 +686617,7 @@
   },
   "m9wJJVdhgqQ": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -687134,7 +687190,7 @@
   },
   "mDn8NYTDCEQ": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -687672,7 +687728,7 @@
   },
   "mGB8R2AEpc0": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -688639,7 +688695,7 @@
   },
   "mKBF06gsdmc": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "news",
@@ -690289,7 +690345,7 @@
   },
   "mSD6bQxRKSk": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q17332965",
@@ -690710,7 +690766,7 @@
   },
   "mU5un1rvV8o": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -690860,7 +690916,7 @@
   },
   "mUbM6peQW1U": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -691116,7 +691172,7 @@
   },
   "mVMxP2S83eI": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -691329,7 +691385,7 @@
   },
   "mWbKpZLaBPs": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "discussion",
@@ -691430,7 +691486,7 @@
   },
   "mXGAzzZ89fw": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "podcast",
    "match": "podcast",
@@ -691682,7 +691738,7 @@
   },
   "mY69zvlAoL4": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -692838,7 +692894,7 @@
   },
   "md2whfJJHcc": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "discussion",
@@ -692901,7 +692957,7 @@
   },
   "mdVmuZZsuq8": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q97120062",
@@ -693283,7 +693339,7 @@
   },
   "mfWeJBjoQ2I": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -693361,7 +693417,7 @@
   },
   "mfwH20riJp4": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "discussion",
@@ -693882,7 +693938,7 @@
     "Q64534648"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -694111,7 +694167,7 @@
     "Q1188925"
    ],
    "channel": "UCKy1dAqELo0zrOtPkf0eTMw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "trailer",
    "match": "unsure",
@@ -694313,7 +694369,7 @@
   },
   "mjsb2M83F0w": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "news",
@@ -694971,7 +695027,7 @@
   },
   "mngoQ0mDz_M": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -695344,7 +695400,7 @@
   },
   "mp6f8Vf4viQ": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -695361,7 +695417,7 @@
   },
   "mpHvuINoZ5g": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "news",
@@ -696141,7 +696197,7 @@
   },
   "mtfjXMwTtbo": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -696608,7 +696664,7 @@
   },
   "mwnbtm5_k2c": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -696986,7 +697042,7 @@
   },
   "myAHnJ7A0j0": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "review",
    "match": "unsure",
@@ -698765,7 +698821,7 @@
     "Q24576564"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -698927,7 +698983,7 @@
   },
   "n4imwPjFsqs": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -698989,7 +699045,7 @@
   },
   "n4qguuwC5qA": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -699404,7 +699460,7 @@
   },
   "n6JntjC6L7Y": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "podcast",
    "match": "podcast",
@@ -699612,7 +699668,7 @@
   },
   "n7KOxrSbkM8": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q96312725",
@@ -700368,7 +700424,7 @@
   },
   "nAThkMOM0jA": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -700429,7 +700485,7 @@
   },
   "nAdBRl7YHuE": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "episode": 444,
    "first_seen": "2026-12-15",
    "kind": "podcast",
@@ -704942,7 +704998,7 @@
   },
   "nWK5mRk0VSg": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -706145,7 +706201,7 @@
   },
   "nb9POAC_6BA": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -706722,7 +706778,7 @@
   },
   "ne0jQIoMxBI": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "review",
    "match": "unsure",
@@ -707724,7 +707780,7 @@
   },
   "niQXP2YY-DI": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -708105,7 +708161,7 @@
   },
   "njkNU6HOO8o": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "review",
    "match": "unsure",
@@ -709169,7 +709225,7 @@
   },
   "npHgf6fv9JU": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -709546,7 +709602,7 @@
   },
   "nqvzDukg7AM": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -710819,7 +710875,7 @@
     "Q3493448"
    ],
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "review",
@@ -711220,7 +711276,7 @@
   },
   "nzfaQ-ZgnDo": {
    "channel": "UCNvzD7Z-g64bPXxGzaQaa4g",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "review",
    "match": "unsure",
@@ -712674,7 +712730,7 @@
   },
   "o5Q1m-eeu6M": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -713262,7 +713318,7 @@
   },
   "o8MTuIMrUqc": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q3182559",
@@ -713448,7 +713504,7 @@
   },
   "o9U-mdbAaxs": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -713845,7 +713901,7 @@
   },
   "oBYgNCJ6LP4": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q117716202",
@@ -714676,7 +714732,7 @@
   },
   "oEMxZdM-2bI": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q54497595",
@@ -715014,7 +715070,7 @@
   },
   "oG03IRq5q0s": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -715664,7 +715720,7 @@
   },
   "oIeOUq3_AHU": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "news",
@@ -716360,7 +716416,7 @@
   },
   "oLj1UfzCDHQ": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "review",
@@ -716590,7 +716646,7 @@
   },
   "oMXizAS9qrM": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -716635,7 +716691,7 @@
   },
   "oMi4F6Nceds": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "review",
    "match": "unsure",
@@ -716652,7 +716708,7 @@
   },
   "oMnZx6XKW9Q": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -716724,7 +716780,7 @@
   },
   "oNE03n63ZmY": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -716793,7 +716849,7 @@
   },
   "oNhDWdXtywM": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -716913,7 +716969,7 @@
   },
   "oOHizOGWVBo": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -717496,7 +717552,7 @@
   },
   "oR0J5iWFMgo": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "review",
    "match": "unsure",
@@ -717654,7 +717710,7 @@
   },
   "oRgNqPj0h64": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -717758,7 +717814,7 @@
     "Q21704660"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -718046,7 +718102,7 @@
   },
   "oTGe6iiw7SA": {
    "channel": "UCYLHs-NR2le96KKqXofUOXg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q135060748",
@@ -718634,7 +718690,7 @@
   },
   "oVZjUyInCDE": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q23648408",
@@ -720515,7 +720571,7 @@
   },
   "odRXd2XlmOc": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -721499,7 +721555,7 @@
   },
   "ohNOBJ9aPx8": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -721519,7 +721575,7 @@
     "Q99943187"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -721937,7 +721993,7 @@
   },
   "oiUwa4znX-Q": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -722022,7 +722078,7 @@
   },
   "oihQEbwEEq0": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -722180,7 +722236,7 @@
   },
   "oj8TplMGEaM": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "reaction",
    "match": "unsure",
@@ -722744,7 +722800,7 @@
   },
   "okzPNoF522M": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -722862,7 +722918,7 @@
   },
   "olZxvN6XmXI": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -722943,7 +722999,7 @@
   },
   "olzmYALDZ-c": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "episode": 461,
    "first_seen": "2026-12-15",
    "kind": "podcast",
@@ -722998,7 +723054,7 @@
   },
   "omEIXmdpzFc": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -723969,7 +724025,7 @@
   },
   "os4vvpm69FA": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -723992,7 +724048,7 @@
   },
   "osBFdDUfMWE": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "playthrough",
    "match": "unsure",
@@ -724258,7 +724314,7 @@
     "Q515378"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -724458,7 +724514,7 @@
   },
   "ottiyLdM80Q": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -724494,7 +724550,7 @@
   },
   "ou3l1EhjztI": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -725386,7 +725442,7 @@
   },
   "oxpe_1YD40A": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -725941,7 +725997,7 @@
   },
   "p-uMSo6s2Q0": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -726002,7 +726058,7 @@
   },
   "p01ir5TS4TA": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -726082,7 +726138,7 @@
   },
   "p0_tJ624lzU": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -726119,7 +726175,7 @@
   },
   "p0ik_7Wiips": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q64566657",
@@ -726289,7 +726345,7 @@
     "Q1060037"
    ],
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -726896,7 +726952,7 @@
   },
   "p4Jg3vvVWUc": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -727679,7 +727735,7 @@
   },
   "p8VvCVbvrbE": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "reaction",
    "match": "unsure",
@@ -727955,7 +728011,7 @@
   },
   "p9zgqYY2kSA": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -728022,7 +728078,7 @@
     "Q60102"
    ],
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -728848,7 +728904,7 @@
   },
   "pFDws7hUaXQ": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q112231148",
@@ -730041,7 +730097,7 @@
     "Q28871558"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -730609,7 +730665,7 @@
   },
   "pNHl33hEgZ4": {
    "channel": "UCNvzD7Z-g64bPXxGzaQaa4g",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q114771189",
@@ -731400,7 +731456,7 @@
   },
   "pQxbYpI1xSE": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -731581,7 +731637,7 @@
   },
   "pRuhiFGanlM": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -731893,7 +731949,7 @@
   },
   "pTqW8Sgu5oo": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -732682,7 +732738,7 @@
   },
   "pXWlltZeJWQ": {
    "channel": "UCNvzD7Z-g64bPXxGzaQaa4g",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "review",
@@ -733144,7 +733200,7 @@
   },
   "pZ42HRNCrAk": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -733200,7 +733256,7 @@
   },
   "pZCQr7g7GCA": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
@@ -733240,7 +733296,7 @@
   },
   "pZE4LS_gJjw": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -734089,7 +734145,7 @@
   },
   "pbnJfQV4hyw": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q24576564",
@@ -734126,7 +734182,7 @@
   },
   "pbuIDzPuDTg": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "show_reaction",
    "match": "show_reaction",
@@ -734478,7 +734534,7 @@
   },
   "pde2k_OwLUI": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -734941,7 +734997,7 @@
   },
   "pfQs6IyNFZ4": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "review",
@@ -735117,7 +735173,7 @@
   },
   "pgIAUB_G1OE": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -735491,7 +735547,7 @@
     "Q114770599"
    ],
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -735985,7 +736041,7 @@
   },
   "plCn88xUJbs": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q125175413",
@@ -736331,7 +736387,7 @@
   },
   "pmkM2n2lgLQ": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "news",
@@ -736387,7 +736443,7 @@
   },
   "pmvciDB0Bmg": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -736692,7 +736748,7 @@
   },
   "poSKOedIWT4": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -736871,7 +736927,7 @@
   },
   "pp7IiAr0jFI": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -737297,7 +737353,7 @@
   },
   "pqbtctmZD0M": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "podcast",
    "match": "podcast",
@@ -737443,7 +737499,7 @@
   },
   "pr4y-1QXO78": {
    "channel": "UCKy1dAqELo0zrOtPkf0eTMw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "trailer",
    "match": "unsure",
@@ -738002,7 +738058,7 @@
   },
   "puAmVpMQEh8": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "reaction",
    "match": "unsure",
@@ -738622,7 +738678,7 @@
   },
   "pxMbt-t_YlA": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "review",
@@ -739140,7 +739196,7 @@
     "Q126695014"
    ],
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -739582,7 +739638,7 @@
   },
   "q2dSduNys5g": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -740677,7 +740733,7 @@
   },
   "q8ItZh2P9o8": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -741376,7 +741432,7 @@
   },
   "qB5WWxXv9eM": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "discussion",
@@ -741795,7 +741851,7 @@
   },
   "qDO_MRjKFng": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -742485,7 +742541,7 @@
   },
   "qHYY-lsLeUQ": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -742968,7 +743024,7 @@
   },
   "qJeutQig-Vw": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -743006,7 +743062,7 @@
   },
   "qJjyQY97T1s": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -743267,7 +743323,7 @@
   },
   "qKw7ngOsHIw": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q96216443",
@@ -743880,7 +743936,7 @@
   },
   "qMjTSzF5MoE": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "episode": 453,
    "first_seen": "2026-12-15",
    "kind": "podcast",
@@ -744492,7 +744548,7 @@
   },
   "qPs6aThTvPk": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q119361372",
@@ -745373,7 +745429,7 @@
   },
   "qSkV3JKFrUU": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -746175,7 +746231,7 @@
   },
   "qW1OkfKITZg": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -747129,7 +747185,7 @@
   },
   "qaBRpET5s5o": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -748415,7 +748471,7 @@
   },
   "qgX4YzX7boo": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "review",
    "match": "unsure",
@@ -748453,7 +748509,7 @@
   },
   "qgnUdeKpLqM": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -748470,7 +748526,7 @@
   },
   "qgpBF87koRM": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q23648408",
@@ -748644,7 +748700,7 @@
     "Q118645527"
    ],
    "channel": "UCKy1dAqELo0zrOtPkf0eTMw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "trailer",
    "match": "unsure",
@@ -748923,7 +748979,7 @@
   },
   "qitHYSw-3hg": {
    "channel": "UCNvzD7Z-g64bPXxGzaQaa4g",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q134707731",
@@ -748986,7 +749042,7 @@
   },
   "qj95lyNyGSA": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -749453,7 +749509,7 @@
   },
   "qlfgj6bxJyA": {
    "channel": "UCNvzD7Z-g64bPXxGzaQaa4g",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "review",
    "match": "unsure",
@@ -749473,7 +749529,7 @@
     "Q116779436"
    ],
    "channel": "UCrNx4skdY-xD6USjpCZm6nw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "clip",
    "match": "unsure",
@@ -749590,7 +749646,7 @@
   },
   "qmcskQNcEqw": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -750388,7 +750444,7 @@
   },
   "qr9KoTq2nWY": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -751041,7 +751097,7 @@
   },
   "quKdNPl0TFE": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -751076,7 +751132,7 @@
   },
   "quXf950Tf1s": {
    "channel": "UC2eEGT06FrWFU6VBnPOR9lg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "game": "Q21246348",
@@ -751141,7 +751197,7 @@
     "Q113110624"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -751214,7 +751270,7 @@
   },
   "qvKfomG_DAk": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -751238,7 +751294,7 @@
     "Q85757918"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -751554,7 +751610,7 @@
   },
   "qxDMjnzoRhM": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -751743,7 +751799,7 @@
   },
   "qy0ndooogb0": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -752166,7 +752222,7 @@
   },
   "r-1SXwYpSwM": {
    "channel": "UCNvzD7Z-g64bPXxGzaQaa4g",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "review",
    "match": "unsure",
@@ -752580,7 +752636,7 @@
     "Q126199700"
    ],
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -753347,7 +753403,7 @@
   },
   "r3HLvmVW_nk": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "podcast",
    "match": "podcast",
@@ -753482,7 +753538,7 @@
   },
   "r41_IiP4KeQ": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -753992,7 +754048,7 @@
   },
   "r7-wcZtI0_s": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -754505,7 +754561,7 @@
   },
   "rA_Jo0JE93k": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -755363,7 +755419,7 @@
   },
   "rDVGNLBIgZ8": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -757358,7 +757414,7 @@
   },
   "rKijagJY3Cw": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -757379,7 +757435,7 @@
   },
   "rKj0r6ZxKnY": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q96216496",
@@ -758065,7 +758121,7 @@
     "Q124312399"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "review",
    "match": "unsure",
@@ -760004,7 +760060,7 @@
   },
   "rW52MMrOGsQ": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "discussion",
@@ -760475,7 +760531,7 @@
     "Q122386836"
    ],
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -761112,7 +761168,7 @@
   },
   "rb3q0PhFVLA": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -761264,7 +761320,7 @@
   },
   "rbXLD9OLOXk": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "episode": 448,
    "first_seen": "2026-12-15",
    "kind": "podcast",
@@ -761682,7 +761738,7 @@
   },
   "rdk5xMh-nr8": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -763886,7 +763942,7 @@
   },
   "rpAxxsf3l8g": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -765068,7 +765124,7 @@
     "Q42564798"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -765914,7 +765970,7 @@
   },
   "rzH1_ujUW48": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -765956,7 +766012,7 @@
   },
   "rzIw6bWcfgU": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "playthrough",
    "match": "unsure",
@@ -766107,7 +766163,7 @@
   },
   "rzpKn0Eix0U": {
    "channel": "UC-2rqtDXf3rPG_S8AqvWhCA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "show_reaction",
    "match": "show_reaction",
@@ -766381,7 +766437,7 @@
   },
   "s0mEdGR0Px4": {
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -766703,7 +766759,7 @@
   },
   "s2VfwpHhJN8": {
    "channel": "UCNvzD7Z-g64bPXxGzaQaa4g",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "review",
    "match": "unsure",
@@ -767413,7 +767469,7 @@
   },
   "s5cuvCTL5TU": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -768087,7 +768143,7 @@
   },
   "s92UUhAFxY8": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "news",
@@ -768774,7 +768830,7 @@
   },
   "sBqF4wVYfDg": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -768835,7 +768891,7 @@
   },
   "sBzRx7QuxNI": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -769618,7 +769674,7 @@
   },
   "sGGkV0yGq2g": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -772515,7 +772571,7 @@
   },
   "sTwWtKMdWmA": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
@@ -772720,7 +772776,7 @@
   },
   "sUsCZLqbwhs": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -772783,7 +772839,7 @@
     "Q126696958"
    ],
    "channel": "UC7s6t5KCNwRkb7U_3-E1Tpw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "discussion",
    "match": "unsure",
@@ -774535,7 +774591,7 @@
   },
   "sbiAepNotk8": {
    "channel": "UCHDxYLv8iovIbhrfl16CNyg",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "games": [
@@ -776184,7 +776240,7 @@
   },
   "sii__79lYpQ": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -776611,7 +776667,7 @@
   },
   "skJYET1hNhs": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "episode": 464,
    "first_seen": "2026-12-15",
    "kind": "podcast",
@@ -776724,7 +776780,7 @@
   },
   "skkpz1cFpYo": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q844183",
@@ -777233,7 +777289,7 @@
   },
   "sp3wLwfySYY": {
    "channel": "UC4oo36VSTk5fH6YJSICEDMA",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-08",
    "kind": "playthrough",
@@ -777573,7 +777629,7 @@
     "Q16743220"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -778731,7 +778787,7 @@
   },
   "sw6qXheGwlA": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -779597,7 +779653,7 @@
   },
   "t--JP2MDLKA": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -783609,7 +783665,7 @@
   },
   "tJlHfKFCGho": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -784418,7 +784474,7 @@
   },
   "tO01fshjiIQ": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -784920,7 +784976,7 @@
   },
   "tQfKd4FjTIw": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -787976,7 +788032,7 @@
     "Q129440575"
    ],
    "channel": "UCKy1dAqELo0zrOtPkf0eTMw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "trailer",
    "match": "unsure",
@@ -789353,7 +789409,7 @@
   },
   "tmspolDSFL0": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -791923,7 +791979,7 @@
   },
   "u2dZixsolns": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -794413,7 +794469,7 @@
   },
   "uFjOhghBT9U": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "podcast",
    "match": "podcast",
@@ -795330,7 +795386,7 @@
   },
   "uLCVUYRwuAg": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -796005,7 +796061,7 @@
   },
   "uOGgFiejLHs": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -797515,7 +797571,7 @@
   },
   "uVII0RVJVjU": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -799433,7 +799489,7 @@
     "Q110726215"
    ],
    "channel": "UCbu2SsF-Or3Rsn3NxqODImw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "trailer",
    "match": "unsure",
@@ -801782,7 +801838,7 @@
   },
   "unvVzH5yQ34": {
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-08",
    "kind": "reaction",
    "match": "unsure",
@@ -803452,7 +803508,7 @@
   },
   "uwj2-TT3bp4": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -804536,7 +804592,7 @@
   },
   "v0UiIbWYzm0": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "episode": 471,
    "first_seen": "2026-12-15",
    "kind": "podcast",
@@ -804554,7 +804610,7 @@
   },
   "v0ZYpDJRMLI": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
@@ -805635,7 +805691,7 @@
     "Q131436081"
    ],
    "channel": "UCWfXR0-F7MI-TbqikgEdJcQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "behind_the_scenes",
    "match": "unsure",
@@ -808406,7 +808462,7 @@
   },
   "vIPvMSezBcE": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -811095,7 +811151,7 @@
   },
   "vUVXYobWDYM": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "podcast",
    "match": "podcast",
@@ -811467,7 +811523,7 @@
   },
   "vWGZ6MzI5hc": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "episode": 472,
    "first_seen": "2026-12-15",
    "kind": "podcast",
@@ -811767,7 +811823,7 @@
   },
   "vXg2Ten2GkA": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -812866,7 +812922,7 @@
   },
   "vbNbsU5kU9k": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -818372,7 +818428,7 @@
   },
   "vzvn7SSNW-U": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "podcast",
    "match": "podcast",
@@ -822178,7 +822234,7 @@
     "Q131436081"
    ],
    "channel": "UCWfXR0-F7MI-TbqikgEdJcQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "behind_the_scenes",
    "match": "unsure",
@@ -823808,7 +823864,7 @@
   },
   "wMbW6kTMbbg": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "episode": 258,
    "first_seen": "2026-12-15",
    "kind": "podcast",
@@ -823933,7 +823989,7 @@
   },
   "wN9Y8Ncz7rg": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -824198,7 +824254,7 @@
   },
   "wNuB6tpzjA8": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -825702,7 +825758,7 @@
   },
   "wWDP2FBKO_8": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -828806,7 +828862,7 @@
   },
   "wn2U8JQ2LKg": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "reaction",
    "match": "unsure",
@@ -829090,7 +829146,7 @@
     "Q64549401"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -831014,7 +831070,7 @@
     "Q14126363"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -832523,7 +832579,7 @@
   },
   "x0usycLvPyc": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "podcast",
    "match": "podcast",
@@ -833866,7 +833922,7 @@
     "Q99943187"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -834301,7 +834357,7 @@
   },
   "xA-z2eyDKfs": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -835503,7 +835559,7 @@
   },
   "xFlXKBXv4JE": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -835574,7 +835630,7 @@
   },
   "xFwpGMSiPLw": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "episode": 482,
    "first_seen": "2026-12-15",
    "kind": "podcast",
@@ -836661,7 +836717,7 @@
   },
   "xKfuKuRQNM0": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -837578,7 +837634,7 @@
   },
   "xPYiLLoY3Nw": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -837954,7 +838010,7 @@
   },
   "xRwkeW6ezwQ": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -839223,7 +839279,7 @@
   },
   "xXGtrpvRCaI": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -841532,7 +841588,7 @@
   },
   "xiFnnUXYSxE": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "podcast",
    "match": "podcast",
@@ -850218,7 +850274,7 @@
   },
   "yJJgivEKdWU": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -850581,7 +850637,7 @@
   },
   "yKy-FtIEsvE": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -851141,7 +851197,7 @@
   },
   "yMTR-BrdTAM": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -851656,7 +851712,7 @@
     "Q7783970"
    ],
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -857727,7 +857783,7 @@
   },
   "ypzTNGFOr9w": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -858651,7 +858707,7 @@
   },
   "yutf-KvtfOI": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -859575,7 +859631,7 @@
   },
   "yySyxCqiWgk": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -860564,7 +860620,7 @@
   },
   "z2Gfset_DRM": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "feed_rule": 1,
    "first_seen": "2026-12-15",
    "game": "Q5367349",
@@ -860790,7 +860846,7 @@
   },
   "z3i30luR2mk": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -864370,7 +864426,7 @@
   },
   "zKaQbpiq74k": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -865180,7 +865236,7 @@
   },
   "zOD2ejReuq4": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "episode": 486,
    "first_seen": "2026-12-15",
    "kind": "podcast",
@@ -866622,7 +866678,7 @@
   },
   "zVE4MymQ0Xs": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
@@ -869986,7 +870042,7 @@
   },
   "zjWpwsiQHD4": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "dead": "private",
    "first_seen": "2026-12-15",
    "kind": "discussion",
@@ -871602,7 +871658,7 @@
   },
   "zprI4RY2qnk": {
    "channel": "UCK9_x1DImhU-eolIay5rb2Q",
-   "checked": "2026-12-15",
+   "checked": "2026-12-22",
    "first_seen": "2026-12-15",
    "kind": "discussion",
    "match": "unsure",
