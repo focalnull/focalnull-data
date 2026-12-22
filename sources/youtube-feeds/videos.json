@@ -103832,6 +103832,23 @@
    "vertical": false,
    "why": "no_name"
   },
+  "6ci9WSdEmVg": {
+   "channel": "UCPUjf6TfExQ-hOn51bklHcw",
+   "checked": "2026-12-22",
+   "first_seen": "2026-12-22",
+   "kind": "discussion",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-22",
+   "role": "discussion",
+   "shape_checked": "2026-12-22",
+   "short": false,
+   "short_checked": "2026-12-22",
+   "tags_checked": "2026-12-22",
+   "title_rule": 2,
+   "vertical": false,
+   "why": "no_name"
+  },
   "6ct0nMWXUM4": {
    "channel": "UCmp5y07YIV6i2jPX4x82hVQ",
    "checked": "2026-12-18",
@@ -263639,6 +263656,24 @@
    "title_rule": 2,
    "vertical": false,
    "why": "extra_words"
+  },
+  "IL2BFg54pLc": {
+   "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
+   "checked": "2026-12-22",
+   "feed_rule": 1,
+   "first_seen": "2026-12-22",
+   "kind": "news",
+   "match": "news",
+   "playable": true,
+   "published": "2026-12-22",
+   "role": "news",
+   "shape_checked": "2026-12-22",
+   "short": false,
+   "short_checked": "2026-12-22",
+   "tags_checked": "2026-12-22",
+   "vertical": false,
+   "views": 15768,
+   "views_checked": "2026-12-22"
   },
   "ILLzGLSJAIY": {
    "channel": "UCYLHs-NR2le96KKqXofUOXg",
