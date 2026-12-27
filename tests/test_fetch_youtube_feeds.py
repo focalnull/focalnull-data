@@ -237,8 +237,9 @@ class RunTests(unittest.TestCase):
         })
         pool, channels, lines = f.run(channels, {STUDIO: ["Q900"]}, GAMES, INDEX, KNOWN, {}, NOW, get=get, check=None, shorts=None)
         self.assertEqual(pool["ign00000001"], {"channel": IGN, "role": "ign", "kind": "trailer", "via": "IGN",
-                                               "published": "2026-12-02", "match": "exact", "game": "Q2",
-                                               "first_seen": "2026-12-03"})
+                                               "published": "2026-12-02", "match": "unsure",
+                                               "ign_pending": ["exact", "Q2"], "why": "ign_trailer",
+                                               "candidates": ["Q2"], "first_seen": "2026-12-03"})
         self.assertEqual(pool["ign00000002"]["match"], "unsure")
         self.assertEqual(pool["ign00000002"]["candidates"], ["Q3", "Q4"])
         self.assertNotIn("ign00000003", pool)          # not a trailer or review
@@ -255,9 +256,9 @@ class RunTests(unittest.TestCase):
         # C168: the old wording split the two by whether they had candidates, then printed a role
         # breakdown counted over BOTH after the second number — a parenthetical that summed to the
         # total while claiming to describe half of it. The breakdown now stands on its own total.
-        self.assertIn("Waiting for Vic: 2 new (ign 1, playthrough 1).", lines)
-        self.assertIn("Unsure by reason: no name 1, several games 1.", lines)
-        self.assertIn("New videos: 5 (3 matched to one game, 2 waiting for Vic, "
+        self.assertIn("Waiting for Vic: 3 new (ign 2, playthrough 1).", lines)
+        self.assertIn("Unsure by reason: ign trailer 1, no name 1, several games 1.", lines)
+        self.assertIn("New videos: 5 (2 matched to one game, 3 waiting for Vic, "
                       "0 news round-ups or award shows, which need none). Pool: 5 videos.", lines)
         for entry in pool.values():
             self.assertNotIn("title", entry)           # titles are never stored
@@ -1877,6 +1878,51 @@ class SeriesFillerTests(unittest.TestCase):
         stored = {"v0000000001": {"match": "unsure", "first_seen": "2026-12-01", "series_rule": f.SERIES_RULE}}
         fresh = {"v0000000001": {"match": "unsure", "first_seen": "2026-12-10", "published": "2026-12-01"}}
         self.assertEqual(f.merge(stored, fresh, f.dt.date(2026, 12, 10))["v0000000001"]["series_rule"], f.SERIES_RULE)
+
+
+class IgnTrailerTests(unittest.TestCase):
+    def trailer(self, **changes):
+        return dict({"role": "ign", "kind": "trailer", "match": "exact", "game": "Q1"}, **changes)
+
+    def test_existing_and_new_matches(self):
+        pool = {"film": self.trailer(), "animation": self.trailer(), "tv": self.trailer(),
+                "game": self.trailer(), "family": self.trailer(match="tags"),
+                "named": self.trailer(match="tags"), "manual": self.trailer(assigned="vic"),
+                "review": self.trailer(kind="review"), "studio": self.trailer(role="official")}
+        examples = {"film": ("1", "Family - Official Trailer"), "tv": ("24", "Family - Trailer"),
+                    "animation": ("20", "Family - Animated Trailer"),
+                    "game": ("24", "Family - Gameplay Trailer"),
+                    "family": ("20", "Other - Trailer"), "named": ("20", "Family - Official Trailer")}
+
+        def api(endpoint, params):
+            self.assertEqual(set(params["id"].split(",")), set(examples))
+            return {"items": [{"id": vid, "snippet": {"categoryId": cat, "title": title}}
+                              for vid, (cat, title) in examples.items()]}
+
+        f.screen_ign(pool, {"family": self.trailer(match="tags")}, api, {"family": {"Q1"}})
+        for vid, entry in pool.items():
+            if vid in ("film", "family", "tv"):
+                self.assertEqual(entry["match"], "unsure")
+                self.assertNotIn("game", entry)
+            else:
+                self.assertEqual(entry["game"], "Q1")
+        merged = f.merge(pool, {"film": self.trailer()}, NOW.date())
+        f.screen_ign(merged, pool, self.fail, {})
+        self.assertEqual(merged["film"]["match"], "unsure")
+
+    def test_outage_and_retry(self):
+        pool = {"old": self.trailer(), "new": self.trailer()}
+
+        def outage(*args):
+            raise f.Transient("unavailable")
+
+        f.screen_ign(pool, {"old": self.trailer()}, outage, {})
+        self.assertEqual(pool["old"]["match"], "exact")
+        self.assertEqual(pool["new"]["match"], "unsure")
+        f.screen_ign(pool, {}, lambda *_: {"items": [
+            {"id": vid, "snippet": {"categoryId": "20", "title": "Family - Trailer"}} for vid in pool]}, {})
+        self.assertEqual(pool["new"]["game"], "Q1")
+        self.assertNotIn("ign_pending", pool["new"])
 
 
 if __name__ == "__main__":
