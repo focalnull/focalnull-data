@@ -308,7 +308,7 @@ NO_NAME = "no_name"            # no part of the title is a game name we hold
 SEVERAL_GAMES = "several_games"  # the name is held by several games and none is the well-known one
 EXTRA_WORDS = "extra_words"      # one game owns the name, but the title carries more than describing
                                  # words -- a leftover number ("Hades 3") or another title
-WHY = (NO_NAME, SEVERAL_GAMES, EXTRA_WORDS)
+WHY = (NO_NAME, SEVERAL_GAMES, EXTRA_WORDS, "ign_trailer")
 # Derived, so every step that resolves an entry strips it in one place (the L154 shape).
 RESOLVED_KEYS = ("candidates", "why")
 SHRINK_GUARD = 0.9           # never write a pool with fewer than 90 % of the stored videos (R11)
@@ -2132,7 +2132,7 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
             # newest 15 lost its marker every run and was asked again every 3 hours.
             kept = {k: old[k] for k in ("first_seen", "checked", "playable", "dead", "tags_checked",
                                         "title_rule", "feed_rule", "series_rule", "reaction_rule", "short", "short_checked", "vertical", "shape_checked", "views", "views_checked", "views_before", "views_before_checked",
-                                        "position", "games", "held", "held_from", "held_checked")
+                                        "ign_pass", "ign_pending", "ign_block", "position", "games", "held", "held_from", "held_checked")
                     if k in old}
             # C225: a show name comes from today's rule; an older entry keeps its own only if the rule gives none.
             if "show" in old and "show" not in entry:
@@ -2234,6 +2234,76 @@ def apply_not_a_game(pool: dict, verdicts) -> list[str]:
     if bad:
         lines.append(f"Warning: {bad} entries on the not-a-game list are not video ids; ignored.")
     return lines
+
+
+# IGN covers films and television as well as games. Cache only the decision for
+# this particular match, never YouTube titles, descriptions or tags.
+GAME_CUE = re.compile(r"\b(?:gameplay|video game|PS[45]|Xbox|Nintendo Switch|Steam|PC gaming)\b", re.I)
+
+
+def screen_ign(pool, stored, api, index):
+    """Check automatic IGN trailer matches, including the existing back catalogue."""
+    due = {}
+    for video, entry in pool.items():
+        if entry.get("role") != "ign" or entry.get("kind") != "trailer" or entry.get("assigned"):
+            continue
+        if entry.get("match") in STRONG:
+            proposal = [entry["match"], entry["game"]]
+        elif entry.get("match") == "unsure" and entry.get("ign_pending"):
+            proposal = entry["ign_pending"]
+        else:
+            continue
+        if entry.get("ign_block") == proposal:
+            entry.pop("game", None)
+            entry.update(match="unsure", candidates=[proposal[1]], why="ign_trailer")
+        elif entry.get("ign_pass") != proposal:
+            due[video] = proposal
+    if not due:
+        return []
+
+    answers = {}
+    ids = list(due)
+    if api is not None:
+        for start in range(0, min(len(ids), 2000), 50):
+            batch = ids[start:start + 50]
+            try:
+                data = api("videos", {"part": "snippet", "id": ",".join(batch), "maxResults": 50})
+            except Transient:
+                break
+            for item in data.get("items") or []:
+                if item.get("id") in batch:
+                    answers[item["id"]] = item.get("snippet") or {}
+
+    held = pending = 0
+    for video, proposal in due.items():
+        entry = pool[video]
+        method, game = proposal
+        entry.pop("ign_block", None)
+        snippet = answers.get(video, {})
+        category = snippet.get("categoryId")
+        title = snippet.get("title") or ""
+        if not category or not title:
+            pending += 1
+            # A temporary outage must not empty previously published pages.
+            old = stored.get(video, {})
+            if old.get("match") == method and old.get("game") == game:
+                continue
+            entry["ign_pending"] = proposal
+        else:
+            entry.pop("ign_pending", None)
+            named = any(game in index.get(name, ()) for name in title_candidates(title))
+            if (category == "20" or (category == "24" and GAME_CUE.search(title))) and (
+                    method != "tags" or named):
+                entry.update(match=method, game=game, ign_pass=proposal)
+                for key in RESOLVED_KEYS:
+                    entry.pop(key, None)
+                continue
+            entry["ign_block"] = proposal
+            held += 1
+        entry.pop("game", None)
+        entry.pop("ign_pass", None)
+        entry.update(match="unsure", candidates=[game], why="ign_trailer")
+    return [f"IGN trailers: {held} held for review, {pending} awaiting metadata."]
 
 
 def run(channels: list[dict], official: dict[str, list[str]], games, index, known, stored: dict,
@@ -2415,6 +2485,7 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     if ceremonies:
         zones = {c["id"]: c.get("time_zone") for c in channels if c.get("id") and c.get("role") in SHOWS}
         lines.extend(ceremonies(pool, now.date(), counted, zones))
+    playlist_lines.extend(screen_ign(pool, stored, counted, index))
     followed = follow_series(pool)
     if followed:
         lines.append(f"Series: {followed} playthrough parts took the game of an already matched part.")
