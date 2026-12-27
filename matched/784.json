@@ -6,10 +6,9 @@
    "gog": "game/doom_1993",
    "howlongtobeat": "2701",
    "igdb": "doom",
-   "metacritic": "doom",
+   "metacritic": "doom-1993",
    "mobygames": "1068",
-   "pcgamingwiki": "Doom_(1993)",
-   "steam": "2280"
+   "pcgamingwiki": "Doom_(1993)"
   },
   "label_en": "Doom",
   "wikidata": "Q189784"
@@ -103,6 +102,9 @@
   "wikidata": "Q2379784"
  },
  {
+  "ids": {
+   "igdb": "rex-your-interactive-pet-dinosaur"
+  },
   "label_en": "Your Interactive Pet Dinosaur",
   "wikidata": "Q2565784"
  },

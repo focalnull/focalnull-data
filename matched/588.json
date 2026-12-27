@@ -432,6 +432,14 @@
   "wikidata": "Q116453588"
  },
  {
+  "ids": {
+   "igdb": "doom--3",
+   "mobygames": "30997"
+  },
+  "label_en": "Doom",
+  "wikidata": "Q120689588"
+ },
+ {
   "label_en": "Supermarket Spree DX",
   "wikidata": "Q122019588"
  },
@@ -808,6 +816,7 @@
   "wikidata": "Q126095588"
  },
  {
+  "enwiki": "Soulmask",
   "ids": {
    "epic": "soulmask-cc7a7c",
    "howlongtobeat": "151326",

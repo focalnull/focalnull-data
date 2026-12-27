@@ -228,7 +228,7 @@
  {
   "enwiki": "Star Voyager",
   "ids": {
-   "igdb": "star-voyager",
+   "igdb": "star-voyager--1",
    "mobygames": "35137"
   },
   "label_en": "Star Voyager",
@@ -1365,5 +1365,15 @@
   },
   "label_en": "Sly Kingdom",
   "wikidata": "Q142421827"
+ },
+ {
+  "enwiki": "Vampire Party",
+  "ids": {
+   "igdb": "vampire-party",
+   "pcgamingwiki": "Vampire_Party",
+   "steam": "5711280"
+  },
+  "label_en": "Vampire Party",
+  "wikidata": "Q142826827"
  }
 ]

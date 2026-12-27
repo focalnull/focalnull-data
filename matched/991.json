@@ -387,6 +387,7 @@
   "wikidata": "Q61638991"
  },
  {
+  "enwiki": "RollerCoaster Tycoon Adventures",
   "ids": {
    "epic": "rollercoaster-tycoon-adventures",
    "igdb": "rollercoaster-tycoon-adventures--1",
@@ -1336,6 +1337,9 @@
   "wikidata": "Q142316991"
  },
  {
+  "ids": {
+   "igdb": "touhou-niku-danmaku"
+  },
   "label_en": "Touhou Niku Danmaku",
   "wikidata": "Q142757991"
  }

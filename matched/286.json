@@ -1164,6 +1164,7 @@
  },
  {
   "ids": {
+   "igdb": "iron-bramble",
    "pcgamingwiki": "Iron_Bramble",
    "steam": "4328820"
   },
@@ -1207,5 +1208,8 @@
   },
   "label_en": "Dealer's Dice",
   "wikidata": "Q142317286"
+ },
+ {
+  "wikidata": "Q142841286"
  }
 ]

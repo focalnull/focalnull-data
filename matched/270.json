@@ -762,7 +762,8 @@
    "igdb": "bygg-batar-med-mulle-meck",
    "metacritic": "bygg-batar-med-mulle-meck",
    "mobygames": "65424",
-   "pcgamingwiki": "Bygg_Båtar_med_Mulle_Meck"
+   "pcgamingwiki": "Bygg_Båtar_med_Mulle_Meck",
+   "steam": "5633790"
   },
   "label_en": "Bygg båtar med Mulle Meck",
   "wikidata": "Q122927270"
@@ -1288,6 +1289,8 @@
  },
  {
   "ids": {
+   "epic": "totopia-297a24",
+   "igdb": "totopia",
    "steam": "3897280"
   },
   "label_en": "Totopia",
