@@ -309272,8 +309272,7 @@
   },
   "LbViI-d8VOU": {
    "candidates": [
-    "Q109344250",
-    "Q112135602"
+    "Q109344250"
    ],
    "channel": "UCmB-U0lIC2TciZ1nevP9k5g",
    "checked": "2026-12-24",
@@ -548881,6 +548880,25 @@
    "vertical": false,
    "views": 850187,
    "views_checked": "2026-12-13"
+  },
+  "c5oHb1s-aiQ": {
+   "channel": "UC0F3KVIFTkE3qfB0Uxe5FKA",
+   "checked": "2026-12-27",
+   "feed_rule": 1,
+   "first_seen": "2026-12-27",
+   "game": "Q142462095",
+   "kind": "trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-12-11",
+   "role": "official",
+   "shape_checked": "2026-12-27",
+   "short": false,
+   "short_checked": "2026-12-27",
+   "studio": true,
+   "vertical": false,
+   "views": 2716909,
+   "views_checked": "2026-12-27"
   },
   "c5wPrVv3fRQ": {
    "candidates": [
