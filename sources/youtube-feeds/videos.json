@@ -141808,6 +141808,26 @@
    "views": 1298,
    "views_checked": "2026-12-13"
   },
+  "9R32SLUqUyM": {
+   "candidates": [
+    "Q142462295"
+   ],
+   "channel": "UCGIY_O-8vW4rfX98KlMkvRg",
+   "checked": "2026-12-27",
+   "first_seen": "2026-12-27",
+   "kind": "trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-18",
+   "role": "official",
+   "shape_checked": "2026-12-27",
+   "short": false,
+   "short_checked": "2026-12-27",
+   "tags_checked": "2026-12-27",
+   "title_rule": 2,
+   "vertical": false,
+   "why": "extra_words"
+  },
   "9R86Y3-CDTY": {
    "channel": "UCKy1dAqELo0zrOtPkf0eTMw",
    "checked": "2026-12-24",
@@ -164307,6 +164327,25 @@
    "vertical": false,
    "via": "IGN",
    "why": "extra_words"
+  },
+  "B1LBow_tlFU": {
+   "channel": "UCqDS7KWjAPKv-7ZSlro9OiQ",
+   "checked": "2026-12-27",
+   "feed_rule": 1,
+   "first_seen": "2026-12-27",
+   "game": "Q142462295",
+   "kind": "trailer",
+   "match": "exact",
+   "playable": true,
+   "published": "2026-12-11",
+   "role": "platform",
+   "shape_checked": "2026-12-27",
+   "short": false,
+   "short_checked": "2026-12-27",
+   "vertical": false,
+   "via": "The Game Awards",
+   "views": 152313,
+   "views_checked": "2026-12-27"
   },
   "B1OfqbzJ_DI": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
