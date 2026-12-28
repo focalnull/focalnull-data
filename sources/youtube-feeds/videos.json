@@ -140864,15 +140864,13 @@
    "why": "extra_words"
   },
   "9Jp62YqZW7A": {
-   "candidates": [
-    "Q124296459"
-   ],
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-26",
    "dead": "deleted",
    "first_seen": "2026-12-04",
+   "game": "Q124296459",
    "kind": "playthrough",
-   "match": "unsure",
+   "match": "series",
    "part": 14,
    "playable": false,
    "published": "2026-12-04",
@@ -148109,8 +148107,9 @@
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-23",
    "first_seen": "2026-12-09",
+   "game": "Q124296459",
    "kind": "playthrough",
-   "match": "unsure",
+   "match": "series",
    "part": 11,
    "playable": true,
    "published": "2026-10-22",
@@ -148124,7 +148123,8 @@
    "tags_checked": "2026-12-10",
    "title_rule": 2,
    "vertical": false,
-   "why": "no_name"
+   "views": 2922,
+   "views_checked": "2026-12-28"
   },
   "9ne8z7okeZs": {
    "channel": "UC3OozA8qVu0cs-kgRAOSS1g",
@@ -153357,8 +153357,9 @@
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-23",
    "first_seen": "2026-12-09",
+   "game": "Q124296459",
    "kind": "playthrough",
-   "match": "unsure",
+   "match": "series",
    "part": 9,
    "playable": true,
    "published": "2026-10-10",
@@ -153372,7 +153373,8 @@
    "tags_checked": "2026-12-10",
    "title_rule": 2,
    "vertical": false,
-   "why": "no_name"
+   "views": 2909,
+   "views_checked": "2026-12-28"
   },
   "AAtJGOcW08I": {
    "candidates": [
@@ -223967,8 +223969,9 @@
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-23",
    "first_seen": "2026-12-09",
+   "game": "Q124296459",
    "kind": "playthrough",
-   "match": "unsure",
+   "match": "series",
    "part": 5,
    "playable": true,
    "published": "2026-09-15",
@@ -223982,7 +223985,8 @@
    "tags_checked": "2026-12-10",
    "title_rule": 2,
    "vertical": false,
-   "why": "no_name"
+   "views": 3710,
+   "views_checked": "2026-12-28"
   },
   "FGV9xWUTQdk": {
    "channel": "UCYLHs-NR2le96KKqXofUOXg",
@@ -238319,8 +238323,9 @@
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-23",
    "first_seen": "2026-12-09",
+   "game": "Q124296459",
    "kind": "playthrough",
-   "match": "unsure",
+   "match": "series",
    "part": 7,
    "playable": true,
    "published": "2026-09-24",
@@ -238334,7 +238339,8 @@
    "tags_checked": "2026-12-10",
    "title_rule": 2,
    "vertical": false,
-   "why": "no_name"
+   "views": 3191,
+   "views_checked": "2026-12-28"
   },
   "GJcrZ7w0Ef4": {
    "candidates": [
@@ -324617,6 +324623,26 @@
    "via": "IGN",
    "why": "extra_words"
   },
+  "MX0GzmM6ONI": {
+   "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
+   "checked": "2026-12-28",
+   "feed_rule": 1,
+   "first_seen": "2026-12-28",
+   "game": "Q124296459",
+   "kind": "playthrough",
+   "match": "exact",
+   "part": 14,
+   "playable": true,
+   "published": "2026-12-28",
+   "reaction_rule": 2,
+   "role": "playthrough",
+   "series": "37a4482125e0",
+   "series_rule": 1,
+   "short": false,
+   "short_checked": "2026-12-28",
+   "views": 0,
+   "views_checked": "2026-12-28"
+  },
   "MXAM2rUIarY": {
    "channel": "UCPUjf6TfExQ-hOn51bklHcw",
    "checked": "2026-12-26",
@@ -363525,8 +363551,9 @@
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-23",
    "first_seen": "2026-12-09",
+   "game": "Q124296459",
    "kind": "playthrough",
-   "match": "unsure",
+   "match": "series",
    "part": 10,
    "playable": true,
    "published": "2026-10-16",
@@ -363540,7 +363567,8 @@
    "tags_checked": "2026-12-10",
    "title_rule": 2,
    "vertical": false,
-   "why": "no_name"
+   "views": 2973,
+   "views_checked": "2026-12-28"
   },
   "PJtCaP3zYs8": {
    "candidates": [
@@ -413636,8 +413664,9 @@
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-23",
    "first_seen": "2026-12-09",
+   "game": "Q124296459",
    "kind": "playthrough",
-   "match": "unsure",
+   "match": "series",
    "part": 6,
    "playable": true,
    "published": "2026-09-18",
@@ -413651,7 +413680,8 @@
    "tags_checked": "2026-12-10",
    "title_rule": 2,
    "vertical": false,
-   "why": "no_name"
+   "views": 3969,
+   "views_checked": "2026-12-28"
   },
   "SzY55w8BEXE": {
    "channel": "UCrG7TwhVGEtKi8lCD52LxBg",
@@ -485507,8 +485537,9 @@
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-23",
    "first_seen": "2026-12-09",
+   "game": "Q124296459",
    "kind": "playthrough",
-   "match": "unsure",
+   "match": "series",
    "part": 4,
    "playable": true,
    "published": "2026-09-12",
@@ -485522,7 +485553,8 @@
    "tags_checked": "2026-12-10",
    "title_rule": 2,
    "vertical": false,
-   "why": "no_name"
+   "views": 3939,
+   "views_checked": "2026-12-28"
   },
   "YA5SeQflDGM": {
    "channel": "UCPUjf6TfExQ-hOn51bklHcw",
@@ -582946,8 +582978,9 @@
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-23",
    "first_seen": "2026-12-09",
+   "game": "Q124296459",
    "kind": "playthrough",
-   "match": "unsure",
+   "match": "series",
    "part": 13,
    "playable": true,
    "published": "2026-11-14",
@@ -582961,7 +582994,8 @@
    "tags_checked": "2026-12-10",
    "title_rule": 2,
    "vertical": false,
-   "why": "no_name"
+   "views": 2268,
+   "views_checked": "2026-12-28"
   },
   "eLYZjIy2uj0": {
    "candidates": [
@@ -636787,6 +636821,32 @@
    "views": 5714,
    "views_checked": "2026-12-13"
   },
+  "i5247luilN8": {
+   "candidates": [
+    "Q7500535"
+   ],
+   "channel": "UCKy1dAqELo0zrOtPkf0eTMw",
+   "checked": "2026-12-28",
+   "feed_rule": 1,
+   "first_seen": "2026-12-28",
+   "ign_block": [
+    "tags",
+    "Q7500535"
+   ],
+   "kind": "trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-28",
+   "role": "ign",
+   "shape_checked": "2026-12-28",
+   "short": false,
+   "short_checked": "2026-12-28",
+   "tags_checked": "2026-12-28",
+   "tags_rule": 3,
+   "vertical": false,
+   "via": "IGN",
+   "why": "ign_trailer"
+  },
   "i5AmoFrRH9c": {
    "channel": "UCmp5y07YIV6i2jPX4x82hVQ",
    "checked": "2026-12-26",
@@ -668903,8 +668963,9 @@
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-23",
    "first_seen": "2026-12-09",
+   "game": "Q124296459",
    "kind": "playthrough",
-   "match": "unsure",
+   "match": "series",
    "part": 8,
    "playable": true,
    "published": "2026-10-01",
@@ -668918,7 +668979,8 @@
    "tags_checked": "2026-12-10",
    "title_rule": 2,
    "vertical": false,
-   "why": "no_name"
+   "views": 3367,
+   "views_checked": "2026-12-28"
   },
   "kQci1uZNu3k": {
    "candidates": [
@@ -775886,8 +775948,9 @@
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-23",
    "first_seen": "2026-12-09",
+   "game": "Q124296459",
    "kind": "playthrough",
-   "match": "unsure",
+   "match": "series",
    "part": 1,
    "playable": true,
    "published": "2026-09-03",
@@ -775901,7 +775964,8 @@
    "tags_checked": "2026-12-11",
    "title_rule": 2,
    "vertical": false,
-   "why": "no_name"
+   "views": 10447,
+   "views_checked": "2026-12-28"
   },
   "sEy8D1wCAzA": {
    "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
@@ -790307,8 +790371,9 @@
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-24",
    "first_seen": "2026-12-09",
+   "game": "Q124296459",
    "kind": "playthrough",
-   "match": "unsure",
+   "match": "series",
    "part": 3,
    "playable": true,
    "published": "2026-09-08",
@@ -790322,7 +790387,8 @@
    "tags_checked": "2026-12-11",
    "title_rule": 2,
    "vertical": false,
-   "why": "no_name"
+   "views": 5888,
+   "views_checked": "2026-12-28"
   },
   "tItWmauacNc": {
    "candidates": [
@@ -843106,8 +843172,9 @@
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-24",
    "first_seen": "2026-12-09",
+   "game": "Q124296459",
    "kind": "playthrough",
-   "match": "unsure",
+   "match": "series",
    "part": 2,
    "playable": true,
    "published": "2026-09-04",
@@ -843121,7 +843188,8 @@
    "tags_checked": "2026-12-11",
    "title_rule": 2,
    "vertical": false,
-   "why": "no_name"
+   "views": 6097,
+   "views_checked": "2026-12-28"
   },
   "xGrvZPz8DCc": {
    "channel": "UCYzPXprvl5Y-Sf0g4vX-m6g",
@@ -855951,8 +856019,9 @@
    "channel": "UCyyeZSHERu1QUzNvxXIh9Aw",
    "checked": "2026-12-23",
    "first_seen": "2026-12-09",
+   "game": "Q124296459",
    "kind": "playthrough",
-   "match": "unsure",
+   "match": "series",
    "part": 12,
    "playable": true,
    "published": "2026-11-04",
@@ -855966,7 +856035,8 @@
    "tags_checked": "2026-12-11",
    "title_rule": 2,
    "vertical": false,
-   "why": "no_name"
+   "views": 2241,
+   "views_checked": "2026-12-28"
   },
   "yC4u0ah1iEU": {
    "candidates": [
