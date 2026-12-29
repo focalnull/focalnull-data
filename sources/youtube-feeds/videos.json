@@ -661215,6 +661215,26 @@
    "vertical": false,
    "why": "no_name"
   },
+  "jrvEJX6ptyA": {
+   "candidates": [
+    "Q134739905"
+   ],
+   "channel": "UCX1aoT25QZzgGQJo4uCtRxw",
+   "checked": "2026-12-29",
+   "first_seen": "2026-12-29",
+   "kind": "trailer",
+   "match": "unsure",
+   "playable": true,
+   "published": "2026-12-29",
+   "role": "official",
+   "shape_checked": "2026-12-29",
+   "short": false,
+   "short_checked": "2026-12-29",
+   "tags_checked": "2026-12-29",
+   "title_rule": 2,
+   "vertical": false,
+   "why": "extra_words"
+  },
   "jryHXlHWkl0": {
    "channel": "UCPUjf6TfExQ-hOn51bklHcw",
    "checked": "2026-12-26",
@@ -762731,6 +762751,24 @@
    "vertical": false,
    "views": 173168,
    "views_checked": "2026-12-13"
+  },
+  "rGjCnvVbp-0": {
+   "channel": "UCoIXnB865l9Ex9zs4OIXTdQ",
+   "checked": "2026-12-29",
+   "feed_rule": 1,
+   "first_seen": "2026-12-29",
+   "kind": "news",
+   "match": "news",
+   "playable": true,
+   "published": "2026-12-29",
+   "role": "news",
+   "shape_checked": "2026-12-29",
+   "short": false,
+   "short_checked": "2026-12-29",
+   "tags_checked": "2026-12-29",
+   "vertical": false,
+   "views": 15988,
+   "views_checked": "2026-12-29"
   },
   "rGjb7SXu1dI": {
    "candidates": [
