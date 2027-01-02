@@ -243,17 +243,19 @@ REACTION = re.compile(r"\breact(?:s|ed|ing|ion|ions)?\b", re.I)
 # reveal, not playing it, and it was published as a playthrough because the title has no "react". On a reacting
 # channel a title that names a reveal (trailer, new gameplay, gameplay reveal, breakdown, announcement) is a
 # reaction too -- unless it carries a let's-play marker (part / episode / #N / day N / walkthrough /
-# playthrough / let's play / longplay / full game / blind), which always means the channel is playing it.
+# playthrough / let's play / longplay / full game / blind), unless an unnumbered walkthrough has explicit reaction evidence.
 REVEAL = re.compile(r"\b(?:trailers?|teasers?|new gameplay|gameplay (?:reveal|trailer|showcase|demo)|breakdown|"
                     r"reveal(?:ed)?|announce(?:d|ment)?)\b", re.I)
-LETS_PLAY = re.compile(r"\b(?:part|pt|episode|ep|day|chapter)\.?\s*\d+|#\s*\d+|\b(?:walkthrough|playthrough|"
+STRONG_PLAY = re.compile(r"\b(?:part|pt|episode|ep|day|chapter)\.?\s*\d+|#\s*\d+|\b(?:playthrough|"
                        r"let'?s\s+play|longplay|full\s+game|blind|first\s+time\s+playing|stream\s+replay)\b", re.I)
 
+
+WALKTHROUGH = re.compile(r"\bwalkthrough\b", re.I)
 
 # Only the opening line can supply a hint. Links, credits and recommended videos
 # further down often mention older reactions. Never put description text in the pool.
 TRAILER_RESPONSE = re.compile(
-    r"\b(?:trailer|teaser|reveal|gameplay)\s*(?:#?\d+\s*)?[-:–(]*\s*"
+    r"\b(?:trailer|teaser|reveal|gameplay(?:\s+walkthrough)?)\s*(?:#?\d+\s*)?[-:–(]*\s*"
     r"(?:reactions?|breakdown|just dropped|just released)\b|"
     r"\breact(?:ing|s)? to\b.{0,60}\b(?:trailer|teaser|reveal)\b", re.I)
 SCREENSHOT_NEWS = re.compile(r"\b\d+ new screenshots\b", re.I)
@@ -270,13 +272,15 @@ def is_reaction_title(title: str, hint: bool = False) -> bool:
     title = LEADING_DECOR.sub("", title)
     if TRAILER_RESPONSE.search(title):
         return True
-    if LETS_PLAY.search(title):
+    if STRONG_PLAY.search(title):
         return False
+    if WALKTHROUGH.search(title):
+        return hint
     return hint or bool(REACTION.search(title) or REVEAL.search(title) or SCREENSHOT_NEWS.search(title))
 
 
 REACTION_KINDS = ("reaction", "show_reaction")
-REACTION_RULE = 3  # opening description hints and episode protection
+REACTION_RULE = 4  # recognise responses to gameplay walkthroughs
 REACTION_CHECKS_PER_RUN = 2_500
 SHOW_REACTIONS = (
     (re.compile(r"\b(?:the\s+)?game\s+awards\b", re.I), "The Game Awards"),
@@ -1347,7 +1351,7 @@ def recheck_reactions(pool: dict, api, limit: int = REACTION_CHECKS_PER_RUN, *, 
         (e.get("kind") == "reaction" and e.get("channel") in play_channels))]
     restored = 0
     # Handle newly imported playlist rows before the one-time backlog.
-    due.sort(key=lambda v: (pool[v].get("reaction_rule") == 2, pool[v].get("first_seen", ""), v))
+    due.sort(key=lambda v: (pool[v].get("reaction_rule") is not None, pool[v].get("first_seen", ""), v))
     moved = shows = asked = 0
     for start in range(0, min(len(due), limit), 50):
         batch = due[start:start + 50]
@@ -1366,7 +1370,7 @@ def recheck_reactions(pool: dict, api, limit: int = REACTION_CHECKS_PER_RUN, *, 
             title = LEADING_DECOR.sub("", snippet["title"])
             reaction = is_reaction_title(title, reaction_hint(snippet.get("description")))
             if entry["kind"] == "reaction":
-                if not reaction and LETS_PLAY.search(title):
+                if not reaction and (STRONG_PLAY.search(title) or WALKTHROUGH.search(title)):
                     entry.update(kind="playthrough", series_rule=SERIES_RULE)
                     part = part_number(title)
                     if part is not None:

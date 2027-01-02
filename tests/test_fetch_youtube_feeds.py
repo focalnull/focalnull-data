@@ -2104,6 +2104,29 @@ class Reactions(unittest.TestCase):
         self.assertFalse(f.is_reaction_title("Hades II Full Game Walkthrough", True))
         self.assertTrue(f.is_reaction_title("Hades II trailer reaction #2"))
 
+    def test_walkthrough_reactions_need_evidence(self):
+        title = "Hades II - New Gameplay Walkthrough"
+        hint = f.reaction_hint("Hades II new gameplay walkthrough reaction from the showcase.")
+        self.assertTrue(hint)
+        self.assertTrue(f.is_reaction_title(title, hint))
+        self.assertTrue(f.is_reaction_title(title + " Reaction"))
+        self.assertTrue(f.is_reaction_title("Hades II gameplay", f.reaction_hint("Gameplay REACTION.")))
+        self.assertFalse(f.is_reaction_title(title))
+        self.assertFalse(f.is_reaction_title(title + " Part 2", hint))
+        self.assertFalse(f.is_reaction_title("Let's Play " + title, hint))
+        self.assertFalse(f.reaction_hint("Today we play.\nSee my gameplay walkthrough reaction"))
+
+    def test_walkthrough_recheck_removes_stale_episode_fields(self):
+        entry = {"kind": "playthrough", "channel": GAB, "reaction_rule": 3,
+                 "part": 1, "position": 1, "series": "test", "match": "exact", "game": "Q2"}
+        def api(*args):
+            return {"items": [{"id": "react000001", "snippet": {
+                "title": "Hades II gameplay walkthrough",
+                "description": "Gameplay walkthrough reaction from the event"}}]}
+        f.recheck_reactions({"react000001": entry}, api)
+        self.assertEqual((entry["kind"], entry["game"]), ("reaction", "Q2"))
+        self.assertFalse({"part", "position", "series"} & entry.keys())
+
     def test_old_classifications_are_rechecked_in_both_directions(self):
         pool = {key: {"kind": kind, "role": "playthrough", "channel": GAB, "game": "Q2",
                       "match": "exact", "reaction_rule": 2}
