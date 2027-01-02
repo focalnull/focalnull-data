@@ -257,7 +257,7 @@ WALKTHROUGH = re.compile(r"\bwalkthrough\b", re.I)
 TRAILER_RESPONSE = re.compile(
     r"\b(?:trailer|teaser|reveal|gameplay(?:\s+walkthrough)?)\s*(?:#?\d+\s*)?[-:–(]*\s*"
     r"(?:reactions?|breakdown|just dropped|just released)\b|"
-    r"\breact(?:ing|s)? to\b.{0,60}\b(?:trailer|teaser|reveal)\b", re.I)
+    r"\breact(?:ing|s)? to\b.{0,60}\b(?:trailer|teaser|reveal|gameplay\s+walkthrough)\b", re.I)
 SCREENSHOT_NEWS = re.compile(r"\b\d+ new screenshots\b", re.I)
 
 
@@ -1342,6 +1342,65 @@ def recheck_alt_feeds(pool: dict, api, limit: int = FEED_CHECKS_PER_RUN) -> list
             + (f", {left} left for later runs." if left else ".")] if asked else []
 
 
+def category_conflict(kind: str, title: str, description: str) -> str | None:
+    """Return a review cue only. A mention alone cannot establish what someone watched."""
+    title = LEADING_DECOR.sub("", title)
+    response = TRAILER_RESPONSE.search(title) or reaction_hint(description)
+    if kind in REACTION_KINDS:
+        if STRONG_PLAY.search(title) and not response:
+            return "episode wording"
+    elif response:
+        return "response wording"
+    elif kind in ("clip", "trailer", "playthrough") and REACTION.search(title):
+        return "reaction wording"
+    elif kind in ("clip", "trailer") and STRONG_PLAY.search(title):
+        return "playthrough wording"
+    return None
+
+
+def audit_categories(pool: dict, today: dt.date, api, limit: int = 500) -> list[str]:
+    """Rotate through every category monthly. Keep only dates and review cues."""
+    cutoff = (today - dt.timedelta(days=30)).isoformat()
+    retry = (today - dt.timedelta(days=7)).isoformat()
+    due = sorted((v for v, e in pool.items() if e.get("category_checked", "") <= cutoff
+                  and e.get("category_attempt", "") <= retry),
+                 key=lambda v: (pool[v].get("category_attempt", ""), v))
+    lines = []
+    checked = attempted = 0
+    for start in range(0, min(limit, len(due)), 50):
+        batch = due[start:min(start + 50, limit)]
+        try:
+            data = api("videos", {"part": "snippet", "id": ",".join(batch),
+                                  "fields": "items(id,snippet(title,description))", "maxResults": 50})
+        except Exception as error:  # an optional audit must never prevent publication
+            lines.append(f"Warning: category audit deferred ({type(error).__name__}).")
+            break
+        snippets = {item.get("id"): item.get("snippet") or {} for item in data.get("items") or []}
+        for video in batch:
+            entry = pool[video]
+            entry["category_attempt"] = today.isoformat()
+            attempted += 1
+            snippet = snippets.get(video, {})
+            if not snippet.get("title"):
+                continue
+            checked += 1
+            entry["category_checked"] = today.isoformat()
+            cue = category_conflict(entry["kind"], snippet["title"], snippet.get("description", ""))
+            if not cue and entry.get("role") in ("official", "ign"):
+                expected = classify(entry["role"], snippet["title"])
+                if expected and expected != entry["kind"]:
+                    cue = f"title suggests {expected}"
+            if cue:
+                entry["category_review"] = cue
+                lines.append(f"Category review: {video} ({entry['kind']}, {cue}).")
+            else:
+                entry.pop("category_review", None)
+    if due:
+        lines.append(f"Category audit: {checked} checked, {attempted - checked} unanswered, "
+                     f"{len(due) - checked} still due.")
+    return lines
+
+
 def recheck_reactions(pool: dict, api, limit: int = REACTION_CHECKS_PER_RUN, *, play_channels=()) -> list[str]:
     """Check titles and opening description hints once per rule version. Restore episodes only on
     playthrough channels. Keep whole-show reactions separate from game videos. 50 videos per
@@ -1369,8 +1428,12 @@ def recheck_reactions(pool: dict, api, limit: int = REACTION_CHECKS_PER_RUN, *, 
             entry["reaction_rule"] = REACTION_RULE
             title = LEADING_DECOR.sub("", snippet["title"])
             reaction = is_reaction_title(title, reaction_hint(snippet.get("description")))
+            restore = not reaction and (STRONG_PLAY.search(title) or WALKTHROUGH.search(title))
+            if (entry["kind"] == "playthrough" and reaction) or (entry["kind"] == "reaction" and restore):
+                for key in ("category_review", "category_attempt", "category_checked"):
+                    entry.pop(key, None)
             if entry["kind"] == "reaction":
-                if not reaction and (STRONG_PLAY.search(title) or WALKTHROUGH.search(title)):
+                if restore:
                     entry.update(kind="playthrough", series_rule=SERIES_RULE)
                     part = part_number(title)
                     if part is not None:
@@ -2176,6 +2239,15 @@ def merge(stored: dict, fresh: dict, today: dt.date) -> dict:
                                         "title_rule", "feed_rule", "series_rule", "reaction_rule", "short", "short_checked", "vertical", "shape_checked", "views", "views_checked", "views_before", "views_before_checked",
                                         "ign_pass", "ign_pending", "ign_block", "position", "games", "held", "held_from", "held_checked")
                     if k in old}
+            if old.get("kind") == entry.get("kind"):
+                for key in ("category_checked", "category_attempt", "category_review"):
+                    if key in old:
+                        kept[key] = old[key]
+            if entry.get("kind") and entry["kind"] != "playthrough":
+                kept.pop("position", None)
+                kept.pop("series_rule", None)
+            if "reaction_rule" in entry:
+                kept.pop("reaction_rule", None)
             # C225: a show name comes from today's rule; an older entry keeps its own only if the rule gives none.
             if "show" in old and "show" not in entry:
                 kept["show"] = old["show"]
@@ -2541,6 +2613,11 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
     lines.extend(shapes(pool, now.date(), counted) if shapes else [])
     # C258: view counts for Most viewed, through the same counter so the quota line includes them.
     lines.extend(views(pool, now.date(), counted) if views else [])
+    # Spend at most ten spare units after the normal checks, within the warning threshold.
+    if counted is not None:
+        spare = int(DAILY_QUOTA * QUOTA_WARN_SHARE / RUNS_A_DAY) - units[0]
+        if spare > 0:
+            lines.extend(audit_categories(pool, now.date(), counted, min(10, spare) * 50))
     new = [v for v in fresh if v not in stored]
     exact = sum(1 for v in new if pool.get(v, {}).get("match") in STRONG)
     # C168: "everything not matched" is not "waiting for Vic" — a news round-up is kept deliberately
@@ -2642,7 +2719,7 @@ def wikidata_trailers(games: dict) -> list[str]:
     return sorted(found)
 
 
-def trailer_published(videos: list[str], api) -> tuple[dict[str, str], dict[str, int]]:
+def trailer_published(videos: list[str], api, *, reviews=None) -> tuple[dict[str, str], dict[str, int]]:
     """Publish times and view counts from one videos.list call of up to TRAILER_BATCH ids."""
     data = api("videos", {"part": "snippet,statistics", "id": ",".join(videos[:TRAILER_BATCH])})
     published, counts = {}, {}
@@ -2650,7 +2727,12 @@ def trailer_published(videos: list[str], api) -> tuple[dict[str, str], dict[str,
         video = item.get("id")
         if not isinstance(video, str) or not VIDEO_ID.match(video):
             continue
-        when = (item.get("snippet") or {}).get("publishedAt")
+        snippet = item.get("snippet") or {}
+        if reviews is not None and video in videos and isinstance(snippet.get("title"), str):
+            cue = category_conflict("trailer", snippet["title"], snippet.get("description", ""))
+            if cue:
+                reviews.append(f"Category review: {video} (Wikidata trailer, {cue}).")
+        when = snippet.get("publishedAt")
         if isinstance(when, str) and re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}", when):
             published[video] = when[:19] + "Z"
         count = (item.get("statistics") or {}).get("viewCount")
@@ -2774,7 +2856,12 @@ def main(argv=None) -> int:
     trailer_map = stored_trailers.get("videos") if isinstance(stored_trailers, dict) else None
     trailer_map = trailer_map if isinstance(trailer_map, dict) else {}
     try:
-        trailer_dates, trailer_lines = date_trailers(trailer_map, wikidata_trailers(games), now.date(), api)
+        # Reuse the trailer date request for videos outside the channel pool.
+        def read_trailers(batch, caller):
+            return trailer_published(batch, caller, reviews=lines)
+
+        trailer_dates, trailer_lines = date_trailers(trailer_map, wikidata_trailers(games), now.date(), api,
+                                                     published=read_trailers)
     except Exception as error:   # a side report never blocks the pool (L30)
         trailer_dates = {v: dict(e) if isinstance(e, dict) else e for v, e in trailer_map.items()}
         trailer_lines = [f"Warning: trailer dates not read ({type(error).__name__}); stored dates are kept."]

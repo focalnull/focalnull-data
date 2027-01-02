@@ -459,7 +459,8 @@ class PlaylistAndTagTests(unittest.TestCase):
                                                "first_seen": "2026-12-03", "part": 1, "position": 0,
                                                "feed_rule": f.FEED_RULE,     # C212: its title was read once
                                                "series_rule": f.SERIES_RULE,  # C216: and its series key
-                                           "reaction_rule": f.REACTION_RULE})  # C250: and asked for a reaction
+                                               "category_attempt": "2026-12-03", "category_checked": "2026-12-03",
+                                               "reaction_rule": f.REACTION_RULE})  # C250: and asked for a reaction
         self.assertEqual(pool["gab00000003"]["match"], "unsure")
         # only the one-game playlist is kept (Doom has two games, the mixed one none); no titles stored
         self.assertEqual(list(cache[GAB]["playlists"]), ["PLhades00001"])
@@ -2062,6 +2063,80 @@ class ShowsAndPlatforms(unittest.TestCase):
         merged = f.merge(pool, {"KlLvCLP2h84": {"match": "awards", "kind": "awards", "first_seen": "2026-12-11",
                                                "published": "2014-12-01"}}, dt.date(2026, 12, 11))
         self.assertEqual((merged["KlLvCLP2h84"]["published"], merged["KlLvCLP2h84"]["show"]), ("2014-12-05", "The Game Awards"))
+
+
+class CategoryAudit(unittest.TestCase):
+    def test_external_trailer_review_uses_the_existing_date_request(self):
+        calls, lines = [], []
+        def api(path, params):
+            calls.append(params)
+            return {"items": [{"id": "aaaaaaaaaaa", "statistics": {"viewCount": "12"},
+                               "snippet": {"title": "Hades II trailer reaction",
+                                           "publishedAt": "2026-01-03T02:01:00Z"}}]}
+        dates, counts = f.trailer_published(["aaaaaaaaaaa"], api, reviews=lines)
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(dates["aaaaaaaaaaa"], "2026-01-03T02:01:00Z")
+        self.assertEqual(counts["aaaaaaaaaaa"], 12)
+        self.assertEqual(lines, ["Category review: aaaaaaaaaaa (Wikidata trailer, response wording)."])
+
+
+    def test_explicit_responses_and_playthroughs_in_both_directions(self):
+        for kind in ("clip", "trailer", "discussion", "playthrough", "review"):
+            self.assertTrue(f.category_conflict(kind, "Hades II", "Gameplay walkthrough reaction."))
+        self.assertTrue(f.category_conflict("reaction", "Hades II Part 4", ""))
+        self.assertIsNone(f.category_conflict("reaction", "Trailer reaction #2", ""))
+        self.assertIsNone(f.category_conflict("clip", "Hades II", "Watch my previous trailer reaction"))
+        self.assertTrue(f.is_reaction_title("Reacting to Hades II gameplay walkthrough"))
+        self.assertFalse(f.is_reaction_title("Hades II Gameplay Walkthrough Part 2", True))
+
+    def test_official_format_conflict_is_reviewed_without_relabelling(self):
+        pool = {"a": {"kind": "clip", "role": "official"}}
+        def api(*args):
+            return {"items": [{"id": "a", "snippet": {"title": "Hades II Official Launch Trailer"}}]}
+        f.audit_categories(pool, NOW.date(), api)
+        self.assertEqual(pool["a"]["category_review"], "title suggests trailer")
+        self.assertEqual(pool["a"]["kind"], "clip")
+        merged = f.merge(pool, {"a": {"kind": "clip", "role": "official"}}, NOW.date())
+        self.assertEqual(merged["a"]["category_review"], "title suggests trailer")
+
+    def test_partial_results_quota_privacy_and_rotation(self):
+        pool = {str(i): {"kind": "clip"} for i in range(60)}
+        calls = []
+        def api(path, params):
+            ids = params["id"].split(",")
+            calls.append(len(ids))
+            return {"items": [{"id": v, "snippet": {"title": "Private gameplay reaction"}}
+                              for v in ids if v != "0"]}
+        today = NOW.date()
+        lines = f.audit_categories(pool, today, api, limit=51)
+        self.assertEqual(calls, [50, 1])
+        self.assertNotIn("Private", str(lines) + str(pool))
+        self.assertNotIn("category_checked", pool["0"])
+        self.assertEqual(pool["1"]["kind"], "clip")
+        self.assertIn("category_review", pool["1"])
+        f.audit_categories(pool, today, api)
+        self.assertEqual(calls, [50, 1, 9])
+        f.audit_categories(pool, today + dt.timedelta(days=7), api)
+        self.assertEqual(calls[-1], 1)
+        f.audit_categories(pool, today + dt.timedelta(days=30), api)
+        self.assertEqual(calls[-2:], [50, 10])
+
+    def test_failure_does_not_clear_a_cue_or_log_credentials(self):
+        pool = {"a": {"kind": "reaction", "category_review": "episode wording"}}
+        def fail(*args):
+            raise f.Transient("secret")
+        lines = f.audit_categories(pool, NOW.date(), fail)
+        self.assertNotIn("secret", str(lines))
+        self.assertIn("category_review", pool["a"])
+        self.assertNotIn("category_checked", pool["a"])
+
+    def test_feed_change_drops_stale_episode_position_and_review(self):
+        old = {"a": {"kind": "playthrough", "position": 3, "reaction_rule": 2,
+                     "category_checked": "2026-12-01", "category_review": "response wording"}}
+        fresh = {"a": {"kind": "reaction", "reaction_rule": f.REACTION_RULE}}
+        entry = f.merge(old, fresh, NOW.date())["a"]
+        self.assertFalse({"position", "category_review", "category_checked"} & entry.keys())
+        self.assertEqual(entry["reaction_rule"], f.REACTION_RULE)
 
 
 class Reactions(unittest.TestCase):
