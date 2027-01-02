@@ -250,16 +250,33 @@ LETS_PLAY = re.compile(r"\b(?:part|pt|episode|ep|day|chapter)\.?\s*\d+|#\s*\d+|\
                        r"let'?s\s+play|longplay|full\s+game|blind|first\s+time\s+playing|stream\s+replay)\b", re.I)
 
 
-def is_reaction_title(title: str) -> bool:
-    """C250 + C276: a reacting channel's upload that is a reaction, not a let's play."""
+# Only the opening line can supply a hint. Links, credits and recommended videos
+# further down often mention older reactions. Never put description text in the pool.
+TRAILER_RESPONSE = re.compile(
+    r"\b(?:trailer|teaser|reveal|gameplay)\s*(?:#?\d+\s*)?[-:–(]*\s*"
+    r"(?:reactions?|breakdown|just dropped|just released)\b|"
+    r"\breact(?:ing|s)? to\b.{0,60}\b(?:trailer|teaser|reveal)\b", re.I)
+SCREENSHOT_NEWS = re.compile(r"\b\d+ new screenshots\b", re.I)
+
+
+def reaction_hint(description: str) -> bool:
+    opening = str(description or "")[:300].strip().partition("\n")[0]
+    return bool(TRAILER_RESPONSE.search(opening)) and not re.search(
+        r"\b(?:previous|earlier|also watch|watch my|https?://)\b", opening, re.I)
+
+
+def is_reaction_title(title: str, hint: bool = False) -> bool:
+    """Explicit trailer responses win. Protect real episodes from incidental mentions."""
     title = LEADING_DECOR.sub("", title)
-    if REACTION.search(title):
+    if TRAILER_RESPONSE.search(title):
         return True
-    return bool(REVEAL.search(title)) and not LETS_PLAY.search(title)
+    if LETS_PLAY.search(title):
+        return False
+    return hint or bool(REACTION.search(title) or REVEAL.search(title) or SCREENSHOT_NEWS.search(title))
 
 
 REACTION_KINDS = ("reaction", "show_reaction")
-REACTION_RULE = 2            # marker on a stored playthrough part whose title was asked for a reaction (2: C276 reveals)
+REACTION_RULE = 3  # opening description hints and episode protection
 REACTION_CHECKS_PER_RUN = 2_500
 SHOW_REACTIONS = (
     (re.compile(r"\b(?:the\s+)?game\s+awards\b", re.I), "The Game Awards"),
@@ -367,7 +384,10 @@ def parse_feed(text: str) -> tuple[str, list[dict]]:
         title = (entry.findtext("a:title", "", ATOM) or "").strip()
         published = (entry.findtext("a:published", "", ATOM) or "").strip()
         if VIDEO_ID.match(video) and title and re.match(r"^\d{4}-\d{2}-\d{2}T", published):
-            videos.append({"id": video, "title": title, "published": published[:10]})
+            row = {"id": video, "title": title, "published": published[:10]}
+            if reaction_hint(entry.findtext("{http://search.yahoo.com/mrss/}group/{http://search.yahoo.com/mrss/}description", "")):
+                row["reaction_hint"] = True
+            videos.append(row)
     return name, videos
 
 
@@ -1047,6 +1067,8 @@ def playlist_page(playlist: str, api, token: str | None = None) -> tuple[list[di
         if isinstance(video, str) and VIDEO_ID.match(video) and re.match(r"^\d{4}-\d{2}-\d{2}T", day):
             found.append({"id": video, "title": str(snippet.get("title") or ""), "published": day[:10],
                           "position": snippet.get("position")})
+            if reaction_hint(snippet.get("description")):
+                found[-1]["reaction_hint"] = True
     return found, (data.get("nextPageToken") or None)
 
 
@@ -1316,13 +1338,16 @@ def recheck_alt_feeds(pool: dict, api, limit: int = FEED_CHECKS_PER_RUN) -> list
             + (f", {left} left for later runs." if left else ".")] if asked else []
 
 
-def recheck_reactions(pool: dict, api, limit: int = REACTION_CHECKS_PER_RUN) -> list[str]:
-    """C250, once per video: read the title of every stored playthrough part sorted before reactions had a
-    category of their own, and move a reaction out of Playthroughs -- to "reaction" (it keeps its game, or
-    waits if it had none) or, when it reacts to a whole show, to "show_reaction" with no game. 50 titles per
+def recheck_reactions(pool: dict, api, limit: int = REACTION_CHECKS_PER_RUN, *, play_channels=()) -> list[str]:
+    """Check titles and opening description hints once per rule version. Restore episodes only on
+    playthrough channels. Keep whole-show reactions separate from game videos. 50 videos per
     unit of quota, oldest first. A failed call leaves the rest for the next run (L30, L156)."""
-    due = [v for v, e in pool.items() if e.get("kind") == "playthrough" and e.get("reaction_rule") != REACTION_RULE]
-    due.sort(key=lambda v: (pool[v].get("first_seen", ""), v))
+    due = [v for v, e in pool.items() if e.get("reaction_rule") != REACTION_RULE and (
+        e.get("kind") == "playthrough" or
+        (e.get("kind") == "reaction" and e.get("channel") in play_channels))]
+    restored = 0
+    # Handle newly imported playlist rows before the one-time backlog.
+    due.sort(key=lambda v: (pool[v].get("reaction_rule") == 2, pool[v].get("first_seen", ""), v))
     moved = shows = asked = 0
     for start in range(0, min(len(due), limit), 50):
         batch = due[start:start + 50]
@@ -1330,15 +1355,28 @@ def recheck_reactions(pool: dict, api, limit: int = REACTION_CHECKS_PER_RUN) -> 
             data = api("videos", {"part": "snippet", "id": ",".join(batch), "maxResults": 50})
         except Exception as error:  # noqa: BLE001 -- any failure only defers
             return [f"Warning: reaction check stopped ({type(error).__name__}); the rest is asked next run."]
-        titles = {item.get("id"): (item.get("snippet") or {}).get("title", "") for item in data.get("items") or []}
+        snippets = {item.get("id"): item.get("snippet") or {} for item in data.get("items") or []}
         for video in batch:
-            if video not in titles:
+            snippet = snippets.get(video, {})
+            if not snippet.get("title"):
                 continue                  # no answer for this one: asked again next run
             asked += 1
             entry = pool[video]
             entry["reaction_rule"] = REACTION_RULE
-            title = LEADING_DECOR.sub("", titles[video])
-            if not is_reaction_title(title):
+            title = LEADING_DECOR.sub("", snippet["title"])
+            reaction = is_reaction_title(title, reaction_hint(snippet.get("description")))
+            if entry["kind"] == "reaction":
+                if not reaction and LETS_PLAY.search(title):
+                    entry.update(kind="playthrough", series_rule=SERIES_RULE)
+                    part = part_number(title)
+                    if part is not None:
+                        entry["part"] = part
+                    key = series_key(entry["channel"], title)
+                    if key:
+                        entry["series"] = key
+                    restored += 1
+                continue
+            if not reaction:
                 continue
             for key in ("part", "series", "series_rule", "position"):
                 entry.pop(key, None)
@@ -1356,7 +1394,7 @@ def recheck_reactions(pool: dict, api, limit: int = REACTION_CHECKS_PER_RUN) -> 
                     entry["why"] = NO_NAME
             moved += 1
     left = max(0, len(due) - asked)
-    return [f"Reactions (C250): {asked} playthrough parts checked, {moved} were reactions"
+    return [f"Reactions (C250): {asked} videos checked, {moved} were reactions, {restored} returned to playthroughs"
             + (f" ({shows} to a whole show)" if shows else "")
             + (f", {left} left for later runs." if left else ".")] if asked else []
 
@@ -1562,7 +1600,7 @@ def sort_video(video: dict, channel: dict, index, known, games, today: str,
     reacts = channel.get("role") == "playthrough" or channel.get("reactions") is True
     chosen = choose_role(channel, video["title"])
     is_podcast = chosen is not None and chosen[0] == PODCAST
-    if reacts and not is_podcast and is_reaction_title(video["title"]):
+    if reacts and not is_podcast and is_reaction_title(video["title"], video.get("reaction_hint", False)):
         show = reacted_show(video["title"])
         if show:
             return {"channel": channel["id"], "role": "playthrough", "kind": "show_reaction",
@@ -2473,7 +2511,8 @@ def run(channels: list[dict], official: dict[str, list[str]], games, index, know
         # C211: only with the API, because only match_by_tags() can ask; without a key the line would
         # promise a re-check on every run that never comes.
         # C216: before the title re-ask, so parts that lose a wrong series game are asked in the same run.
-        playlist_lines.extend(recheck_reactions(pool, counted))
+        play_channels = {cid for cid, role in roles.items() if role == "playthrough"}
+        playlist_lines.extend(recheck_reactions(pool, counted, play_channels=play_channels))
         playlist_lines.extend(rekey_series(pool, counted))
         stale_titles = reset_title_checks(pool)
         if stale_titles:

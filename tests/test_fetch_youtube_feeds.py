@@ -448,11 +448,13 @@ class PlaylistAndTagTests(unittest.TestCase):
     def test_a_one_game_playlist_names_the_game_and_brings_in_earlier_parts(self):
         api = fake_api(playlists={GAB: [("PLhades00001", "Hades Full Playthrough"), ("PLmixed00001", "Scary games!"),
                                         ("PLdoom000001", "Doom")]},
+                       videos={"gab00000001": {"title": "THE END?? Part 1"}},
                        items={"PLhades00001": [("gab00000001", "THE END?? Part 1", "2026-11-20"),
                                                ("gab00000002", "I CAN'T LOOK", "2026-12-02")]})
         pool, cache, lines = self.run_with(api)
         self.assertEqual((pool["gab00000002"]["match"], pool["gab00000002"]["game"]), ("playlist", "Q1"))
         self.assertEqual(pool["gab00000001"], {"channel": GAB, "role": "playthrough", "kind": "playthrough",
+                                               "series": f.series_key(GAB, "THE END?? Part 1"),
                                                "published": "2026-11-20", "match": "playlist", "game": "Q1",
                                                "first_seen": "2026-12-03", "part": 1, "position": 0,
                                                "feed_rule": f.FEED_RULE,     # C212: its title was read once
@@ -2070,6 +2072,52 @@ class Reactions(unittest.TestCase):
         channel = {"id": GAB, "role": role, "name": "Gab Smolders"}
         return f.sort_video({"id": "react000009", "title": title, "published": "2026-12-11"},
                             channel, INDEX, KNOWN, GAMES, "2026-12-11")
+
+    def test_missing_title_waits_for_a_later_recheck(self):
+        pool = {"react000001": {"kind": "playthrough", "reaction_rule": 2}}
+        f.recheck_reactions(pool, lambda *args: {"items": [{"id": "react000001", "snippet": {}}]})
+        self.assertEqual(pool["react000001"]["reaction_rule"], 2)
+
+    def test_description_signals_from_feed_and_playlist_are_not_stored(self):
+        title = "Hades II - This looks incredible"
+        text = "Hades II World Reveal Trailer (Reaction)"
+        xml = feed("Gab", [("react000009", title, "2026-12-11")]).replace("text we never read", text)
+        _, videos = f.parse_feed(xml)
+        def api(*args):
+            return {"items": [{"snippet": {"title": title, "description": text},
+                               "contentDetails": {"videoId": "react000009", "videoPublishedAt": "2026-12-11T00:00:00Z"}}]}
+        uploads, _ = f.playlist_page("uploads", api)
+        for video in (videos[0], uploads[0]):
+            self.assertNotIn(text, str(video))
+            for channel in (GAB, "UCmp5y07YIV6i2jPX4x82hVQ"):
+                entry = f.sort_video(video, {"id": channel, "role": "playthrough"}, INDEX, KNOWN, GAMES, "2026-12-11")
+                self.assertEqual(entry["kind"], "reaction")
+                self.assertNotIn(text, str(entry))
+                self.assertNotIn(title, str(entry))
+
+    def test_description_versus_gameplay_and_unrelated_links(self):
+        self.assertTrue(f.reaction_hint("Trailer 2 just dropped and we look at the new screenshots."))
+        self.assertTrue(f.is_reaction_title("Hades II - 63 new screenshots and release details"))
+        self.assertFalse(f.reaction_hint("Let's play Hades II!\nWatch my trailer reaction here"))
+        self.assertFalse(f.reaction_hint("Watch my previous trailer reaction: https://example.com"))
+        self.assertFalse(f.is_reaction_title("Hades II - Part 3 - my reaction to the boss", True))
+        self.assertFalse(f.is_reaction_title("Hades II Full Game Walkthrough", True))
+        self.assertTrue(f.is_reaction_title("Hades II trailer reaction #2"))
+
+    def test_old_classifications_are_rechecked_in_both_directions(self):
+        pool = {key: {"kind": kind, "role": "playthrough", "channel": GAB, "game": "Q2",
+                      "match": "exact", "reaction_rule": 2}
+                for key, kind in [("react000001", "playthrough"), ("react000002", "reaction")]}
+        def api(*args):
+            return {"items": [
+                {"id": "react000001", "snippet": {"title": "Hades II - Everything new",
+                                                 "description": "Hades II Trailer 2 just dropped!"}},
+                {"id": "react000002", "snippet": {"title": "Hades II - Part 3 - my reaction to the boss"}}]}
+        f.recheck_reactions(pool, api, play_channels={GAB})
+        self.assertEqual(pool["react000001"]["kind"], "reaction")
+        self.assertEqual(pool["react000002"]["kind"], "playthrough")
+        self.assertEqual(pool["react000002"]["part"], 3)
+        self.assertEqual(f.recheck_reactions(pool, api, play_channels={GAB}), [])
 
     def test_a_game_reaction_keeps_its_game(self):
         entry = self.sort("Hades II Trailer Reaction")
