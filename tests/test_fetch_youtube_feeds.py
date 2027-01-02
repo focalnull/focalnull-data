@@ -2066,6 +2066,20 @@ class ShowsAndPlatforms(unittest.TestCase):
 
 
 class CategoryAudit(unittest.TestCase):
+    def test_external_trailer_review_uses_the_existing_date_request(self):
+        calls, lines = [], []
+        def api(path, params):
+            calls.append(params)
+            return {"items": [{"id": "aaaaaaaaaaa", "statistics": {"viewCount": "12"},
+                               "snippet": {"title": "Hades II trailer reaction",
+                                           "publishedAt": "2026-01-03T02:01:00Z"}}]}
+        dates, counts = f.trailer_published(["aaaaaaaaaaa"], api, reviews=lines)
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(dates["aaaaaaaaaaa"], "2026-01-03T02:01:00Z")
+        self.assertEqual(counts["aaaaaaaaaaa"], 12)
+        self.assertEqual(lines, ["Category review: aaaaaaaaaaa (Wikidata trailer, response wording)."])
+
+
     def test_explicit_responses_and_playthroughs_in_both_directions(self):
         for kind in ("clip", "trailer", "discussion", "playthrough", "review"):
             self.assertTrue(f.category_conflict(kind, "Hades II", "Gameplay walkthrough reaction."))

@@ -2719,7 +2719,7 @@ def wikidata_trailers(games: dict) -> list[str]:
     return sorted(found)
 
 
-def trailer_published(videos: list[str], api) -> tuple[dict[str, str], dict[str, int]]:
+def trailer_published(videos: list[str], api, *, reviews=None) -> tuple[dict[str, str], dict[str, int]]:
     """Publish times and view counts from one videos.list call of up to TRAILER_BATCH ids."""
     data = api("videos", {"part": "snippet,statistics", "id": ",".join(videos[:TRAILER_BATCH])})
     published, counts = {}, {}
@@ -2727,7 +2727,12 @@ def trailer_published(videos: list[str], api) -> tuple[dict[str, str], dict[str,
         video = item.get("id")
         if not isinstance(video, str) or not VIDEO_ID.match(video):
             continue
-        when = (item.get("snippet") or {}).get("publishedAt")
+        snippet = item.get("snippet") or {}
+        if reviews is not None and video in videos and isinstance(snippet.get("title"), str):
+            cue = category_conflict("trailer", snippet["title"], snippet.get("description", ""))
+            if cue:
+                reviews.append(f"Category review: {video} (Wikidata trailer, {cue}).")
+        when = snippet.get("publishedAt")
         if isinstance(when, str) and re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}", when):
             published[video] = when[:19] + "Z"
         count = (item.get("statistics") or {}).get("viewCount")
@@ -2851,7 +2856,12 @@ def main(argv=None) -> int:
     trailer_map = stored_trailers.get("videos") if isinstance(stored_trailers, dict) else None
     trailer_map = trailer_map if isinstance(trailer_map, dict) else {}
     try:
-        trailer_dates, trailer_lines = date_trailers(trailer_map, wikidata_trailers(games), now.date(), api)
+        # Reuse the trailer date request for videos outside the channel pool.
+        def read_trailers(batch, caller):
+            return trailer_published(batch, caller, reviews=lines)
+
+        trailer_dates, trailer_lines = date_trailers(trailer_map, wikidata_trailers(games), now.date(), api,
+                                                     published=read_trailers)
     except Exception as error:   # a side report never blocks the pool (L30)
         trailer_dates = {v: dict(e) if isinstance(e, dict) else e for v, e in trailer_map.items()}
         trailer_lines = [f"Warning: trailer dates not read ({type(error).__name__}); stored dates are kept."]
